@@ -30,6 +30,7 @@ import julianeKoepcke from './juliane-koepcke/Episodio';
 import poonLim from './poon-lim/Episodio';
 import mauroProsperi from './mauro-prosperi/Episodio';
 import annaBagenholm from './anna-bagenholm/Episodio';
+import hachiko from './hachiko/Episodio';
 
 export const EPISODIOS: DefEpisodio[] = [
 	emuWar,
@@ -61,5 +62,6 @@ export const EPISODIOS: DefEpisodio[] = [
 	poonLim,
 	mauroProsperi,
 	annaBagenholm,
+	hachiko,
 	// AUTO-EPISODIOS (não apague esta linha)
 ];
