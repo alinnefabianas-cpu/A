@@ -150,7 +150,7 @@ def main():
             dur = LEAD + d + TAIL + p.get("tail", 0.0)
             on_screen = {"CARTER": "monitor", "NOAH": "profile", "INGRID": "ingrid", "TOMAS": "tomas", "ROSA": "rosa", "MIA": "sister", "LEON": "leon", "HANA": "hana"}.get(spk)
             talk = None
-            if on_screen == visual:
+            if on_screen == visual or spk.lower() == visual:
                 talk = {"from": int(LEAD * FPS), "to": int((LEAD + d) * FPS), "speaker": spk}
             vo_events.append((t + LEAD, ep / info["file"], spk))
             # subtitles

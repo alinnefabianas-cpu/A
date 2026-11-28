@@ -8,3 +8,4 @@ project/*/sound_effects/*.wav
 __pycache__/
 project/*/voiceover/full_vo.wav
 project/*/voiceover/full/*.wav
+assets3d/

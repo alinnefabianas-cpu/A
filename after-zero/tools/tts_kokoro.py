@@ -37,6 +37,8 @@ VOICES = {
     "VERA": ("b", "bf_alice", 0.92),     # Vera Lindqvist, station commander (ep 8)
     "SOFIA": ("a", "af_sky", 1.0),       # Sofia, 15, radio girl in Chile (ep 8)
     "CONTROL": ("a", "am_onyx", 1.0),    # mission control (radio)
+    "WALT": ("a", "am_puck", 0.9),       # Walt Brennan, bush pilot (ep 9)
+    "DANIEL": ("a", "am_echo", 0.92),    # Daniel Brennan, journal 1979 (ep 9)
 }
 
 

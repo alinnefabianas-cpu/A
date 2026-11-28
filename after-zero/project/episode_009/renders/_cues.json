@@ -1,0 +1,1332 @@
+{
+"total": 1305.2530000000002,
+"shots": [
+{
+"start": 0.0,
+"dur": 4.0,
+"visual": "forest",
+"p": {
+"time": "night",
+"cam": "crane",
+"dur": 4.0,
+"fire": true
+},
+"speaker": "-",
+"scene": 0
+},
+{
+"start": 4.0,
+"dur": 10.201,
+"visual": "aerial",
+"p": {
+"time": "dusk"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 14.201,
+"dur": 11.08,
+"visual": "forest",
+"p": {
+"time": "fog",
+"cam": "dolly"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 25.281,
+"dur": 10.645,
+"visual": "fire",
+"p": {
+"state": "night",
+"noah": "sit"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 35.926,
+"dur": 11.495000000000001,
+"visual": "title",
+"p": {
+"title": "WHAT IF YOU WERE LOST IN THE WILDERNESS?",
+"tail": 4.5
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 47.42100000000001,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 1,
+"title": "THE LAKE"
+},
+"speaker": "-",
+"scene": 1
+},
+{
+"start": 51.42100000000001,
+"dur": 12.851,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "day"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 64.272,
+"dur": 12.524,
+"visual": "aerial",
+"p": {
+"time": "day",
+"plane": true
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 76.796,
+"dur": 13.299,
+"visual": "walt",
+"p": {
+"mode": "cockpit"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 90.095,
+"dur": 12.312,
+"visual": "walt",
+"p": {
+"mode": "cockpit",
+"seed": 2
+},
+"speaker": "WALT",
+"scene": 1
+},
+{
+"start": 102.407,
+"dur": 10.217,
+"visual": "messenger",
+"p": {
+"state": "ok"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 112.624,
+"dur": 14.125,
+"visual": "lake",
+"p": {
+"time": "day",
+"plane": "dock"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 126.749,
+"dur": 10.241,
+"visual": "walt",
+"p": {
+"mode": "dock",
+"seed": 3
+},
+"speaker": "WALT",
+"scene": 1
+},
+{
+"start": 136.99,
+"dur": 8.263,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "day",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 1
+},
+{
+"start": 145.25300000000001,
+"dur": 2.923,
+"visual": "walt",
+"p": {
+"mode": "dock",
+"seed": 4
+},
+"speaker": "WALT",
+"scene": 1
+},
+{
+"start": 148.17600000000002,
+"dur": 10.797,
+"visual": "lake",
+"p": {
+"time": "day",
+"plane": "takeoff"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 158.973,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 2,
+"title": "THE RIDGE"
+},
+"speaker": "-",
+"scene": 2
+},
+{
+"start": 162.973,
+"dur": 13.066,
+"visual": "lake",
+"p": {
+"time": "dawn",
+"noah": "dock"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 176.03900000000002,
+"dur": 13.648,
+"visual": "fire",
+"p": {
+"state": "camp",
+"noah": "sit",
+"cabin": true
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 189.687,
+"dur": 12.993,
+"visual": "ridge",
+"p": {
+"time": "dusk",
+"from": "lake"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 202.68,
+"dur": 14.872,
+"visual": "cabin",
+"p": {
+"view": "exterior",
+"time": "morning",
+"noah": "leave"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 217.55200000000002,
+"dur": 13.56,
+"visual": "forest",
+"p": {
+"time": "day",
+"cam": "follow",
+"noah": "walk"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 231.11200000000002,
+"dur": 9.071,
+"visual": "ridge",
+"p": {
+"time": "day",
+"noah": "arrive"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 240.18300000000002,
+"dur": 18.405,
+"visual": "ridge",
+"p": {
+"time": "day",
+"noah": "back",
+"cam": "vista"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 258.588,
+"dur": 5.253,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "ridge",
+"seed": 3
+},
+"speaker": "NOAH",
+"scene": 2
+},
+{
+"start": 263.841,
+"dur": 14.907,
+"visual": "ridge",
+"p": {
+"time": "fog",
+"noah": "back",
+"cam": "vista"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 278.748,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 3,
+"title": "THE FOG"
+},
+"speaker": "-",
+"scene": 3
+},
+{
+"start": 282.748,
+"dur": 11.906,
+"visual": "forest",
+"p": {
+"time": "fog",
+"cam": "pan",
+"noah": "stand"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 294.654,
+"dur": 11.575,
+"visual": "forest",
+"p": {
+"time": "fog",
+"cam": "follow",
+"noah": "walk"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 306.229,
+"dur": 11.866,
+"visual": "map",
+"p": {
+"phase": "wrong"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 318.09499999999997,
+"dur": 15.999,
+"visual": "forest",
+"p": {
+"time": "dusk",
+"cam": "dolly",
+"noah": "look"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 334.094,
+"dur": 4.648000000000001,
+"visual": "noah",
+"p": {
+"mood": "worried",
+"time": "dusk"
+},
+"speaker": "NOAH",
+"scene": 3
+},
+{
+"start": 338.742,
+"dur": 12.94,
+"visual": "stream",
+"p": {
+"time": "dusk",
+"noah": "fall"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 351.682,
+"dur": 10.097,
+"visual": "stream",
+"p": {
+"time": "dusk",
+"noah": "search"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 361.779,
+"dur": 15.821,
+"visual": "messenger",
+"p": {
+"state": "dead"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 377.6,
+"dur": 17.349,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "night"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 394.949,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 4,
+"title": "THE FIRST NIGHT"
+},
+"speaker": "-",
+"scene": 4
+},
+{
+"start": 398.949,
+"dur": 16.984,
+"visual": "forest",
+"p": {
+"time": "night",
+"cam": "pan"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 415.933,
+"dur": 11.136,
+"visual": "card",
+"p": {
+"lines": [
+"STOP",
+"THINK",
+"OBSERVE",
+"PLAN"
+]
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 427.069,
+"dur": 18.134,
+"visual": "inventory",
+"p": {},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 445.20300000000003,
+"dur": 17.687,
+"visual": "shelter",
+"p": {
+"phase": "build",
+"time": "night"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 462.89000000000004,
+"dur": 16.348,
+"visual": "shelter",
+"p": {
+"phase": "night",
+"time": "night"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 479.23800000000006,
+"dur": 4.6290000000000004,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "night",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 4
+},
+{
+"start": 483.8670000000001,
+"dur": 13.549,
+"visual": "forest",
+"p": {
+"time": "dawn",
+"cam": "crane"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 497.41600000000005,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 5,
+"title": "FIRE"
+},
+"speaker": "-",
+"scene": 5
+},
+{
+"start": 501.41600000000005,
+"dur": 17.147000000000002,
+"visual": "stream",
+"p": {
+"time": "day",
+"noah": "stand",
+"cam": "wide"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 518.5630000000001,
+"dur": 16.061,
+"visual": "shelter",
+"p": {
+"phase": "leanto",
+"time": "day"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 534.6240000000001,
+"dur": 12.972,
+"visual": "fire",
+"p": {
+"state": "try",
+"noah": "kneel"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 547.5960000000001,
+"dur": 15.758,
+"visual": "forest",
+"p": {
+"time": "day",
+"cam": "low",
+"birch": true
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 563.3540000000002,
+"dur": 15.889,
+"visual": "fire",
+"p": {
+"state": "small",
+"noah": "kneel"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 579.2430000000002,
+"dur": 3.7810000000000006,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "fire"
+},
+"speaker": "NOAH",
+"scene": 5
+},
+{
+"start": 583.0240000000001,
+"dur": 11.91,
+"visual": "fire",
+"p": {
+"state": "night",
+"noah": "sleep",
+"shelter": true
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 594.9340000000001,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 6,
+"title": "WATER"
+},
+"speaker": "-",
+"scene": 6
+},
+{
+"start": 598.9340000000001,
+"dur": 13.17,
+"visual": "stream",
+"p": {
+"time": "day",
+"cam": "low"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 612.104,
+"dur": 13.304,
+"visual": "fire",
+"p": {
+"state": "boil",
+"noah": "sit"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 625.408,
+"dur": 10.467,
+"visual": "noah",
+"p": {
+"mood": "tired",
+"time": "day"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 635.875,
+"dur": 15.658,
+"visual": "forest",
+"p": {
+"time": "day",
+"cam": "dolly",
+"noah": "pick",
+"berries": true
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 651.533,
+"dur": 12.592,
+"visual": "card",
+"p": {
+"lines": [
+"DAY 5"
+],
+"tally": 5
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 664.125,
+"dur": 12.557,
+"visual": "stream",
+"p": {
+"time": "dusk",
+"noah": "rock",
+"cam": "wide"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 676.682,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 7,
+"title": "THE BEAR"
+},
+"speaker": "-",
+"scene": 7
+},
+{
+"start": 680.682,
+"dur": 11.473,
+"visual": "fire",
+"p": {
+"state": "embers",
+"noah": "sleep",
+"shelter": true
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 692.155,
+"dur": 11.277,
+"visual": "bear",
+"p": {
+"phase": "shadow"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 703.432,
+"dur": 10.659,
+"visual": "bear",
+"p": {
+"phase": "stand"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 714.091,
+"dur": 11.522,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "fire",
+"seed": 3
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 725.613,
+"dur": 10.682,
+"visual": "bear",
+"p": {
+"phase": "face",
+"noah": true
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 736.2950000000001,
+"dur": 5.833,
+"visual": "bear",
+"p": {
+"phase": "face",
+"noah": true,
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 7
+},
+{
+"start": 742.128,
+"dur": 12.22,
+"visual": "bear",
+"p": {
+"phase": "sparks"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 754.3480000000001,
+"dur": 6.688,
+"visual": "bear",
+"p": {
+"phase": "leave"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 761.0360000000001,
+"dur": 16.990000000000002,
+"visual": "fire",
+"p": {
+"state": "dawn",
+"noah": "sit",
+"shelter": true
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 778.0260000000001,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 8,
+"title": "THE OLD CABIN"
+},
+"speaker": "-",
+"scene": 8
+},
+{
+"start": 782.0260000000001,
+"dur": 11.691,
+"visual": "map",
+"p": {
+"phase": "stream"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 793.7170000000001,
+"dur": 12.875,
+"visual": "stream",
+"p": {
+"time": "day",
+"noah": "walk",
+"cam": "follow"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 806.5920000000001,
+"dur": 13.179,
+"visual": "oldcabin",
+"p": {
+"view": "reveal"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 819.7710000000001,
+"dur": 11.794,
+"visual": "oldcabin",
+"p": {
+"view": "exterior"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 831.565,
+"dur": 2.9320000000000004,
+"visual": "oldcabin",
+"p": {
+"view": "exterior",
+"noah": "door",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 8
+},
+{
+"start": 834.4970000000001,
+"dur": 15.455,
+"visual": "oldcabin",
+"p": {
+"view": "interior"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 849.9520000000001,
+"dur": 14.838,
+"visual": "journal",
+"p": {
+"page": "cover"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 864.7900000000001,
+"dur": 5.84,
+"visual": "noah",
+"p": {
+"mood": "shock",
+"time": "cabin"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 870.6300000000001,
+"dur": 15.093,
+"visual": "journal",
+"p": {
+"page": "early"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 885.7230000000001,
+"dur": 10.086,
+"visual": "journal",
+"p": {
+"page": "roof"
+},
+"speaker": "DANIEL",
+"scene": 8
+},
+{
+"start": 895.8090000000001,
+"dur": 12.601,
+"visual": "journal",
+"p": {
+"page": "shaky"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 908.4100000000001,
+"dur": 13.104,
+"visual": "journal",
+"p": {
+"page": "last"
+},
+"speaker": "DANIEL",
+"scene": 8
+},
+{
+"start": 921.5140000000001,
+"dur": 11.749,
+"visual": "oldcabin",
+"p": {
+"view": "interior",
+"noah": "sit",
+"lamp": true
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 933.2630000000001,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 9,
+"title": "THE LOOKOUT"
+},
+"speaker": "-",
+"scene": 9
+},
+{
+"start": 937.2630000000001,
+"dur": 14.167,
+"visual": "oldcabin",
+"p": {
+"view": "interior",
+"noah": "eat",
+"lamp": true
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 951.4300000000002,
+"dur": 11.677,
+"visual": "forest",
+"p": {
+"time": "day",
+"cam": "follow",
+"noah": "climb"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 963.1070000000002,
+"dur": 16.259999999999998,
+"visual": "lookout",
+"p": {
+"phase": "approach"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 979.3670000000002,
+"dur": 13.58,
+"visual": "lookout",
+"p": {
+"phase": "low"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 992.9470000000002,
+"dur": 11.886,
+"visual": "lookout",
+"p": {
+"phase": "climb"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 1004.8330000000002,
+"dur": 15.037,
+"visual": "lookout",
+"p": {
+"phase": "view"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 1019.8700000000002,
+"dur": 2.7800000000000002,
+"visual": "noah",
+"p": {
+"mood": "hope",
+"time": "lookout"
+},
+"speaker": "NOAH",
+"scene": 9
+},
+{
+"start": 1022.6500000000002,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 10,
+"title": "THREE FIRES"
+},
+"speaker": "-",
+"scene": 10
+},
+{
+"start": 1026.65,
+"dur": 13.273,
+"visual": "card",
+"p": {
+"lines": [
+"THREE FIRES",
+"= HELP"
+],
+"triangle": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1039.923,
+"dur": 17.156000000000002,
+"visual": "signal",
+"p": {
+"phase": "build"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1057.079,
+"dur": 11.969,
+"visual": "walt",
+"p": {
+"mode": "cockpit",
+"worried": true,
+"seed": 5
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1069.048,
+"dur": 17.594,
+"visual": "aerial",
+"p": {
+"time": "day",
+"plane": true,
+"search": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1086.642,
+"dur": 3.88,
+"visual": "walt",
+"p": {
+"mode": "cockpit",
+"worried": true,
+"seed": 6
+},
+"speaker": "WALT",
+"scene": 10
+},
+{
+"start": 1090.5220000000002,
+"dur": 8.806000000000001,
+"visual": "lookout",
+"p": {
+"phase": "listen"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1099.3280000000002,
+"dur": 12.962,
+"visual": "signal",
+"p": {
+"phase": "smoke"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1112.2900000000002,
+"dur": 13.226,
+"visual": "signal",
+"p": {
+"phase": "plane"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1125.5160000000003,
+"dur": 12.773,
+"visual": "aerial",
+"p": {
+"time": "day",
+"plane": true,
+"flyby": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1138.2890000000002,
+"dur": 3.0760000000000005,
+"visual": "lookout",
+"p": {
+"phase": "wave"
+},
+"speaker": "NOAH",
+"scene": 10
+},
+{
+"start": 1141.3650000000002,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 11,
+"title": "THE JOURNAL"
+},
+"speaker": "-",
+"scene": 11
+},
+{
+"start": 1145.3650000000002,
+"dur": 11.992,
+"visual": "lake",
+"p": {
+"time": "day",
+"plane": "rescue",
+"noah": "shore"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1157.3570000000002,
+"dur": 5.279,
+"visual": "walt",
+"p": {
+"mode": "dock",
+"worried": true,
+"seed": 7
+},
+"speaker": "WALT",
+"scene": 11
+},
+{
+"start": 1162.6360000000002,
+"dur": 10.072,
+"visual": "lake",
+"p": {
+"time": "day",
+"plane": "hug"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1172.708,
+"dur": 14.318,
+"visual": "journal",
+"p": {
+"page": "cover",
+"hands": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1187.026,
+"dur": 5.926,
+"visual": "walt",
+"p": {
+"mode": "dock",
+"cry": true,
+"seed": 8
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1192.952,
+"dur": 9.737,
+"visual": "walt",
+"p": {
+"mode": "dock",
+"cry": true,
+"seed": 9
+},
+"speaker": "WALT",
+"scene": 11
+},
+{
+"start": 1202.689,
+"dur": 14.762,
+"visual": "lake",
+"p": {
+"time": "dusk",
+"plane": "float"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1217.451,
+"dur": 18.916,
+"visual": "lookout",
+"p": {
+"phase": "cairn"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1236.367,
+"dur": 4.7410000000000005,
+"visual": "walt",
+"p": {
+"mode": "cairn",
+"seed": 10
+},
+"speaker": "WALT",
+"scene": 11
+},
+{
+"start": 1241.108,
+"dur": 15.775,
+"visual": "lookout",
+"p": {
+"phase": "repaired"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1256.883,
+"dur": 11.827,
+"visual": "aerial",
+"p": {
+"time": "dusk",
+"plane": true,
+"flyby": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1268.71,
+"dur": 9.294,
+"visual": "forest",
+"p": {
+"time": "dusk",
+"cam": "crane",
+"lookout": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1278.0040000000001,
+"dur": 5.0,
+"visual": "endCard",
+"p": {
+"dur": 5.0
+},
+"speaker": "-",
+"scene": 11
+},
+{
+"start": 1283.0040000000001,
+"dur": 13.095,
+"visual": "endCard",
+"p": {
+"question": true,
+"q": "Would <i>you</i> have<br />left the river?"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1296.0990000000002,
+"dur": 9.154,
+"visual": "endCard",
+"p": {
+"question": true,
+"q": "Would <i>you</i> have<br />left the river?",
+"tail": 4.0
+},
+"speaker": "N",
+"scene": 11
+}
+],
+"moods": [
+8,
+2,
+6,
+7,
+8,
+5,
+6,
+9,
+11,
+5,
+9,
+11
+]
+}

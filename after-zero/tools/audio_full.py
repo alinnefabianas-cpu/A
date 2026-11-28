@@ -122,7 +122,183 @@ def soft_boom(level=0.4):
     return (A.impact(3.0) * level).astype(np.float32)
 
 
+def engine(d, level=0.12, f=82, ramp=None):
+    t_ = np.arange(int(d * SR)) / SR
+    k = 1.0 if ramp is None else np.clip(t_ / max(1e-3, d * ramp), 0, 1) ** 1.5
+    ff = f * (1 + 0.35 * k) if ramp is not None else f
+    ph = 2 * np.pi * np.cumsum(np.full(len(t_), 1.0) * ff) / SR if ramp is not None else 2 * np.pi * f * t_
+    y = (np.sin(ph) * 0.5 + np.sin(2 * ph) * 0.25 + np.sin(3 * ph) * 0.1) * level + A.fast_lowpass(noise(d), 500) * level * 0.8
+    if ramp is not None:
+        y *= (0.4 + 0.6 * k)
+    return y.astype(np.float32)
+
+
+def water_babble(d, level=0.12):
+    t_ = np.arange(int(d * SR)) / SR
+    y = A.bandpass(noise(d), 300, 3500) * level * (0.75 + 0.25 * np.sin(2 * np.pi * 0.23 * t_) * np.sin(2 * np.pi * 0.71 * t_))
+    return y.astype(np.float32)
+
+
+def lapping(d, level=0.08):
+    t_ = np.arange(int(d * SR)) / SR
+    y = A.fast_lowpass(noise(d), 700) * level * (0.5 + 0.5 * np.maximum(0, np.sin(2 * np.pi * 0.35 * t_)) ** 2)
+    return y.astype(np.float32)
+
+
+def crickets(d, level=0.04):
+    t_ = np.arange(int(d * SR)) / SR
+    y = A.bandpass(noise(d), 4500, 8000) * level * (np.sin(2 * np.pi * 16 * t_) > 0.2) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.4 * t_))
+    return y.astype(np.float32)
+
+
+def owl(level=0.05):
+    out = np.zeros(int(1.6 * SR), dtype=np.float32)
+    for st, du, f in ((0.0, 0.35, 390), (0.55, 0.7, 370)):
+        tt = np.arange(int(du * SR)) / SR
+        place(out, (np.sin(2 * np.pi * f * tt) * np.sin(np.pi * tt / du) ** 2 * level).astype(np.float32), st)
+    return out
+
+
+def loon(level=0.05):
+    du = 2.2
+    tt = np.arange(int(du * SR)) / SR
+    f = 700 + 500 * np.sin(np.pi * tt / du) ** 0.5
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / du) * level
+    return y.astype(np.float32)
+
+
+def growl(d, level=0.25):
+    t_ = np.arange(int(d * SR)) / SR
+    y = A.fast_lowpass(noise(d), 160) * level * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t_)) * env(int(d * SR), 0.3, 0.4)
+    return y.astype(np.float32)
+
+
+def creak(level=0.08):
+    du = 0.6
+    tt = np.arange(int(du * SR)) / SR
+    f = 180 + 120 * tt / du
+    y = (np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.5) * np.sin(np.pi * tt / du) * level
+    return A.bandpass(y.astype(np.float32), 200, 2500).astype(np.float32)
+
+
+def ep9_sfx(sfx, v, p, t0, d, n, fade):
+    """Episode 009 (wilderness) sound design."""
+    if v == "chapter":
+        place(sfx, soft_boom(0.22), t0 + 0.1)
+        return
+    tm = p.get("time", "day")
+    if v == "fire":
+        tm = {"night": "night", "camp": "night", "embers": "night", "try": "dusk", "small": "dusk", "boil": "day", "dawn": "dawn"}.get(p.get("state"), "night")
+    if v in ("bear", "title"):
+        tm = "night"
+    if v == "shelter" and p.get("phase") != "leanto":
+        tm = "night"
+    outdoor = v in ("forest", "stream", "shelter", "ridge", "cabin", "fire", "bear", "lookout", "signal", "lake", "title", "endCard") or \
+        (v == "oldcabin" and p.get("view") != "interior") or (v == "noah" and p.get("time") not in ("cabin",)) or (v == "walt" and p.get("mode") != "cockpit")
+    if outdoor:
+        if tm == "night":
+            place(sfx, fade(crickets(d, 0.03 if v != "bear" or p.get("phase") not in ("shadow",) else 0.0)), t0)
+            place(sfx, fade(A.wind(d, 0.04).astype(np.float32)), t0)
+            if d > 6 and v not in ("bear",):
+                place(sfx, owl(0.04), t0 + d * 0.4)
+        elif tm == "fog":
+            place(sfx, fade(A.wind(d, 0.09).astype(np.float32)), t0)
+        else:
+            place(sfx, fade(A.wind(d, 0.06 if v not in ("ridge", "lookout", "signal") else 0.11).astype(np.float32)), t0)
+            if v not in ("ridge", "signal"):
+                place(sfx, A.bird_chirps(d, count=max(2, int(d * (0.5 if tm == "dusk" else 1.0)))).astype(np.float32) * 0.5, t0)
+    if v in ("lake",) or (v == "walt" and p.get("mode") == "dock") or (v == "messenger" and p.get("state") == "ok"):
+        place(sfx, fade(lapping(d, 0.07)), t0)
+        if tm in ("dawn", "dusk") and d > 5:
+            place(sfx, loon(0.035), t0 + 1.5)
+    if v == "stream" or (v == "fire" and False):
+        place(sfx, fade(water_babble(d, 0.12)), t0)
+        if p.get("noah") == "fall":
+            place(sfx, A.impact(2.5).astype(np.float32) * 0.5, t0 + d * 0.38)
+            place(sfx, (A.bandpass(noise(0.9), 600, 7000) * 0.35 * env(int(0.9 * SR), 0.01, 0.8)).astype(np.float32), t0 + d * 0.36)
+    walk = p.get("noah") in ("walk", "limp", "climb", "leave", "arrive", "shore") or (v == "lookout" and p.get("phase") == "approach") or \
+        (v == "signal" and p.get("phase") == "build")
+    if walk:
+        place(sfx, steps(d, 0.62, 0.1), t0)
+    # fires
+    fire_on = (v == "fire" and p.get("state") not in ("try",)) or v == "title" or (v == "forest" and p.get("fire")) or \
+        (v == "bear" and p.get("phase") in ("face", "sparks", "leave")) or (v == "signal" and p.get("phase") != "build") or \
+        (v == "noah" and p.get("time") == "fire") or (v == "oldcabin" and p.get("lamp"))
+    if fire_on:
+        lvl = 0.12 if p.get("state") in ("embers", "dawn") else 0.22
+        if v == "signal":
+            lvl = 0.35
+        y = crackle(d, lvl)
+        if p.get("state") == "small":
+            y *= np.clip(np.arange(len(y)) / (len(y) * 0.6), 0.05, 1).astype(np.float32)
+        place(sfx, fade(y), t0)
+    if v == "fire" and p.get("state") == "try":
+        k = 0.4
+        while k < d - 0.3:
+            place(sfx, (A.bandpass(noise(0.07), 3000, 9000) * 0.18 * np.exp(-np.arange(int(0.07 * SR)) / SR * 50)).astype(np.float32), t0 + k)
+            k += 1.3
+    if v == "bear":
+        ph = p.get("phase")
+        if ph in ("shadow", "stand"):
+            place(sfx, growl(min(d, 3.0), 0.14), t0 + d * 0.35)
+            k = 0.5
+            while k < d - 0.5 and ph == "shadow":
+                place(sfx, (A.fast_lowpass(noise(0.12), 400) * 0.12 * np.exp(-np.arange(int(0.12 * SR)) / SR * 30)).astype(np.float32), t0 + k)
+                k += 0.9
+        if ph == "sparks":
+            place(sfx, A.impact(2.5).astype(np.float32) * 0.35, t0 + 0.3)
+            place(sfx, growl(1.6, 0.25), t0 + 1.2)
+        if ph == "leave":
+            place(sfx, steps(d, 0.9, 0.12), t0)
+    # plane engines
+    if v == "aerial" and p.get("plane"):
+        place(sfx, fade(engine(d, 0.13 if p.get("flyby") else 0.07)), t0)
+    if v == "lake" and p.get("plane") == "dock":
+        place(sfx, engine(d * 0.3, 0.1) * env(int(d * 0.3 * SR), 0.05, 1.2), t0)
+    if v == "lake" and p.get("plane") == "takeoff":
+        place(sfx, fade(engine(d, 0.16, 82, ramp=0.5)), t0)
+    if v == "walt" and p.get("mode") == "cockpit":
+        place(sfx, fade(engine(d, 0.08, 70)), t0)
+    if v == "lookout" and p.get("phase") == "listen":
+        place(sfx, (engine(d, 0.02, 90) * np.linspace(0, 1, int(d * SR)) ** 2).astype(np.float32), t0)
+    if (v == "signal" and p.get("phase") == "plane") or (v == "lookout" and p.get("phase") == "wave"):
+        place(sfx, (engine(d, 0.14) * np.clip(np.linspace(0.3, 1.4, int(d * SR)), 0, 1)).astype(np.float32), t0)
+    if v == "lookout" and p.get("phase") == "climb":
+        for k in np.arange(0.4, d, 1.4):
+            place(sfx, creak(0.07), t0 + k)
+        place(sfx, A.impact(1.5).astype(np.float32) * 0.4, t0 + d * 0.5)
+    if v == "messenger":
+        if p.get("state") == "ok":
+            place(sfx, beep(1800, 0.06, 0.05), t0 + 1.0)
+            place(sfx, beep(2200, 0.06, 0.05), t0 + 1.12)
+        else:
+            place(sfx, fade((A.fast_lowpass(noise(d), 300) * 0.12).astype(np.float32)), t0)
+            for k in (1.5, 3.0):
+                place(sfx, (A.bandpass(noise(0.03), 1500, 5000) * 0.12).astype(np.float32), t0 + k)
+    if v in ("journal",) or (v == "oldcabin" and p.get("view") == "interior"):
+        place(sfx, fade(A.room_tone(d).astype(np.float32) * 0.5), t0)
+        if v == "journal":
+            place(sfx, (A.bandpass(noise(0.5), 1500, 7000) * 0.06 * env(int(0.5 * SR), 0.1, 0.3)).astype(np.float32), t0 + 0.5)
+    if v == "oldcabin" and p.get("noah") == "door":
+        place(sfx, creak(0.1), t0 + 0.8)
+        place(sfx, creak(0.08), t0 + 1.5)
+    if v == "inventory":
+        for a in (0.12, 0.22, 0.32, 0.42, 0.55, 0.72):
+            place(sfx, (A.fast_lowpass(noise(0.06), 1200) * 0.2 * np.exp(-np.arange(int(0.06 * SR)) / SR * 60)).astype(np.float32), t0 + a * d)
+    if v == "card":
+        nl = max(1, len(p.get("lines", [])))
+        for k in range(nl):
+            place(sfx, soft_boom(0.1), t0 + d * (k / (nl + 0.6)))
+    if v == "map":
+        place(sfx, (A.bandpass(noise(0.6), 1200, 6000) * 0.05 * env(int(0.6 * SR), 0.1, 0.4)).astype(np.float32), t0 + 0.2)
+
+
+EP9 = False
+
+
 def build(ep):
+    global EP9
+    EP9 = ep.name == "episode_009"
     cues = json.loads((ep / "renders" / "_cues.json").read_text())
     total = cues["total"]
     shots = cues["shots"]
@@ -135,6 +311,9 @@ def build(ep):
         v, p, t0, d = s["visual"], s["p"], s["start"], s["dur"]
         n = int(d * SR)
         fade = lambda x: x * env(len(x), 0.25, 0.25)  # noqa: E731
+        if EP9:
+            ep9_sfx(sfx, v, p, t0, d, n, fade)
+            continue
         if v == "city" and p.get("sfx") == "city":
             amb = A.city_ambience(d) + A.bird_chirps(d)
             place(sfx, amb.astype(np.float32) * env(int(d * SR), 0.8, 0.0), t0)
