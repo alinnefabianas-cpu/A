@@ -38,7 +38,8 @@
     "render:jangada": "remotion render src/index.ts PoonLim exportados/133-days-alone-at-sea-EN.mp4",
     "render:hachiko": "remotion render src/index.ts Hachiko exportados/hachiko-waited-10-years-EN.mp4",
     "render:saara": "remotion render src/index.ts MauroProsperi exportados/lost-in-sahara-9-days-EN.mp4",
-    "render:gelo": "remotion render src/index.ts AnnaBagenholm exportados/frozen-13-7-degrees-EN.mp4"
+    "render:gelo": "remotion render src/index.ts AnnaBagenholm exportados/frozen-13-7-degrees-EN.mp4",
+    "render:barbearia3d": "remotion render src/index.ts BarberPole3D exportados/barber-pole-3D-EN.mp4"
   },
   "dependencies": {
     "@fontsource/nunito": "^5.2.8",
