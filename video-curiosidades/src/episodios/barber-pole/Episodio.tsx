@@ -53,10 +53,10 @@ const C0: React.FC<PropsCena> = ({dur, m}) => {
 		<>
 			<Fundo3D shot="E" dur={dur} />
 			<Sobre dur={dur} soco={tSeg}>
-				<Placa x={540} y={260} k={1} txt="BARBER POLES HIDE A" tam={76} rot={-4} />
+				<Placa x={540} y={260} k={1} txt="BARBER POLES HIDE A" tam={66} rot={-4} />
 				<g transform="translate(540, 470) rotate(4)">
-					<rect x={-420} y={-105} width={840} height={200} rx={30} fill="#b5121b" stroke="#000" strokeWidth={12} />
-					<text x={0} y={55} textAnchor="middle" fontFamily="Nunito" fontWeight={900} fontSize={140} fill="#fff" stroke="#000" strokeWidth={14} paintOrder="stroke">BLOODY SECRET</text>
+					<rect x={-380} y={-95} width={760} height={180} rx={30} fill="#b5121b" stroke="#000" strokeWidth={12} />
+					<text x={0} y={36} textAnchor="middle" fontFamily="Nunito" fontWeight={900} fontSize={94} fill="#fff" stroke="#000" strokeWidth={14} paintOrder="stroke">BLOODY SECRET</text>
 				</g>
 			</Sobre>
 			<Sfx src="boom" em={0} vol={0.45} />
@@ -140,8 +140,8 @@ const C5: React.FC<PropsCena> = ({dur, m}) => {
 		<>
 			<Fundo3D shot="E" dur={dur} inicio={1} />
 			<Sobre dur={dur} soco={tPoste}>
-				<Placa x={300} y={300} k={usePop(tVerm, 9)} txt="RED = BLOOD" tam={80} cor="#b5121b" corTxt="#fff" rot={-6} />
-				<Placa x={780} y={480} k={usePop(tBranco, 9)} txt="WHITE = BANDAGES" tam={64} cor="#fff" rot={5} />
+				<Placa x={400} y={300} k={usePop(tVerm, 9)} txt="RED = BLOOD" tam={72} cor="#b5121b" corTxt="#fff" rot={-6} />
+				<Placa x={640} y={480} k={usePop(tBranco, 9)} txt="WHITE = BANDAGES" tam={58} cor="#fff" rot={5} />
 				<Placa x={540} y={1650} k={usePop(tPoste, 9)} txt="THE BARBER POLE" tam={100} />
 			</Sobre>
 			<Sfx src="pop" em={tVerm} vol={0.4} />
