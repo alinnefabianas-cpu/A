@@ -1,0 +1,29 @@
+{
+ "episode": "episode_010",
+ "title": "WHAT IF YOU WERE TRAPPED IN A CAVE?",
+ "cut": "full",
+ "description": "Episode 10, 3D animated in Blender with Poly Haven CC0 textures, Kokoro TTS voices, synthesized score.",
+ "output": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "file": "renders/after_zero_ep010_full.mp4"
+ },
+ "voiceover": {
+  "file": "voiceover/full_vo.wav",
+  "offset": 0,
+  "gain_db": 0
+ },
+ "music_file": "music/music_full.wav",
+ "sfx_file": "sound_effects/sfx_full.wav",
+ "srt_file": "subtitles/episode_010_full.en.srt",
+ "total_seconds": 1286.976,
+ "shots": [],
+ "subtitles": [],
+ "mix": {
+  "vo_db": 0,
+  "music_db": -15,
+  "sfx_db": -9,
+  "duck": true
+ }
+}
