@@ -39,9 +39,10 @@ if "signal" in which:
     s = S.SHOTS["signal"]({"phase": "smoke"}, 30.0, 98, None)
     s.build()
     ter = bpy.data.objects["terrain"]
-    still("signal", s, 25.0)
+    z0 = s_ter_h = 0
+    still("signal", s, 25.0, cam=((34, -30, 14), (5, 8, 10), 30))
 if "bear" in which:
     C.reset()
-    s = S.SHOTS["bear"]({"phase": "face", "noah": True}, 10.0, 64, None)
+    s = S.SHOTS["bear"]({"phase": "stand", "noah": True}, 10.0, 62, None)
     s.build()
-    still("bear", s, 3.0, cam=((-2.6, -2.4, 0.55), (1.6, 4.5, 1.15), 32))
+    still("bear", s, 3.0, cam=((-2.4, -2.6, 0.9), (0.5, 6.0, 1.7), 32))

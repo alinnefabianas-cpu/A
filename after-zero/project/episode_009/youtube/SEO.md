@@ -8,8 +8,8 @@
 
 ## Thumbnail
 
-- Main: `thumb_v1.png` (1280×720 — Noah on the fire lookout, three columns of signal smoke, endless forest; text left)
-- A/B test: `thumb_v2.png` (night: grizzly at the edge of the firelight)
+- Main: `thumb_v1.png` (1280×720 — golden aerial of the lake and endless forest; "9 DAYS / NO MAP")
+- A/B test: `thumb_v2.png` (night: grizzly at the edge of the firelight, Noah with arms up; "NOT ALONE")
 
 ## Description
 
