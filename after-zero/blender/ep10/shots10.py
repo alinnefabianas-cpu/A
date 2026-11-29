@@ -845,10 +845,11 @@ def cave_closeup_bg(self, time):
     if time == "shaft":
         C.world("cave", sun=False)
         C.spot((0, 0.3, 6), (0, 0, 1.6), 1800, 25, (0.8, 0.86, 1.0), "daylight", 0.5)
+        fill((0.3, -1.2, 2.6), 40, (0.8, 0.86, 1.0), 1.0)
         return
     cave_world(self, glow=0.0)
     if time == "dark":
-        C.point_light((0.3, -0.9, 0.9), 6, (0.55, 0.65, 0.9), 0.4)
+        fill((0.6, -1.0, 1.8), 14, (0.55, 0.65, 0.9), 0.6)
     elif time == "candle":
         self.candle_light = C.point_light((0.35, -0.7, 1.2), 22, (1.0, 0.55, 0.22), 0.05)
         self.flicker = 0.09
@@ -884,9 +885,10 @@ class Close(Shot):
             wl = z0 + 1.05
             P.water_plane((0, 0, wl), (12, 12), lake_mat(), c=coll("env"), name="divewater")
             C.point_light((0.0, -0.4, wl - 0.3), 30, (0.3, 1.0, 0.6), 0.4)
-        dz = -0.18 if kind == "marko" else 0.0
-        self.cam((0.42 * side + 0.12, -1.45 if kind == "marko" else -1.3, z0 + 1.76 + dz), (0.0, 0, z0 + 1.66 + dz), 55, dof=2.0)
-        self.camera.data.dof.focus_distance = 1.4
+        dz = -0.18 if kind == "marko" else (0.04 if not ext else 0.0)
+        cy = -1.45 if kind == "marko" else (-1.5 if not ext else -1.3)
+        self.cam((0.42 * side + 0.12, cy, z0 + 1.76 + dz), (0.0, 0, z0 + 1.66 + dz), 55, dof=2.0)
+        self.camera.data.dof.focus_distance = -cy + 0.1
         self.move = (1.0, 1.06, 0, 0, 0, 0)
 
         def f(t):

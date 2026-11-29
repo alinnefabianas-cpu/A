@@ -180,15 +180,15 @@ class Character:
         if helmet or kind in ("marko", "rescuer"):
             hcol = {"noah": (0.8, 0.78, 0.72), "lena": (0.75, 0.3, 0.02), "marko": (0.05, 0.05, 0.05), "rescuer": (0.85, 0.75, 0.05)}.get(kind, (0.8, 0.8, 0.8))
             hm = mat("helmet_" + kind, hcol, rough=0.35, spec=0.6)
-            sphere((0, 0.005, 0.2), 0.152, (1.0, 1.08, 0.82), hm, parent=H, name="helmet", seg=32, ring=16)
-            box((0, 0.005, 0.125), (0.27, 0.29, 0.01), hm, parent=H, name="helmetrim", bevel=0.005)
-            box((0, -0.15, 0.24), (0.06, 0.04, 0.045), mat("lampbody", (0.08, 0.08, 0.09), rough=0.4), parent=H, name="lampbody", bevel=0.01)
+            sphere((0, 0.012, 0.262), 0.148, (1.0, 1.08, 0.8), hm, parent=H, name="helmet", seg=32, ring=16)
+            box((0, 0.012, 0.212), (0.27, 0.29, 0.01), hm, parent=H, name="helmetrim", bevel=0.005)
+            box((0, -0.15, 0.29), (0.06, 0.04, 0.045), mat("lampbody", (0.08, 0.08, 0.09), rough=0.4), parent=H, name="lampbody", bevel=0.01)
             lens = mat("lamplens_on", (1, 1, 1), emit=(1.0, 0.92, 0.75), emit_strength=8.0) if lamp_on else mat("lamplens_off", (0.4, 0.4, 0.4), rough=0.1)
-            self.lamp_lens = cyl((0, -0.172, 0.24), 0.017, 0.01, lens, rot=(R(90), 0, 0), parent=H, name="lamplens")
+            self.lamp_lens = cyl((0, -0.172, 0.29), 0.017, 0.01, lens, rot=(R(90), 0, 0), parent=H, name="lamplens")
             if kind == "marko":
                 for sx in (1, -1):
-                    cyl((0.09 * sx, -0.11, 0.26), 0.02, 0.07, mat("lampbody", (0.08, 0.08, 0.09)), rot=(R(90), 0, 0), parent=H, name="sidelamp")
-                    cyl((0.09 * sx, -0.148, 0.26), 0.016, 0.01, lens, rot=(R(90), 0, 0), parent=H, name="sidelens")
+                    cyl((0.09 * sx, -0.11, 0.3), 0.02, 0.07, mat("lampbody", (0.08, 0.08, 0.09)), rot=(R(90), 0, 0), parent=H, name="sidelamp")
+                    cyl((0.09 * sx, -0.148, 0.3), 0.016, 0.01, lens, rot=(R(90), 0, 0), parent=H, name="sidelens")
         # blob shadow (composited with the character layer)
         self.blob = sphere((0, 0, 0.012), 0.42, (1.0, 0.75, 0.01), _blob_mat(), parent=self.root, name="blob")
         self.t_blink = 0
