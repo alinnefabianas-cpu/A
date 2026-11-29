@@ -205,7 +205,7 @@ def main():
     script = runpy.run_path(a[a.index("--script") + 1]) if "--script" in a else {}
     vig = vignette()
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+                           "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", os.environ.get("COMPOSE_CRF", "17"), "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     for i in range(lo, hi + 1):
         shot = tl["shots"][i]
         sd = os.path.join(rdir, f"shot_{i:03d}")
