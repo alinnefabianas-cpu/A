@@ -478,7 +478,7 @@ def book(loc, rz=0.0, open_=True, page_img=None, c=None, s=1.0):
         bpy.ops.object.transform_apply(scale=True)
         for v in pg.data.vertices:
             x = v.co.x / 0.165
-            v.co.z = 0.012 + 0.012 * (1 - abs(x)) ** 0.5 * (abs(x) > 0.02) - 0.006 * (abs(x) < 0.04)
+            v.co.z = 0.012 + 0.012 * max(0.0, 1 - abs(x)) ** 0.5 * (abs(x) > 0.02) - 0.006 * (abs(x) < 0.04)
         pg.data.materials.append(pm)
         for p in pg.data.polygons:
             p.use_smooth = True

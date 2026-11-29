@@ -561,7 +561,7 @@ class NoahClose(Shot):
         p = self.p
         time = p.get("time", "day")
         closeup_bg(self, time)
-        z0 = self.gz(0, 0) if hasattr(self, "ter") else 0
+        z0 = self.gz(0, 0) if getattr(self, "ter", None) is not None else 0
         n = self.noah((0, 0, z0), R(-25), p.get("mood", "calm"))
         side = 1 if self.idx % 2 else -1
         self.cam((0.42 * side + 0.12, -1.3, z0 + 1.76), (0.0, 0, z0 + 1.66), 55, dof=2.0)
@@ -1090,8 +1090,8 @@ class Journal(Shot):
             self.camera.data.dof.focus_distance = 0.64
         else:
             P.book((0, 0, 0), R(3), open_=True, page_img=img, s=1.6)
-            self.cam((0.0, -0.28, 0.5), (0, 0.0, 0.0), 45, dof=4)
-            self.camera.data.dof.focus_distance = 0.57
+            self.cam((0.0, -0.36, 0.66), (0, 0.02, 0.0), 45, dof=4)
+            self.camera.data.dof.focus_distance = 0.75
         if self.p.get("hands"):
             skin = C.mat("skin_walt", (0.72, 0.52, 0.42), rough=0.6)
             plaid = C.mat("plaid_sleeve", (0.5, 0.05, 0.04), rough=0.85)
