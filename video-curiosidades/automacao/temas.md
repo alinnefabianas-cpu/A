@@ -47,3 +47,4 @@ Nunca repita um tema já marcado.
 - [x] 2026-11-28 · hachiko · Hachiko waited almost 10 years at Shibuya Station (feito à mão; capa no 1º quadro + CTA de 1 palavra)
 - [x] 2026-11-28 · barber-pole · Why barber poles are red and white (3D: Blender + Poly Haven; capa no 1º quadro + CTA de 1 palavra)
 - [x] Stanislav Petrov ignored a nuclear false alarm in 1983 (2026-11-29, stanislav-petrov)
+- [x] Phineas Gage survived an iron rod through his head in 1848 (2026-11-29, phineas-gage)
