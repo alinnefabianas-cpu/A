@@ -126,7 +126,7 @@ export const VIS: Vis[] = [
 			{w: 'oil', txt: 'full of oil', x: 1000, y: 495},
 			{w: 'nepetalactone', txt: 'NEPETALACTONE', x: 1000, y: 610, tam: 76, marca: true},
 		],
-		extras: [{tipo: 'planta', x: 520, y: 860, s: 1.4}, {tipo: 'pontos', w: 'glands', x: 620, y: 560, n: 8}],
+		extras: [{tipo: 'planta', x: 520, y: 860, s: 1.4}, {tipo: 'circulo', w: 'glands', x: 560, y: 600, rx: 110, ry: 60}],
 	},
 	// 6
 	{
@@ -166,7 +166,7 @@ export const VIS: Vis[] = [
 			{w: 'damaged', txt: 'damaged plant =', x: 1050, y: 495},
 			{w: 'stronger', txt: 'MUCH stronger smell', x: 1050, y: 590, marca: true},
 		],
-		extras: [{tipo: 'plantaAmassada', w: 'damaged', x: 560, y: 860, s: 1.3}, {tipo: 'onda', w: 'stronger', x: 380, y: 420, largura: 360, alta: true, cor: 'verde'}],
+		extras: [{tipo: 'plantaAmassada', w: 'damaged', x: 560, y: 860, s: 1.3}, {tipo: 'nariz', w: 'stronger', x: 820, y: 460, s: 0.7}],
 	},
 	// 10 — CAP 2
 	{
@@ -461,7 +461,7 @@ export const VIS: Vis[] = [
 			{w: '2022', txt: '2022: crushed leaves', x: 1050, y: 495},
 			{w: 'times', txt: 'release MANY times more', x: 1050, y: 590, marca: true},
 		],
-		extras: [{tipo: 'plantaAmassada', w: 'crush', x: 560, y: 860, s: 1.3}, {tipo: 'onda', w: 'times', x: 380, y: 420, largura: 360, alta: true, cor: 'verde'}],
+		extras: [{tipo: 'plantaAmassada', w: 'crush', x: 560, y: 860, s: 1.3}, {tipo: 'texto', w: 'times', x: 760, y: 470, txt: 'x10!', tam: 80, cor: 'vermelho'}],
 	},
 	// 39
 	{
@@ -522,7 +522,7 @@ export const VIS: Vis[] = [
 				{rotulo: 'valerian', valor: 0.47, txt: '~47%'},
 			]},
 		],
-		textos: [{w: 'socks', txt: 'valerian smells like old socks!', x: 300, y: 820, tam: 58, cor: 'grafite'}],
+		textos: [{w: 'socks', txt: 'valerian smells like old socks!', x: 300, y: 920, tam: 58, cor: 'grafite'}],
 	},
 	// 45
 	{
@@ -542,7 +542,7 @@ export const VIS: Vis[] = [
 			{w: 'powder', txt: 'powder, fruit galls', x: 1050, y: 495},
 			{w: 'longer', txt: 'effect often lasts longer', x: 1050, y: 590, marca: true},
 		],
-		extras: [{tipo: 'gravetos', x: 560, y: 860, s: 1.3}, {tipo: 'pontos', w: 'powder', x: 760, y: 820, n: 10}],
+		extras: [{tipo: 'gravetos', x: 560, y: 860, s: 1.3}],
 	},
 	// 47 — CAP 7
 	{
@@ -605,7 +605,8 @@ export const VIS: Vis[] = [
 			{w: 'oil', txt: 'catnip essential oil', x: 1050, y: 495, cor: 'vermelho'},
 			{w: 'directly', txt: 'never directly on your cat', x: 1050, y: 590, marca: true},
 		],
-		extras: [{tipo: 'lata', x: 560, y: 840, s: 1.1}, {tipo: 'xis', w: 'oil', x: 560, y: 650, s: 1.4}],
+		gato: {x: 520, olhos: 'dilatado', orelhas: 'lado'},
+		extras: [{tipo: 'xis', w: 'directly', x: 820, y: 460, s: 1.2}],
 	},
 	// 53
 	{
