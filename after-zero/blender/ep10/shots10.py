@@ -666,14 +666,17 @@ class Cave(Shot):
                       c=coll("env"), name="stream")
         cave_world(self, glow=0.0, haze_d=0.015, box=((0, 0, 1), (8, 30, 4)))
         headlamp((0.6, -8.5, 1.7), (0, 8, 0.4), 1500, 34)
-        C.point_light((1, -6, 1.6), 30, (1, 0.9, 0.75), 0.5)
+        fill((1, -6, 2.0), 30, (1, 0.9, 0.75), 0.5)
         if p.get("noah") and not flood:
             n = self.caver("noah", (0, 2.2, 0.08), R(0))
             T = self.T
             self.anims.append(lambda t: (n.place((0, 1.0 - t * 0.12, 0.06), R(0)), n.pose("prone", t), n.face(t, "worried")))
             headlamp((0, 1.4, 0.35), (0, -9, 0.6), 500, 40)
         self.ssr = True
-        self.cam((-0.5, -8.5, 1.35), (0, 6, 0.4), 26)
+        if flood:
+            self.cam((-0.5, -8.5, 1.75), (0, 6, 0.9), 26)
+        else:
+            self.cam((-0.5, -8.5, 1.35), (0, 6, 0.4), 26)
         self.move = (1.0, 1.08, 0, 0, 0, 0)
 
     def room_crystals(self, p, light, flood):
