@@ -15,6 +15,7 @@ export type DefEpisodio = {
 	componentes: React.FC<PropsCena>[]; // uma por fala, na mesma ordem
 	destaques: Set<string>; // palavras em amarelo (só letras/números, minúsculas)
 	volumeTrilha?: number;
+	estiloLegenda?: 'padrao' | 'limpo';
 };
 
 // Player genérico: cena + vinheta + legenda palavra por palavra + voz + trilha.
@@ -29,7 +30,7 @@ export const PlayerEpisodio: React.FC<{ep: DefEpisodio}> = ({ep}) => {
 					<Sequence key={c.indice} from={c.inicio} durationInFrames={c.duracao + (ultima ? FIM_EXTRA : 0)}>
 						<C dur={c.duracao} m={mk(c.palavras)} />
 						<Vinheta />
-						<Legenda palavras={c.palavras} destaques={ep.destaques} />
+						<Legenda palavras={c.palavras} destaques={ep.destaques} estilo={ep.estiloLegenda} />
 						<Audio src={staticFile(`${ep.pastaVoz}/${String(c.indice).padStart(2, '0')}.mp3`)} />
 					</Sequence>
 				);

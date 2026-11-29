@@ -34,6 +34,7 @@ import hachiko from './hachiko/Episodio';
 import barberPole from './barber-pole/Episodio';
 import stanislavPetrov from './stanislav-petrov/Episodio';
 import phineasGage from './phineas-gage/Episodio';
+import highwayHypnosis from './highway-hypnosis/Episodio';
 
 export const EPISODIOS: DefEpisodio[] = [
 	emuWar,
@@ -69,5 +70,6 @@ export const EPISODIOS: DefEpisodio[] = [
 	barberPole,
 	stanislavPetrov,
 	phineasGage,
+	highwayHypnosis,
 	// AUTO-EPISODIOS (não apague esta linha)
 ];

@@ -41,7 +41,8 @@
 		"render:gelo": "remotion render src/index.ts AnnaBagenholm exportados/frozen-13-7-degrees-EN.mp4",
 		"render:barbearia3d": "remotion render src/index.ts BarberPole3D exportados/barber-pole-3D-EN.mp4",
 		"render:petrov": "remotion render src/index.ts StanislavPetrov exportados/stanislav-petrov-EN.mp4 --concurrency=4",
-		"render:gage": "remotion render src/index.ts PhineasGage exportados/phineas-gage-EN.mp4 --concurrency=4"
+		"render:gage": "remotion render src/index.ts PhineasGage exportados/phineas-gage-EN.mp4 --concurrency=4",
+		"render:hipnose": "remotion render src/index.ts HighwayHypnosis exportados/why-you-forget-the-drive-EN.mp4 --concurrency=4"
 	},
 	"dependencies": {
 		"@fontsource/nunito": "^5.2.8",
