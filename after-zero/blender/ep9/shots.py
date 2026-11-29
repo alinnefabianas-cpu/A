@@ -967,7 +967,7 @@ class BearShot(Shot):
         fire = P.Fire((0, 0, 0), 0.0 if ph in ("shadow", "stand") else 0.25, seed=self.idx)
         self.flicker = 0.08
         sp = P.Sparks((0, 0, 0.15), 50, self.idx) if ph == "sparks" else None
-        b = Bear((0.5, 6.0, 0), R(180))
+        b = Bear((0.5, 6.0, 0), R(0))
         anim_obj(b.root)
         T = self.T
         n = None
@@ -998,7 +998,7 @@ class BearShot(Shot):
                 b.pose("sniff", t, stand=max(0, 1 - t / 1.5) * 0.5)
                 sp.update(t, 0.3)
             elif ph == "leave":
-                b.root.rotation_euler = (0, 0, R(30))
+                b.root.rotation_euler = (0, 0, R(210))
                 b.root.location = (0.5 - t * 0.35, 5.5 + t * 0.6, 0)
                 b.pose("walk", t)
             if n:
