@@ -85,6 +85,10 @@ class ShotSource:
         self.n = self.meta.get("layer_frames", 0)
         self.rfps = self.meta.get("rfps", 12)
         self.cache = {}
+        self.webm = os.path.join(shot_dir, "layer.webm")
+        self.proc = None
+        self.pos = -1
+        self.last = None
         self.dur = shot["dur"]
         self.move = self.meta.get("move", [1, 1.06, 0, 0, 0, 0])
         self.flicker = self.meta.get("flicker", 0.0)
@@ -95,13 +99,38 @@ class ShotSource:
         if self.n == 0:
             out = self.bg
         else:
-            f = os.path.join(self.d, "layer", f"{min(k, self.n - 1):04d}.png")
-            ly = Image.open(f).convert("RGBA").resize((2400, 1350), Image.BICUBIC)
+            k = min(k, self.n - 1)
+            if os.path.exists(self.webm):
+                ly = self.read_webm(k)
+            else:
+                ly = Image.open(os.path.join(self.d, "layer", f"{k:04d}.png")).convert("RGBA")
+            ly = ly.resize((2400, 1350), Image.BICUBIC)
             a = np.asarray(ly).astype(np.float32)
             al = a[..., 3:4] / 255.0
             out = self.bg * (1 - al) + a[..., :3] * al
         self.cache = {k: out}
         return out
+
+    def read_webm(self, k):
+        if self.proc is None:
+            with Image.open(os.path.join(self.d, "bg.jpg")):
+                pass
+            info = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0",
+                                   self.webm], capture_output=True, text=True).stdout.strip().split(",")
+            self.lw, self.lh = int(info[0]), int(info[1])
+            self.proc = subprocess.Popen(["ffmpeg", "-v", "error", "-c:v", "libvpx-vp9", "-i", self.webm, "-f", "rawvideo", "-pix_fmt", "rgba", "-"],
+                                         stdout=subprocess.PIPE)
+        while self.pos < k:
+            buf = self.proc.stdout.read(self.lw * self.lh * 4)
+            if len(buf) < self.lw * self.lh * 4:
+                break
+            self.last = Image.frombytes("RGBA", (self.lw, self.lh), buf)
+            self.pos += 1
+        return self.last
+
+    def close(self):
+        if self.proc:
+            self.proc.kill()
 
     def frame(self, j):
         t = j / FPS
@@ -171,6 +200,7 @@ def main():
             if fb < 1:
                 arr *= fb
             ff.stdin.write(np.clip(arr, 0, 255).astype(np.uint8).tobytes())
+        src.close()
         print(f"composed {i:03d} {shot['visual']} {dur} frames", flush=True)
     ff.stdin.close()
     ff.wait()
