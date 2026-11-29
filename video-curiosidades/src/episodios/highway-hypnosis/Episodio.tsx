@@ -66,7 +66,7 @@ const Painel: React.FC<{giro?: number; auto?: boolean; noite?: boolean}> = ({gir
 			<path d="M0 0 L130 0 L40 1500 L0 1500Z" fill={escuro} />
 			<path d="M1080 0 L950 0 L1040 1500 L1080 1500Z" fill={escuro} />
 			<path d="M0 1480 Q540 1400 1080 1480 L1080 1920 L0 1920Z" fill={noite ? '#15181d' : '#2b3038'} stroke={CONTORNO} strokeWidth={8} />
-			<g transform="translate(860, 1540)">
+			<g transform="translate(540, 1400)">
 				<rect x={-90} y={-34} width={180} height={68} rx={18} fill="#0b0d10" stroke={CONTORNO} strokeWidth={5} />
 				<circle cx={-52} cy={0} r={14} fill={auto ? '#5aff7a' : '#2a3a2e'} opacity={auto ? 0.6 + 0.4 * Math.sin(f / 5) : 1} />
 				<text x={8} y={10} textAnchor="middle" fontFamily="Nunito" fontWeight={900} fontSize={24} fill={auto ? '#5aff7a' : '#3a4a3e'}>AUTO</text>
@@ -284,7 +284,7 @@ const C7: React.FC<PropsCena> = ({dur, m}) => {
 		<>
 			<Fundo3D shot="D" dur={dur} />
 			<Svg tremor={tremor}>
-				{f >= tPula - 4 && <g transform={`translate(${xC}, 1060)`}><Cervo s={kC * 0.75} /></g>}
+				{f >= tPula - 4 && <g transform={`translate(${xC}, 1060)`}><Cervo s={kC * 1.0} /></g>}
 				<Painel auto={f < tVolta} giro={giro} noite />
 			</Svg>
 			<Sfx src="whoosh" em={tPula - 4} vol={0.4} />
