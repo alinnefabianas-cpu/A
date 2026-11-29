@@ -32,6 +32,7 @@ import mauroProsperi from './mauro-prosperi/Episodio';
 import annaBagenholm from './anna-bagenholm/Episodio';
 import hachiko from './hachiko/Episodio';
 import barberPole from './barber-pole/Episodio';
+import stanislavPetrov from './stanislav-petrov/Episodio';
 
 export const EPISODIOS: DefEpisodio[] = [
 	emuWar,
@@ -65,5 +66,6 @@ export const EPISODIOS: DefEpisodio[] = [
 	annaBagenholm,
 	hachiko,
 	barberPole,
+	stanislavPetrov,
 	// AUTO-EPISODIOS (não apague esta linha)
 ];

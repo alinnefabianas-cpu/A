@@ -46,3 +46,4 @@ Nunca repita um tema já marcado.
 - [x] 2026-11-27 · anna-bagenholm · Anna Bågenholm survived 13.7°C body temperature (feito à mão, vídeo longo 4)
 - [x] 2026-11-28 · hachiko · Hachiko waited almost 10 years at Shibuya Station (feito à mão; capa no 1º quadro + CTA de 1 palavra)
 - [x] 2026-11-28 · barber-pole · Why barber poles are red and white (3D: Blender + Poly Haven; capa no 1º quadro + CTA de 1 palavra)
+- [x] Stanislav Petrov ignored a nuclear false alarm in 1983 (2026-11-29, stanislav-petrov)
