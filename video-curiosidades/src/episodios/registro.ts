@@ -35,6 +35,7 @@ import barberPole from './barber-pole/Episodio';
 import stanislavPetrov from './stanislav-petrov/Episodio';
 import phineasGage from './phineas-gage/Episodio';
 import highwayHypnosis from './highway-hypnosis/Episodio';
+import ripCurrent from './rip-current/Episodio';
 
 export const EPISODIOS: DefEpisodio[] = [
 	emuWar,
@@ -71,5 +72,6 @@ export const EPISODIOS: DefEpisodio[] = [
 	stanislavPetrov,
 	phineasGage,
 	highwayHypnosis,
+	ripCurrent,
 	// AUTO-EPISODIOS (não apague esta linha)
 ];

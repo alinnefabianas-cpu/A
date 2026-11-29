@@ -49,3 +49,4 @@ Nunca repita um tema já marcado.
 - [x] Stanislav Petrov ignored a nuclear false alarm in 1983 (2026-11-29, stanislav-petrov)
 - [x] Phineas Gage survived an iron rod through his head in 1848 (2026-11-29, phineas-gage)
 - [x] Highway hypnosis: why you forget the drive home (2026-11-29, highway-hypnosis, estilo Ricks Clips)
+- [x] Rip current: the instinct that drowns swimmers (2026-11-29, rip-current, estilo Ricks Clips)
