@@ -181,6 +181,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("config")
     ap.add_argument("--shot", action="append", default=[], help="force re-render of shot id")
+    ap.add_argument("--no-vignette", action="store_true", help="picture already has a vignette (Blender composites)")
     ap.add_argument("--picture", help="use a pre-rendered picture track (e.g. Remotion) instead of shot segments")
     ap.add_argument("--out", help="override output file (relative to the episode folder)")
     args = ap.parse_args()
@@ -253,7 +254,7 @@ def main():
     )
     vf = f"fade=in:st=0:d=1.0,fade=out:st={total - 1.2}:d=1.2"
     if args.picture:
-        vf = "vignette=PI/6,noise=alls=3:allf=t," + vf
+        vf = ("" if args.no_vignette else "vignette=PI/6,") + "noise=alls=3:allf=t," + vf
     run(["ffmpeg", "-y", "-i", str(picture), "-i", str(ep / vo["file"]), "-i", str(music), "-i", str(sfx),
          "-i", str(srt), "-filter_complex", fc, "-map", "0:v", "-map", "[aout]", "-map", "4:s",
          "-vf", vf, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "16M", "-bufsize", "32M",
