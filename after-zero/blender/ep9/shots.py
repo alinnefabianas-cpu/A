@@ -979,7 +979,7 @@ class BearShot(Shot):
         elif ph == "stand":
             self.cam((-0.8, -1.5, 0.9), (0.5, 6, 1.8), 40)
         elif ph in ("face", "sparks"):
-            self.cam((-1.6, -3.8, 1.5), (0.0, 3.5, 1.2), 30)
+            self.cam((-3.6, -3.2, 1.5), (0.7, 3.0, 1.1), 34)
         elif ph == "leave":
             self.cam((-1.5, -3.5, 1.2), (0.5, 6, 1.0), 35)
 
