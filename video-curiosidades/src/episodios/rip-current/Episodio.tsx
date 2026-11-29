@@ -53,7 +53,7 @@ const Nadador: React.FC<PropsNad> = ({x, y, s, exp, bracos = 'baixo', afunda = 0
 	const f = useCurrentFrame();
 	const bob = Math.sin(f / 9) * 10 * s;
 	const yy = y + bob + afunda;
-	const linha = y - 450 * s + bob * 0.3;
+	const linha = y - 400 * s + bob * 0.3;
 	const alt = Math.sin(f / 3);
 	const b = {
 		cima: {bracoD: 160, bracoE: 160, cotoveloD: -20, cotoveloE: -20},
@@ -244,8 +244,8 @@ const C8: React.FC<PropsCena> = ({dur, m}) => {
 			<Fundo3D shot="A" dur={dur} />
 			<Svg>
 				{f >= tBuraco - 4 && (
-					<g transform={`translate(470, 1075) scale(${k})`}>
-						<ellipse rx={150} ry={46} fill="none" stroke={f >= tRip ? '#e8262f' : '#ffd23f'} strokeWidth={10} strokeDasharray="24 14" />
+					<g transform={`translate(440, 990) scale(${k})`}>
+						<ellipse rx={170} ry={40} fill="none" stroke={f >= tRip ? '#e8262f' : '#ffd23f'} strokeWidth={10} strokeDasharray="24 14" />
 					</g>
 				)}
 				<Personagem x={800} y={2150} escala={1.1} {...NADADOR} expressao="serio" olhar={-1} bracoE={110} cotoveloE={-10} />
