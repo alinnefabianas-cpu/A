@@ -359,10 +359,11 @@ class Lake(Shot):
                 self.move = (1.0, 1.1, 0, 0, 0, 0)
             else:
                 fl = pl.root.location
-                w = self.walt((2.9, y_shore + 7.6, 0.75), R(170))
-                n = self.noah((1.7, y_shore + 7.2, 0.75), R(190))
-                self.anims.append(lambda t: (w.pose("hands_face", t, seat=0.45), n.pose("sit", t, seat=0.45, warm=False), w.face(t, "cry"), n.face(t, "worried")))
-                self.cam((9, y_shore + 1.0, 2.2), (2.3, y_shore + 7.4, 1.0), 35)
+                w = self.walt((-4.4, dock_y + 3.5, 0.5), R(180))
+                n = self.noah((-5.5, dock_y + 3.4, 0.5), R(180))
+                self.anims.append(lambda t: (w.pose("hands_face", t, seat=0.0), n.pose("sit", t, seat=0.0, warm=False), w.face(t, "cry"), n.face(t, "worried")))
+                self.cam((-0.5, dock_y - 5.5, 1.7), (-4.9, dock_y + 3.6, 0.9), 36)
+                self.move = (1.06, 1.14, -0.06, 0.02, -0.07, 0.03)
         if p.get("noah") == "dock":
             n = self.noah((-5, dock_y + 3.5, 0.5), R(180))
             self.anims.append(lambda t: (n.pose("sit", t, seat=0.0, warm=True), n.face(t, "calm")))
