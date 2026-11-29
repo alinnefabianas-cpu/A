@@ -39,6 +39,8 @@ VOICES = {
     "CONTROL": ("a", "am_onyx", 1.0),    # mission control (radio)
     "WALT": ("a", "am_puck", 0.9),       # Walt Brennan, bush pilot (ep 9)
     "DANIEL": ("a", "am_echo", 0.92),    # Daniel Brennan, journal 1979 (ep 9)
+    "LENA": ("b", "bf_emma", 0.95),      # Lena Kovač, cave surveyor (ep 10)
+    "MARKO": ("b", "bm_lewis", 0.95),    # Marko, cave rescue diver (ep 10)
 }
 
 

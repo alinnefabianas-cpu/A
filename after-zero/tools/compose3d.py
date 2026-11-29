@@ -92,6 +92,27 @@ class ShotSource:
         self.dur = shot["dur"]
         self.move = self.meta.get("move", [1, 1.06, 0, 0, 0, 0])
         self.flicker = self.meta.get("flicker", 0.0)
+        self.fx = self.meta.get("fx", {}) or {}
+        self.rain = None
+        if self.fx.get("rain"):
+            import random as _r
+            rr = _r.Random(len(shot_dir))
+            lay = Image.new("L", (W, H * 2), 0)
+            d = ImageDraw.Draw(lay)
+            for _ in range(int(2600 * self.fx["rain"])):
+                x, y = rr.uniform(-100, W + 100), rr.uniform(0, H * 2)
+                L = rr.uniform(30, 80)
+                d.line((x, y, x - L * 0.18, y + L), fill=int(rr.uniform(40, 120)), width=1 if rr.random() < 0.7 else 2)
+            lay = lay.filter(ImageFilter.GaussianBlur(0.8))
+            self.rain = np.asarray(lay).astype(np.float32) / 255.0
+        self.bolts = []
+        if self.fx.get("lightning"):
+            import random as _r
+            rr = _r.Random(len(shot_dir) * 7)
+            t = rr.uniform(0.8, 2.5)
+            while t < self.dur / FPS:
+                self.bolts.append(t)
+                t += rr.uniform(2.5, 6.0) / max(0.2, self.fx["lightning"])
 
     def comp(self, k):
         if k in self.cache:
@@ -150,6 +171,20 @@ class ShotSource:
         if self.flicker:
             f = 1.0 + self.flicker * vnoise(t, 3.0)
             a = np.asarray(out).astype(np.float32) * f
+            out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+        if self.rain is not None or self.bolts:
+            a = np.asarray(out).astype(np.float32)
+            fl = 0.0
+            for b in self.bolts:
+                dt = t - b
+                if 0 <= dt < 0.45:
+                    fl = max(fl, (1.0 if dt < 0.06 else 0.0) + 0.6 * math.exp(-dt * 9) * (1 + 0.5 * math.sin(dt * 90)))
+            if fl:
+                a = a * (1 + fl * 1.3) + fl * 40
+            if self.rain is not None:
+                off = int((j * 38) % H)
+                rl = self.rain[H - off: 2 * H - off] if off else self.rain[H:2 * H]
+                a = a * (1 - rl[..., None] * 0.35) + rl[..., None] * (200 + fl * 55) * 0.35
             out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
         return out
 

@@ -51,7 +51,7 @@ def _skin():
 
 
 class Character:
-    def __init__(self, kind="noah", loc=(0, 0, 0), heading=0.0, c=None):
+    def __init__(self, kind="noah", loc=(0, 0, 0), heading=0.0, c=None, helmet=False, lamp_on=True):
         self.kind = kind
         self.root = empty(loc, name=f"{kind}_root")
         self.root.rotation_euler = (0, 0, heading)
@@ -66,6 +66,13 @@ class Character:
             self.hair_col = hair
             boots = mat("boots", (0.07, 0.035, 0.015), rough=0.7)
             belly = 1.0
+        elif kind in ("lena", "marko", "rescuer"):
+            suit = {"lena": (0.32, 0.035, 0.025), "marko": (0.012, 0.012, 0.014), "rescuer": (0.55, 0.16, 0.02)}[kind]
+            jacket = mat(kind + "_suit", suit, rough=0.55 if kind == "marko" else 0.75, noise_amt=0.25, noise_scale=40, bump=0.12)
+            pants = jacket
+            hair = mat(kind + "_hair", (0.06, 0.028, 0.012) if kind == "lena" else (0.03, 0.02, 0.012), rough=0.6, noise_amt=0.4, noise_scale=90, bump=0.3)
+            boots = mat("boots_c", (0.03, 0.03, 0.03), rough=0.7)
+            belly = 0.93 if kind == "lena" else 1.0
         else:  # walt
             jacket = self._plaid()
             pants = mat("walt_pants", (0.06, 0.05, 0.035), rough=0.85, noise_amt=0.2, noise_scale=60)
@@ -109,9 +116,9 @@ class Character:
             sphere((0.122 * sx, 0.0, 0.12), 0.03, (0.5, 0.9, 1.2), skin, parent=H, name="ear")
         sphere((0, -0.122, 0.11), 0.022, (0.9, 1.1, 1.0), skin, parent=H, name="nose")
         white = mat("eyewhite", (0.75, 0.72, 0.68), rough=0.3)
-        iris = mat("iris_" + kind, (0.12, 0.07, 0.04) if kind == "noah" else (0.18, 0.28, 0.36), rough=0.15, spec=1.0)
+        iris = mat("iris_" + kind, {"walt": (0.18, 0.28, 0.36), "lena": (0.16, 0.24, 0.12)}.get(kind, (0.12, 0.07, 0.04)), rough=0.15, spec=1.0)
         self.eyes, self.lids, self.brows = [], [], []
-        brow_m = mat("brow_" + kind, (0.06, 0.035, 0.02) if kind == "noah" else (0.78, 0.76, 0.72), rough=0.7)
+        brow_m = mat("brow_" + kind, (0.78, 0.76, 0.72) if kind == "walt" else (0.06, 0.035, 0.02), rough=0.7)
         lid_m = skin
         for sx in (1, -1):
             e = empty((0.045 * sx, -0.098, 0.145), H, "eye")
@@ -128,6 +135,20 @@ class Character:
             sphere((0, 0.018, 0.17), 0.133, (0.97, 1.0, 1.03), hair, parent=H, name="hair", seg=32, ring=20)
             sphere((0.02, -0.07, 0.235), 0.07, (1.25, 0.8, 0.45), hair, parent=H, name="fringe")
             sphere((0, 0.05, 0.1), 0.12, (1.0, 0.9, 0.9), hair, parent=H, name="hairback")
+        elif kind == "lena":
+            sphere((0, 0.02, 0.165), 0.132, (0.97, 1.02, 1.02), hair, parent=H, name="hair", seg=32, ring=20)
+            sphere((0, -0.06, 0.225), 0.075, (1.3, 0.75, 0.45), hair, parent=H, name="fringe")
+            sphere((0, 0.15, 0.1), 0.06, (0.9, 1.0, 1.6), hair, parent=H, name="bun")
+            sphere((0, 0.17, -0.02), 0.045, (0.8, 0.9, 2.0), hair, parent=H, name="ponytail")
+        elif kind in ("marko", "rescuer"):
+            sphere((0, 0.02, 0.16), 0.131, (0.97, 1.0, 1.0), hair, parent=H, name="hair", seg=32, ring=20)
+            if kind == "marko":
+                hood = mat("hood", (0.01, 0.01, 0.012), rough=0.45)
+                sphere((0, 0.01, 0.12), 0.142, (1.0, 1.0, 1.12), hood, parent=H, name="hood", seg=32, ring=20)
+                glass = mat("maskglass", (0.05, 0.07, 0.08), rough=0.05, spec=1.0)
+                box((0, -0.125, 0.145), (0.2, 0.05, 0.1), mat("maskframe", (0.02, 0.02, 0.02), rough=0.4), parent=H, name="mask", bevel=0.03)
+                box((0, -0.15, 0.145), (0.17, 0.01, 0.075), glass, parent=H, name="maskglass", bevel=0.01)
+                cyl((0, 0.2, 0.35), 0.09, 0.62, mat("tank", (0.75, 0.6, 0.05), rough=0.3, metal=0.6), parent=J["spine"], name="tank")
         else:
             sphere((0, 0.03, 0.15), 0.13, (0.98, 0.98, 0.95), hair, parent=H, name="hair", seg=32, ring=20)
             sphere((0, -0.07, 0.03), 0.105, (1.05, 0.8, 0.85), hair, parent=H, name="beard")
@@ -155,6 +176,19 @@ class Character:
                                                 (-0.015, -0.095, 0.24, 0.04)]):
                 t_ = sphere((x, y, z), sc_, (1.3, 0.9, 0.55), hair, parent=H, name="tuft")
                 t_.rotation_euler = (R(15 * (k % 2) - 8), R(20 * x * 10), R(k * 50))
+        self.lamp_lens = None
+        if helmet or kind in ("marko", "rescuer"):
+            hcol = {"noah": (0.8, 0.78, 0.72), "lena": (0.75, 0.3, 0.02), "marko": (0.05, 0.05, 0.05), "rescuer": (0.85, 0.75, 0.05)}.get(kind, (0.8, 0.8, 0.8))
+            hm = mat("helmet_" + kind, hcol, rough=0.35, spec=0.6)
+            sphere((0, 0.005, 0.2), 0.152, (1.0, 1.08, 0.82), hm, parent=H, name="helmet", seg=32, ring=16)
+            box((0, 0.005, 0.125), (0.27, 0.29, 0.01), hm, parent=H, name="helmetrim", bevel=0.005)
+            box((0, -0.15, 0.24), (0.06, 0.04, 0.045), mat("lampbody", (0.08, 0.08, 0.09), rough=0.4), parent=H, name="lampbody", bevel=0.01)
+            lens = mat("lamplens_on", (1, 1, 1), emit=(1.0, 0.92, 0.75), emit_strength=8.0) if lamp_on else mat("lamplens_off", (0.4, 0.4, 0.4), rough=0.1)
+            self.lamp_lens = cyl((0, -0.172, 0.24), 0.017, 0.01, lens, rot=(R(90), 0, 0), parent=H, name="lamplens")
+            if kind == "marko":
+                for sx in (1, -1):
+                    cyl((0.09 * sx, -0.11, 0.26), 0.02, 0.07, mat("lampbody", (0.08, 0.08, 0.09)), rot=(R(90), 0, 0), parent=H, name="sidelamp")
+                    cyl((0.09 * sx, -0.148, 0.26), 0.016, 0.01, lens, rot=(R(90), 0, 0), parent=H, name="sidelens")
         # blob shadow (composited with the character layer)
         self.blob = sphere((0, 0, 0.012), 0.42, (1.0, 0.75, 0.01), _blob_mat(), parent=self.root, name="blob")
         self.t_blink = 0
@@ -217,7 +251,7 @@ class Character:
         """Procedural poses. t in seconds."""
         self.reset()
         self.blob.hide_render = name not in ("stand", "idle", "look", "back", "walk", "limp", "climbhill", "arms_up", "wave",
-                                             "carry", "reach", "hug", "drink")
+                                             "carry", "reach", "hug", "drink", "run", "look_up", "squeeze")
         J = self.J
         br = math.sin(t * 2.0) * 1.2
         self.rot("spine", x=br * 0.6)
@@ -440,6 +474,105 @@ class Character:
             self.rot("elR", x=-110)
             self.rot("neck", x=-20)
             self.rot("shL", x=0, y=-5)
+        elif name == "crawl":   # on hands and knees
+            ph = t * 2 * math.pi * 0.6 * kw.get("speed", 1.0)
+            s_ = math.sin(ph)
+            J["pelvis"].location.z = 0.5
+            self.rot("spine", x=75 + br * 0.3)
+            self.rot("neck", x=-58)
+            self.rot("hipL", x=s_ * 12)
+            self.rot("hipR", x=-s_ * 12)
+            self.rot("knL", x=92)
+            self.rot("knR", x=92)
+            self.rot("anL", x=30)
+            self.rot("anR", x=30)
+            self.rot("shL", x=-75 - s_ * 12, y=-6)
+            self.rot("shR", x=-75 + s_ * 12, y=6)
+            self.rot("elL", x=-4)
+            self.rot("elR", x=-4)
+        elif name == "prone":   # lying face down, sliding forward (the Throat)
+            self.root.rotation_euler = (R(90), 0, self.heading)
+            J["pelvis"].location = (0, 0.13, 0.95)
+            k = math.sin(t * 2.2)
+            self.rot("neck", x=-35)
+            self.rot("hipL", x=k * 8)
+            self.rot("hipR", x=-k * 8)
+            self.rot("knL", x=10 + max(0, k) * 30)
+            self.rot("knR", x=10 + max(0, -k) * 30)
+            self.rot("shL", x=-165 + k * 12, y=-12)
+            self.rot("shR", x=-165 - k * 12, y=12)
+            self.rot("elL", x=-25)
+            self.rot("elR", x=-25)
+        elif name == "squeeze":  # sideways in a crack, arms reaching ahead
+            k = math.sin(t * 1.3) * kw.get("effort", 1.0)
+            self.rot("spine", x=5, z=8 * k)
+            self.rot("neck", x=-5, z=-80)
+            self.rot("shL", y=-80 - k * 10)
+            self.rot("elL", x=-10)
+            self.rot("shR", x=10, y=20)
+            self.rot("elR", x=-20)
+            self.rot("hipL", y=-12 - k * 4)
+            self.rot("hipR", y=8)
+        elif name == "look_up":
+            self.rot("shL", x=3 + br, y=-8)
+            self.rot("shR", x=3 + br, y=8)
+            self.rot("elL", x=14)
+            self.rot("elR", x=14)
+            self.rot("spine", x=-8)
+            self.rot("neck", x=-45 + math.sin(t * 0.5) * 4)
+        elif name == "lie":    # lying on back
+            J["pelvis"].location = (0, -0.13, 0.95)
+            self.root.rotation_euler = (R(-90), 0, self.heading)
+            self.rot("spine", x=br * 0.3)
+            self.rot("neck", x=-10, z=kw.get("look", 0))
+            self.rot("hipL", x=-6)
+            self.rot("hipR", x=-14)
+            self.rot("knL", x=10)
+            self.rot("knR", x=25)
+            self.rot("shL", y=-20)
+            self.rot("shR", y=20)
+            self.rot("elL", x=-30)
+            self.rot("elR", x=-30)
+        elif name == "bang":   # kneeling, hitting the wall with a stone
+            J["pelvis"].location.z = 0.5
+            self.rot("hipL", x=-95)
+            self.rot("hipR", x=-5)
+            self.rot("knL", x=95)
+            self.rot("knR", x=100)
+            self.rot("anR", x=40)
+            self.rot("spine", x=10 + br)
+            k = max(0, math.sin(t * 2 * math.pi * 1.1)) ** 3
+            self.rot("shR", x=-110 + k * 40, y=12)
+            self.rot("elR", x=-40 + k * 30)
+            self.rot("shL", x=-30, y=-10)
+            self.rot("elL", x=-50)
+        elif name == "run":
+            ph = t * 2 * math.pi * 1.5
+            s_ = math.sin(ph)
+            self.rot("hipL", x=-s_ * 40)
+            self.rot("hipR", x=s_ * 40)
+            self.rot("knL", x=max(0, math.sin(ph + 1.6)) * 70 + 10)
+            self.rot("knR", x=max(0, math.sin(ph + 1.6 + math.pi)) * 70 + 10)
+            self.rot("shL", x=s_ * 45, y=-8)
+            self.rot("shR", x=-s_ * 45, y=8)
+            self.rot("elL", x=-70)
+            self.rot("elR", x=-70)
+            self.rot("spine", x=14, z=s_ * 5)
+            self.rot("neck", x=-10)
+            J["pelvis"].location.z = 0.95 - abs(math.cos(ph)) * 0.06 + 0.03
+        elif name == "huddle":   # sitting on the ground, arms around knees, shivering
+            J["pelvis"].location.z = 0.18
+            sh = math.sin(t * 31) * kw.get("shiver", 1.5)
+            self.rot("hipL", x=-110, y=-10)
+            self.rot("hipR", x=-110, y=10)
+            self.rot("knL", x=140)
+            self.rot("knR", x=140)
+            self.rot("spine", x=30 + br + sh * 0.5, z=sh)
+            self.rot("neck", x=15, z=look)
+            self.rot("shL", x=-60, y=-20)
+            self.rot("shR", x=-60, y=20)
+            self.rot("elL", x=-70, z=20)
+            self.rot("elR", x=-70, z=-20)
         elif name == "pilot":   # sitting in cockpit, hands on yoke
             J["pelvis"].location.z = 0.5
             self.rot("hipL", x=-80)

@@ -1,0 +1,418 @@
+{
+ "0.1": {
+  "file": "voiceover/full/n_685cd595f2a2.wav",
+  "dur": 11.263
+ },
+ "0.2": {
+  "file": "voiceover/full/n_d377cbbcec92.wav",
+  "dur": 11.379
+ },
+ "0.3": {
+  "file": "voiceover/full/n_a0092569dcd5.wav",
+  "dur": 12.21
+ },
+ "0.4": {
+  "file": "voiceover/full/n_2ca973fdba0d.wav",
+  "dur": 5.076
+ },
+ "1.0": {
+  "file": "voiceover/full/n_f5e412490267.wav",
+  "dur": 14.346
+ },
+ "1.1": {
+  "file": "voiceover/full/n_364a286748ef.wav",
+  "dur": 13.524
+ },
+ "1.2": {
+  "file": "voiceover/full/n_c463229d5976.wav",
+  "dur": 13.782
+ },
+ "1.3": {
+  "file": "voiceover/full/n_ff9896d7a861.wav",
+  "dur": 13.843
+ },
+ "1.4": {
+  "file": "voiceover/full/lena_e2f688cdd655.wav",
+  "dur": 8.423
+ },
+ "1.5": {
+  "file": "voiceover/full/noah_9cb4fdcd59a1.wav",
+  "dur": 2.13
+ },
+ "1.6": {
+  "file": "voiceover/full/lena_b2855d0485f7.wav",
+  "dur": 5.615
+ },
+ "1.7": {
+  "file": "voiceover/full/n_57f2fca7e680.wav",
+  "dur": 17.523
+ },
+ "2.0": {
+  "file": "voiceover/full/n_1a31278d5d6f.wav",
+  "dur": 11.504
+ },
+ "2.1": {
+  "file": "voiceover/full/n_deb04b067b89.wav",
+  "dur": 13.85
+ },
+ "2.2": {
+  "file": "voiceover/full/n_c618da1d36de.wav",
+  "dur": 15.016
+ },
+ "2.3": {
+  "file": "voiceover/full/lena_3a1269c193c8.wav",
+  "dur": 5.623
+ },
+ "2.4": {
+  "file": "voiceover/full/n_2178966e2c5a.wav",
+  "dur": 3.438
+ },
+ "2.5": {
+  "file": "voiceover/full/n_3051e1157f6f.wav",
+  "dur": 15.768
+ },
+ "2.6": {
+  "file": "voiceover/full/n_93ee67197f7a.wav",
+  "dur": 14.553
+ },
+ "2.7": {
+  "file": "voiceover/full/n_13d677add124.wav",
+  "dur": 14.691
+ },
+ "2.8": {
+  "file": "voiceover/full/n_abdbda4e8f6f.wav",
+  "dur": 13.341
+ },
+ "2.9": {
+  "file": "voiceover/full/noah_af8860b6091f.wav",
+  "dur": 2.408
+ },
+ "3.0": {
+  "file": "voiceover/full/n_67fafa6d1d38.wav",
+  "dur": 12.712
+ },
+ "3.1": {
+  "file": "voiceover/full/n_e4307ecb1a18.wav",
+  "dur": 17.695
+ },
+ "3.2": {
+  "file": "voiceover/full/n_3b02dafa9b9c.wav",
+  "dur": 9.802
+ },
+ "3.3": {
+  "file": "voiceover/full/lena_fe27a9707690.wav",
+  "dur": 1.935
+ },
+ "3.4": {
+  "file": "voiceover/full/n_090f564278c2.wav",
+  "dur": 14.172
+ },
+ "3.5": {
+  "file": "voiceover/full/n_205677169fd3.wav",
+  "dur": 12.369
+ },
+ "3.6": {
+  "file": "voiceover/full/noah_01fd7dee07fe.wav",
+  "dur": 2.97
+ },
+ "3.7": {
+  "file": "voiceover/full/lena_b751a891f95b.wav",
+  "dur": 8.084
+ },
+ "3.8": {
+  "file": "voiceover/full/n_0f8e6e62d01f.wav",
+  "dur": 12.365
+ },
+ "4.0": {
+  "file": "voiceover/full/n_7abe263ee3bd.wav",
+  "dur": 9.045
+ },
+ "4.1": {
+  "file": "voiceover/full/lena_37b697c250b0.wav",
+  "dur": 6.226
+ },
+ "4.2": {
+  "file": "voiceover/full/n_31a85b446d85.wav",
+  "dur": 19.74
+ },
+ "4.3": {
+  "file": "voiceover/full/n_e1b433e273bd.wav",
+  "dur": 15.911
+ },
+ "4.4": {
+  "file": "voiceover/full/n_23b8a41b34e7.wav",
+  "dur": 15.545
+ },
+ "4.5": {
+  "file": "voiceover/full/n_e683c76e16c1.wav",
+  "dur": 16.111
+ },
+ "4.6": {
+  "file": "voiceover/full/noah_44936573ad28.wav",
+  "dur": 1.451
+ },
+ "4.7": {
+  "file": "voiceover/full/lena_8dfc27ae221b.wav",
+  "dur": 2.988
+ },
+ "5.0": {
+  "file": "voiceover/full/n_290cef443975.wav",
+  "dur": 16.335
+ },
+ "5.1": {
+  "file": "voiceover/full/n_afa75e37ca50.wav",
+  "dur": 18.833
+ },
+ "5.2": {
+  "file": "voiceover/full/n_eea164186b02.wav",
+  "dur": 8.231
+ },
+ "5.3": {
+  "file": "voiceover/full/lena_ed00408d831a.wav",
+  "dur": 5.872
+ },
+ "5.4": {
+  "file": "voiceover/full/n_910863d2d993.wav",
+  "dur": 10.983
+ },
+ "5.5": {
+  "file": "voiceover/full/n_d16eb24b6098.wav",
+  "dur": 18.407
+ },
+ "5.6": {
+  "file": "voiceover/full/lena_65f8c8773487.wav",
+  "dur": 4.012
+ },
+ "5.7": {
+  "file": "voiceover/full/noah_0e15045a293e.wav",
+  "dur": 2.224
+ },
+ "5.8": {
+  "file": "voiceover/full/n_54c007637337.wav",
+  "dur": 10.979
+ },
+ "6.0": {
+  "file": "voiceover/full/n_0377d462b061.wav",
+  "dur": 14.27
+ },
+ "6.1": {
+  "file": "voiceover/full/n_44bad38aeb5b.wav",
+  "dur": 14.395
+ },
+ "6.2": {
+  "file": "voiceover/full/n_d2d80ef338f9.wav",
+  "dur": 12.396
+ },
+ "6.3": {
+  "file": "voiceover/full/n_2aef4dc83520.wav",
+  "dur": 11.752
+ },
+ "6.4": {
+  "file": "voiceover/full/n_419896b2041c.wav",
+  "dur": 12.403
+ },
+ "6.5": {
+  "file": "voiceover/full/lena_fad5ff0b7a16.wav",
+  "dur": 5.081
+ },
+ "6.6": {
+  "file": "voiceover/full/n_a0733c850def.wav",
+  "dur": 11.559
+ },
+ "7.0": {
+  "file": "voiceover/full/n_39e2dd0545b1.wav",
+  "dur": 8.218
+ },
+ "7.1": {
+  "file": "voiceover/full/noah_fe195b49c678.wav",
+  "dur": 4.238
+ },
+ "7.2": {
+  "file": "voiceover/full/n_126048a5b1ad.wav",
+  "dur": 9.717
+ },
+ "7.3": {
+  "file": "voiceover/full/n_1d66ac0d6f33.wav",
+  "dur": 11.228
+ },
+ "7.4": {
+  "file": "voiceover/full/n_cd03b268981b.wav",
+  "dur": 11.395
+ },
+ "7.5": {
+  "file": "voiceover/full/n_2d0409a73bae.wav",
+  "dur": 10.708
+ },
+ "7.6": {
+  "file": "voiceover/full/n_f0f4b8a0dcec.wav",
+  "dur": 9.457
+ },
+ "7.7": {
+  "file": "voiceover/full/lena_b1577168687b.wav",
+  "dur": 3.912
+ },
+ "7.8": {
+  "file": "voiceover/full/n_3a959679c4ca.wav",
+  "dur": 13.504
+ },
+ "8.0": {
+  "file": "voiceover/full/n_af23e37afdc5.wav",
+  "dur": 8.806
+ },
+ "8.1": {
+  "file": "voiceover/full/n_d4f123498416.wav",
+  "dur": 9.806
+ },
+ "8.2": {
+  "file": "voiceover/full/noah_48e88d331bfc.wav",
+  "dur": 4.786
+ },
+ "8.3": {
+  "file": "voiceover/full/n_be940a9b3194.wav",
+  "dur": 6.266
+ },
+ "8.4": {
+  "file": "voiceover/full/lena_41d45d023622.wav",
+  "dur": 10.282
+ },
+ "8.5": {
+  "file": "voiceover/full/n_b96d3a32190c.wav",
+  "dur": 12.009
+ },
+ "8.6": {
+  "file": "voiceover/full/n_8c3bcbd379ed.wav",
+  "dur": 7.469
+ },
+ "8.7": {
+  "file": "voiceover/full/lena_272e52802dbc.wav",
+  "dur": 3.054
+ },
+ "8.8": {
+  "file": "voiceover/full/noah_a90c652e0c4f.wav",
+  "dur": 6.37
+ },
+ "9.0": {
+  "file": "voiceover/full/n_26f6d1a86fac.wav",
+  "dur": 13.786
+ },
+ "9.1": {
+  "file": "voiceover/full/n_28f61b351526.wav",
+  "dur": 15.231
+ },
+ "9.2": {
+  "file": "voiceover/full/n_a6bca988debf.wav",
+  "dur": 16.203
+ },
+ "9.3": {
+  "file": "voiceover/full/n_174ba6b8e932.wav",
+  "dur": 15.412
+ },
+ "9.4": {
+  "file": "voiceover/full/n_bf53379afb26.wav",
+  "dur": 15.879
+ },
+ "9.5": {
+  "file": "voiceover/full/n_09d4d2ca7e5b.wav",
+  "dur": 15.396
+ },
+ "9.6": {
+  "file": "voiceover/full/noah_82399252ad72.wav",
+  "dur": 3.237
+ },
+ "9.7": {
+  "file": "voiceover/full/n_2f961c33035c.wav",
+  "dur": 11.28
+ },
+ "9.8": {
+  "file": "voiceover/full/n_3dbca14cca7a.wav",
+  "dur": 16.617
+ },
+ "10.0": {
+  "file": "voiceover/full/n_d11e6423b8be.wav",
+  "dur": 9.353
+ },
+ "10.1": {
+  "file": "voiceover/full/lena_8dc894a3c175.wav",
+  "dur": 3.515
+ },
+ "10.2": {
+  "file": "voiceover/full/noah_ba379d9675a5.wav",
+  "dur": 2.073
+ },
+ "10.3": {
+  "file": "voiceover/full/n_eafad60391cf.wav",
+  "dur": 9.891
+ },
+ "10.4": {
+  "file": "voiceover/full/n_d6eb72d56a9f.wav",
+  "dur": 16.117
+ },
+ "10.5": {
+  "file": "voiceover/full/marko_18d965f7cc26.wav",
+  "dur": 3.752
+ },
+ "10.6": {
+  "file": "voiceover/full/n_cccd4e791f1d.wav",
+  "dur": 16.901
+ },
+ "10.7": {
+  "file": "voiceover/full/n_52841418e26d.wav",
+  "dur": 11.033
+ },
+ "10.8": {
+  "file": "voiceover/full/lena_6a6c46aa884a.wav",
+  "dur": 3.42
+ },
+ "10.9": {
+  "file": "voiceover/full/marko_f8232f28580d.wav",
+  "dur": 2.104
+ },
+ "10.10": {
+  "file": "voiceover/full/n_b80cb79b136a.wav",
+  "dur": 14.695
+ },
+ "11.0": {
+  "file": "voiceover/full/n_1d3218b92abe.wav",
+  "dur": 20.062
+ },
+ "11.1": {
+  "file": "voiceover/full/n_3d0480866a0f.wav",
+  "dur": 9.167
+ },
+ "11.2": {
+  "file": "voiceover/full/n_ecbe1a8b4763.wav",
+  "dur": 15.64
+ },
+ "11.3": {
+  "file": "voiceover/full/n_5c50b8419bd3.wav",
+  "dur": 9.827
+ },
+ "11.4": {
+  "file": "voiceover/full/n_5fcabd9e2e8f.wav",
+  "dur": 13.248
+ },
+ "11.5": {
+  "file": "voiceover/full/n_62a53a293bb2.wav",
+  "dur": 17.395
+ },
+ "11.6": {
+  "file": "voiceover/full/n_1c81565c6ee5.wav",
+  "dur": 13.282
+ },
+ "11.7": {
+  "file": "voiceover/full/n_00679e5d5890.wav",
+  "dur": 14.202
+ },
+ "11.8": {
+  "file": "voiceover/full/n_dfabdab73855.wav",
+  "dur": 6.073
+ },
+ "11.10": {
+  "file": "voiceover/full/n_db919d174f83.wav",
+  "dur": 9.9
+ },
+ "11.11": {
+  "file": "voiceover/full/n_e082c9af47b7.wav",
+  "dur": 3.901
+ }
+}

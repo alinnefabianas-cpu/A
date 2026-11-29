@@ -1,0 +1,1373 @@
+{
+"total": 1286.976,
+"shots": [
+{
+"start": 0.0,
+"dur": 3.5,
+"visual": "cave",
+"p": {
+"room": "chamber",
+"light": "dark",
+"dur": 3.5
+},
+"speaker": "-",
+"scene": 0
+},
+{
+"start": 3.5,
+"dur": 12.513,
+"visual": "cave",
+"p": {
+"room": "passage",
+"light": "dark",
+"glow": 0.15
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 16.012999999999998,
+"dur": 12.629,
+"visual": "cave",
+"p": {
+"room": "drip"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 28.641999999999996,
+"dur": 13.46,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "lamp",
+"noah": "sit",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 42.102,
+"dur": 10.826,
+"visual": "title",
+"p": {
+"title": "WHAT IF YOU WERE TRAPPED IN A CAVE?",
+"tail": 4.5
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 52.928,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 1,
+"title": "THE CAVE"
+},
+"speaker": "-",
+"scene": 1
+},
+{
+"start": 56.928,
+"dur": 15.596,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "day"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 72.524,
+"dur": 14.774,
+"visual": "entrance",
+"p": {
+"time": "day"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 87.298,
+"dur": 15.032,
+"visual": "entrance",
+"p": {
+"time": "day",
+"cam": "mouth"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 102.33,
+"dur": 15.093,
+"visual": "lena",
+"p": {
+"mood": "calm",
+"time": "day"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 117.423,
+"dur": 9.673,
+"visual": "lena",
+"p": {
+"mood": "calm",
+"time": "day",
+"seed": 2
+},
+"speaker": "LENA",
+"scene": 1
+},
+{
+"start": 127.096,
+"dur": 3.38,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "day",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 1
+},
+{
+"start": 130.476,
+"dur": 6.865,
+"visual": "lena",
+"p": {
+"mood": "calm",
+"time": "day",
+"seed": 3
+},
+"speaker": "LENA",
+"scene": 1
+},
+{
+"start": 137.341,
+"dur": 18.773,
+"visual": "card",
+"p": {
+"lines": [
+"SAT  SUN",
+"SUN  10% RAIN"
+]
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 156.114,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 2,
+"title": "DOWN"
+},
+"speaker": "-",
+"scene": 2
+},
+{
+"start": 160.114,
+"dur": 12.754,
+"visual": "entrance",
+"p": {
+"time": "day",
+"cam": "mouth",
+"noah": "enter",
+"lena": true
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 172.868,
+"dur": 15.1,
+"visual": "cave",
+"p": {
+"room": "crawl",
+"light": "lamp",
+"noah": "crawl",
+"lena": "crawl"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 187.968,
+"dur": 16.266,
+"visual": "cave",
+"p": {
+"room": "throat",
+"light": "lamp",
+"noah": "crawl"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 204.23399999999998,
+"dur": 6.873,
+"visual": "lena",
+"p": {
+"mood": "calm",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 2
+},
+{
+"start": 211.10699999999997,
+"dur": 4.688000000000001,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "cave"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 215.79499999999996,
+"dur": 17.018,
+"visual": "cave",
+"p": {
+"room": "cathedral",
+"light": "lamp",
+"noah": "stand",
+"lena": "stand"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 232.81299999999996,
+"dur": 15.803,
+"visual": "cave",
+"p": {
+"room": "lake",
+"light": "lamp"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 248.61599999999996,
+"dur": 15.941,
+"visual": "cave",
+"p": {
+"room": "crystals",
+"light": "flash"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 264.55699999999996,
+"dur": 14.591,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "stove",
+"noah": "sit",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 279.14799999999997,
+"dur": 3.6580000000000004,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "cave",
+"seed": 3
+},
+"speaker": "NOAH",
+"scene": 2
+},
+{
+"start": 282.806,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 3,
+"title": "THE STORM"
+},
+"speaker": "-",
+"scene": 3
+},
+{
+"start": 286.806,
+"dur": 13.962,
+"visual": "storm",
+"p": {
+"phase": "clouds"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 300.768,
+"dur": 18.945,
+"visual": "storm",
+"p": {
+"phase": "rain"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 319.71299999999997,
+"dur": 11.052,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "lamp",
+"noah": "wake",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 330.765,
+"dur": 3.1850000000000005,
+"visual": "lena",
+"p": {
+"mood": "worried",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 3
+},
+{
+"start": 333.95,
+"dur": 15.422,
+"visual": "cave",
+"p": {
+"room": "cathedral",
+"light": "lamp",
+"flood": 0.5,
+"noah": "run",
+"lena": "run"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 349.372,
+"dur": 13.619,
+"visual": "cave",
+"p": {
+"room": "throat",
+"light": "lamp",
+"flood": 1.0
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 362.991,
+"dur": 4.220000000000001,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "cave"
+},
+"speaker": "NOAH",
+"scene": 3
+},
+{
+"start": 367.211,
+"dur": 9.334,
+"visual": "lena",
+"p": {
+"mood": "worried",
+"time": "cave",
+"seed": 2
+},
+"speaker": "LENA",
+"scene": 3
+},
+{
+"start": 376.545,
+"dur": 13.615,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "lamp",
+"flood": 0.8,
+"noah": "sit",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 390.16,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 4,
+"title": "DARKNESS"
+},
+"speaker": "-",
+"scene": 4
+},
+{
+"start": 394.16,
+"dur": 10.295,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "dark",
+"glow": 0.08
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 404.45500000000004,
+"dur": 7.476,
+"visual": "lena",
+"p": {
+"mood": "worried",
+"time": "cave",
+"seed": 3
+},
+"speaker": "LENA",
+"scene": 4
+},
+{
+"start": 411.93100000000004,
+"dur": 20.99,
+"visual": "inventory",
+"p": {},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 432.92100000000005,
+"dur": 17.161,
+"visual": "entrance",
+"p": {
+"time": "storm",
+"cam": "mouth",
+"flood": true
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 450.08200000000005,
+"dur": 16.794999999999998,
+"visual": "camp",
+"p": {
+"time": "night",
+"rain": true
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 466.87700000000007,
+"dur": 17.361,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "dark",
+"glow": 0.06,
+"visions": true
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 484.23800000000006,
+"dur": 2.701,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "dark"
+},
+"speaker": "NOAH",
+"scene": 4
+},
+{
+"start": 486.9390000000001,
+"dur": 4.238,
+"visual": "lena",
+"p": {
+"mood": "calm",
+"time": "dark"
+},
+"speaker": "LENA",
+"scene": 4
+},
+{
+"start": 491.1770000000001,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 5,
+"title": "TIME"
+},
+"speaker": "-",
+"scene": 5
+},
+{
+"start": 495.1770000000001,
+"dur": 17.585,
+"visual": "watch",
+"p": {
+"state": "dead"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 512.7620000000001,
+"dur": 20.083,
+"visual": "card",
+"p": {
+"lines": [
+"1962",
+"63 DAYS UNDERGROUND",
+"HE COUNTED 35"
+]
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 532.845,
+"dur": 9.481,
+"visual": "notebook",
+"p": {
+"page": "tally",
+"n": 3
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 542.326,
+"dur": 7.122,
+"visual": "lena",
+"p": {
+"mood": "tired",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 5
+},
+{
+"start": 549.448,
+"dur": 12.233,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "candle",
+"noah": "eat",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 561.6809999999999,
+"dur": 19.657,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "candle",
+"noah": "sit",
+"lena": "sit",
+"talk": true
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 581.338,
+"dur": 5.262,
+"visual": "lena",
+"p": {
+"mood": "smile",
+"time": "candle"
+},
+"speaker": "LENA",
+"scene": 5
+},
+{
+"start": 586.5999999999999,
+"dur": 3.474,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "candle"
+},
+"speaker": "NOAH",
+"scene": 5
+},
+{
+"start": 590.074,
+"dur": 12.229,
+"visual": "cave",
+"p": {
+"room": "cathedral",
+"light": "candle",
+"small": true
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 602.303,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 6,
+"title": "COLD"
+},
+"speaker": "-",
+"scene": 6
+},
+{
+"start": 606.303,
+"dur": 15.52,
+"visual": "card",
+"p": {
+"lines": [
+"9\u00b0C",
+"100% HUMIDITY",
+"NO SUN. EVER."
+]
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 621.823,
+"dur": 15.645,
+"visual": "noah",
+"p": {
+"mood": "tired",
+"time": "cave"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 637.468,
+"dur": 13.646,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "candle",
+"noah": "huddle",
+"lena": "huddle"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 651.1139999999999,
+"dur": 13.002,
+"visual": "cave",
+"p": {
+"room": "lake",
+"light": "lamp",
+"noah": "drink"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 664.1159999999999,
+"dur": 13.653,
+"visual": "cave",
+"p": {
+"room": "mark",
+"light": "lamp"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 677.7689999999999,
+"dur": 6.331,
+"visual": "lena",
+"p": {
+"mood": "hope",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 6
+},
+{
+"start": 684.0999999999999,
+"dur": 12.809,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "dim",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 696.9089999999999,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 7,
+"title": "THE SOUND"
+},
+"speaker": "-",
+"scene": 7
+},
+{
+"start": 700.9089999999999,
+"dur": 9.468,
+"visual": "cave",
+"p": {
+"room": "passage",
+"light": "dark",
+"glow": 0.12
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 710.3769999999998,
+"dur": 5.488,
+"visual": "noah",
+"p": {
+"mood": "hope",
+"time": "dark"
+},
+"speaker": "NOAH",
+"scene": 7
+},
+{
+"start": 715.8649999999999,
+"dur": 10.967,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "lamp",
+"noah": "bang",
+"lena": "sit"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 726.8319999999999,
+"dur": 12.478,
+"visual": "cave",
+"p": {
+"room": "drip",
+"light": "lamp"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 739.3099999999998,
+"dur": 12.645,
+"visual": "cave",
+"p": {
+"room": "drip",
+"light": "lamp",
+"close": true
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 751.9549999999998,
+"dur": 11.958,
+"visual": "noah",
+"p": {
+"mood": "cry",
+"time": "cave"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 763.9129999999998,
+"dur": 10.707,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "lamp",
+"lena": "hurt",
+"noah": "kneel"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 774.6199999999998,
+"dur": 5.162,
+"visual": "lena",
+"p": {
+"mood": "cry",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 7
+},
+{
+"start": 779.7819999999998,
+"dur": 14.754,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "dim",
+"noah": "carry"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 794.5359999999998,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 8,
+"title": "THE BREATH"
+},
+"speaker": "-",
+"scene": 8
+},
+{
+"start": 798.5359999999998,
+"dur": 10.056,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "candle",
+"noah": "sit",
+"lena": "lie"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 808.5919999999999,
+"dur": 11.056,
+"visual": "candle",
+"p": {
+"lean": true
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 819.6479999999999,
+"dur": 6.036,
+"visual": "noah",
+"p": {
+"mood": "shock",
+"time": "candle"
+},
+"speaker": "NOAH",
+"scene": 8
+},
+{
+"start": 825.6839999999999,
+"dur": 7.516,
+"visual": "lena",
+"p": {
+"mood": "hope",
+"time": "candle"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 833.1999999999998,
+"dur": 11.532,
+"visual": "lena",
+"p": {
+"mood": "hope",
+"time": "candle",
+"seed": 2
+},
+"speaker": "LENA",
+"scene": 8
+},
+{
+"start": 844.7319999999999,
+"dur": 13.259,
+"visual": "map",
+"p": {
+"phase": "crack"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 857.9909999999999,
+"dur": 8.719000000000001,
+"visual": "cave",
+"p": {
+"room": "crack",
+"light": "lamp",
+"noah": "stand"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 866.7099999999999,
+"dur": 4.304,
+"visual": "lena",
+"p": {
+"mood": "worried",
+"time": "cave",
+"seed": 4
+},
+"speaker": "LENA",
+"scene": 8
+},
+{
+"start": 871.0139999999999,
+"dur": 7.62,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "cave",
+"seed": 4
+},
+"speaker": "NOAH",
+"scene": 8
+},
+{
+"start": 878.6339999999999,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 9,
+"title": "THE SQUEEZE"
+},
+"speaker": "-",
+"scene": 9
+},
+{
+"start": 882.6339999999999,
+"dur": 15.036,
+"visual": "cave",
+"p": {
+"room": "crack",
+"light": "lamp",
+"noah": "enter"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 897.6699999999998,
+"dur": 16.480999999999998,
+"visual": "cave",
+"p": {
+"room": "squeeze",
+"light": "lamp",
+"noah": "squeeze"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 914.1509999999998,
+"dur": 17.453,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "squeeze"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 931.6039999999998,
+"dur": 16.662,
+"visual": "cave",
+"p": {
+"room": "squeeze",
+"light": "lamp",
+"noah": "squeeze",
+"push": true
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 948.2659999999998,
+"dur": 17.129,
+"visual": "cave",
+"p": {
+"room": "shaft",
+"light": "dark",
+"beam": 0.4
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 965.3949999999999,
+"dur": 16.646,
+"visual": "cave",
+"p": {
+"room": "shaft",
+"light": "beam",
+"noah": "look_up"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 982.0409999999998,
+"dur": 4.487,
+"visual": "noah",
+"p": {
+"mood": "hope",
+"time": "shaft"
+},
+"speaker": "NOAH",
+"scene": 9
+},
+{
+"start": 986.5279999999998,
+"dur": 12.53,
+"visual": "cave",
+"p": {
+"room": "shaft",
+"light": "beam",
+"noah": "sit"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 999.0579999999998,
+"dur": 17.867,
+"visual": "cave",
+"p": {
+"room": "squeeze",
+"light": "lamp",
+"noah": "squeeze",
+"back": true
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 1016.9249999999997,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 10,
+"title": "THE DIVER"
+},
+"speaker": "-",
+"scene": 10
+},
+{
+"start": 1020.9249999999997,
+"dur": 10.603,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "dim",
+"lena": "lie",
+"noah": "kneel"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1031.5279999999998,
+"dur": 4.765000000000001,
+"visual": "lena",
+"p": {
+"mood": "cry",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 10
+},
+{
+"start": 1036.293,
+"dur": 3.3230000000000004,
+"visual": "noah",
+"p": {
+"mood": "cry",
+"time": "cave"
+},
+"speaker": "NOAH",
+"scene": 10
+},
+{
+"start": 1039.616,
+"dur": 11.141,
+"visual": "cave",
+"p": {
+"room": "ledge",
+"light": "dark",
+"glow": 0.05
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1050.757,
+"dur": 17.367,
+"visual": "cave",
+"p": {
+"room": "lake",
+"light": "diver"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1068.124,
+"dur": 5.002,
+"visual": "marko",
+"p": {
+"mood": "shock",
+"time": "cave"
+},
+"speaker": "MARKO",
+"scene": 10
+},
+{
+"start": 1073.126,
+"dur": 18.151,
+"visual": "marko",
+"p": {
+"mood": "calm",
+"time": "cave",
+"seed": 2
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1091.277,
+"dur": 12.283,
+"visual": "inventory",
+"p": {
+"rescue": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1103.56,
+"dur": 4.67,
+"visual": "lena",
+"p": {
+"mood": "tired",
+"time": "cave"
+},
+"speaker": "LENA",
+"scene": 10
+},
+{
+"start": 1108.23,
+"dur": 3.354,
+"visual": "marko",
+"p": {
+"mood": "worried",
+"time": "cave",
+"seed": 3
+},
+"speaker": "MARKO",
+"scene": 10
+},
+{
+"start": 1111.584,
+"dur": 15.945,
+"visual": "notebook",
+"p": {
+"page": "tally",
+"n": 6,
+"eleven": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1127.529,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 11,
+"title": "LIGHT"
+},
+"speaker": "-",
+"scene": 11
+},
+{
+"start": 1131.529,
+"dur": 21.312,
+"visual": "shaft_top",
+"p": {
+"time": "day",
+"team": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1152.841,
+"dur": 10.417,
+"visual": "cave",
+"p": {
+"room": "shaft",
+"light": "beam",
+"stretcher": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1163.2579999999998,
+"dur": 16.89,
+"visual": "shaft_top",
+"p": {
+"time": "day",
+"noah": "out"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1180.148,
+"dur": 11.077,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "forest"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1191.225,
+"dur": 14.498,
+"visual": "camp",
+"p": {
+"time": "day",
+"crowd": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1205.723,
+"dur": 18.645,
+"visual": "map",
+"p": {
+"phase": "full"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1224.368,
+"dur": 14.532,
+"visual": "map",
+"p": {
+"phase": "named"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1238.8999999999999,
+"dur": 15.452,
+"visual": "cave",
+"p": {
+"room": "lake",
+"light": "lamp",
+"end": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1254.3519999999999,
+"dur": 7.323,
+"visual": "entrance",
+"p": {
+"time": "dawn",
+"cam": "wide"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1261.675,
+"dur": 5.0,
+"visual": "endCard",
+"p": {
+"dur": 5.0
+},
+"speaker": "-",
+"scene": 11
+},
+{
+"start": 1266.675,
+"dur": 11.15,
+"visual": "endCard",
+"p": {
+"question": true,
+"q": "Would <i>you</i> have<br />come back?"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1277.825,
+"dur": 9.151,
+"visual": "endCard",
+"p": {
+"question": true,
+"q": "Would <i>you</i> have<br />come back?",
+"tail": 4.0
+},
+"speaker": "N",
+"scene": 11
+}
+],
+"moods": [
+8,
+2,
+5,
+9,
+8,
+6,
+7,
+9,
+5,
+9,
+11,
+11
+]
+}
