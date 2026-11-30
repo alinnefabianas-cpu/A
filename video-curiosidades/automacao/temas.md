@@ -50,3 +50,4 @@ Nunca repita um tema já marcado.
 - [x] Phineas Gage survived an iron rod through his head in 1848 (2026-11-29, phineas-gage)
 - [x] Highway hypnosis: why you forget the drive home (2026-11-29, highway-hypnosis, estilo Ricks Clips)
 - [x] Rip current: the instinct that drowns swimmers (2026-11-29, rip-current, estilo Ricks Clips)
+- [x] Brake failure: what to do if your brakes fail (2026-11-30, brake-failure, estilo Ricks Clips v2 dinâmico)

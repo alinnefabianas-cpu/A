@@ -10,7 +10,7 @@ from mathutils import Vector
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent / 'polyhaven'
 SHOT, MODO, SAIDA = sys.argv[-3], sys.argv[-2], sys.argv[-1]
-FRAMES = {'A': 90, 'B': 60, 'C': 60, 'D': 60, 'E': 60}
+FRAMES = {'A': 90, 'B': 60, 'C': 60, 'D': 60, 'E': 60, 'G': 75, 'H': 60}
 PER = 40.0  # período do loop (m): postes a cada 40 m, faixas a cada 10 m
 VEL = 20.0  # m/s (72 km/h)
 
@@ -152,7 +152,9 @@ arbs = [(s * random.uniform(9, 30), random.uniform(0, PER), random.uniform(0, 6.
 alcance = 260 if SHOT in ('A', 'D', 'C') else 160
 base = -20.0
 while base < alcance:
-    for x, yy, r, e, _s in tufos: instanciar(capim, (x, base + yy, 0), r, e)
+    for x, yy, r, e, _s in tufos:
+        if SHOT == 'G' and 4.5 < x < 13 and base + yy > 10: continue  # área da rampa limpa
+        instanciar(capim, (x, base + yy, 0), r, e)
     for x, yy, r, e in arbs: instanciar(arbusto, (x, base + yy, 0), r, e)
     base += PER
 
@@ -176,6 +178,41 @@ elif SHOT == 'C':
 elif SHOT == 'E':
     mundo('farm_field_puresky', 1.0, math.radians(200))
     camera((-25, -20, 45), (-25, 10, 45), (0, 40, 0), (0, 70, 0), lente=28)
+
+elif SHOT == 'G':  # desvia para a rampa de escape de caminhões (cascalho subindo)
+    mundo('evening_road_01_puresky', 1.0, math.radians(180))
+    rampa_mat = mat_pbr('rampa', 'gravel_road')
+    ang = math.radians(6)
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(8.5, 50 + 60 * math.cos(ang), 60 * math.sin(ang)), rotation=(ang, 0, 0))
+    r = bpy.context.object; r.scale = (6, 120, 1); bpy.ops.object.transform_apply(scale=True)
+    for loop in r.data.uv_layers.active.data: loop.uv = (loop.uv[0] * 6 * 0.4, loop.uv[1] * 120 * 0.4)
+    r.data.materials.append(rampa_mat)
+    plano('entrada', 6, 20, (8.5, 40, 0.002), rampa_mat, uv=0.4)
+    for sx in (5.5, 11.5):  # barreiras de concreto nas laterais
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(sx, 110, 3.4), rotation=(ang, 0, 0))
+        b = bpy.context.object; b.scale = (0.4, 140, 0.9); b.data.materials.append(mat_cor('concreto', (0.6, 0.6, 0.58), 0.9))
+    # placa amarela
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.06, depth=3.2, location=(5.2, 28, 1.6)); bpy.context.object.data.materials.append(mat_cor('poste', (0.5, 0.5, 0.5), 0.4))
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(5.2, 28, 3.6)); pl = bpy.context.object; pl.scale = (2.6, 0.06, 1.4)
+    pl.data.materials.append(mat_cor('placa', (0.95, 0.75, 0.05), 0.5))
+    for i, linha in enumerate(('RUNAWAY', 'TRUCK RAMP')):
+        bpy.ops.object.text_add(location=(5.2, 27.95, 3.85 - i * 0.55), rotation=(math.radians(90), 0, 0))
+        t = bpy.context.object; t.data.body = linha; t.data.align_x = 'CENTER'; t.data.size = 0.42; t.data.extrude = 0.01
+        t.data.materials.append(mat_cor('tinta_preta', (0.02, 0.02, 0.02), 0.6))
+    cam = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); cam.data.lens = 24; cam.data.clip_end = 2000
+    sc.collection.objects.link(cam); sc.camera = cam
+    alvo = bpy.data.objects.new('alvo', None); sc.collection.objects.link(alvo)
+    tr = cam.constraints.new('TRACK_TO'); tr.target = alvo; tr.track_axis = 'TRACK_NEGATIVE_Z'; tr.up_axis = 'UP_Y'
+    for f, p, a in [(1, (1.75, 0, 1.25), (1.8, 60, 1.0)), (35, (4.0, 30, 1.25), (8.5, 90, 2.5)), (75, (8.5, 85, 1.25 + 35 * math.tan(ang)), (8.5, 150, 1.25 + 100 * math.tan(ang)))]:
+        cam.location = p; cam.keyframe_insert('location', frame=f); alvo.location = a; alvo.keyframe_insert('location', frame=f)
+elif SHOT == 'H':  # colado no guard-rail (para as faíscas)
+    mundo('evening_road_01_puresky', 1.0, math.radians(180))
+    aco = mat_cor('aco', (0.75, 0.76, 0.78), 0.25); aco.node_tree.nodes['Principled BSDF'].inputs['Metallic'].default_value = 1.0
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(3.9, 120, 0.65)); g = bpy.context.object; g.scale = (0.12, 400, 0.32); g.data.materials.append(aco)
+    y = -40.0
+    while y < 320:
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(4.05, y, 0.4)); p = bpy.context.object; p.scale = (0.15, 0.15, 0.8); p.data.materials.append(aco); y += 2.0
+    camera((2.7, 0, 1.15), (2.7, 60, 1.15), (3.4, 25, 0.8), (3.4, 85, 0.8), lente=22, linear=True)
 
 # sol forte (sombras nítidas, look ensolarado)
 sol = bpy.data.objects.new('sol', bpy.data.lights.new('sol', 'SUN')); sol.data.energy = 0.3 if SHOT == 'D' else 3.0

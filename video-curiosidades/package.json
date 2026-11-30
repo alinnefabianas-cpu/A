@@ -43,7 +43,8 @@
 		"render:petrov": "remotion render src/index.ts StanislavPetrov exportados/stanislav-petrov-EN.mp4 --concurrency=4",
 		"render:gage": "remotion render src/index.ts PhineasGage exportados/phineas-gage-EN.mp4 --concurrency=4",
 		"render:hipnose": "remotion render src/index.ts HighwayHypnosis exportados/why-you-forget-the-drive-EN.mp4 --concurrency=4",
-		"render:rip": "remotion render src/index.ts RipCurrent exportados/the-instinct-that-drowns-swimmers-EN.mp4 --concurrency=4"
+		"render:rip": "remotion render src/index.ts RipCurrent exportados/the-instinct-that-drowns-swimmers-EN.mp4 --concurrency=4",
+		"render:freio": "remotion render src/index.ts BrakeFailure exportados/if-your-brakes-fail-EN.mp4 --concurrency=4"
 	},
 	"dependencies": {
 		"@fontsource/nunito": "^5.2.8",
