@@ -105,6 +105,20 @@ class ShotSource:
                 d.line((x, y, x - L * 0.18, y + L), fill=int(rr.uniform(40, 120)), width=1 if rr.random() < 0.7 else 2)
             lay = lay.filter(ImageFilter.GaussianBlur(0.8))
             self.rain = np.asarray(lay).astype(np.float32) / 255.0
+        self.ash = None
+        if self.fx.get("ash"):
+            import random as _r
+            rr = _r.Random(len(shot_dir) * 3)
+            lay = Image.new("L", (W, H * 2), 0)
+            d = ImageDraw.Draw(lay)
+            for _ in range(int(1800 * self.fx["ash"])):
+                x, y = rr.uniform(0, W), rr.uniform(0, H * 2)
+                r_ = rr.uniform(1.0, 3.2) if rr.random() < 0.85 else rr.uniform(3.5, 6)
+                d.ellipse((x - r_, y - r_ * 0.8, x + r_, y + r_ * 0.8), fill=int(rr.uniform(70, 170)))
+            lay = lay.filter(ImageFilter.GaussianBlur(1.2))
+            self.ash = np.asarray(lay).astype(np.float32) / 255.0
+        self.shake = float(self.fx.get("shake", 0.0))
+        self.flash_col = np.array(self.fx.get("flash_col", [1.0, 1.0, 1.0]), dtype=np.float32)
         self.bolts = []
         if self.fx.get("lightning"):
             import random as _r
@@ -163,6 +177,9 @@ class ShotSource:
         cx = 1200 + (x0 + (x1 - x0) * u) * 2400
         cy = 675 + (y0 + (y1 - y0) * u) * 1350
         cw, ch = 2400 / z, 1350 / z
+        if self.shake:
+            cx += self.shake * 40 * vnoise(t, 11.0)
+            cy += self.shake * 30 * vnoise(t + 7.3, 13.0)
         cx = min(max(cx, cw / 2), 2400 - cw / 2)
         cy = min(max(cy, ch / 2), 1350 - ch / 2)
         sx = cw / W
@@ -172,7 +189,7 @@ class ShotSource:
             f = 1.0 + self.flicker * vnoise(t, 3.0)
             a = np.asarray(out).astype(np.float32) * f
             out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
-        if self.rain is not None or self.bolts:
+        if self.rain is not None or self.bolts or self.ash is not None:
             a = np.asarray(out).astype(np.float32)
             fl = 0.0
             for b in self.bolts:
@@ -180,11 +197,17 @@ class ShotSource:
                 if 0 <= dt < 0.45:
                     fl = max(fl, (1.0 if dt < 0.06 else 0.0) + 0.6 * math.exp(-dt * 9) * (1 + 0.5 * math.sin(dt * 90)))
             if fl:
-                a = a * (1 + fl * 1.3) + fl * 40
+                a = a * (1 + fl * 1.3 * self.flash_col) + fl * 40 * self.flash_col
             if self.rain is not None:
                 off = int((j * 38) % H)
                 rl = self.rain[H - off: 2 * H - off] if off else self.rain[H:2 * H]
                 a = a * (1 - rl[..., None] * 0.35) + rl[..., None] * (200 + fl * 55) * 0.35
+            if self.ash is not None:
+                off = int((j * 3) % H)
+                al = self.ash[H - off: 2 * H - off] if off else self.ash[H:2 * H]
+                sh = int(20 * math.sin(t * 0.7))
+                al = np.roll(al, sh, axis=1)
+                a = a * (1 - al[..., None] * 0.6) + al[..., None] * 175 * 0.6
             out = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
         return out
 

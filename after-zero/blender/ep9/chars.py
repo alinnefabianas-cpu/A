@@ -73,13 +73,26 @@ class Character:
             hair = mat(kind + "_hair", (0.06, 0.028, 0.012) if kind == "lena" else (0.03, 0.02, 0.012), rough=0.6, noise_amt=0.4, noise_scale=90, bump=0.3)
             boots = mat("boots_c", (0.03, 0.03, 0.03), rough=0.7)
             belly = 0.93 if kind == "lena" else 1.0
+        elif kind == "amara":
+            jacket = mat("amara_shirt", (0.34, 0.27, 0.14), rough=0.8, noise_amt=0.25, noise_scale=40, bump=0.12)
+            pants = mat("amara_pants", (0.07, 0.065, 0.05), rough=0.85, noise_amt=0.2, noise_scale=60)
+            hair = mat("amara_hair", (0.012, 0.008, 0.006), rough=0.65, noise_amt=0.5, noise_scale=120, bump=0.4)
+            boots = mat("boots_a", (0.05, 0.035, 0.02), rough=0.7)
+            belly = 0.92
+        elif kind == "mateo":
+            jacket = mat("mateo_shirt", (0.05, 0.12, 0.3), rough=0.8, noise_amt=0.25, noise_scale=40, bump=0.12)
+            pants = mat("mateo_pants", (0.25, 0.22, 0.16), rough=0.85, noise_amt=0.2, noise_scale=60)
+            hair = mat("mateo_hair", (0.45, 0.43, 0.4), rough=0.7, noise_amt=0.3, noise_scale=90, bump=0.3)
+            boots = mat("boots_m", (0.03, 0.03, 0.03), rough=0.7)
+            belly = 1.1
         else:  # walt
             jacket = self._plaid()
             pants = mat("walt_pants", (0.06, 0.05, 0.035), rough=0.85, noise_amt=0.2, noise_scale=60)
             hair = mat("walt_hair", (0.6, 0.58, 0.54), rough=0.7, noise_amt=0.3, noise_scale=90, bump=0.3)
             boots = mat("boots_w", (0.04, 0.025, 0.015), rough=0.7)
             belly = 1.12
-        skin = _skin()
+        skin = {"amara": mat("skin_amara", (0.3, 0.16, 0.09), rough=0.5, spec=0.3),
+                "mateo": mat("skin_mateo", (0.42, 0.24, 0.14), rough=0.55, spec=0.3)}.get(kind) or _skin()
         self.jacket, self.pants, self.hair, self.skin = jacket, pants, hair, skin
         J = {}
         J["pelvis"] = empty((0, 0, 0.95), self.root, "pelvis")
@@ -116,7 +129,7 @@ class Character:
             sphere((0.122 * sx, 0.0, 0.12), 0.03, (0.5, 0.9, 1.2), skin, parent=H, name="ear")
         sphere((0, -0.122, 0.11), 0.022, (0.9, 1.1, 1.0), skin, parent=H, name="nose")
         white = mat("eyewhite", (0.75, 0.72, 0.68), rough=0.3)
-        iris = mat("iris_" + kind, {"walt": (0.18, 0.28, 0.36), "lena": (0.16, 0.24, 0.12)}.get(kind, (0.12, 0.07, 0.04)), rough=0.15, spec=1.0)
+        iris = mat("iris_" + kind, {"walt": (0.18, 0.28, 0.36), "lena": (0.16, 0.24, 0.12), "amara": (0.05, 0.03, 0.02)}.get(kind, (0.12, 0.07, 0.04)), rough=0.15, spec=1.0)
         self.eyes, self.lids, self.brows = [], [], []
         brow_m = mat("brow_" + kind, (0.78, 0.76, 0.72) if kind == "walt" else (0.06, 0.035, 0.02), rough=0.7)
         lid_m = skin
@@ -140,6 +153,19 @@ class Character:
             sphere((0, -0.06, 0.225), 0.075, (1.3, 0.75, 0.45), hair, parent=H, name="fringe")
             sphere((0, 0.15, 0.1), 0.06, (0.9, 1.0, 1.6), hair, parent=H, name="bun")
             sphere((0, 0.17, -0.02), 0.045, (0.8, 0.9, 2.0), hair, parent=H, name="ponytail")
+        elif kind == "amara":
+            sphere((0, 0.02, 0.17), 0.14, (1.0, 1.04, 1.02), hair, parent=H, name="hair", seg=32, ring=20)
+            for k in range(14):
+                a_ = k / 14 * 6.28
+                sphere((math.cos(a_) * 0.115, 0.035 + math.sin(a_) * 0.105, 0.19 + 0.04 * math.sin(k * 1.7)), 0.045, (1, 1, 1), hair, parent=H, name="curl")
+            sphere((0, 0.11, 0.27), 0.08, (1.0, 1.0, 0.85), hair, parent=H, name="bun")
+        elif kind == "mateo":
+            sphere((0, 0.03, 0.15), 0.13, (0.98, 0.98, 0.95), hair, parent=H, name="hair", seg=32, ring=20)
+            sphere((0, -0.07, 0.03), 0.1, (1.0, 0.75, 0.8), hair, parent=H, name="beard")
+            sphere((0, -0.11, 0.075), 0.03, (1.6, 0.6, 0.5), hair, parent=H, name="moustache")
+            cap = mat("cap_m", (0.02, 0.03, 0.08), rough=0.85, noise_amt=0.2, noise_scale=40)
+            sphere((0, 0.01, 0.235), 0.135, (1.0, 1.05, 0.6), cap, parent=H, name="cap")
+            box((0, -0.125, 0.235), (0.2, 0.12, 0.012), cap, parent=H, name="brim", bevel=0.004)
         elif kind in ("marko", "rescuer"):
             sphere((0, 0.02, 0.16), 0.131, (0.97, 1.0, 1.0), hair, parent=H, name="hair", seg=32, ring=20)
             if kind == "marko":

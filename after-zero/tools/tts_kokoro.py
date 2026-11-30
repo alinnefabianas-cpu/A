@@ -41,6 +41,8 @@ VOICES = {
     "DANIEL": ("a", "am_echo", 0.92),    # Daniel Brennan, journal 1979 (ep 9)
     "LENA": ("b", "bf_emma", 0.95),      # Lena Kovač, cave surveyor (ep 10)
     "MARKO": ("b", "bm_lewis", 0.95),    # Marko, cave rescue diver (ep 10)
+    "AMARA": ("a", "af_bella", 0.95),    # Dr. Amara Reyes, volcanologist (ep 11)
+    "MATEO": ("a", "am_adam", 0.93),     # Mateo, boat captain (ep 11)
 }
 
 

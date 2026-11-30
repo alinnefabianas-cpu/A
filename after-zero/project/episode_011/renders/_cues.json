@@ -1,0 +1,1344 @@
+{
+"total": 1278.3220000000003,
+"shots": [
+{
+"start": 0.0,
+"dur": 3.5,
+"visual": "island",
+"p": {
+"time": "night",
+"plume": 1.0,
+"glow": 1.0,
+"cam": "far",
+"dur": 3.5
+},
+"speaker": "-",
+"scene": 0
+},
+{
+"start": 3.5,
+"dur": 13.646,
+"visual": "island",
+"p": {
+"time": "night",
+"plume": 1.0,
+"glow": 1.0,
+"cam": "close"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 17.146,
+"dur": 14.706,
+"visual": "lava",
+"p": {
+"time": "night"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 31.852,
+"dur": 11.803,
+"visual": "beach",
+"p": {
+"time": "night",
+"ash": 0.8,
+"glow": 1.0,
+"noah": "stand",
+"amara": "stand"
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 43.655,
+"dur": 11.911,
+"visual": "title",
+"p": {
+"title": "WHAT IF YOU WERE STRANDED ON A VOLCANIC ISLAND?",
+"tail": 4.5
+},
+"speaker": "N",
+"scene": 0
+},
+{
+"start": 55.566,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 1,
+"title": "THE ISLAND"
+},
+"speaker": "-",
+"scene": 1
+},
+{
+"start": 59.566,
+"dur": 17.414,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "day"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 76.98,
+"dur": 15.843,
+"visual": "island",
+"p": {
+"time": "day",
+"plume": 0.15,
+"cam": "far"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 92.82300000000001,
+"dur": 15.947,
+"visual": "island",
+"p": {
+"time": "day",
+"plume": 0.2,
+"cam": "close"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 108.77000000000001,
+"dur": 16.09,
+"visual": "amara",
+"p": {
+"mood": "calm",
+"time": "day"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 124.86000000000001,
+"dur": 8.436,
+"visual": "amara",
+"p": {
+"mood": "smile",
+"time": "day",
+"seed": 2
+},
+"speaker": "AMARA",
+"scene": 1
+},
+{
+"start": 133.29600000000002,
+"dur": 2.949,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "day",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 1
+},
+{
+"start": 136.24500000000003,
+"dur": 5.317,
+"visual": "amara",
+"p": {
+"mood": "calm",
+"time": "day",
+"seed": 3
+},
+"speaker": "AMARA",
+"scene": 1
+},
+{
+"start": 141.56200000000004,
+"dur": 15.16,
+"visual": "boat",
+"p": {
+"time": "day",
+"mateo": true,
+"cam": "beach"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 156.72200000000004,
+"dur": 7.215,
+"visual": "mateo",
+"p": {
+"mood": "calm",
+"time": "day"
+},
+"speaker": "MATEO",
+"scene": 1
+},
+{
+"start": 163.93700000000004,
+"dur": 13.313,
+"visual": "beach",
+"p": {
+"time": "day",
+"boat": "leave",
+"noah": "stand",
+"amara": "stand"
+},
+"speaker": "N",
+"scene": 1
+},
+{
+"start": 177.25000000000003,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 2,
+"title": "THE MOUNTAIN"
+},
+"speaker": "-",
+"scene": 2
+},
+{
+"start": 181.25000000000003,
+"dur": 13.371,
+"visual": "beach",
+"p": {
+"time": "day",
+"camp": true,
+"noah": "work",
+"amara": "work"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 194.62100000000004,
+"dur": 14.655,
+"visual": "sand",
+"p": {},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 209.27600000000004,
+"dur": 13.825,
+"visual": "slope",
+"p": {
+"time": "day",
+"noah": "climb",
+"amara": "climb"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 223.10100000000003,
+"dur": 13.53,
+"visual": "vents",
+"p": {
+"time": "day"
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 236.63100000000003,
+"dur": 7.58,
+"visual": "amara",
+"p": {
+"mood": "worried",
+"time": "slope"
+},
+"speaker": "AMARA",
+"scene": 2
+},
+{
+"start": 244.21100000000004,
+"dur": 14.098,
+"visual": "crater",
+"p": {
+"time": "day",
+"glow": 0.0
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 258.309,
+"dur": 13.354,
+"visual": "slope",
+"p": {
+"time": "day",
+"amara": "kneel",
+"noah": "stand",
+"sensor": true
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 271.663,
+"dur": 15.744,
+"visual": "beach",
+"p": {
+"time": "night",
+"camp": true,
+"noah": "sit",
+"stars": true
+},
+"speaker": "N",
+"scene": 2
+},
+{
+"start": 287.40700000000004,
+"dur": 2.775,
+"visual": "noah",
+"p": {
+"mood": "worried",
+"time": "night"
+},
+"speaker": "NOAH",
+"scene": 2
+},
+{
+"start": 290.182,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 3,
+"title": "THE SHAKING"
+},
+"speaker": "-",
+"scene": 3
+},
+{
+"start": 294.182,
+"dur": 16.173,
+"visual": "seismo",
+"p": {
+"state": "swarm"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 310.355,
+"dur": 4.263,
+"visual": "amara",
+"p": {
+"mood": "worried",
+"time": "night"
+},
+"speaker": "AMARA",
+"scene": 3
+},
+{
+"start": 314.618,
+"dur": 2.58,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "night",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 3
+},
+{
+"start": 317.198,
+"dur": 5.467,
+"visual": "amara",
+"p": {
+"mood": "worried",
+"time": "night",
+"seed": 2
+},
+"speaker": "AMARA",
+"scene": 3
+},
+{
+"start": 322.66499999999996,
+"dur": 15.241,
+"visual": "beach",
+"p": {
+"time": "night",
+"camp": true,
+"shake": true,
+"noah": "fall",
+"amara": "fall"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 337.90599999999995,
+"dur": 9.188,
+"visual": "inventory",
+"p": {
+"broken": true
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 347.09399999999994,
+"dur": 11.172,
+"visual": "island",
+"p": {
+"time": "night",
+"plume": 0.9,
+"glow": 0.8,
+"cam": "beach"
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 358.26599999999996,
+"dur": 11.202,
+"visual": "crater",
+"p": {
+"time": "night",
+"glow": 1.0,
+"fountain": true
+},
+"speaker": "N",
+"scene": 3
+},
+{
+"start": 369.46799999999996,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 4,
+"title": "ASH"
+},
+"speaker": "-",
+"scene": 4
+},
+{
+"start": 373.46799999999996,
+"dur": 12.479,
+"visual": "beach",
+"p": {
+"time": "ash",
+"ash": 1.0,
+"noah": "stand",
+"amara": "stand"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 385.94699999999995,
+"dur": 17.821,
+"visual": "amara",
+"p": {
+"mood": "worried",
+"time": "ash"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 403.768,
+"dur": 8.814,
+"visual": "amara",
+"p": {
+"mood": "worried",
+"time": "ash",
+"seed": 2
+},
+"speaker": "AMARA",
+"scene": 4
+},
+{
+"start": 412.582,
+"dur": 16.429,
+"visual": "inventory",
+"p": {},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 429.01099999999997,
+"dur": 18.655,
+"visual": "boat",
+"p": {
+"time": "ash",
+"mateo": true,
+"cam": "sea"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 447.66599999999994,
+"dur": 10.6,
+"visual": "island",
+"p": {
+"time": "ash",
+"plume": 1.0,
+"cam": "far"
+},
+"speaker": "N",
+"scene": 4
+},
+{
+"start": 458.26599999999996,
+"dur": 2.38,
+"visual": "noah",
+"p": {
+"mood": "scared",
+"time": "ash"
+},
+"speaker": "NOAH",
+"scene": 4
+},
+{
+"start": 460.64599999999996,
+"dur": 5.324,
+"visual": "amara",
+"p": {
+"mood": "calm",
+"time": "ash",
+"seed": 3
+},
+"speaker": "AMARA",
+"scene": 4
+},
+{
+"start": 465.96999999999997,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 5,
+"title": "WATER"
+},
+"speaker": "-",
+"scene": 5
+},
+{
+"start": 469.96999999999997,
+"dur": 16.516,
+"visual": "card",
+"p": {
+"lines": [
+"6 LITERS",
+"2 PEOPLE",
+"3 DAYS"
+]
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 486.486,
+"dur": 17.14,
+"visual": "beach",
+"p": {
+"time": "ash",
+"ash": 0.5,
+"noah": "kneel",
+"waves": true
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 503.626,
+"dur": 13.181,
+"visual": "still",
+"p": {
+"stage": "build"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 516.807,
+"dur": 14.739,
+"visual": "still",
+"p": {
+"stage": "drip"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 531.546,
+"dur": 12.912,
+"visual": "noah",
+"p": {
+"mood": "tired",
+"time": "ash"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 544.4580000000001,
+"dur": 13.174,
+"visual": "seismo",
+"p": {
+"state": "big"
+},
+"speaker": "N",
+"scene": 5
+},
+{
+"start": 557.6320000000001,
+"dur": 5.239,
+"visual": "noah",
+"p": {
+"mood": "tired",
+"time": "night",
+"seed": 3
+},
+"speaker": "NOAH",
+"scene": 5
+},
+{
+"start": 562.8710000000001,
+"dur": 8.922,
+"visual": "amara",
+"p": {
+"mood": "calm",
+"time": "glow"
+},
+"speaker": "AMARA",
+"scene": 5
+},
+{
+"start": 571.7930000000001,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 6,
+"title": "THE GAS"
+},
+"speaker": "-",
+"scene": 6
+},
+{
+"start": 575.7930000000001,
+"dur": 13.065,
+"visual": "beach",
+"p": {
+"time": "day",
+"ash": 0.2,
+"noah": "stand",
+"amara": "stand"
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 588.8580000000002,
+"dur": 15.013,
+"visual": "slope",
+"p": {
+"time": "day",
+"gas": true
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 603.8710000000002,
+"dur": 14.499,
+"visual": "card",
+"p": {
+"lines": [
+"NO COLOR",
+"NO SMELL",
+"NO WARNING"
+]
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 618.3700000000002,
+"dur": 14.596,
+"visual": "candle",
+"p": {
+"out": true
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 632.9660000000002,
+"dur": 4.869,
+"visual": "amara",
+"p": {
+"mood": "scared",
+"time": "day"
+},
+"speaker": "AMARA",
+"scene": 6
+},
+{
+"start": 637.8350000000003,
+"dur": 14.14,
+"visual": "slope",
+"p": {
+"time": "day",
+"noah": "climb",
+"amara": "climb",
+"low": true
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 651.9750000000003,
+"dur": 13.708,
+"visual": "beach",
+"p": {
+"time": "day",
+"high": true
+},
+"speaker": "N",
+"scene": 6
+},
+{
+"start": 665.6830000000002,
+"dur": 3.035,
+"visual": "noah",
+"p": {
+"mood": "shock",
+"time": "day"
+},
+"speaker": "NOAH",
+"scene": 6
+},
+{
+"start": 668.7180000000002,
+"dur": 6.087,
+"visual": "amara",
+"p": {
+"mood": "tired",
+"time": "day",
+"seed": 4
+},
+"speaker": "AMARA",
+"scene": 6
+},
+{
+"start": 674.8050000000002,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 7,
+"title": "RIVER OF FIRE"
+},
+"speaker": "-",
+"scene": 7
+},
+{
+"start": 678.8050000000002,
+"dur": 11.615,
+"visual": "island",
+"p": {
+"time": "night",
+"plume": 1.0,
+"glow": 1.0,
+"cam": "close",
+"flow": true
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 690.4200000000002,
+"dur": 13.865,
+"visual": "lava",
+"p": {
+"time": "night",
+"noah": "watch",
+"amara": "watch"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 704.2850000000002,
+"dur": 15.921,
+"visual": "lava",
+"p": {
+"time": "night",
+"cam": "close"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 720.2060000000002,
+"dur": 5.533,
+"visual": "amara",
+"p": {
+"mood": "worried",
+"time": "glow"
+},
+"speaker": "AMARA",
+"scene": 7
+},
+{
+"start": 725.7390000000003,
+"dur": 16.205,
+"visual": "map",
+"p": {
+"phase": "route"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 741.9440000000003,
+"dur": 15.799,
+"visual": "slope",
+"p": {
+"time": "glow",
+"noah": "walk",
+"amara": "walk",
+"cracks": true
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 757.7430000000003,
+"dur": 11.604,
+"visual": "amara",
+"p": {
+"mood": "cry",
+"time": "glow"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 769.3470000000003,
+"dur": 5.839,
+"visual": "noah",
+"p": {
+"mood": "worried",
+"time": "glow"
+},
+"speaker": "NOAH",
+"scene": 7
+},
+{
+"start": 775.1860000000004,
+"dur": 15.495,
+"visual": "sea_lava",
+"p": {
+"time": "night"
+},
+"speaker": "N",
+"scene": 7
+},
+{
+"start": 790.6810000000004,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 8,
+"title": "THE SIGNAL"
+},
+"speaker": "-",
+"scene": 8
+},
+{
+"start": 794.6810000000004,
+"dur": 14.396,
+"visual": "beach",
+"p": {
+"time": "dawn",
+"cove": true,
+"noah": "stand",
+"amara": "sit"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 809.0770000000003,
+"dur": 14.487,
+"visual": "inventory",
+"p": {
+"cove": true
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 823.5640000000003,
+"dur": 14.105,
+"visual": "cove_top",
+"p": {
+"noah": "work"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 837.6690000000003,
+"dur": 14.763,
+"visual": "beach",
+"p": {
+"time": "day",
+"cove": true,
+"noah": "stand",
+"amara": "sit",
+"plane": true
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 852.4320000000004,
+"dur": 14.917,
+"visual": "sky",
+"p": {
+"flare": true,
+"plane": true
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 867.3490000000004,
+"dur": 3.6050000000000004,
+"visual": "noah",
+"p": {
+"mood": "cry",
+"time": "day"
+},
+"speaker": "NOAH",
+"scene": 8
+},
+{
+"start": 870.9540000000004,
+"dur": 14.622,
+"visual": "amara",
+"p": {
+"mood": "hope",
+"time": "day"
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 885.5760000000004,
+"dur": 10.27,
+"visual": "amara",
+"p": {
+"mood": "hope",
+"time": "day",
+"seed": 2
+},
+"speaker": "AMARA",
+"scene": 8
+},
+{
+"start": 895.8460000000003,
+"dur": 17.291,
+"visual": "sky",
+"p": {
+"mirror": true,
+"plane": true
+},
+"speaker": "N",
+"scene": 8
+},
+{
+"start": 913.1370000000004,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 9,
+"title": "THE NIGHT SEA"
+},
+"speaker": "-",
+"scene": 9
+},
+{
+"start": 917.1370000000004,
+"dur": 14.892,
+"visual": "beach",
+"p": {
+"time": "dusk",
+"cove": true,
+"noah": "kneel",
+"amara": "sit",
+"bag": true
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 932.0290000000005,
+"dur": 7.982,
+"visual": "mateo",
+"p": {
+"mood": "smile",
+"time": "boat"
+},
+"speaker": "MATEO",
+"scene": 9
+},
+{
+"start": 940.0110000000004,
+"dur": 13.63,
+"visual": "seismo",
+"p": {
+"state": "tremor"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 953.6410000000004,
+"dur": 8.029,
+"visual": "amara",
+"p": {
+"mood": "scared",
+"time": "dusk"
+},
+"speaker": "AMARA",
+"scene": 9
+},
+{
+"start": 961.6700000000004,
+"dur": 11.719,
+"visual": "boat",
+"p": {
+"time": "night",
+"mateo": true,
+"cam": "cove",
+"spot": true
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 973.3890000000005,
+"dur": 11.641,
+"visual": "boat",
+"p": {
+"time": "night",
+"mateo": true,
+"cam": "close",
+"spot": true
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 985.0300000000004,
+"dur": 5.563,
+"visual": "mateo",
+"p": {
+"mood": "worried",
+"time": "boat"
+},
+"speaker": "MATEO",
+"scene": 9
+},
+{
+"start": 990.5930000000004,
+"dur": 13.523,
+"visual": "amara",
+"p": {
+"mood": "tired",
+"time": "night"
+},
+"speaker": "N",
+"scene": 9
+},
+{
+"start": 1004.1160000000004,
+"dur": 3.7380000000000004,
+"visual": "amara",
+"p": {
+"mood": "cry",
+"time": "night",
+"seed": 2
+},
+"speaker": "AMARA",
+"scene": 9
+},
+{
+"start": 1007.8540000000005,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 10,
+"title": "THE SWIM"
+},
+"speaker": "-",
+"scene": 10
+},
+{
+"start": 1011.8540000000005,
+"dur": 16.148999999999997,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "night"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1028.0030000000004,
+"dur": 6.132,
+"visual": "noah",
+"p": {
+"mood": "calm",
+"time": "night",
+"seed": 2
+},
+"speaker": "NOAH",
+"scene": 10
+},
+{
+"start": 1034.1350000000004,
+"dur": 16.035999999999998,
+"visual": "sea",
+"p": {
+"time": "night",
+"stage": "start"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1050.1710000000005,
+"dur": 12.938,
+"visual": "sea",
+"p": {
+"time": "night",
+"stage": "mid"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1063.1090000000006,
+"dur": 13.978,
+"visual": "island",
+"p": {
+"time": "night",
+"plume": 1.0,
+"glow": 1.0,
+"cam": "sea",
+"blast": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1077.0870000000007,
+"dur": 16.337,
+"visual": "boat",
+"p": {
+"time": "night",
+"mateo": true,
+"cam": "sea",
+"spot": true
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1093.4240000000007,
+"dur": 14.201,
+"visual": "deck",
+"p": {
+"time": "night"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1107.6250000000007,
+"dur": 5.021999999999999,
+"visual": "mateo",
+"p": {
+"mood": "cry",
+"time": "boat"
+},
+"speaker": "MATEO",
+"scene": 10
+},
+{
+"start": 1112.6470000000006,
+"dur": 15.168,
+"visual": "island",
+"p": {
+"time": "night",
+"plume": 1.0,
+"glow": 1.0,
+"cam": "boat"
+},
+"speaker": "N",
+"scene": 10
+},
+{
+"start": 1127.8150000000005,
+"dur": 4.0,
+"visual": "chapter",
+"p": {
+"num": 11,
+"title": "NEW LAND"
+},
+"speaker": "-",
+"scene": 11
+},
+{
+"start": 1131.8150000000005,
+"dur": 11.46,
+"visual": "island",
+"p": {
+"time": "day",
+"plume": 0.3,
+"cam": "far",
+"after": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1143.2750000000005,
+"dur": 20.168,
+"visual": "map",
+"p": {
+"phase": "after"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1163.4430000000004,
+"dur": 18.718,
+"visual": "amara",
+"p": {
+"mood": "smile",
+"time": "day"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1182.1610000000005,
+"dur": 14.85,
+"visual": "seismo",
+"p": {
+"state": "calm"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1197.0110000000004,
+"dur": 16.415,
+"visual": "beach",
+"p": {
+"time": "day",
+"noah": null,
+"amara": "kneel",
+"sprout": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1213.4260000000004,
+"dur": 15.452,
+"visual": "sign",
+"p": {},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1228.8780000000004,
+"dur": 13.099,
+"visual": "noah",
+"p": {
+"mood": "smile",
+"time": "dusk"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1241.9770000000003,
+"dur": 11.193,
+"visual": "island",
+"p": {
+"time": "dusk",
+"plume": 0.1,
+"cam": "far",
+"after": true
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1253.1700000000003,
+"dur": 5.0,
+"visual": "endCard",
+"p": {
+"dur": 5.0
+},
+"speaker": "-",
+"scene": 11
+},
+{
+"start": 1258.1700000000003,
+"dur": 11.0,
+"visual": "endCard",
+"p": {
+"question": true,
+"q": "Would <i>you</i> have<br />swum for it?"
+},
+"speaker": "N",
+"scene": 11
+},
+{
+"start": 1269.1700000000003,
+"dur": 9.152000000000001,
+"visual": "endCard",
+"p": {
+"question": true,
+"q": "Would <i>you</i> have<br />swum for it?",
+"tail": 4.0
+},
+"speaker": "N",
+"scene": 11
+}
+],
+"moods": [
+8,
+2,
+5,
+9,
+8,
+6,
+7,
+9,
+5,
+9,
+11,
+11
+]
+}
