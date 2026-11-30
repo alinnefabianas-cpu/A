@@ -439,7 +439,7 @@ const C7: React.FC<PropsCena> = ({dur, m}) => {
 				<Fundos dur={dur} cortes={[{t: 0, shot: 'B', desfoque: 10, inicio: 2}, {t: tRaspa, shot: 'H'}, {t: tAtrito, shot: 'H', vel: 0.7, inicio: 2}]} />
 				<Svg>
 					{ph === 0 && <><Close emo="medo" /><Velocimetro x={830} y={430} s={popK(f, tAinda) * 0.8} mph={45 + Math.sin(f / 2) * 2} /></>}
-					{ph >= 1 && <><Faiscas x={1000} y={1150} forca={ph === 1 ? 1 : 0.7} /><Painel mph={mph} alerta giro={6} /></>}
+					{ph >= 1 && <><Faiscas x={870} y={1180} forca={ph === 1 ? 1.6 : 1.1} /><Painel mph={mph} alerta giro={6} /></>}
 					{ph === 2 && <Velocimetro x={830} y={420} s={0.8} mph={mph} />}
 				</Svg>
 			</Quadro>
