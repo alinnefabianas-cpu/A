@@ -1041,7 +1041,7 @@ class Seismo(Shot):
         bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, 0.0235))
         o = bpy.context.active_object
         o.scale = (0.39, 0.27, 1)
-        o.data.materials.append(C.image_mat("seismo_" + st, img, rough=0.2, emit=1.5))
+        o.data.materials.append(C.image_mat("seismo_" + st, img, rough=0.9, emit=1.5))
         to_coll([o], "env")
         if st != "calm":
             C.point_light((0, -0.1, 0.25), 0.4, (0.4, 1.0, 0.5), 0.2, "screenglow")
