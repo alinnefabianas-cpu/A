@@ -472,6 +472,174 @@ def ep10_sfx(sfx, v, p, t0, d, n, fade):
         place(sfx, (A.bandpass(noise(0.6), 1200, 6000) * 0.05 * env(int(0.6 * SR), 0.1, 0.4)).astype(np.float32), t0 + 0.2)
 
 
+def surf(d, level=0.12, period=7.5):
+    """Slow waves breaking on a black-sand beach."""
+    t_ = np.arange(int(d * SR)) / SR
+    ph = (t_ / period + rng.random()) % 1.0
+    envl = np.exp(-((ph - 0.15) % 1.0) * 5) * 0.9 + 0.15
+    y = (A.fast_lowpass(noise(d), 1400) * 0.7 + A.bandpass(noise(d), 1500, 6000) * 0.3) * envl * level
+    return y.astype(np.float32)
+
+
+def rumble(d, level=0.15):
+    t_ = np.arange(int(d * SR)) / SR
+    y = A.fast_lowpass(noise(d), 70) * level * 2.5 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.21 * t_))
+    return y.astype(np.float32)
+
+
+def blast(level=0.6):
+    du = 6.0
+    tt = np.arange(int(du * SR)) / SR
+    y = A.fast_lowpass(noise(du), 90) * np.exp(-tt * 0.6) * (1 + 3 * np.exp(-tt * 8)) * level * 2.0
+    y += A.fast_lowpass(noise(du), 600) * np.exp(-tt * 2.5) * level * 0.5
+    return y.astype(np.float32)
+
+
+def hiss(d, level=0.06, lo=2500, hi=9000):
+    return (A.bandpass(noise(d), lo, hi) * level).astype(np.float32)
+
+
+def lava_sound(d, level=0.08):
+    return (crackle(d, level * 0.6) + hiss(d, level * 0.4, 800, 4000) + rumble(d, level * 0.5)).astype(np.float32)
+
+
+def drone(d, level=0.05, f=110):
+    t_ = np.arange(int(d * SR)) / SR
+    fm = f * (1 + 0.01 * np.sin(2 * np.pi * 0.3 * t_))
+    ph = 2 * np.pi * np.cumsum(fm) / SR
+    y = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)) * level
+    y *= np.sin(np.pi * np.clip(t_ / d, 0, 1)) ** 0.7
+    return y.astype(np.float32)
+
+
+def splash(d, level=0.08):
+    t_ = np.arange(int(d * SR)) / SR
+    y = A.bandpass(noise(d), 300, 3000) * level * (0.4 + 0.6 * np.maximum(0, np.sin(2 * np.pi * 0.9 * t_)) ** 4)
+    return y.astype(np.float32)
+
+
+def whoosh(level=0.2, du=1.4):
+    tt = np.arange(int(du * SR)) / SR
+    y = A.bandpass(noise(du), 400, 4000) * np.sin(np.pi * tt / du) ** 2 * level
+    return y.astype(np.float32)
+
+
+def quake(d, level=0.4):
+    y = rumble(d, level)
+    k = 0.2
+    while k < d - 0.3:
+        place(y, knock(level * 0.5 * rng.random()), k)
+        k += rng.exponential(0.25)
+    return y
+
+
+def ep11_sfx(sfx, v, p, t0, d, n, fade):
+    """Episode 011 (volcanic island) sound design."""
+    tm = p.get("time", "day")
+    night = tm in ("night", "glow", "boat")
+    erupting = night or tm == "ash" or p.get("glow") or v in ("lava", "sea_lava", "title")
+    if v == "chapter":
+        place(sfx, soft_boom(0.25), t0 + 0.1)
+        place(sfx, fade(rumble(d, 0.06)), t0)
+        return
+    shore = v in ("beach", "sand", "still", "candle", "inventory", "seismo", "map", "sign", "cove_top", "sky") or \
+        (v in ("noah", "amara", "mateo") and tm in ("day", "dusk", "ash", "night"))
+    if shore:
+        place(sfx, fade(surf(d, 0.1 if v == "beach" else 0.06)), t0)
+        place(sfx, fade(A.wind(d, 0.05).astype(np.float32)), t0)
+    if erupting and v not in ("seismo", "map", "card"):
+        place(sfx, fade(rumble(d, 0.12 if v in ("island", "crater", "lava") else 0.07)), t0)
+    if v == "island":
+        if p.get("cam") in ("far", "close"):
+            place(sfx, fade(A.wind(d, 0.1).astype(np.float32)), t0)
+            place(sfx, fade(surf(d, 0.04, 9)), t0)
+        if p.get("glow"):
+            place(sfx, blast(0.35), t0 + 0.6)
+            if d > 8:
+                place(sfx, blast(0.25), t0 + d * 0.55)
+        if p.get("blast"):
+            place(sfx, blast(0.9), t0 + 0.2)
+        if p.get("cam") == "boat":
+            place(sfx, fade(engine(d, 0.1, 70)), t0)
+            place(sfx, fade(splash(d, 0.05)), t0)
+    if v in ("lava", "sea_lava", "slope") and (night or v != "slope"):
+        place(sfx, fade(lava_sound(d, 0.1)), t0)
+    if v == "sea_lava":
+        place(sfx, fade(roar(d, 0.25)), t0)
+        place(sfx, fade(hiss(d, 0.1, 1500, 8000)), t0)
+    if v == "crater":
+        if p.get("fountain"):
+            place(sfx, blast(0.5), t0 + 0.3)
+            place(sfx, fade(lava_sound(d, 0.15)), t0)
+        else:
+            place(sfx, fade(hiss(d, 0.05, 1000, 5000)), t0)
+            place(sfx, fade(A.wind(d, 0.14).astype(np.float32)), t0)
+    if v == "vents":
+        place(sfx, fade(hiss(d, 0.09, 1200, 7000)), t0)
+    if v == "slope" and not night:
+        place(sfx, fade(A.wind(d, 0.12).astype(np.float32)), t0)
+        if p.get("noah") in ("climb", "walk"):
+            place(sfx, steps(d, 0.6, 0.1), t0)
+            place(sfx, fade(scrape(d, 0.03)), t0)
+    if v == "slope" and night and p.get("noah") == "walk":
+        place(sfx, steps(d, 0.65, 0.1), t0)
+    if v == "beach":
+        if p.get("shake"):
+            place(sfx, quake(d, 0.45), t0)
+            place(sfx, blast(0.3), t0 + d * 0.15)
+        if p.get("camp") and p.get("noah") == "sit":
+            place(sfx, crickets(d, 0.025), t0)
+        if p.get("boat") == "leave":
+            place(sfx, fade(engine(d, 0.05, 75)), t0)
+        if p.get("plane"):
+            place(sfx, drone(d * 0.9, 0.04, 98), t0 + d * 0.1)
+        if p.get("glow"):
+            place(sfx, fade(lava_sound(d, 0.06)), t0)
+    if v == "seismo":
+        place(sfx, fade(hum(d, 60, 0.012)), t0)
+        if p.get("state") in ("swarm", "big"):
+            for k in np.arange(0.4, d, 0.9):
+                place(sfx, beep(1400, 0.05, 0.03), t0 + k)
+        if p.get("state") == "tremor":
+            place(sfx, fade(rumble(d, 0.12)), t0)
+    if v == "boat":
+        place(sfx, fade(engine(d, 0.1, 72)), t0)
+        place(sfx, fade(lapping(d, 0.06)), t0)
+        if tm == "ash":
+            place(sfx, fade(A.wind(d, 0.2).astype(np.float32)), t0)
+    if v in ("mateo",) and tm == "boat":
+        place(sfx, fade(engine(d, 0.04, 72)), t0)
+        place(sfx, static(0.5, 0.05), t0 + 0.05)
+    if v == "sea":
+        place(sfx, fade(splash(d, 0.12)), t0)
+        place(sfx, fade(breath(d, 0.5, 0.06)), t0)
+        place(sfx, fade(lapping(d, 0.08)), t0)
+    if v == "deck":
+        place(sfx, fade(engine(d, 0.12, 72)), t0)
+        place(sfx, fade(breath(d, 0.6, 0.05)), t0)
+    if v == "sky":
+        place(sfx, drone(d, 0.06, 98), t0)
+        if p.get("flare"):
+            place(sfx, whoosh(0.25), t0 + 0.2)
+            place(sfx, soft_boom(0.15), t0 + 0.25)
+    if v == "candle":
+        place(sfx, fade(crackle(d, 0.02)), t0)
+    if v == "still" and p.get("stage") == "drip":
+        for k in np.arange(0.8, d, 1.1):
+            place(sfx, drip(0.05, 1600), t0 + k)
+    if v == "inventory":
+        for a in (0.05, 0.15, 0.25, 0.4, 0.5, 0.65, 0.78):
+            place(sfx, (A.fast_lowpass(noise(0.06), 1500) * 0.18 * np.exp(-np.arange(int(0.06 * SR)) / SR * 60)).astype(np.float32), t0 + a * d)
+    if v == "card":
+        nl = max(1, len(p.get("lines", [])))
+        for k in range(nl):
+            place(sfx, soft_boom(0.1), t0 + d * (k / (nl + 0.6)))
+    if v in ("map",):
+        place(sfx, (A.bandpass(noise(0.6), 1200, 6000) * 0.05 * env(int(0.6 * SR), 0.1, 0.4)).astype(np.float32), t0 + 0.2)
+    if v == "endCard":
+        place(sfx, fade(surf(d, 0.05, 9)), t0)
+
+
 EP9 = False
 
 
@@ -479,6 +647,7 @@ def build(ep):
     global EP9
     EP9 = ep.name == "episode_009"
     EP10 = ep.name == "episode_010"
+    EP11 = ep.name == "episode_011"
     cues = json.loads((ep / "renders" / "_cues.json").read_text())
     total = cues["total"]
     shots = cues["shots"]
@@ -496,6 +665,9 @@ def build(ep):
             continue
         if EP10:
             ep10_sfx(sfx, v, p, t0, d, n, fade)
+            continue
+        if EP11:
+            ep11_sfx(sfx, v, p, t0, d, n, fade)
             continue
         if v == "city" and p.get("sfx") == "city":
             amb = A.city_ambience(d) + A.bird_chirps(d)
