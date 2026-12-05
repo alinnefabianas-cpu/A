@@ -1,0 +1,4247 @@
+{
+ "title": "Why Does Your Cat Climb On You",
+ "duration": 604.908,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.664,
+   "line": "It's three in the morning You're fast asleep And",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk"
+    },
+    "cam": "push",
+    "ov": {
+     "badge": "3:00 AM",
+     "w": "three"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.664,
+   "end": 8.556,
+   "line": "then you feel it four tiny paws slowly climbing onto your chest",
+   "scene": "room bedroom  chestClimb",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "chestClimb"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 8.556,
+   "end": 10.75,
+   "line": "You open your eyes and two glowing",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 10.75,
+   "end": 13.33,
+   "line": "eyes are staring right back at you",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 13.33,
+   "end": 15.847,
+   "line": "Why do cats do this Why do they climb",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "confused"
+    },
+    "cat": {
+     "mode": "lap"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 15.847,
+   "end": 20.648,
+   "line": "on your lap your shoulders your keyboard and even your face",
+   "scene": "room office  keyboard",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "keyboard"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s007",
+   "start": 20.648,
+   "end": 28.226,
+   "line": "The answer is a mix of warmth safety love and one reason that is honestly a little shocking",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "WHY DOES YOUR CAT",
+     "CLIMB ON YOU?"
+    ],
+    "sub": "THE SHOCKING TRUTH"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 28.226,
+   "end": 34.032,
+   "line": "Reason one you are a heater And for a cat that's a very big deal",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 1,
+    "str": "YOU ARE A HEATER",
+    "set": "living"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 34.032,
+   "end": 40.438,
+   "line": "Your body sits at around thirty seven degrees Celsius about ninety eight point six Fahrenheit",
+   "scene": "bp  humanTemp",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "humanTemp"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 40.438,
+   "end": 49.34,
+   "line": "Cats feel most comfortable when the air around them is between about thirty and thirty eight degrees That's much warmer than most of our homes",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "YOUR HOME",
+      0.55,
+      "21\u00b0C"
+     ],
+     [
+      "CAT COMFORT",
+      0.9,
+      "30-38\u00b0C"
+     ]
+    ],
+    "w": "thirty"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 49.34,
+   "end": 51.76,
+   "line": "Cats originally come from the deserts of the Middle",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "sit"
+    },
+    "sun": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 51.76,
+   "end": 54.902,
+   "line": "East and North Africa Their bodies are built for",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "sit"
+    },
+    "sun": true,
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s013",
+   "start": 54.902,
+   "end": 60.282,
+   "line": "heat which is why your cat can happily bake in a sunbeam that would make you sweat",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "cam": "left",
+    "fx": "heat"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 60.282,
+   "end": 63.208,
+   "line": "Below that comfort zone a cat has to burn energy",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "push",
+    "fx": "cold",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 63.208,
+   "end": 67.312,
+   "line": "just to stay warm So it goes looking for free heat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s016",
+   "start": 67.312,
+   "end": 71.155,
+   "line": "Sunny windows warm laptops the top of the fridge",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "loaf"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 71.155,
+   "end": 75.446,
+   "line": "and the warmest softest object in the house you",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "curl"
+    },
+    "cam": "push",
+    "fx": "heat"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s018",
+   "start": 75.446,
+   "end": 81.06,
+   "line": "Your lap and your chest are the hottest spots on your body that a cat can actually lie on",
+   "scene": "bp  heatmap",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "heatmap"
+   }
+  },
+  {
+   "id": "s019",
+   "start": 81.06,
+   "end": 88.618,
+   "line": "Some cats even learn exactly where your warmest spots are like the space between your knees or the curve of your neck",
+   "scene": "bp  heatmap",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "heatmap"
+   }
+  },
+  {
+   "id": "s020",
+   "start": 88.618,
+   "end": 90.879,
+   "line": "That's why cats often climb on you when you're under",
+   "scene": "room living  lapArrive",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lapArrive"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s021",
+   "start": 90.879,
+   "end": 95.024,
+   "line": "a blanket or right after you sit down on the couch",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s022",
+   "start": 95.024,
+   "end": 96.806,
+   "line": "To your cat you are not just",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s023",
+   "start": 96.806,
+   "end": 102.098,
+   "line": "a person You are a living breathing purring heated bed",
+   "scene": "room living  chest",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl"
+    },
+    "cam": "pushClose",
+    "fx": "zzz"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s024",
+   "start": 102.098,
+   "end": 104.976,
+   "line": "Reason two the high ground",
+   "scene": "chapter wild",
+   "set": "wild",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 2,
+    "str": "THE HIGH GROUND",
+    "set": "wild"
+   }
+  },
+  {
+   "id": "s025",
+   "start": 104.976,
+   "end": 107.316,
+   "line": "The wild ancestor of your cat",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "cam": "right",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s026",
+   "start": 107.316,
+   "end": 109.923,
+   "line": "the African wildcat is a small hunter",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "cam": "right",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s027",
+   "start": 109.923,
+   "end": 115.486,
+   "line": "that is also hunted Eagles jackals and big snakes all see it as a meal",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "danger": true,
+    "cam": "push"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s028",
+   "start": 115.486,
+   "end": 119.066,
+   "line": "So it learned that height means safety From a tree branch",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "tree"
+    },
+    "cam": "pull",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s029",
+   "start": 119.066,
+   "end": 122.828,
+   "line": "it can watch everything and nothing can sneak up on it",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "tree"
+    },
+    "cam": "pull",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s030",
+   "start": 122.828,
+   "end": 125.85,
+   "line": "Your cat still carries that instinct That's why it loves",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s031",
+   "start": 125.85,
+   "end": 129.954,
+   "line": "cat trees bookshelves and the top of the fridge",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s032",
+   "start": 129.954,
+   "end": 132.52,
+   "line": "Even indoor cats with no predators around feel",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf"
+    },
+    "cam": "pull",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s033",
+   "start": 132.52,
+   "end": 135.01,
+   "line": "calmer when they can see the whole room Being",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "alt": true
+   }
+  },
+  {
+   "id": "s034",
+   "start": 135.01,
+   "end": 137.8,
+   "line": "up high gives them a feeling of control",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf"
+    },
+    "cam": "pull",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s035",
+   "start": 137.8,
+   "end": 143.654,
+   "line": "And when you're standing up the highest safest spot in the room is often your shoulders",
+   "scene": "room living  shoulderClimb",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "shoulderClimb"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s036",
+   "start": 143.654,
+   "end": 146.074,
+   "line": "From up there your cat gets a perfect view",
+   "scene": "room living  shoulder",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "shoulder"
+    },
+    "cam": "pushClose",
+    "ov": {
+     "callout": "LOOKOUT TOWER",
+     "w": "view"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s037",
+   "start": 146.074,
+   "end": 150.732,
+   "line": "of the room and a giant warm bodyguard right underneath it",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s038",
+   "start": 150.732,
+   "end": 153.674,
+   "line": "Height also helps cats avoid trouble In homes",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "trio",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s039",
+   "start": 153.674,
+   "end": 156.56,
+   "line": "with several cats the cat sitting highest often",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s040",
+   "start": 156.56,
+   "end": 158.714,
+   "line": "gets left alone and your lap",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "trio",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s041",
+   "start": 158.714,
+   "end": 161.842,
+   "line": "or shoulder is the best seat in the house",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "trio",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cam": "push",
+    "alt": true,
+    "cut": 3
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s042",
+   "start": 161.842,
+   "end": 165.911,
+   "line": "Studies in shelters have found that cats with high places to rest show fewer",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "card",
+    "title": "SHELTER CATS",
+    "subtitle": "STRESS SIGNS",
+    "from": 100,
+    "to": 60,
+    "unit": "%",
+    "w": "fewer"
+   }
+  },
+  {
+   "id": "s043",
+   "start": 165.911,
+   "end": 171.772,
+   "line": "signs of stress Height is not a luxury for a cat It's a need",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s044",
+   "start": 171.772,
+   "end": 177.818,
+   "line": "Reason three it works Climbing on you is the fastest way to get your attention",
+   "scene": "chapter office",
+   "set": "office",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 3,
+    "str": "IT WORKS",
+    "set": "office"
+   }
+  },
+  {
+   "id": "s045",
+   "start": 177.818,
+   "end": 179.799,
+   "line": "Think about what happens when your cat walks",
+   "scene": "room office  keyboard",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "keyboard",
+     "pose": "walk"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 179.799,
+   "end": 182.994,
+   "line": "across your keyboard You stop typing You look",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "keyboard"
+   }
+  },
+  {
+   "id": "s047",
+   "start": 182.994,
+   "end": 186.144,
+   "line": "at it You pet it or you move it",
+   "scene": "room office  keyboard",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "smile",
+     "pet": true
+    },
+    "cat": {
+     "mode": "keyboard",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s048",
+   "start": 186.144,
+   "end": 191.854,
+   "line": "Either way your cat just learned something when I climb on my human things happen",
+   "scene": "bp  loop",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "loop"
+   }
+  },
+  {
+   "id": "s049",
+   "start": 191.854,
+   "end": 194.238,
+   "line": "Scientists call this operant learning A",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "readout": [
+      "BEHAVIOR",
+      "REWARDED = REPEATED"
+     ],
+     "w": "rewarded"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s050",
+   "start": 194.238,
+   "end": 196.844,
+   "line": "behavior that gets rewarded is repeated",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "who": "doc",
+    "expr": "smile",
+    "alt": true
+   }
+  },
+  {
+   "id": "s051",
+   "start": 196.844,
+   "end": 199.868,
+   "line": "And cats are very fast learners",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "readout": [
+      "BEHAVIOR",
+      "REWARDED = REPEATED"
+     ],
+     "w": "rewarded"
+    },
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s052",
+   "start": 199.868,
+   "end": 205.338,
+   "line": "And if you laugh talk to them or pick them up that counts as a reward too",
+   "scene": "room office  keyboard",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "joy",
+     "pet": true
+    },
+    "cat": {
+     "mode": "keyboard",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s053",
+   "start": 205.338,
+   "end": 209.889,
+   "line": "Some cats even figure out exactly which spot works best your face",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "sleepy",
+    "paw": true
+   }
+  },
+  {
+   "id": "s054",
+   "start": 209.889,
+   "end": 214.0,
+   "line": "Nobody can keep sleeping with a cat standing on their face",
+   "scene": "room bedroom  head",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "head",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s055",
+   "start": 214.0,
+   "end": 217.434,
+   "line": "That's why so many cats climb on their humans at breakfast time",
+   "scene": "room bedroom  chest",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "sit",
+     "expr": "open",
+     "meow": true
+    },
+    "cam": "pushClose",
+    "ov": {
+     "badge": "5:30 AM",
+     "w": "breakfast"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s056",
+   "start": 217.434,
+   "end": 222.494,
+   "line": "Somewhere along the way a sleepy human got up and filled the bowl",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s057",
+   "start": 222.494,
+   "end": 231.852,
+   "line": "One study found that cats can even mix a hidden cry into their purr a sound similar to a human baby to make their requests harder to ignore",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s058",
+   "start": 231.852,
+   "end": 235.565,
+   "line": "So yes sometimes your cat climbs on you because it loves you",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "smirk"
+   }
+  },
+  {
+   "id": "s059",
+   "start": 235.565,
+   "end": 240.606,
+   "line": "And sometimes it's climbing on you because it wants second breakfast",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s060",
+   "start": 240.606,
+   "end": 243.676,
+   "line": "Reason four you are family",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 4,
+    "str": "YOU ARE FAMILY",
+    "set": "living"
+   }
+  },
+  {
+   "id": "s061",
+   "start": 243.676,
+   "end": 246.525,
+   "line": "Cats have a reputation for being loners But",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s062",
+   "start": 246.525,
+   "end": 248.706,
+   "line": "cats that live together in a friendly group",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s063",
+   "start": 248.706,
+   "end": 251.978,
+   "line": "often sleep piled on top of each other",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s064",
+   "start": 251.978,
+   "end": 257.592,
+   "line": "They groom each other rub against each other and share their warmest sleeping spots",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "groom",
+    "cam": "left",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s065",
+   "start": 257.592,
+   "end": 260.092,
+   "line": "Lying on top of someone means I trust",
+   "scene": "room bedroom  chest",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "cam": "push",
+    "fx": "zzz",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s066",
+   "start": 260.092,
+   "end": 264.43,
+   "line": "you completely A sleeping cat is a vulnerable cat",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "sleepy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s067",
+   "start": 264.43,
+   "end": 268.898,
+   "line": "Cats also show trust with the slow blink a tail held high and rubbing",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s068",
+   "start": 268.898,
+   "end": 274.532,
+   "line": "against your legs Climbing on you often combines many of these signals at once",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "tail": "up"
+    },
+    "cam": "left",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s069",
+   "start": 274.532,
+   "end": 278.92,
+   "line": "In 2019 researchers at Oregon State University tested",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "ov": {
+     "readout": [
+      "OREGON STATE",
+      "2019"
+     ],
+     "w": "2019"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s070",
+   "start": 278.92,
+   "end": 281.38,
+   "line": "the bond between cats and their owners",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "who": "doc",
+    "expr": "smile",
+    "alt": true
+   }
+  },
+  {
+   "id": "s071",
+   "start": 281.38,
+   "end": 284.466,
+   "line": "using a test made for human babies",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "ov": {
+     "readout": [
+      "OREGON STATE",
+      "2019"
+     ],
+     "w": "2019"
+    },
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s072",
+   "start": 284.466,
+   "end": 288.725,
+   "line": "About sixty four percent of the cats were securely attached They used",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "SECURE",
+      0.64,
+      "64%"
+     ],
+     [
+      "INSECURE",
+      0.36,
+      "36%"
+     ]
+    ],
+    "w": "sixty"
+   }
+  },
+  {
+   "id": "s073",
+   "start": 288.725,
+   "end": 293.128,
+   "line": "their human as a safe base just like a child uses a parent",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s074",
+   "start": 293.128,
+   "end": 298.158,
+   "line": "Some cats even follow one favorite person from room to room and climb only on them",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "tail": "up"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s075",
+   "start": 298.158,
+   "end": 300.684,
+   "line": "Often it's the person who feeds them plays",
+   "scene": "room living  chest",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl"
+    },
+    "cam": "push",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s076",
+   "start": 300.684,
+   "end": 304.358,
+   "line": "with them or simply stays still the longest",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s077",
+   "start": 304.358,
+   "end": 307.164,
+   "line": "So when your cat chooses to sleep on you it's treating",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s078",
+   "start": 307.164,
+   "end": 311.432,
+   "line": "you the same way it would treat its closest cat friend",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s079",
+   "start": 311.432,
+   "end": 315.198,
+   "line": "Reason five your cat still thinks it's a kitten",
+   "scene": "chapter kittens",
+   "set": "kittens",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 5,
+    "str": "THE KITTEN INSIDE",
+    "set": "kittens"
+   }
+  },
+  {
+   "id": "s080",
+   "start": 315.198,
+   "end": 317.977,
+   "line": "Newborn kittens spend their first weeks climbing all",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s081",
+   "start": 317.977,
+   "end": 320.042,
+   "line": "over their mother They climb to find",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s082",
+   "start": 320.042,
+   "end": 323.644,
+   "line": "milk to stay warm and to feel safe",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   }
+  },
+  {
+   "id": "s083",
+   "start": 323.644,
+   "end": 326.45,
+   "line": "While they drink they push their tiny paws against",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "knead",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s084",
+   "start": 326.45,
+   "end": 331.106,
+   "line": "her belly That's the origin of kneading or making biscuits",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "knead",
+    "cam": "pushClose",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s085",
+   "start": 331.106,
+   "end": 338.664,
+   "line": "During domestication cats kept many of these kitten behaviors into adulthood Scientists call this neoteny",
+   "scene": "bp  neoteny",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "neoteny"
+   }
+  },
+  {
+   "id": "s086",
+   "start": 338.664,
+   "end": 342.693,
+   "line": "Some experts believe cats see us as a kind of giant clumsy",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "confused"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "knead",
+     "expr": "happy"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s087",
+   "start": 342.693,
+   "end": 347.662,
+   "line": "hairless cat Not exactly mom but close enough to climb on",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "happy",
+    "catEars": true
+   }
+  },
+  {
+   "id": "s088",
+   "start": 347.662,
+   "end": 350.135,
+   "line": "Kittens that are gently handled by people early",
+   "scene": "room living  hands",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "hands",
+     "pose": "sit",
+     "kitten": true,
+     "expr": "happy"
+    },
+    "cam": "push",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s089",
+   "start": 350.135,
+   "end": 352.529,
+   "line": "in life usually grow up more cuddly",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s090",
+   "start": 352.529,
+   "end": 355.628,
+   "line": "and much more likely to climb on their humans",
+   "scene": "room living  hands",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "hands",
+     "pose": "sit",
+     "kitten": true,
+     "expr": "happy"
+    },
+    "cam": "push",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s091",
+   "start": 355.628,
+   "end": 357.37,
+   "line": "That's also why some cats suckle",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "paws",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s092",
+   "start": 357.37,
+   "end": 359.727,
+   "line": "on blankets or sweaters It's the same",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "paws",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s093",
+   "start": 359.727,
+   "end": 363.882,
+   "line": "comforting kitten behavior carried into adult life",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "paws",
+    "alt": false,
+    "cut": 2
+   }
+  },
+  {
+   "id": "s094",
+   "start": 363.882,
+   "end": 365.917,
+   "line": "So when your cat climbs onto your lap",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "knead",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s095",
+   "start": 365.917,
+   "end": 368.736,
+   "line": "and starts kneading it may be feeling exactly what",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s096",
+   "start": 368.736,
+   "end": 373.98,
+   "line": "it felt as a tiny kitten warm safe and loved",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "knead",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s097",
+   "start": 373.98,
+   "end": 375.965,
+   "line": "And now the shocking one",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 6,
+    "str": "YOU BELONG TO THEM",
+    "set": "living",
+    "bars": "scope"
+   }
+  },
+  {
+   "id": "s098",
+   "start": 375.965,
+   "end": 378.25,
+   "line": "Your cat is claiming you",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s099",
+   "start": 378.25,
+   "end": 387.872,
+   "line": "Cats have scent glands all over their bodies on their cheeks their chin their forehead the base of their tail and between the pads of their paws",
+   "scene": "bp  glands",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "glands"
+   }
+  },
+  {
+   "id": "s100",
+   "start": 387.872,
+   "end": 397.254,
+   "line": "Those glands release pheromones chemical messages that other cats can read They are invisible to us but to a cat they are like name tags",
+   "scene": "bp  pheromone",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "pheromone"
+   }
+  },
+  {
+   "id": "s101",
+   "start": 397.254,
+   "end": 402.844,
+   "line": "When your cat rubs its face against you it's called bunting It leaves its scent on you",
+   "scene": "room living  shoulder",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "shoulder",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "scent"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s102",
+   "start": 402.844,
+   "end": 407.33,
+   "line": "When it kneads you with its paws the glands in its paws mark you too",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "paws",
+    "fx": "scent"
+   }
+  },
+  {
+   "id": "s103",
+   "start": 407.33,
+   "end": 410.335,
+   "line": "And when it walks over you sleeps on you and rubs",
+   "scene": "room bedroom  chest",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "walk"
+    },
+    "cam": "left",
+    "fx": "scent",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s104",
+   "start": 410.335,
+   "end": 413.952,
+   "line": "its body on you it covers you in its own smell",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "open",
+    "alt": true
+   }
+  },
+  {
+   "id": "s105",
+   "start": 413.952,
+   "end": 416.239,
+   "line": "Researchers have found that one of these facial",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "callout": "FACIAL PHEROMONE",
+     "w": "facial"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s106",
+   "start": 416.239,
+   "end": 419.005,
+   "line": "pheromones is used specifically to mark familiar",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "who": "doc",
+    "expr": "smile",
+    "alt": true
+   }
+  },
+  {
+   "id": "s107",
+   "start": 419.005,
+   "end": 422.422,
+   "line": "friends the members of a cat's own group",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "callout": "FACIAL PHEROMONE",
+     "w": "facial"
+    },
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s108",
+   "start": 422.422,
+   "end": 425.55,
+   "line": "In a cat colony everyone shares a group smell It's",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "colony",
+    "cam": "right",
+    "fx": "scent",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s109",
+   "start": 425.55,
+   "end": 429.308,
+   "line": "how cats know who belongs and who is a stranger",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s110",
+   "start": 429.308,
+   "end": 432.101,
+   "line": "So when your cat climbs all over you it's mixing its scent",
+   "scene": "room living  shoulder",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "shoulder",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "fx": "scent",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s111",
+   "start": 432.101,
+   "end": 436.386,
+   "line": "with yours It's turning you into a member of its colony",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s112",
+   "start": 436.386,
+   "end": 439.129,
+   "line": "In other words you don't own your cat Your",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.645799999999997,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "shocked",
+    "stamp": "MINE",
+    "bars": "scope"
+   }
+  },
+  {
+   "id": "s113",
+   "start": 439.129,
+   "end": 443.392,
+   "line": "cat has labeled you very carefully as its property",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s114",
+   "start": 443.392,
+   "end": 447.701,
+   "line": "Have you ever seen your cat rub its cheek on the corner of a door a table leg",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "rub"
+    },
+    "doorFrame": true,
+    "cam": "push",
+    "fx": "scent"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s115",
+   "start": 447.701,
+   "end": 454.718,
+   "line": "or your shoes It's the same thing It's marking its territory and you are part of that territory",
+   "scene": "bp  territory",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "territory"
+   }
+  },
+  {
+   "id": "s116",
+   "start": 454.718,
+   "end": 457.989,
+   "line": "Scent also fades over time so cats keep re-marking",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "scent",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s117",
+   "start": 457.989,
+   "end": 460.506,
+   "line": "the people they love That's why the rubbing never",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s118",
+   "start": 460.506,
+   "end": 464.82,
+   "line": "really stops Your cat is keeping its label fresh",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "scent",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s119",
+   "start": 464.82,
+   "end": 467.958,
+   "line": "And that's also why your cat often climbs on you right after you",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub"
+    },
+    "door": true,
+    "cam": "left",
+    "fx": "scent"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s120",
+   "start": 467.958,
+   "end": 473.91,
+   "line": "come home You smell like the outside world and it needs to fix that fast",
+   "scene": "room living  shoulderClimb",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "shoulderClimb"
+    },
+    "cam": "pushClose",
+    "fx": "scent"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s121",
+   "start": 473.91,
+   "end": 477.676,
+   "line": "But sometimes climbing can be a warning sign",
+   "scene": "chapter bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 7,
+    "str": "WHEN TO WORRY",
+    "set": "bedroom"
+   }
+  },
+  {
+   "id": "s122",
+   "start": 477.676,
+   "end": 479.298,
+   "line": "If a cat that usually keeps its",
+   "scene": "room bedroom  lap",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sit",
+     "expr": "worried"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s123",
+   "start": 479.298,
+   "end": 482.197,
+   "line": "distance suddenly becomes very clingy it may",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "sleepy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s124",
+   "start": 482.197,
+   "end": 485.426,
+   "line": "be stressed or it may not feel well",
+   "scene": "room bedroom  lap",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sit",
+     "expr": "worried"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s125",
+   "start": 485.426,
+   "end": 494.016,
+   "line": "Cats are experts at hiding pain Clinginess hiding eating less or sleeping much more than usual can all be clues",
+   "scene": "bp  warning",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "warning"
+   }
+  },
+  {
+   "id": "s126",
+   "start": 494.016,
+   "end": 497.154,
+   "line": "Big changes like moving a new pet or a new",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "worried"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "boxes": true,
+    "cam": "right",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s127",
+   "start": 497.154,
+   "end": 500.83,
+   "line": "baby can also make a cat seek extra comfort",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s128",
+   "start": 500.83,
+   "end": 503.091,
+   "line": "Older cats can also become more clingy",
+   "scene": "room bedroom  lap",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "sleepy",
+     "old": true
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s129",
+   "start": 503.091,
+   "end": 505.817,
+   "line": "as their eyesight and hearing fade because staying",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "sleepy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s130",
+   "start": 505.817,
+   "end": 508.628,
+   "line": "close to you helps them feel secure",
+   "scene": "room bedroom  lap",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "sleepy",
+     "old": true
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s131",
+   "start": 508.628,
+   "end": 511.58,
+   "line": "If the change is sudden and you're not sure why",
+   "scene": "room lab  table",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "table",
+     "pose": "sit"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s132",
+   "start": 511.58,
+   "end": 515.702,
+   "line": "a quick visit to the vet is always a good idea",
+   "scene": "catface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "lab",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s133",
+   "start": 515.702,
+   "end": 519.084,
+   "line": "So what should you do when your cat climbs on you",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 8,
+    "str": "WHAT TO DO",
+    "set": "living"
+   }
+  },
+  {
+   "id": "s134",
+   "start": 519.084,
+   "end": 521.973,
+   "line": "Most of the time just enjoy it Your cat",
+   "scene": "room living  chest",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "cam": "push",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s135",
+   "start": 521.973,
+   "end": 526.498,
+   "line": "is giving you warmth trust and its very best compliment",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s136",
+   "start": 526.498,
+   "end": 529.197,
+   "line": "If the claws hurt keep them trimmed or put",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "claws"
+   }
+  },
+  {
+   "id": "s137",
+   "start": 529.197,
+   "end": 533.0,
+   "line": "a soft blanket on your lap before your cat settles in",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf"
+    },
+    "blanket": true,
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s138",
+   "start": 533.0,
+   "end": 536.248,
+   "line": "If you need a break don't push your cat away Offer",
+   "scene": "room office  bedNext",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "bedNext",
+     "pose": "curl"
+    },
+    "cam": "right",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s139",
+   "start": 536.248,
+   "end": 539.79,
+   "line": "it a warm bed or a cat tree right next to you",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s140",
+   "start": 539.79,
+   "end": 543.61,
+   "line": "Cats often prefer people who let them make the first move So let",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s141",
+   "start": 543.61,
+   "end": 547.132,
+   "line": "your cat come to you and it will come to you more often",
+   "scene": "room living  lapArrive",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lapArrive"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s142",
+   "start": 547.132,
+   "end": 549.512,
+   "line": "If your cat loves your shoulders a sturdy",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s143",
+   "start": 549.512,
+   "end": 551.587,
+   "line": "cat tree by the window gives it the same",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s144",
+   "start": 551.587,
+   "end": 555.122,
+   "line": "great view without the claws in your back",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s145",
+   "start": 555.122,
+   "end": 558.048,
+   "line": "And for the three a.m. wake up calls don't reward them",
+   "scene": "room bedroom  chest",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "sit",
+     "expr": "open",
+     "meow": true
+    },
+    "cam": "push",
+    "ov": {
+     "badge": "3:00 AM",
+     "w": "three"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s146",
+   "start": 558.048,
+   "end": 562.56,
+   "line": "with food or your cat will learn that climbing on your face works",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "open",
+    "alt": true
+   }
+  },
+  {
+   "id": "s147",
+   "start": 562.56,
+   "end": 565.991,
+   "line": "Instead play with your cat before bedtime and give",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy",
+     "wand": true
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s148",
+   "start": 565.991,
+   "end": 570.574,
+   "line": "it a small meal A tired full cat sleeps much better",
+   "scene": "room bedroom  bedFoot",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "bedFoot",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "cam": "pull",
+    "fx": "zzz"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s149",
+   "start": 570.574,
+   "end": 574.673,
+   "line": "And remember every cat is different Some are lap cats some",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cats": "trio",
+    "cam": "pull",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s150",
+   "start": 574.673,
+   "end": 577.572,
+   "line": "are shoulder cats and some prefer to sit right next",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s151",
+   "start": 577.572,
+   "end": 581.776,
+   "line": "to you All of them are showing love in their own way",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cats": "trio",
+    "cam": "pull",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s152",
+   "start": 581.776,
+   "end": 585.17,
+   "line": "So why does your cat climb on you Because you're warm",
+   "scene": "room living  chest",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl"
+    },
+    "cam": "pull",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s153",
+   "start": 585.17,
+   "end": 590.63,
+   "line": "you're tall you're useful you're family and most of all you are theirs",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s154",
+   "start": 590.63,
+   "end": 596.868,
+   "line": "Next time you feel those four little paws climbing onto your chest you'll know you've been claimed",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "YOU'VE BEEN",
+     "CLAIMED"
+    ],
+    "sub": null
+   }
+  },
+  {
+   "id": "s155",
+   "start": 596.868,
+   "end": 604.908,
+   "line": "Where does your cat love to climb the most Tell me in the comments and subscribe for more cat science",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Where does YOUR cat climb?"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 28.226,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 28.226,
+   "end": 102.098,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 102.098,
+   "end": 171.772,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 171.772,
+   "end": 240.606,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 240.606,
+   "end": 311.432,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 311.432,
+   "end": 373.98,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 373.98,
+   "end": 473.91,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "start": 473.91,
+   "end": 515.702,
+   "mood": "sad",
+   "intensity": 0.3
+  },
+  {
+   "start": 515.702,
+   "end": 581.776,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 581.776,
+   "end": 604.908,
+   "mood": "triumph",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": []
+}

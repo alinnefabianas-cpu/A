@@ -1,0 +1,5 @@
+node_modules/
+projects/*/build/
+examples/*/build/
+projects/*/voz/*.wav
+projects/*/out/
