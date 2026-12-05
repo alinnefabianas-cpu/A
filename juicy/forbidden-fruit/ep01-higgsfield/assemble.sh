@@ -14,11 +14,16 @@ for n in 1 2 3 4 5 6 7; do
 done
 
 # Scene 8: phone message added in post (AI never renders it), shown 1.6s-5.6s.
-MSG="drawbox=x=90:y=640:w=900:h=330:color=black@0.78:t=fill:enable='between(t,1.6,5.6)',\
-drawtext=fontfile=$F:text='UNKNOWN NUMBER':fontcolor=0xff5a5a:fontsize=40:x=140:y=680:enable='between(t,1.6,5.6)',\
-drawtext=fontfile=$F:text='Don\\'t marry him.':fontcolor=white:fontsize=54:x=140:y=750:enable='between(t,1.6,5.6)',\
-drawtext=fontfile=$F:text='Ask Pineapple what really':fontcolor=white:fontsize=46:x=140:y=830:enable='between(t,1.6,5.6)',\
-drawtext=fontfile=$F:text='happened to your mother.':fontcolor=white:fontsize=46:x=140:y=890:enable='between(t,1.6,5.6)'"
+printf "UNKNOWN NUMBER" > build/t0.txt
+printf "Don't marry him." > build/t1.txt
+printf "Ask Pineapple what really" > build/t2.txt
+printf "happened to your mother." > build/t3.txt
+E="enable=between(t\\,1.6\\,5.6)"
+MSG="drawbox=x=90:y=640:w=900:h=330:color=black@0.78:t=fill:$E,\
+drawtext=fontfile=$F:textfile=build/t0.txt:fontcolor=0xff5a5a:fontsize=40:x=140:y=680:$E,\
+drawtext=fontfile=$F:textfile=build/t1.txt:fontcolor=white:fontsize=54:x=140:y=750:$E,\
+drawtext=fontfile=$F:textfile=build/t2.txt:fontcolor=white:fontsize=46:x=140:y=830:$E,\
+drawtext=fontfile=$F:textfile=build/t3.txt:fontcolor=white:fontsize=46:x=140:y=890:$E"
 ffmpeg -v error -y -i clips/scene8.mp4 -vf "$NORM,$MSG" -af "aresample=48000,aformat=channel_layouts=stereo" \
   -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k build/s8.mp4
 
