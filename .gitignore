@@ -3,3 +3,4 @@ node_modules/
 *.log
 dist/
 juicy/forbidden-fruit/ep01-higgsfield/build/
+juicy/forbidden-fruit/ep02-higgsfield/build/
