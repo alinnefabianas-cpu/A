@@ -1,0 +1,3982 @@
+{
+ "title": "Why Do Cats Knock Things Off Tables",
+ "duration": 607.644,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.226,
+   "line": "There's a glass of water on the edge of the table Your",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "glass",
+    "cat": "sit",
+    "human": "stand",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.226,
+   "end": 8.076,
+   "line": "cat walks over sits down and looks you straight in the eyes",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 8.076,
+   "end": 10.337,
+   "line": "Then very slowly one paw",
+   "scene": "paw",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "paw",
+    "obj": "glass",
+    "mode": "tap",
+    "taps": [
+     "Tap",
+     "Push"
+    ]
+   }
+  },
+  {
+   "id": "s004",
+   "start": 10.337,
+   "end": 14.65,
+   "line": "reaches out Tap Tap Push",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "glass",
+    "cat": "swat",
+    "push": "Push",
+    "fall": true,
+    "freeze": true
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.65,
+   "end": 17.845,
+   "line": "Why do cats do this Are they evil geniuses",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "shocked"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 17.845,
+   "end": 21.224,
+   "line": "or is there a real reason behind the chaos",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 21.224,
+   "end": 24.216,
+   "line": "If you live with a cat you've probably seen this a hundred",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "keys",
+    "cat": "swat",
+    "push": "keys",
+    "fall": true,
+    "cam": "left"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 24.216,
+   "end": 32.358,
+   "line": "times Pens keys phones cups plants Nothing on a flat surface is safe",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "plant",
+    "cat": "swat",
+    "push": "safe",
+    "fall": true,
+    "cam": "right"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 32.358,
+   "end": 38.688,
+   "line": "Scientists and vets have some answers and the last one might change how you react forever",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "WHY DO CATS KNOCK",
+     "THINGS OFF TABLES?"
+    ],
+    "sub": "THE REAL REASONS"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 38.688,
+   "end": 41.734,
+   "line": "Reason one the hunter's test",
+   "scene": "chapter wild",
+   "set": "wild",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 1,
+    "str": "THE HUNTER'S TEST",
+    "set": "wild"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 41.734,
+   "end": 44.623,
+   "line": "In the wild a cat can't afford to get hurt",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 44.623,
+   "end": 48.572,
+   "line": "Before it bites something it taps it with a paw first",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "swat"
+    },
+    "mouse": true,
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s013",
+   "start": 48.572,
+   "end": 56.25,
+   "line": "Is it alive Will it run Will it bite back A quick tap gives the answer without risking its face",
+   "scene": "bp  tapQuestions",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "tapQuestions"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 56.25,
+   "end": 58.434,
+   "line": "Big cats do it too Lions",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "swat"
+    },
+    "big": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s015",
+   "start": 58.434,
+   "end": 61.426,
+   "line": "and tigers often paw at unfamiliar objects before",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "swat"
+    },
+    "big": true,
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s016",
+   "start": 61.426,
+   "end": 64.12,
+   "line": "they ever touch them with their mouths",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "swat"
+    },
+    "big": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s017",
+   "start": 64.12,
+   "end": 67.484,
+   "line": "Mother cats even bring injured prey back to their kittens",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s018",
+   "start": 67.484,
+   "end": 71.51,
+   "line": "so the kittens can practice tapping and pouncing safely",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s019",
+   "start": 71.51,
+   "end": 80.268,
+   "line": "A cat's paws are packed with sensitive nerve endings They can feel texture weight temperature and even tiny vibrations",
+   "scene": "bp  pawSensors",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "pawSensors"
+   }
+  },
+  {
+   "id": "s020",
+   "start": 80.268,
+   "end": 83.263,
+   "line": "Your cat's whiskers help too They sense the shape",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s021",
+   "start": 83.263,
+   "end": 85.338,
+   "line": "and position of an object right in front",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s022",
+   "start": 85.338,
+   "end": 88.762,
+   "line": "of its face where its eyes can't focus well",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "alt": false,
+    "cut": 2
+   }
+  },
+  {
+   "id": "s023",
+   "start": 88.762,
+   "end": 91.422,
+   "line": "So when your cat taps a pen across the table",
+   "scene": "paw",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "paw",
+    "obj": "pen",
+    "mode": "tap",
+    "taps": [
+     "taps",
+     "Testing"
+    ]
+   }
+  },
+  {
+   "id": "s024",
+   "start": 91.422,
+   "end": 96.32,
+   "line": "it's doing exactly what its ancestors did with a mouse Testing it",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "pen",
+    "cat": "swat",
+    "push": "Testing",
+    "fall": true,
+    "cam": "left"
+   }
+  },
+  {
+   "id": "s025",
+   "start": 96.32,
+   "end": 99.711,
+   "line": "And if the object moves wobbles or rolls that's even",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "cup",
+    "cat": "swat",
+    "push": "rolls",
+    "fall": true,
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s026",
+   "start": 99.711,
+   "end": 103.854,
+   "line": "more exciting Things that move are things worth hunting",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s027",
+   "start": 103.854,
+   "end": 108.378,
+   "line": "Even well fed house cats keep this instinct Hunting and eating are controlled by",
+   "scene": "bp  brain",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "brain"
+   }
+  },
+  {
+   "id": "s028",
+   "start": 108.378,
+   "end": 113.524,
+   "line": "different parts of the brain so a full belly doesn't switch off the hunter",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s029",
+   "start": 113.524,
+   "end": 115.332,
+   "line": "Some cats are much more into it than",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s030",
+   "start": 115.332,
+   "end": 118.767,
+   "line": "others Young active cats and very playful",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s031",
+   "start": 118.767,
+   "end": 123.094,
+   "line": "personalities tend to be the biggest table bandits",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "left",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s032",
+   "start": 123.094,
+   "end": 126.956,
+   "line": "Reason two your cat is a little scientist",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 2,
+    "str": "THE LITTLE SCIENTIST",
+    "set": "living"
+   }
+  },
+  {
+   "id": "s033",
+   "start": 126.956,
+   "end": 130.855,
+   "line": "Cats are curious and they learn about the world by poking it What",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "keys",
+    "cat": "swat",
+    "push": "falls",
+    "fall": true,
+    "cam": "left"
+   }
+  },
+  {
+   "id": "s034",
+   "start": 130.855,
+   "end": 135.738,
+   "line": "happens if I push this It falls What if I push it again",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "phone",
+    "cat": "swat",
+    "push": "again",
+    "fall": true,
+    "cam": "right"
+   }
+  },
+  {
+   "id": "s035",
+   "start": 135.738,
+   "end": 138.025,
+   "line": "Kittens spend hours batting at things to learn",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s036",
+   "start": 138.025,
+   "end": 141.15,
+   "line": "how objects move how far they go and what",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "alt": true
+   }
+  },
+  {
+   "id": "s037",
+   "start": 141.15,
+   "end": 143.848,
+   "line": "sound they make when they hit the floor",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s038",
+   "start": 143.848,
+   "end": 147.811,
+   "line": "For an adult cat a falling object is a tiny experiment with",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "plant",
+    "cat": "swat",
+    "push": "movement",
+    "fall": true,
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s039",
+   "start": 147.811,
+   "end": 151.494,
+   "line": "a very satisfying result movement noise",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "door": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s040",
+   "start": 151.494,
+   "end": 154.886,
+   "line": "and sometimes a human running into the room",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s041",
+   "start": 154.886,
+   "end": 163.524,
+   "line": "Gravity never gets old for a cat The object falls the same way every time but your cat checks again anyway just to be sure",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "cup",
+    "cat": "swat",
+    "push": "checks",
+    "fall": true,
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s042",
+   "start": 163.524,
+   "end": 166.729,
+   "line": "Some cats watch the object all the way to the floor then",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "pen",
+    "cat": "sit",
+    "broken": true,
+    "cam": "pushClose"
+   }
+  },
+  {
+   "id": "s043",
+   "start": 166.729,
+   "end": 170.89,
+   "line": "look back up at you as if to say did you see that",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s044",
+   "start": 170.89,
+   "end": 173.071,
+   "line": "Cats also seem to prefer pushing things",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "swat"
+    },
+    "shelfFall": true,
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s045",
+   "start": 173.071,
+   "end": 175.242,
+   "line": "from high places A shelf gives",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "alt": true
+   }
+  },
+  {
+   "id": "s046",
+   "start": 175.242,
+   "end": 178.568,
+   "line": "the longest fall and the biggest payoff",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "swat"
+    },
+    "shelfFall": true,
+    "cam": "up",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s047",
+   "start": 178.568,
+   "end": 187.71,
+   "line": "New things are especially tempting A mug you just put down a set of keys or anything out of its usual place gets inspected right away",
+   "scene": "paw",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "paw",
+    "obj": "cup",
+    "mode": "tap",
+    "taps": [
+     "keys",
+     "inspected"
+    ]
+   }
+  },
+  {
+   "id": "s048",
+   "start": 187.71,
+   "end": 195.988,
+   "line": "Cats also seem to enjoy the sound A crash a clink or a thud is a big interesting event in a quiet house",
+   "scene": "bp  soundWave",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "soundWave"
+   }
+  },
+  {
+   "id": "s049",
+   "start": 195.988,
+   "end": 200.177,
+   "line": "Some scientists even describe cats as testing cause and effect the same",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "readout": [
+      "CAUSE",
+      "\u2192 EFFECT"
+     ],
+     "w": "cause"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s050",
+   "start": 200.177,
+   "end": 205.198,
+   "line": "way toddlers drop spoons from their high chairs again and again",
+   "scene": "bp  toddler",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "toddler"
+   }
+  },
+  {
+   "id": "s051",
+   "start": 205.198,
+   "end": 209.828,
+   "line": "Reason three it gets your attention Every single time",
+   "scene": "chapter office",
+   "set": "office",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 3,
+    "str": "IT GETS ATTENTION",
+    "set": "office"
+   }
+  },
+  {
+   "id": "s052",
+   "start": 209.828,
+   "end": 213.422,
+   "line": "Watch carefully the next time it happens Many cats look right",
+   "scene": "table office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "cup",
+    "set": "office",
+    "cat": "sit",
+    "human": "sit",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s053",
+   "start": 213.422,
+   "end": 217.626,
+   "line": "at you before they push something off That's not an accident",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s054",
+   "start": 217.626,
+   "end": 220.02,
+   "line": "You're working or watching TV",
+   "scene": "room office  keyboard",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "keyboard",
+     "pose": "walk"
+    },
+    "cam": "right",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s055",
+   "start": 220.02,
+   "end": 222.004,
+   "line": "or scrolling on your phone Your cat",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s056",
+   "start": 222.004,
+   "end": 225.544,
+   "line": "walks onto the desk Nothing happens",
+   "scene": "room office  keyboard",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "keyboard",
+     "pose": "walk"
+    },
+    "cam": "right",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s057",
+   "start": 225.544,
+   "end": 227.858,
+   "line": "Then the pen hits the floor and suddenly",
+   "scene": "table office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "pen",
+    "set": "office",
+    "cat": "swat",
+    "push": "pen",
+    "fall": true,
+    "human": "sitShock",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s058",
+   "start": 227.858,
+   "end": 232.598,
+   "line": "you're looking talking and getting up Mission accomplished",
+   "scene": "bigface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "office",
+    "expr": "angry"
+   }
+  },
+  {
+   "id": "s059",
+   "start": 232.598,
+   "end": 239.772,
+   "line": "Some cats even look at you wait until you notice and only then push That's a cat that knows its audience",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "cup",
+    "cat": "swat",
+    "push": "push",
+    "fall": true,
+    "human": "stand",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s060",
+   "start": 239.772,
+   "end": 241.727,
+   "line": "To a cat even a frustrated",
+   "scene": "room office  floor",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "stand",
+     "expr": "angry"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "ov": {
+     "callout": "STILL A REWARD",
+     "w": "reward"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s061",
+   "start": 241.727,
+   "end": 243.898,
+   "line": "Hey Stop that is still",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s062",
+   "start": 243.898,
+   "end": 247.282,
+   "line": "attention And attention is a reward",
+   "scene": "room office  floor",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "office",
+    "human": {
+     "pose": "stand",
+     "expr": "angry"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "ov": {
+     "callout": "STILL A REWARD",
+     "w": "reward"
+    },
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s063",
+   "start": 247.282,
+   "end": 255.344,
+   "line": "Remember studies show that many cats prefer interacting with people even over food Your reaction is the prize",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "PEOPLE",
+      0.9,
+      "#1"
+     ],
+     [
+      "FOOD",
+      0.6,
+      "#2"
+     ],
+     [
+      "TOYS",
+      0.4,
+      "#3"
+     ]
+    ],
+    "w": "prefer"
+   }
+  },
+  {
+   "id": "s064",
+   "start": 255.344,
+   "end": 257.578,
+   "line": "Even the sound of your footsteps coming to check",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "worried"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy",
+     "tail": "up"
+    },
+    "door": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s065",
+   "start": 257.578,
+   "end": 260.294,
+   "line": "is part of the fun For an indoor cat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s066",
+   "start": 260.294,
+   "end": 264.102,
+   "line": "that may be the most exciting thing that happened all afternoon",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "worried"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy",
+     "tail": "up"
+    },
+    "door": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s067",
+   "start": 264.102,
+   "end": 266.765,
+   "line": "Cats are excellent at learning what works One",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "ov": {
+     "readout": [
+      "CATS KNOW",
+      "THEIR NAMES"
+     ],
+     "w": "names"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s068",
+   "start": 266.765,
+   "end": 269.105,
+   "line": "study even found that cats recognize their",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "who": "doc",
+    "expr": "smile",
+    "alt": true
+   }
+  },
+  {
+   "id": "s069",
+   "start": 269.105,
+   "end": 272.692,
+   "line": "own names especially when their owner says them",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "ov": {
+     "readout": [
+      "CATS KNOW",
+      "THEIR NAMES"
+     ],
+     "w": "names"
+    },
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s070",
+   "start": 272.692,
+   "end": 276.153,
+   "line": "Knocking something off a table works almost every time From",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "smug",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s071",
+   "start": 276.153,
+   "end": 279.506,
+   "line": "your cat's point of view why would it ever stop",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "smug",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s072",
+   "start": 279.506,
+   "end": 281.7,
+   "line": "So if your cat knocks things over mostly when",
+   "scene": "catface office",
+   "set": "office",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "office",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s073",
+   "start": 281.7,
+   "end": 286.7,
+   "line": "you're busy it's probably saying hey look at me",
+   "scene": "bp  loop",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "loop"
+   }
+  },
+  {
+   "id": "s074",
+   "start": 286.7,
+   "end": 289.41,
+   "line": "Reason four boredom",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 4,
+    "str": "BOREDOM",
+    "set": "living"
+   }
+  },
+  {
+   "id": "s075",
+   "start": 289.41,
+   "end": 292.987,
+   "line": "A wild cat spends hours every day stalking chasing",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s076",
+   "start": 292.987,
+   "end": 296.728,
+   "line": "and pouncing It may hunt ten or more times a day",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "card",
+    "title": "WILD CAT",
+    "subtitle": "HUNTS PER DAY",
+    "from": 0,
+    "to": 10,
+    "unit": "+",
+    "w": "ten"
+   }
+  },
+  {
+   "id": "s077",
+   "start": 296.728,
+   "end": 302.51,
+   "line": "An indoor cat often has nothing to hunt at all All that energy has to go somewhere",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "push",
+    "fx": "zzz"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s078",
+   "start": 302.51,
+   "end": 305.289,
+   "line": "And that somewhere is often your bookshelf your kitchen",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "swat"
+    },
+    "shelfFall": true,
+    "cam": "up"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s079",
+   "start": 305.289,
+   "end": 309.228,
+   "line": "counter or the remote control on the coffee table",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "remote",
+    "cat": "swat",
+    "push": "remote",
+    "fall": true,
+    "cam": "left"
+   }
+  },
+  {
+   "id": "s080",
+   "start": 309.228,
+   "end": 311.502,
+   "line": "Cats that don't get enough play are more likely",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "glass",
+    "cat": "swat",
+    "push": "gravity",
+    "fall": true,
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s081",
+   "start": 311.502,
+   "end": 317.098,
+   "line": "to invent their own games Unfortunately those games usually involve gravity",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s082",
+   "start": 317.098,
+   "end": 325.928,
+   "line": "Without enough play cats can get frustrated and stressed Some start overeating overgrooming or attacking feet under the blanket",
+   "scene": "bp  warning2",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "warning2"
+   }
+  },
+  {
+   "id": "s083",
+   "start": 325.928,
+   "end": 330.197,
+   "line": "Experts often recommend at least two play sessions a day around ten",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "SESSIONS / DAY",
+      0.5,
+      "2+"
+     ],
+     [
+      "MINUTES EACH",
+      0.8,
+      "10-15"
+     ]
+    ],
+    "w": "two"
+   }
+  },
+  {
+   "id": "s084",
+   "start": 330.197,
+   "end": 335.982,
+   "line": "to fifteen minutes each for indoor cats A tired cat is a calmer cat",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "cam": "left",
+    "fx": "zzz"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s085",
+   "start": 335.982,
+   "end": 339.2,
+   "line": "Even a cardboard box a crumpled paper ball",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "puzzle": true,
+    "cam": "right",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s086",
+   "start": 339.2,
+   "end": 340.65,
+   "line": "or a new spot by the window",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s087",
+   "start": 340.65,
+   "end": 343.876,
+   "line": "can make a bored cat's day more interesting",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "puzzle": true,
+    "cam": "right",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s088",
+   "start": 343.876,
+   "end": 346.988,
+   "line": "If the knocking happens a lot especially at night or",
+   "scene": "room bedroom  nightstand",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "nightstand"
+    },
+    "cam": "push",
+    "ov": {
+     "badge": "4:00 AM",
+     "w": "night"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s089",
+   "start": 346.988,
+   "end": 351.526,
+   "line": "in the early morning your cat might simply need more to do",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s090",
+   "start": 351.526,
+   "end": 355.028,
+   "line": "Reason five breakfast please",
+   "scene": "chapter bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 5,
+    "str": "BREAKFAST, PLEASE",
+    "set": "bedroom"
+   }
+  },
+  {
+   "id": "s091",
+   "start": 355.028,
+   "end": 357.648,
+   "line": "Some cats have figured out that the fastest way",
+   "scene": "room bedroom  nightstand",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "nightstand",
+     "pose": "swat"
+    },
+    "nightFall": true,
+    "cam": "pushClose",
+    "ov": {
+     "badge": "5:30 AM",
+     "w": "crash"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s092",
+   "start": 357.648,
+   "end": 361.482,
+   "line": "to get a sleepy human out of bed is a loud crash",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s093",
+   "start": 361.482,
+   "end": 364.78,
+   "line": "If your cat knocks things over right before mealtime and",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s094",
+   "start": 364.78,
+   "end": 368.752,
+   "line": "you respond by filling the bowl you've just taught it a trick",
+   "scene": "bp  loop",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "loop"
+   }
+  },
+  {
+   "id": "s095",
+   "start": 368.752,
+   "end": 377.798,
+   "line": "Cats are crepuscular which means they're naturally most active at dawn and dusk That's prime time for hunting and for knocking things over",
+   "scene": "bp  clock",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "clock"
+   }
+  },
+  {
+   "id": "s096",
+   "start": 377.798,
+   "end": 380.657,
+   "line": "In the wild cats eat many small meals",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s097",
+   "start": 380.657,
+   "end": 383.32,
+   "line": "often after hunting around dawn and dusk",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s098",
+   "start": 383.32,
+   "end": 386.988,
+   "line": "Your cat's internal clock still follows that rhythm",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s099",
+   "start": 386.988,
+   "end": 387.932,
+   "line": "So that six a.m.",
+   "scene": "room bedroom  nightstand",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "nightstand",
+     "pose": "swat"
+    },
+    "nightFall": true,
+    "cam": "push",
+    "ov": {
+     "badge": "6:00 AM",
+     "w": "six"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s100",
+   "start": 387.932,
+   "end": 393.37,
+   "line": "crash in the kitchen It's not chaos It's an alarm clock with fur",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "smug",
+    "alt": true
+   }
+  },
+  {
+   "id": "s101",
+   "start": 393.37,
+   "end": 395.87,
+   "line": "Some cats even push the empty food bowl itself",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "smug"
+    },
+    "feeder": false,
+    "bowlPush": true,
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s102",
+   "start": 395.87,
+   "end": 399.848,
+   "line": "across the floor The message is hard to miss",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s103",
+   "start": 399.848,
+   "end": 402.641,
+   "line": "An automatic feeder can help because then the food",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "feeder": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s104",
+   "start": 402.641,
+   "end": 407.21,
+   "line": "arrives on schedule no matter what your cat breaks",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s105",
+   "start": 407.21,
+   "end": 409.687,
+   "line": "And now the most important part",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 6,
+    "kicker": "THE TWIST",
+    "str": "IT'S NOT NAUGHTY",
+    "set": "living",
+    "bars": "scope"
+   }
+  },
+  {
+   "id": "s106",
+   "start": 409.687,
+   "end": 412.2,
+   "line": "Your cat isn't being naughty",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s107",
+   "start": 412.2,
+   "end": 417.27,
+   "line": "Cats don't understand the human idea of good and bad behavior To your cat",
+   "scene": "bp  catLogic",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "catLogic"
+   }
+  },
+  {
+   "id": "s108",
+   "start": 417.27,
+   "end": 421.63,
+   "line": "a glass on the floor isn't a crime It's just something that happened",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "glass",
+    "cat": "sit",
+    "broken": true,
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s109",
+   "start": 421.63,
+   "end": 423.881,
+   "line": "And here's the shocking part Punishing",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.3505999999999858,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "angry",
+    "stamp": "NO",
+    "stampWord": "never",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s110",
+   "start": 423.881,
+   "end": 427.165,
+   "line": "a cat almost never works Yelling spraying",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.970400000000029,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "angry",
+    "stamp": "NO",
+    "stampWord": "never",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s111",
+   "start": 427.165,
+   "end": 431.996,
+   "line": "water or chasing your cat doesn't teach it to leave the table alone",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "point",
+     "expr": "angry"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s112",
+   "start": 431.996,
+   "end": 435.816,
+   "line": "Instead your cat learns something else that you are scary",
+   "scene": "bp  punish",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "punish"
+   }
+  },
+  {
+   "id": "s113",
+   "start": 435.816,
+   "end": 439.77,
+   "line": "It connects the bad experience with you not with the table",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s114",
+   "start": 439.77,
+   "end": 441.725,
+   "line": "Vets warn that punishment can make cats",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "readout": [
+      "PUNISHMENT",
+      "= MORE STRESS"
+     ],
+     "w": "stressed"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s115",
+   "start": 441.725,
+   "end": 444.198,
+   "line": "stressed and fearful and stressed cats",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "who": "doc",
+    "expr": "smile",
+    "alt": true
+   }
+  },
+  {
+   "id": "s116",
+   "start": 444.198,
+   "end": 448.288,
+   "line": "often develop more problem behaviors not fewer",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "ov": {
+     "readout": [
+      "PUNISHMENT",
+      "= MORE STRESS"
+     ],
+     "w": "stressed"
+    },
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s117",
+   "start": 448.288,
+   "end": 451.922,
+   "line": "Cats also don't feel guilt the way people do That guilty look",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s118",
+   "start": 451.922,
+   "end": 456.662,
+   "line": "is usually your cat reacting to your angry voice and body language",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "angry"
+   }
+  },
+  {
+   "id": "s119",
+   "start": 456.662,
+   "end": 459.444,
+   "line": "And your cat isn't taking revenge Cats don't",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s120",
+   "start": 459.444,
+   "end": 463.524,
+   "line": "plan revenge They simply repeat what works",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s121",
+   "start": 463.524,
+   "end": 470.434,
+   "line": "Your cat may even learn to wait until you leave the room The glass still falls You just don't see it",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "glass",
+    "cat": "swat",
+    "push": "falls",
+    "fall": true,
+    "empty": true,
+    "cam": "pull"
+   }
+  },
+  {
+   "id": "s122",
+   "start": 470.434,
+   "end": 474.028,
+   "line": "Instead of punishment try redirection Calmly move",
+   "scene": "room living  hands",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile",
+     "hold": true
+    },
+    "cat": {
+     "mode": "hands",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s123",
+   "start": 474.028,
+   "end": 477.488,
+   "line": "your cat to a better spot and reward it there",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s124",
+   "start": 477.488,
+   "end": 480.334,
+   "line": "So the real solution isn't to stop the hunter inside",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s125",
+   "start": 480.334,
+   "end": 484.802,
+   "line": "your cat It's to give that hunter something better to do",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy",
+     "wand": true
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s126",
+   "start": 484.802,
+   "end": 487.224,
+   "line": "So how do you stop it",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 7,
+    "kicker": "THE FIX",
+    "str": "HOW TO STOP IT",
+    "set": "living"
+   }
+  },
+  {
+   "id": "s127",
+   "start": 487.224,
+   "end": 490.618,
+   "line": "Step one play Two or three short",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy",
+     "wand": true
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s128",
+   "start": 490.618,
+   "end": 492.746,
+   "line": "intense play sessions a day with",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s129",
+   "start": 492.746,
+   "end": 497.278,
+   "line": "a wand toy that moves like prey Let your cat catch it at the end",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile",
+     "wand": true
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s130",
+   "start": 497.278,
+   "end": 499.648,
+   "line": "Step two let them work for food",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "puzzle": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s131",
+   "start": 499.648,
+   "end": 501.576,
+   "line": "Puzzle feeders and treat balls give",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s132",
+   "start": 501.576,
+   "end": 505.292,
+   "line": "your cat something to bat and push legally",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "puzzle": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s133",
+   "start": 505.292,
+   "end": 508.633,
+   "line": "Step three make a knock off zone A shelf",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "shelfFall": true,
+    "balls": true,
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s134",
+   "start": 508.633,
+   "end": 511.027,
+   "line": "or a cat tree with light toys your cat is allowed",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s135",
+   "start": 511.027,
+   "end": 515.25,
+   "line": "to push off Some owners even use ping pong balls",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "shelfFall": true,
+    "balls": true,
+    "cam": "up",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s136",
+   "start": 515.25,
+   "end": 523.576,
+   "line": "Step four protect the precious stuff Put breakables away and keep glasses in the middle of the table not on the edge",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "glass",
+    "center": true,
+    "cat": "sit",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s137",
+   "start": 523.576,
+   "end": 527.356,
+   "line": "A short play session right before breakfast also helps It",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy",
+     "wand": true
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s138",
+   "start": 527.356,
+   "end": 532.67,
+   "line": "copies the natural routine of hunt eat groom and sleep",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s139",
+   "start": 532.67,
+   "end": 537.7,
+   "line": "Step five don't reward the crash Stay calm pick it up later",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "neutral"
+   }
+  },
+  {
+   "id": "s140",
+   "start": 537.7,
+   "end": 541.668,
+   "line": "and give attention when your cat is doing something you like instead",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s141",
+   "start": 541.668,
+   "end": 549.682,
+   "line": "Step six change the spot Double sided tape on a favorite shelf or clearing the edge makes it much less fun",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "cup",
+    "center": true,
+    "tape": true,
+    "cat": "sit",
+    "cam": "left"
+   }
+  },
+  {
+   "id": "s142",
+   "start": 549.682,
+   "end": 552.155,
+   "line": "And give your cat a window perch or a bird feeder",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s143",
+   "start": 552.155,
+   "end": 557.144,
+   "line": "to watch A busy mind has less time for gravity experiments",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s144",
+   "start": 557.144,
+   "end": 559.966,
+   "line": "Most of all be consistent Everyone",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": null,
+    "human": {
+     "pose": "stand",
+     "expr": "determined"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit"
+    },
+    "cam": "right",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s145",
+   "start": 559.966,
+   "end": 562.161,
+   "line": "in the house should react the same way",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "alt": true
+   }
+  },
+  {
+   "id": "s146",
+   "start": 562.161,
+   "end": 565.086,
+   "line": "or your cat will keep testing the rules",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": null,
+    "human": {
+     "pose": "stand",
+     "expr": "determined"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit"
+    },
+    "cam": "right",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s147",
+   "start": 565.086,
+   "end": 566.974,
+   "line": "And if the knocking suddenly starts out",
+   "scene": "room lab  table",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "table",
+     "pose": "sit"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s148",
+   "start": 566.974,
+   "end": 570.139,
+   "line": "of nowhere along with other changes in behavior",
+   "scene": "catface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "lab",
+    "expr": "open",
+    "alt": true
+   }
+  },
+  {
+   "id": "s149",
+   "start": 570.139,
+   "end": 574.128,
+   "line": "a quick vet check is always a good idea",
+   "scene": "room lab  table",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "table",
+     "pose": "sit"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s150",
+   "start": 574.128,
+   "end": 577.15,
+   "line": "So why do cats knock things off tables Because",
+   "scene": "table",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "table",
+    "obj": "cup",
+    "cat": "swat",
+    "push": "hungry",
+    "fall": true,
+    "cam": "pull"
+   }
+  },
+  {
+   "id": "s151",
+   "start": 577.15,
+   "end": 582.862,
+   "line": "they're hunters scientists attention seekers and sometimes just very hungry",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s152",
+   "start": 582.862,
+   "end": 584.83,
+   "line": "Give them the right outlets and you'll",
+   "scene": "room living  chest",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl"
+    },
+    "cam": "pull",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s153",
+   "start": 584.83,
+   "end": 588.836,
+   "line": "have a happier cat and a lot fewer broken mugs",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true
+   }
+  },
+  {
+   "id": "s154",
+   "start": 588.836,
+   "end": 593.202,
+   "line": "But they're never trying to make you angry They're just being cats",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "JUST",
+     "BEING CATS"
+    ],
+    "sub": null
+   }
+  },
+  {
+   "id": "s155",
+   "start": 593.202,
+   "end": 595.316,
+   "line": "So next time a mug goes flying take",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s156",
+   "start": 595.316,
+   "end": 599.2,
+   "line": "a breath Your little hunter is just doing its job",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s157",
+   "start": 599.2,
+   "end": 607.644,
+   "line": "What's the weirdest thing your cat has ever knocked over Tell me in the comments and subscribe for more cat science",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "What did YOUR cat knock over?"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 38.688,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 38.688,
+   "end": 123.094,
+   "mood": "tension",
+   "intensity": 0.35
+  },
+  {
+   "start": 123.094,
+   "end": 205.198,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 205.198,
+   "end": 286.7,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 286.7,
+   "end": 351.526,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 351.526,
+   "end": 407.21,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 407.21,
+   "end": 484.802,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 484.802,
+   "end": 574.128,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 574.128,
+   "end": 607.644,
+   "mood": "triumph",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": []
+}
