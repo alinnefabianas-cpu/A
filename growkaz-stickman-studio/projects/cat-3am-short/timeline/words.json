@@ -1,0 +1,600 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "It's",
+   "start": 0.5,
+   "end": 0.738
+  },
+  {
+   "word": "three",
+   "start": 0.75,
+   "end": 0.963
+  },
+  {
+   "word": "a.m.",
+   "start": 0.975,
+   "end": 1.225
+  },
+  {
+   "word": "Four",
+   "start": 1.587,
+   "end": 1.812
+  },
+  {
+   "word": "little",
+   "start": 1.825,
+   "end": 2.062
+  },
+  {
+   "word": "paws",
+   "start": 2.075,
+   "end": 2.388
+  },
+  {
+   "word": "climb",
+   "start": 2.4,
+   "end": 2.7
+  },
+  {
+   "word": "onto",
+   "start": 2.712,
+   "end": 2.938
+  },
+  {
+   "word": "your",
+   "start": 2.95,
+   "end": 3.075
+  },
+  {
+   "word": "chest",
+   "start": 3.087,
+   "end": 3.525
+  },
+  {
+   "word": "and",
+   "start": 3.788,
+   "end": 3.85
+  },
+  {
+   "word": "a",
+   "start": 3.862,
+   "end": 3.913
+  },
+  {
+   "word": "face",
+   "start": 3.925,
+   "end": 4.263
+  },
+  {
+   "word": "is",
+   "start": 4.275,
+   "end": 4.375
+  },
+  {
+   "word": "staring",
+   "start": 4.388,
+   "end": 4.763
+  },
+  {
+   "word": "right",
+   "start": 4.775,
+   "end": 4.975
+  },
+  {
+   "word": "at",
+   "start": 4.988,
+   "end": 5.062
+  },
+  {
+   "word": "you",
+   "start": 5.075,
+   "end": 5.238
+  },
+  {
+   "word": "Why",
+   "start": 6.258,
+   "end": 6.458
+  },
+  {
+   "word": "does",
+   "start": 6.471,
+   "end": 6.583
+  },
+  {
+   "word": "your",
+   "start": 6.596,
+   "end": 6.683
+  },
+  {
+   "word": "cat",
+   "start": 6.696,
+   "end": 6.933
+  },
+  {
+   "word": "do",
+   "start": 6.946,
+   "end": 7.096
+  },
+  {
+   "word": "this",
+   "start": 7.108,
+   "end": 7.471
+  },
+  {
+   "word": "Reason",
+   "start": 9.18,
+   "end": 9.568
+  },
+  {
+   "word": "one",
+   "start": 9.58,
+   "end": 9.843
+  },
+  {
+   "word": "cats",
+   "start": 10.243,
+   "end": 10.518
+  },
+  {
+   "word": "are",
+   "start": 10.53,
+   "end": 10.618
+  },
+  {
+   "word": "crepuscular",
+   "start": 10.63,
+   "end": 11.318
+  },
+  {
+   "word": "Their",
+   "start": 11.68,
+   "end": 11.893
+  },
+  {
+   "word": "wild",
+   "start": 11.905,
+   "end": 12.243
+  },
+  {
+   "word": "ancestors",
+   "start": 12.268,
+   "end": 12.918
+  },
+  {
+   "word": "hunted",
+   "start": 12.93,
+   "end": 13.218
+  },
+  {
+   "word": "at",
+   "start": 13.23,
+   "end": 13.355
+  },
+  {
+   "word": "dawn",
+   "start": 13.368,
+   "end": 13.705
+  },
+  {
+   "word": "and",
+   "start": 13.718,
+   "end": 13.83
+  },
+  {
+   "word": "dusk",
+   "start": 13.843,
+   "end": 14.268
+  },
+  {
+   "word": "so",
+   "start": 14.493,
+   "end": 14.58
+  },
+  {
+   "word": "the",
+   "start": 14.593,
+   "end": 14.718
+  },
+  {
+   "word": "early",
+   "start": 14.73,
+   "end": 14.98
+  },
+  {
+   "word": "morning",
+   "start": 14.993,
+   "end": 15.393
+  },
+  {
+   "word": "is",
+   "start": 15.405,
+   "end": 15.493
+  },
+  {
+   "word": "prime",
+   "start": 15.505,
+   "end": 15.818
+  },
+  {
+   "word": "time",
+   "start": 15.83,
+   "end": 16.155
+  },
+  {
+   "word": "Reason",
+   "start": 17.67,
+   "end": 18.058
+  },
+  {
+   "word": "two",
+   "start": 18.07,
+   "end": 18.345
+  },
+  {
+   "word": "you",
+   "start": 18.783,
+   "end": 18.845
+  },
+  {
+   "word": "trained",
+   "start": 18.858,
+   "end": 19.195
+  },
+  {
+   "word": "them",
+   "start": 19.208,
+   "end": 19.37
+  },
+  {
+   "word": "One",
+   "start": 19.733,
+   "end": 19.995
+  },
+  {
+   "word": "sleepy",
+   "start": 20.008,
+   "end": 20.333
+  },
+  {
+   "word": "morning",
+   "start": 20.345,
+   "end": 20.733
+  },
+  {
+   "word": "you",
+   "start": 21.058,
+   "end": 21.108
+  },
+  {
+   "word": "got",
+   "start": 21.12,
+   "end": 21.308
+  },
+  {
+   "word": "up",
+   "start": 21.32,
+   "end": 21.508
+  },
+  {
+   "word": "and",
+   "start": 21.708,
+   "end": 21.783
+  },
+  {
+   "word": "filled",
+   "start": 21.795,
+   "end": 22.083
+  },
+  {
+   "word": "the",
+   "start": 22.095,
+   "end": 22.158
+  },
+  {
+   "word": "bowl",
+   "start": 22.17,
+   "end": 22.458
+  },
+  {
+   "word": "And",
+   "start": 23.476,
+   "end": 23.664
+  },
+  {
+   "word": "your",
+   "start": 23.676,
+   "end": 23.776
+  },
+  {
+   "word": "cat",
+   "start": 23.789,
+   "end": 24.014
+  },
+  {
+   "word": "learned",
+   "start": 24.026,
+   "end": 24.251
+  },
+  {
+   "word": "a",
+   "start": 24.264,
+   "end": 24.314
+  },
+  {
+   "word": "lesson",
+   "start": 24.326,
+   "end": 24.739
+  },
+  {
+   "word": "climbing",
+   "start": 25.064,
+   "end": 25.439
+  },
+  {
+   "word": "on",
+   "start": 25.451,
+   "end": 25.526
+  },
+  {
+   "word": "my",
+   "start": 25.539,
+   "end": 25.639
+  },
+  {
+   "word": "human",
+   "start": 25.651,
+   "end": 25.939
+  },
+  {
+   "word": "works",
+   "start": 25.951,
+   "end": 26.414
+  },
+  {
+   "word": "Every",
+   "start": 26.776,
+   "end": 27.064
+  },
+  {
+   "word": "time",
+   "start": 27.076,
+   "end": 27.301
+  },
+  {
+   "word": "you",
+   "start": 27.314,
+   "end": 27.401
+  },
+  {
+   "word": "give",
+   "start": 27.414,
+   "end": 27.601
+  },
+  {
+   "word": "in",
+   "start": 27.614,
+   "end": 27.801
+  },
+  {
+   "word": "that",
+   "start": 28.039,
+   "end": 28.176
+  },
+  {
+   "word": "lesson",
+   "start": 28.189,
+   "end": 28.464
+  },
+  {
+   "word": "gets",
+   "start": 28.476,
+   "end": 28.664
+  },
+  {
+   "word": "stronger",
+   "start": 28.676,
+   "end": 29.214
+  },
+  {
+   "word": "Here's",
+   "start": 30.742,
+   "end": 31.017
+  },
+  {
+   "word": "the",
+   "start": 31.03,
+   "end": 31.117
+  },
+  {
+   "word": "fix",
+   "start": 31.13,
+   "end": 31.617
+  },
+  {
+   "word": "Play",
+   "start": 31.98,
+   "end": 32.23
+  },
+  {
+   "word": "hard",
+   "start": 32.242,
+   "end": 32.492
+  },
+  {
+   "word": "before",
+   "start": 32.505,
+   "end": 32.767
+  },
+  {
+   "word": "bedtime",
+   "start": 32.78,
+   "end": 33.317
+  },
+  {
+   "word": "then",
+   "start": 33.642,
+   "end": 33.755
+  },
+  {
+   "word": "give",
+   "start": 33.767,
+   "end": 33.88
+  },
+  {
+   "word": "a",
+   "start": 33.892,
+   "end": 33.955
+  },
+  {
+   "word": "small",
+   "start": 33.967,
+   "end": 34.28
+  },
+  {
+   "word": "meal",
+   "start": 34.292,
+   "end": 34.63
+  },
+  {
+   "word": "Hunt",
+   "start": 34.992,
+   "end": 35.317
+  },
+  {
+   "word": "eat",
+   "start": 35.78,
+   "end": 35.892
+  },
+  {
+   "word": "sleep",
+   "start": 36.33,
+   "end": 36.73
+  },
+  {
+   "word": "And",
+   "start": 37.748,
+   "end": 37.936
+  },
+  {
+   "word": "never",
+   "start": 37.948,
+   "end": 38.161
+  },
+  {
+   "word": "reward",
+   "start": 38.173,
+   "end": 38.548
+  },
+  {
+   "word": "the",
+   "start": 38.561,
+   "end": 38.636
+  },
+  {
+   "word": "wake",
+   "start": 38.648,
+   "end": 38.836
+  },
+  {
+   "word": "up",
+   "start": 38.848,
+   "end": 38.948
+  },
+  {
+   "word": "call",
+   "start": 38.961,
+   "end": 39.236
+  },
+  {
+   "word": "No",
+   "start": 39.598,
+   "end": 39.861
+  },
+  {
+   "word": "food",
+   "start": 39.873,
+   "end": 40.211
+  },
+  {
+   "word": "no",
+   "start": 40.536,
+   "end": 40.698
+  },
+  {
+   "word": "attention",
+   "start": 40.711,
+   "end": 41.148
+  },
+  {
+   "word": "Boring",
+   "start": 41.511,
+   "end": 41.886
+  },
+  {
+   "word": "wins",
+   "start": 41.898,
+   "end": 42.311
+  },
+  {
+   "word": "Does",
+   "start": 43.838,
+   "end": 44.05
+  },
+  {
+   "word": "your",
+   "start": 44.063,
+   "end": 44.151
+  },
+  {
+   "word": "cat",
+   "start": 44.163,
+   "end": 44.363
+  },
+  {
+   "word": "wake",
+   "start": 44.376,
+   "end": 44.526
+  },
+  {
+   "word": "you",
+   "start": 44.538,
+   "end": 44.638
+  },
+  {
+   "word": "up",
+   "start": 44.651,
+   "end": 44.763
+  },
+  {
+   "word": "too",
+   "start": 44.776,
+   "end": 45.026
+  },
+  {
+   "word": "Follow",
+   "start": 45.388,
+   "end": 45.825
+  },
+  {
+   "word": "for",
+   "start": 45.838,
+   "end": 45.963
+  },
+  {
+   "word": "more",
+   "start": 45.975,
+   "end": 46.151
+  },
+  {
+   "word": "cat",
+   "start": 46.163,
+   "end": 46.388
+  },
+  {
+   "word": "secrets",
+   "start": 46.401,
+   "end": 47.001
+  }
+ ]
+}

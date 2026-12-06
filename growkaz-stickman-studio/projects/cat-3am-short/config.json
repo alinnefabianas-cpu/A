@@ -1,0 +1,23 @@
+{
+ "title": "Why Your Cat Wakes You Up At 3 AM",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "sakura",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.json",
+ "duration": 47.976,
+ "captions": true,
+ "bars": null,
+ "fadeIn": 0.5,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": true,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

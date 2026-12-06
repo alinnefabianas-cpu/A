@@ -1,0 +1,371 @@
+{
+ "title": "Why Your Cat Wakes You Up At 3 AM",
+ "duration": 49.476,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.937,
+   "line": "It's three a.m. Four little paws climb onto",
+   "scene": "room bedroom  chestClimb",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "chestClimb"
+    },
+    "cam": "push",
+    "ov": {
+     "badge": "3:00 AM",
+     "w": "three"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.937,
+   "end": 6.108,
+   "line": "your chest and a face is staring right at you",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.108,
+   "end": 9.03,
+   "line": "Why does your cat do this",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 9.03,
+   "end": 13.218,
+   "line": "Reason one cats are crepuscular Their wild ancestors hunted",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s005",
+   "start": 13.218,
+   "end": 17.52,
+   "line": "at dawn and dusk so the early morning is prime time",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s006",
+   "start": 17.52,
+   "end": 20.908,
+   "line": "Reason two you trained them One sleepy morning",
+   "scene": "room bedroom  chest",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "sit",
+     "expr": "open",
+     "meow": true
+    },
+    "cam": "pushClose",
+    "ov": {
+     "badge": "5:30 AM",
+     "w": "morning"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s007",
+   "start": 20.908,
+   "end": 23.326,
+   "line": "you got up and filled the bowl",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 23.326,
+   "end": 30.592,
+   "line": "And your cat learned a lesson climbing on my human works Every time you give in that lesson gets stronger",
+   "scene": "bp  loop",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "loop"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 30.592,
+   "end": 33.617,
+   "line": "Here's the fix Play hard before bedtime",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy",
+     "wand": true
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s010",
+   "start": 33.617,
+   "end": 37.598,
+   "line": "then give a small meal Hunt eat sleep",
+   "scene": "room bedroom  bedFoot",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "bedFoot",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "cam": "pull",
+    "fx": "zzz"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 37.598,
+   "end": 38.811,
+   "line": "And never reward the wake",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 38.811,
+   "end": 43.688,
+   "line": "up call No food no attention Boring wins",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 43.688,
+   "end": 49.476,
+   "line": "Does your cat wake you up too Follow for more cat secrets",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Your cat's alarm time?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 9.03,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 9.03,
+   "end": 17.52,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 17.52,
+   "end": 30.592,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 30.592,
+   "end": 43.688,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 43.688,
+   "end": 49.476,
+   "mood": "hopeful",
+   "intensity": 0.4
+  }
+ ],
+ "sfx": []
+}
