@@ -45,6 +45,8 @@ t(1, "Here's how to do it. Look at your cat with a soft face. Narrow your eyes, 
   BF('happy'))
 t(1, "Cats also slow blink at each other. You'll often see it between cats who are friends, lying in the sun, completely relaxed.",
   R(cats='groom', cam='push', fx='hearts'))
+t(1, "Don't worry if your cat doesn't blink back right away. Some shy cats need days of practice before they answer. Keep it gentle, and never force eye contact.",
+  CF('open'))
 t(1, "Don't stare while you wait. Look slightly away, and give your cat a moment.",
   R(human={'pose': 'sit', 'expr': 'smile'}, cat={'mode': 'floor', 'pose': 'sit', 'expr': 'open'}, cam='left'))
 t(1, "You can even use the slow blink to calm a nervous cat, at the vet, or when meeting a new cat for the first time.",
@@ -100,6 +102,8 @@ t(3, "Talking to your cat also tells it where you are and what you're doing. For
   R(human={'pose': 'stand', 'expr': 'happy'}, cat={'mode': 'floor', 'pose': 'sit', 'expr': 'open', 'tail': 'up'}, cam='left'))
 t(3, "That means your cat has learned the special sound of your voice. It's part of your private language.",
   CF('blink'))
+t(3, "Some cats even answer back. A short chirp or a little trill when you say their name is one of the friendliest sounds a cat can make.",
+  R(human={'pose': 'stand', 'expr': 'happy'}, cat={'mode': 'floor', 'pose': 'sit', 'expr': 'happy', 'meow': True, 'tail': 'up'}, cam='pushClose'))
 t(3, "So say good morning. Use your cat's name in a happy tone, especially before good things, like food, treats, or play.",
   R(set='bedroom', human={'pose': 'sit', 'expr': 'happy'}, cat={'mode': 'bedFoot', 'pose': 'sit', 'expr': 'happy'}, cam='push'),
   {'tpl': 'insert', 'kind': 'bowl'})
@@ -153,6 +157,8 @@ t(5, "And always let your cat catch the toy at the end. A hunt that never succee
   R(human={'pose': 'stand', 'expr': 'happy', 'wand': True}, cat={'mode': 'floor', 'pose': 'swat', 'expr': 'happy'}, cam='push'))
 t(5, "Ten to fifteen minutes is usually enough. Watch for a tired cat, lying down and panting slightly. That means the hunt is over.",
   {'tpl': 'data', 'kind': 'bars', 'rows': [['SESSIONS / DAY', 0.5, '1-2+'], ['MINUTES EACH', 0.8, '10-15']], 'w': 'Ten'})
+t(5, "Older cats need play too. They may move slower, so try gentle games close to the ground, like a feather slowly crawling past their paws.",
+  R(human={'pose': 'kneel', 'expr': 'smile', 'wand': True}, cat={'mode': 'floor', 'pose': 'crouch', 'expr': 'open'}, cam='push'))
 t(5, "Then offer a small meal or a treat. Hunt, catch, eat, groom, sleep. That's the natural rhythm of a cat's day.",
   BP('loop'),
   R(cat={'mode': 'sun', 'pose': 'curl', 'expr': 'sleepy'}, cam='left', fx='zzz'))
@@ -214,6 +220,8 @@ t(7, "When a cat knows it can always escape, it feels braver. And a brave cat is
   R(human={'pose': 'sitBack', 'expr': 'happy'}, cat={'mode': 'lapArrive'}, cam='push', fx='hearts'))
 
 # ---- HABIT 8: QUIET TIME ----
+t(7, "Window perches are a great bonus. Watching birds, leaves and people outside is like television for cats, and it keeps their minds busy while you're away.",
+  R(cat={'mode': 'sill', 'pose': 'sit', 'expr': 'wide'}, cam='pushClose'))
 t(8, "Habit number eight: just be together.",
   CH(8, 'QUIET TIME TOGETHER', 'living'))
 t(8, "Not every moment with your cat needs to involve petting or play. Cats often show love simply by being near you.",
@@ -237,9 +245,13 @@ t(8, "And try the pause test. Stop petting for a moment. If your cat pushes its 
   CF('happy'))
 
 # ---- BONUS: TRUST KILLERS ----
+t(8, "Even a few minutes of calm time every evening can make a big difference. Many owners notice their cat becoming more cuddly within just a few weeks.",
+  R(human={'pose': 'sitBack', 'expr': 'happy'}, cat={'mode': 'lap', 'pose': 'curl', 'expr': 'sleepy'}, cam='pull', fx='hearts'))
 t(9, "Now, the three habits that quietly destroy your cat's trust. Many loving owners do these without realizing it.",
   CH(9, 'TRUST KILLERS', 'living', kicker='WARNING', bars='scope'),
   CF('wide', fx='freeze'))
+t(9, "These mistakes usually come from love. We want to hold our cats, protect them, and teach them. But cats see the world very differently from us.",
+  BF('worried'))
 t(9, "Trust killer number one: punishment. Yelling, spraying water, or tapping your cat's nose doesn't teach it to behave. It teaches it to fear you.",
   BF('angry'),
   BP('punish'))
@@ -268,5 +280,8 @@ t(10, "None of them cost money. None of them take more than a few minutes a day.
   CF('blink'))
 t(10, "You are safe. You are home. You are mine.",
   {'tpl': 'title', 'lines': ['YOU ARE SAFE.', 'YOU ARE MINE.'], 'sub': None})
+t(10, "Start with just one habit this week. Then add another. Little by little, you'll see the difference in how your cat looks at you.",
+  CF('blink'),
+  R(human={'pose': 'sitBack', 'expr': 'happy'}, cat={'mode': 'chest', 'pose': 'curl'}, cam='pushClose', fx='hearts'))
 t(10, "Which habit are you going to try first? Tell me in the comments, and subscribe for more cat science.",
   {'tpl': 'end', 'question': 'Which habit will YOU try first?'})

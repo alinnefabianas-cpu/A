@@ -60,6 +60,7 @@ function focusOf(P) {
     if (m === 'bedNext') return [hx + 140, GY - 140];
     return [hx + 40, GY - 130 * s * 0.8];
   }
+  if (m === 'tape' || m === 'tapeWalk' || m === 'box') return [CX + V(160, 60), GY - 90];
   if (m === 'sill') return [CX + 50, GY - V(660, 1040) + V(440, 520)];
   if (m === 'shelf') return [CX + V(520, 300), GY - V(620, 900)];
   if (m === 'sun') return [CX + 50, GY - 60];
@@ -134,6 +135,15 @@ function room(g, t, info, P) {
       else if (m === 'bedFoot' && H?.feet) { catO({ ...o, x: H.feet[0] + 20, y: H.feet[1] - 24, facing: -1, pose: pose || 'curl', shadow: false }); anchor = { x: H.feet[0], y: H.feet[1] - 80 }; }
       else if (m === 'nightstand') { const nx = CX - V(640, 400), ny = GY - 120; catO({ ...o, pose: pose || 'sit', x: nx + 10, y: ny, facing: 1, shadow: false }); anchor = { x: nx, y: ny - 60 };
         if (P.nightFall) { const tp = info.dur * 0.35, f0 = Math.max(0, t - tp); const ox = nx + 60 + 120 * Math.min(f0, 0.5), oy = ny + Math.min(120, 1300 * f0 * f0); obj(g, 'cup', ox, oy, 1.1, f0 * 4); if (oy >= ny + 120) FX.rings(g, ox, GY - 10, (t - tp) % 1, { count: 2, r0: 20, r1: 180, speed: 2, color: '#fff', a: 0.4 }); } }
+      else if (m === 'tape' || m === 'tapeWalk' || m === 'box') {
+        const sx = CX + V(160, 60), sq = V(300, 330);
+        if (m === 'box') { rr(g, sx - sq / 2, GY - 170, sq, 170, 6); g.fillStyle = '#b8895a'; g.fill(); }
+        const k = m === 'tapeWalk' ? ease.inOut(prog(t, 0.2, Math.min(info.dur * 0.75, 2.2))) : 1;
+        const x = lerp(sx + V(520, 380), sx, k), walking = k < 1;
+        catO({ ...o, pose: walking ? 'walk' : (m === 'tapeWalk' ? 'sit' : (pose || 'sit')), x, y: m === 'box' ? GY - 100 : GY + 6, facing: -1, expr: walking ? 'open' : (c.expr || 'smug'), shadow: m !== 'box' });
+        if (m === 'box') { rr(g, sx - sq / 2, GY - 110, sq, 110, 6); g.fillStyle = '#c89a68'; g.fill(); g.fillStyle = 'rgba(0,0,0,.2)'; g.fillRect(sx - sq / 2, GY - 110, sq, 10); poly(g, [[sx - sq / 2, GY - 170], [sx - sq / 2 - 60, GY - 230], [sx - sq / 2 + 40, GY - 230], [sx - sq / 2 + 20, GY - 170]], '#a87a4a'); }
+        anchor = { x: sx, y: GY - 120 };
+      }
       else { catO({ ...o, x: CX + 200, y: GY }); }
     }
     if (P.shelfFall) { const sx = b.shelf.x + 60, sy = b.shelf.y, tp = info.dur * 0.4, f0 = Math.max(0, t - tp), oy = Math.min(GY - 4, sy + 1300 * f0 * f0), kind = P.balls ? 'ball' : 'cup'; obj(g, kind, sx + 160 * Math.min(f0, 0.6), oy, 1.2, f0 * 4); if (P.balls) { obj(g, 'ball', sx - 30, sy, 1.2); obj(g, 'ball', sx + 10, sy, 1.2); } }

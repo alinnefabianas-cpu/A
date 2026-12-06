@@ -7,7 +7,7 @@ T = json.load(open(f'{D}/voz/tempos.json')); W = T['words']
 cfg = json.load(open(f'{D}/config.json')); DUR = round(cfg['duration'] + 1.5, 3)
 bywseg = {}
 for w in W: bywseg.setdefault(w['seg'], []).append(w)
-SPLITTABLE = {'room', 'wild', 'kittens', 'catface', 'bigface', 'insert'}
+SPLITTABLE = {'room', 'wild', 'kittens', 'insert'}
 MUSIC = {0: ('mystery', 0.45), 1: ('calm', 0.35), 2: ('hopeful', 0.4), 3: ('playful', 0.4), 4: ('calm', 0.35), 5: ('playful', 0.5), 6: ('wonder', 0.4), 7: ('calm', 0.35), 8: ('hopeful', 0.35), 9: ('tension', 0.45), 10: ('triumph', 0.45)}
 AMB = {'bedroom': ('roomtone', -28), 'living': ('roomtone', -28), 'office': ('hum', -30), 'lab': ('hum', -30), 'wild': ('wind', -26)}
 
@@ -38,7 +38,9 @@ for i, seg in enumerate(S):
             parts = []
             for j in range(n):
                 spj = dict(sp, alt=(j % 2 == 1), cut=j)
-                if j == 1 and sp['tpl'] == 'room' and n >= 2 and (sp.get('cat') or sp.get('cats')) and not sp.get('fx') == 'freeze':
+                if j % 2 == 1 and sp['tpl'] == 'room':
+                    spj = dict(sp, cam={'push': 'pushClose', 'pushClose': 'left', 'left': 'right', 'right': 'pushClose', 'pull': 'pushClose', 'up': 'pushClose'}.get(sp.get('cam', 'push'), 'pushClose'), alt=True)
+                elif False:
                     spj = {'tpl': 'catface', 'set': sp.get('set', 'living'), 'expr': {'sleepy': 'sleepy', 'happy': 'happy', 'blink': 'blink'}.get((sp.get('cat') if isinstance(sp.get('cat'), dict) else {}).get('expr', ''), ['blink', 'happy', 'open', 'smug'][i % 4]), 'alt': True}
                 elif j == 1 and sp['tpl'] == 'room' and sp.get('doc'):
                     spj = {'tpl': 'bigface', 'set': 'lab', 'who': 'doc', 'expr': 'smile', 'alt': True}
