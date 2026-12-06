@@ -1,0 +1,618 @@
+{
+ "title": "Your Cat Isn't Staring At Nothing",
+ "duration": 41.436,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.384,
+   "line": "Your cat isn't staring",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 1.384,
+   "end": 2.355,
+   "line": "at nothing It's",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "fx": "corner"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 2.355,
+   "end": 4.808,
+   "line": "seeing something you can't",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "scared"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 4.808,
+   "end": 7.33,
+   "line": "Cats can see ultraviolet light Things",
+   "scene": "bp  uvSpectrum",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "uvSpectrum"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 7.33,
+   "end": 9.822,
+   "line": "that are invisible to you glow for them",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "fx": "uv"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 9.822,
+   "end": 10.627,
+   "line": "Hidden trails on",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "fx": "uv"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s007",
+   "start": 10.627,
+   "end": 13.125,
+   "line": "the floor Patterns on flowers Even",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 13.125,
+   "end": 15.648,
+   "line": "marks on your clothes",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "fx": "uv"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 15.648,
+   "end": 20.782,
+   "line": "And their ears You hear up to twenty kilohertz Cats hear up to sixty four",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "YOU",
+      0.31,
+      "20 kHz"
+     ],
+     [
+      "YOUR CAT",
+      1.0,
+      "64 kHz"
+     ]
+    ],
+    "w": "twenty"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 20.782,
+   "end": 21.78,
+   "line": "That's a mouse squeaking",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "fx": "wallMouse"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 21.78,
+   "end": 23.376,
+   "line": "inside your wall A bug",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 23.376,
+   "end": 25.888,
+   "line": "crawling on the ceiling",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "up",
+    "fx": "ceilingBug"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s013",
+   "start": 25.888,
+   "end": 26.946,
+   "line": "Their eyes also lock",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "dustTarget",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s014",
+   "start": 26.946,
+   "end": 28.639,
+   "line": "onto tiny movements One",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "dustTarget",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s015",
+   "start": 28.639,
+   "end": 31.522,
+   "line": "speck of dust can be a target",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "jump",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "fx": "dustTarget"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s016",
+   "start": 31.522,
+   "end": 32.544,
+   "line": "So next time your cat",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pull",
+    "fx": "corner"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 32.544,
+   "end": 33.962,
+   "line": "stares at an empty corner",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "shocked"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 33.962,
+   "end": 36.364,
+   "line": "it's not empty for them",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s019",
+   "start": 36.364,
+   "end": 41.436,
+   "line": "Follow before your cat sees something you don't",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "What does YOUR cat stare at?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.808,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 4.808,
+   "end": 15.648,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 15.648,
+   "end": 25.888,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 25.888,
+   "end": 31.522,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 31.522,
+   "end": 36.364,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 36.364,
+   "end": 41.436,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
