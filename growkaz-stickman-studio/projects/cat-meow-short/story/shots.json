@@ -1,0 +1,626 @@
+{
+ "title": "Cats Only Meow At You",
+ "duration": 50.004,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.552,
+   "line": "Cats almost never meow",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 1.552,
+   "end": 3.593,
+   "line": "at other cats That sound",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open",
+     "meow": true
+    },
+    "cam": "pushClose",
+    "fx": "meow"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 3.593,
+   "end": 6.008,
+   "line": "It's only for you",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "shocked"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 6.008,
+   "end": 7.354,
+   "line": "Adult cats talk to each other",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "colony",
+    "cam": "push",
+    "fx": "scent"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 7.354,
+   "end": 10.758,
+   "line": "with smells body language and hisses",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 10.758,
+   "end": 12.799,
+   "line": "Meowing is mostly a kitten thing",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   }
+  },
+  {
+   "id": "s007",
+   "start": 12.799,
+   "end": 15.648,
+   "line": "It's how babies call their mom",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "kittens",
+    "mode": "nurse",
+    "cam": "pushClose",
+    "alt": true,
+    "cut": 1
+   }
+  },
+  {
+   "id": "s008",
+   "start": 15.648,
+   "end": 17.126,
+   "line": "But living with humans cats",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "confused"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 17.126,
+   "end": 19.588,
+   "line": "noticed something We're terrible with smells",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 19.588,
+   "end": 22.314,
+   "line": "but we react to sounds",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open",
+     "meow": true
+    },
+    "cam": "pushClose",
+    "fx": "meow"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 22.314,
+   "end": 28.188,
+   "line": "Feral cats barely meow at all But pet cats They can meow non stop",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "FERAL CATS",
+      0.12,
+      "rarely"
+     ],
+     [
+      "PET CATS",
+      0.8,
+      "ALL DAY"
+     ]
+    ],
+    "w": "barely"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 28.188,
+   "end": 30.135,
+   "line": "Some even hide a baby like cry inside",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 30.135,
+   "end": 33.414,
+   "line": "their purr so you can't ignore them",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "open",
+    "fx": "meowFace"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 33.414,
+   "end": 34.796,
+   "line": "And every cat builds its own",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "happy",
+     "meow": true
+    },
+    "cam": "push",
+    "fx": "meow"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 34.796,
+   "end": 36.946,
+   "line": "private language with its human Your cat's",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 36.946,
+   "end": 40.272,
+   "line": "meows mean something only you understand",
+   "scene": "room living  chest",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "chest",
+     "pose": "curl"
+    },
+    "cam": "pushClose",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 40.272,
+   "end": 42.051,
+   "line": "So when your cat meows at you",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "awe"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 42.051,
+   "end": 45.498,
+   "line": "it's speaking a language it invented just for you",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s019",
+   "start": 45.498,
+   "end": 50.004,
+   "line": "Follow Your cat would want you to",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Your cat's favorite meow?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 6.008,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "start": 6.008,
+   "end": 15.648,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 15.648,
+   "end": 22.314,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 22.314,
+   "end": 28.188,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 28.188,
+   "end": 33.414,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 33.414,
+   "end": 40.272,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 40.272,
+   "end": 45.498,
+   "mood": "mystery",
+   "intensity": 0.55
+  },
+  {
+   "start": 45.498,
+   "end": 50.004,
+   "mood": "sad",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
