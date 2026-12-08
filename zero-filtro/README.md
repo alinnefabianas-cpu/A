@@ -65,7 +65,7 @@ No Railway: *New Project → Deploy from GitHub*, *Root Directory* `zero-filtro`
 | `server/db.ts` | SQLite (módulo nativo do Node). Salva o estado de cada sala e o histórico de partidas encerradas. |
 | `src/` | React + TypeScript + Tailwind CSS. |
 
-Regras implementadas: 3 a 10 jogadores; 7 cartas na mão com reposição automática; juiz não joga e muda a cada rodada; 1 ponto por vitória; meta de pontos configurável (3, 5, 7, 10, 15); anfitrião controla início, reinício, volta ao lobby, remoção de jogadores e pode passar a vez do juiz; troca de mão custando 1 ponto (opcional); jogador pode desfazer a jogada antes de todos jogarem.
+Regras implementadas: 3 a 10 jogadores; 7 cartas na mão com reposição automática e 3 cartas renovadas por rodada (a jogada mais as mais antigas; o juiz troca as 3 mais antigas); juiz não joga e muda a cada rodada; 1 ponto por vitória; meta de pontos configurável (3, 5, 7, 10, 15); anfitrião controla início, reinício, volta ao lobby, remoção de jogadores e pode passar a vez do juiz; troca de mão custando 1 ponto (opcional); jogador pode desfazer a jogada antes de todos jogarem.
 
 Quedas e reconexão: a sessão fica salva no aparelho. Recarregar a página, perder o sinal ou bloquear a tela reconecta sozinho na mesma sala, com a mesma mão. Quem cai por mais de 15 s deixa de travar a rodada; juiz ausente por 45 s é substituído; anfitrião ausente por 30 s passa a coroa para outro jogador. Quem sai pelo botão "Sair" tem as cartas devolvidas e a partida continua (com menos de 2 jogadores ela termina).
 

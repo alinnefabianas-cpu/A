@@ -1,6 +1,8 @@
 export const MIN_PLAYERS = 3;
 export const MAX_PLAYERS = 10;
 export const HAND_SIZE = 7;
+/** Cartas trocadas por jogador a cada rodada (a jogada conta como uma). */
+export const CARDS_RENEWED_PER_ROUND = 3;
 export const POINTS_OPTIONS = [3, 5, 7, 10, 15] as const;
 
 export type Phase = 'lobby' | 'playing' | 'judging' | 'result' | 'gameover';
@@ -63,6 +65,8 @@ export interface GameState {
   whiteDiscard: number[];
   gameWinnerId: string | null;
   notice: string | null;
+  /** Quem trocou a mão inteira nesta rodada (não troca de novo na virada). */
+  freshHands?: string[];
   createdAt: number;
   updatedAt: number;
   version: number;

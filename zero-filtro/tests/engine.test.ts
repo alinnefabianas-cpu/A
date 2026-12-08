@@ -150,3 +150,38 @@ test('baralho é reembaralhado ao acabar', () => {
     assert.equal(new Set(all).size, all.length);
   }
 });
+
+test('cada um renova 3 cartas por rodada, inclusive o juiz', () => {
+  const s = setup(5, 1000);
+  G.startGame(s);
+  for (let r = 0; r < 40; r++) {
+    const before = new Map(s.players.map((p) => [p.id, [...p.hand]]));
+    const judge = s.judgeId!;
+    for (const p of nonJudges(s)) G.submitCard(s, p.id, p.hand[r % HAND_SIZE]);
+    G.reveal(s, judge, true);
+    G.pickWinner(s, judge, s.submissions[0].id);
+    G.nextRound(s);
+    for (const p of s.players) {
+      const old = before.get(p.id)!;
+      const kept = p.hand.filter((c) => old.includes(c));
+      assert.equal(p.hand.length, HAND_SIZE);
+      assert.equal(kept.length, HAND_SIZE - 3, `jogador ${p.id} (juiz: ${p.id === judge}) manteve ${kept.length}`);
+      // as que saíram (além da jogada) são as mais antigas
+      assert.deepEqual(kept, old.filter((c) => p.hand.includes(c)));
+    }
+  }
+});
+
+test('trocar a mão nunca devolve as cartas descartadas, mesmo com o baralho no fim', () => {
+  const s = setup(3, 1000);
+  G.startGame(s);
+  const [a] = nonJudges(s);
+  a.score = 5;
+  // baralho quase vazio: o resto já foi para o descarte
+  s.whiteDiscard = s.whiteDeck.slice(2);
+  s.whiteDeck = s.whiteDeck.slice(0, 2);
+  const old = [...a.hand];
+  G.swapHand(s, a.id);
+  assert.equal(a.hand.length, HAND_SIZE);
+  assert.equal(a.hand.filter((c) => old.includes(c)).length, 0);
+});

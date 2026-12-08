@@ -4,6 +4,7 @@
  */
 import { BLACK_CARDS, WHITE_CARDS } from './cards.ts';
 import {
+  CARDS_RENEWED_PER_ROUND,
   HAND_SIZE,
   MAX_PLAYERS,
   MIN_PLAYERS,
@@ -175,8 +176,37 @@ function startRound(s: GameState, rng: Rng) {
   s.revealed = 0;
   s.winnerSubmissionId = null;
   s.phase = 'playing';
+  s.freshHands = [];
   for (const p of s.players) refillHand(s, p, rng);
   touch(s);
+}
+
+/** Compra até n cartas novas ANTES de descartar as velhas, para elas não voltarem na hora. */
+function drawFresh(s: GameState, n: number, rng: Rng): number[] {
+  const fresh: number[] = [];
+  while (fresh.length < n) {
+    const c = drawWhite(s, rng);
+    if (c === null) break;
+    fresh.push(c);
+  }
+  return fresh;
+}
+
+/**
+ * Na virada da rodada, cada um troca CARDS_RENEWED_PER_ROUND cartas no total:
+ * quem jogou já trocou a carta jogada e troca mais as mais antigas; o juiz troca as mais antigas.
+ * A mão fica em ordem de chegada (índice 0 = carta mais antiga).
+ */
+function renewHands(s: GameState, played: Set<string>, rng: Rng) {
+  const skip = new Set(s.freshHands ?? []);
+  for (const p of s.players) {
+    if (skip.has(p.id)) continue;
+    const extra = Math.min(p.hand.length, CARDS_RENEWED_PER_ROUND - (played.has(p.id) ? 1 : 0));
+    if (extra <= 0) continue;
+    const fresh = drawFresh(s, extra, rng);
+    s.whiteDiscard.push(...p.hand.splice(0, fresh.length));
+    p.hand.push(...fresh);
+  }
 }
 
 function nextJudgeAfter(s: GameState, currentId: string | null): Player | null {
@@ -217,7 +247,8 @@ export function retractCard(s: GameState, playerId: string) {
     const drawn = p.hand.pop();
     if (drawn !== undefined) s.whiteDeck.push(drawn);
   }
-  p.hand.push(sub.card);
+  // a carta volta como "antiga" (ela já estava na mão antes da compra)
+  p.hand.unshift(sub.card);
   touch(s);
 }
 
@@ -264,6 +295,7 @@ export function pickWinner(s: GameState, judgeId: string, submissionId: string) 
 export function nextRound(s: GameState, rng: Rng = Math.random) {
   if (s.phase !== 'result') fail('A rodada ainda não terminou.');
   if (s.black !== null) s.blackDiscard.push(s.black);
+  const played = new Set(s.submissions.map((x) => x.playerId));
   for (const x of s.submissions) s.whiteDiscard.push(x.card);
   s.submissions = [];
   if (s.gameWinnerId) {
@@ -277,6 +309,7 @@ export function nextRound(s: GameState, rng: Rng = Math.random) {
   }
   s.judgeId = nextJudgeAfter(s, s.judgeId)?.id ?? null;
   s.notice = null;
+  renewHands(s, played, rng);
   startRound(s, rng);
 }
 
@@ -327,9 +360,11 @@ export function swapHand(s: GameState, playerId: string, rng: Rng = Math.random)
   if (s.submissions.some((x) => x.playerId === playerId)) fail('Você já jogou nesta rodada.');
   if (p.score < 1) fail('Você precisa de 1 ponto para trocar a mão.');
   p.score--;
+  const fresh = drawFresh(s, HAND_SIZE, rng);
   s.whiteDiscard.push(...p.hand);
-  p.hand = [];
+  p.hand = fresh;
   refillHand(s, p, rng);
+  (s.freshHands ??= []).push(p.id);
   touch(s);
 }
 

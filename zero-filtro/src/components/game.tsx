@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
-import type { PublicPlayer, PublicView } from '../../shared/types.ts';
+import { CARDS_RENEWED_PER_ROUND, type PublicPlayer, type PublicView } from '../../shared/types.ts';
 import { Avatar, BlackStrip, Button, Combo, Confetti, GameCard, Pill, Sheet, ask, cx, vibrate } from './ui.tsx';
 
 export interface GameActions {
@@ -171,6 +171,9 @@ export function PlayingPhase({ view, actions }: { view: PublicView; actions: Gam
   const myPlayer = playerById(view, me.id);
   const [selected, setSelected] = useState<number | null>(null);
   useEffect(() => setSelected(null), [view.round, me.submittedCard]);
+  // As cartas recém-chegadas (fim da mão) aparecem primeiro, com o selo NOVA.
+  const newCount = view.round > 1 ? Math.min(CARDS_RENEWED_PER_ROUND, me.hand.length) : 0;
+  const hand = newCount ? [...me.hand.slice(-newCount), ...me.hand.slice(0, -newCount)] : me.hand;
 
   if (isJudge) {
     return (
@@ -211,12 +214,17 @@ export function PlayingPhase({ view, actions }: { view: PublicView; actions: Gam
         Escolha a resposta <span className="font-bold text-acid">mais absurda</span> da sua mão
       </p>
       <div className="grid w-full max-w-4xl grid-cols-2 justify-items-center gap-x-3 gap-y-3 sm:grid-cols-3 sm:gap-y-5 md:grid-cols-4">
-        {me.hand.map((c, i) => (
+        {hand.map((c, i) => (
           <GameCard
             key={c}
             kind="white"
             card={c}
             size="fluid"
+            footer={
+              i < newCount ? (
+                <span className="rounded-md bg-hot px-1.5 py-0.5 tracking-wider text-white">Nova</span>
+              ) : undefined
+            }
             selected={selected === c}
             onClick={() => {
               setSelected(selected === c ? null : c);
@@ -504,7 +512,7 @@ export function RulesContent() {
         <b className="text-paper">3.</b> As respostas aparecem embaralhadas e anônimas. O juiz vira uma por uma, lê em voz alta e escolhe a mais engraçada.
       </p>
       <p>
-        <b className="text-paper">4.</b> Quem jogou a vencedora ganha <b className="text-acid">1 ponto</b>. O juiz passa para o próximo jogador e todos recompram até 7 cartas.
+        <b className="text-paper">4.</b> Quem jogou a vencedora ganha <b className="text-acid">1 ponto</b>. O juiz passa para o próximo jogador e cada um troca 3 cartas: a que jogou e as mais antigas da mão (o juiz troca as 3 mais antigas). As novas aparecem com o selo NOVA.
       </p>
       <p>
         <b className="text-paper">5.</b> Ganha quem chegar primeiro à pontuação definida. Mão ruim? Troque as 7 cartas por 1 ponto.
