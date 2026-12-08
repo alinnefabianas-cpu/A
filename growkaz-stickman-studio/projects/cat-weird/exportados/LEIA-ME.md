@@ -4,7 +4,7 @@ Estilo GrowKaz Stickman, paleta sakura, 1920x1080, 14:32, narração em inglês 
 
 | Arquivo | O que é |
 |---|---|
-| `12-weird-cat-behaviors-explained-stickman-EN.mp4` | Vídeo final (H.264 + AAC, ~41 MB) |
+| `12-weird-cat-behaviors-explained-stickman-EN.mp4` | Vídeo final (H.264 + AAC, ~45 MB) |
 | `thumb-cat-weird-A.jpg` | Thumbnail principal: "WHY DOES MY CAT DO THIS?" (gato no quadrado de fita) |
 | `thumb-cat-weird-B.jpg` | Thumbnail para teste A/B: "12 WEIRD CAT THINGS EXPLAINED" (close do gato) |
 | `cat-weird-captions-EN.srt` | Legendas em inglês |
