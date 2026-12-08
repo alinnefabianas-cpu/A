@@ -13,7 +13,7 @@ import {
   playerById,
   type GameActions,
 } from '../components/game.tsx';
-import { AVATARS, Avatar, Button, Pill, Sheet, cx } from '../components/ui.tsx';
+import { AVATARS, Avatar, Button, Pill, Sheet, ask, cx, saveLocal } from '../components/ui.tsx';
 import type { ConnStatus } from '../online/useOnline.ts';
 
 /* ---------- Perfil (nome + avatar) ---------- */
@@ -60,7 +60,7 @@ export function OnlineEntry({
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!profile.name.trim()) return;
-    localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
+    saveLocal(PROFILE_KEY, profile);
     setBusy(true);
     await onEnter(tab, { ...profile, code });
     setBusy(false);
@@ -204,7 +204,7 @@ function Lobby({ view, call, onLeave }: { view: PublicView; call: (ev: string, p
                   ) : (
                     isHost && (
                       <button
-                        onClick={() => confirm(`Remover ${p.name} da sala?`) && call('room:kick', { playerId: p.id })}
+                        onClick={() => ask(`Remover ${p.name} da sala?`) && call('room:kick', { playerId: p.id })}
                         className="rounded-full px-2 py-1 text-xs text-paper/40 hover:bg-hot/10 hover:text-hot"
                       >
                         remover
@@ -306,7 +306,7 @@ export function OnlineGame({
   };
 
   const leave = () => {
-    if (confirm('Sair da sala? Você perde sua mão e seus pontos.')) onLeave();
+    if (ask('Sair da sala? Você perde sua mão e seus pontos.')) onLeave();
   };
 
   const banner =
@@ -399,7 +399,7 @@ export function OnlineGame({
               <Button
                 variant="outline"
                 onClick={() => {
-                  if (confirm('Reiniciar a partida? O placar volta a zero.')) {
+                  if (ask('Reiniciar a partida? O placar volta a zero.')) {
                     setMenu(false);
                     call('game:restart');
                   }
@@ -410,7 +410,7 @@ export function OnlineGame({
               <Button
                 variant="outline"
                 onClick={() => {
-                  if (confirm('Voltar todos para o lobby? O placar volta a zero.')) {
+                  if (ask('Voltar todos para o lobby? O placar volta a zero.')) {
                     setMenu(false);
                     call('game:lobby');
                   }

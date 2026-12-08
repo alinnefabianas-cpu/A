@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { PublicPlayer, PublicView } from '../../shared/types.ts';
-import { Avatar, BlackStrip, Button, Combo, Confetti, GameCard, Pill, Sheet, cx, vibrate } from './ui.tsx';
+import { Avatar, BlackStrip, Button, Combo, Confetti, GameCard, Pill, Sheet, ask, cx, vibrate } from './ui.tsx';
 
 export interface GameActions {
   submit: (card: number) => void;
@@ -233,7 +233,7 @@ export function PlayingPhase({ view, actions }: { view: PublicView; actions: Gam
           size="sm"
           disabled={(myPlayer?.score ?? 0) < 1}
           onClick={() => {
-            if (confirm('Trocar as 7 cartas da mão por novas? Custa 1 ponto.')) actions.swapHand();
+            if (ask('Trocar as 7 cartas da mão por novas? Custa 1 ponto.')) actions.swapHand();
           }}
         >
           🔁 Trocar mão inteira (−1 ponto)

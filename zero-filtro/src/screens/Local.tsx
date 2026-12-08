@@ -13,7 +13,7 @@ import {
   playerById,
   type GameActions,
 } from '../components/game.tsx';
-import { AVATARS, Avatar, Button, GameCard, Pill, Sheet, cx } from '../components/ui.tsx';
+import { AVATARS, Avatar, Button, GameCard, Pill, Sheet, ask, cx, saveLocal } from '../components/ui.tsx';
 
 const LOCAL_KEY = 'zf-local';
 const LOCAL_SETUP_KEY = 'zf-local-setup';
@@ -26,7 +26,13 @@ export const loadLocalGame = (): GameState | null => {
     return null;
   }
 };
-export const clearLocalGame = () => localStorage.removeItem(LOCAL_KEY);
+export const clearLocalGame = () => {
+  try {
+    localStorage.removeItem(LOCAL_KEY);
+  } catch {
+    /* indisponível */
+  }
+};
 
 /* ---------- Configuração ---------- */
 interface SetupPlayer {
@@ -59,7 +65,7 @@ export function LocalSetup({ onBack, onStart }: { onBack: () => void; onStart: (
     const names = filled.map((p) => p.name.trim().toLowerCase());
     if (filled.length < MIN_PLAYERS) return setError(`Coloque pelo menos ${MIN_PLAYERS} nomes.`);
     if (new Set(names).size !== names.length) return setError('Tem nome repetido. Use apelidos diferentes.');
-    localStorage.setItem(LOCAL_SETUP_KEY, JSON.stringify({ players: filled }));
+    saveLocal(LOCAL_SETUP_KEY, { players: filled });
     const s = G.createGame('LOCAL', 'local', { pointsToWin: points, allowHandSwap: swap });
     filled.forEach((p, i) => G.addPlayer(s, { id: `p${i}`, name: p.name, avatar: p.avatar }));
     G.startGame(s);
@@ -168,7 +174,7 @@ export function LocalGame({
   const [rules, setRules] = useState(false);
 
   useEffect(() => {
-    localStorage.setItem(LOCAL_KEY, JSON.stringify(state));
+    saveLocal(LOCAL_KEY, state);
   }, [state]);
   useEffect(() => {
     setJudgeReady(false);
@@ -337,7 +343,7 @@ export function LocalGame({
           <Button
             variant="outline"
             onClick={() => {
-              if (confirm('Reiniciar a partida? O placar volta a zero.')) {
+              if (ask('Reiniciar a partida? O placar volta a zero.')) {
                 setMenu(false);
                 apply((s) => {
                   s.phase = 'gameover';

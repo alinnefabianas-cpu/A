@@ -18,13 +18,17 @@ export const loadSession = (): Session | null => {
   }
 };
 const saveSession = (s: Session | null) => {
-  if (s) localStorage.setItem(SESSION_KEY, JSON.stringify(s));
-  else localStorage.removeItem(SESSION_KEY);
+  try {
+    if (s) localStorage.setItem(SESSION_KEY, JSON.stringify(s));
+    else localStorage.removeItem(SESSION_KEY);
+  } catch {
+    /* indisponível */
+  }
 };
 
 let socketSingleton: Socket | null = null;
 function getSocket() {
-  socketSingleton ??= io({ autoConnect: true, reconnection: true, reconnectionDelay: 500, reconnectionDelayMax: 3000 });
+  socketSingleton ??= io({ autoConnect: import.meta.env.VITE_STANDALONE !== '1', reconnection: true, reconnectionDelay: 500, reconnectionDelayMax: 3000 });
   return socketSingleton;
 }
 

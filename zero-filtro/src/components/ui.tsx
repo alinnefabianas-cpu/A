@@ -323,3 +323,24 @@ export const vibrate = (pattern: number | number[]) => {
     /* sem suporte */
   }
 };
+
+/** Versão de arquivo único (sem servidor): só o modo presencial. */
+export const STANDALONE = import.meta.env.VITE_STANDALONE === '1';
+
+/** Confirmação; onde diálogos são bloqueados (versão de arquivo único), segue direto. */
+export const ask = (msg: string) => {
+  if (STANDALONE) return true;
+  try {
+    return window.confirm(msg);
+  } catch {
+    return true;
+  }
+};
+
+export const saveLocal = (key: string, value: unknown) => {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    /* armazenamento indisponível */
+  }
+};

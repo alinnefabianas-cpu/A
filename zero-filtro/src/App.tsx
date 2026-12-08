@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { GameState } from '../shared/types.ts';
-import { Toast } from './components/ui.tsx';
+import { STANDALONE, Sheet, Toast } from './components/ui.tsx';
 import { useOnline } from './online/useOnline.ts';
 import { Home, ModeSelect } from './screens/Home.tsx';
 import { LocalGame, LocalSetup, clearLocalGame, loadLocalGame } from './screens/Local.tsx';
@@ -16,12 +16,14 @@ export function App() {
   const online = useOnline(notify);
   const [urlCode] = useState(codeFromUrl);
   const [screen, setScreen] = useState<Screen>(() => (urlCode || online.session ? 'online' : 'home'));
+  const [onlineInfo, setOnlineInfo] = useState(false);
   const [localGame, setLocalGame] = useState<GameState | null>(loadLocalGame);
 
   // mantém a URL com o código da sala (recarregar a página volta para a sala)
   useEffect(() => {
     const code = online.view?.code;
     const url = code ? `/?sala=${code}` : '/';
+    if (STANDALONE) return;
     if (screen === 'online' && code && location.search !== `?sala=${code}`) history.replaceState(null, '', url);
     if (screen !== 'online' && location.search) history.replaceState(null, '', '/');
   }, [online.view?.code, screen]);
@@ -49,7 +51,7 @@ export function App() {
       content = <Home onPlay={() => setScreen('mode')} resume={resume} />;
       break;
     case 'mode':
-      content = <ModeSelect onBack={() => setScreen('home')} onLocal={() => setScreen(localGame ? 'local' : 'local-setup')} onOnline={() => setScreen('online')} />;
+      content = <ModeSelect onBack={() => setScreen('home')} onLocal={() => setScreen(localGame ? 'local' : 'local-setup')} onOnline={() => (STANDALONE ? setOnlineInfo(true) : setScreen('online'))} />;
       break;
     case 'online':
       if (online.session && online.view) {
@@ -112,6 +114,12 @@ export function App() {
     <>
       {content}
       <Toast message={toast} onDone={() => setToast(null)} />
+      <Sheet open={onlineInfo} onClose={() => setOnlineInfo(false)} title="Modo online">
+        <p className="text-sm leading-relaxed text-paper/80">
+          Esta é a versão de teste, que roda só no navegador. O modo online precisa do servidor do jogo publicado (por exemplo, no Render) para os celulares
+          conversarem entre si. Enquanto isso, teste tudo no modo <b className="text-acid">Mesmo celular</b>.
+        </p>
+      </Sheet>
     </>
   );
 }
