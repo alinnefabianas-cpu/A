@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { BLACK_CARDS, WHITE_CARDS } from '../../shared/cards.ts';
+import { LOCAL_ONLY, NO_DIALOGS } from '../config.ts';
 
 export const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(' ');
 
@@ -75,8 +76,15 @@ export function Avatar({
 }
 
 /* ---------- Cartas ---------- */
-export const blackText = (i: number | null) => (i === null ? '' : (BLACK_CARDS[i] ?? '???'));
-export const whiteText = (i: number | null) => (i === null ? '' : (WHITE_CARDS[i] ?? '???'));
+/** Textos enviados pelo servidor (modo online): têm prioridade sobre o baralho embutido. */
+const serverTexts = { black: new Map<number, string>(), white: new Map<number, string>() };
+export function registerTexts(t: { black: Record<number, string>; white: Record<number, string> } | undefined) {
+  if (!t) return;
+  for (const [k, v] of Object.entries(t.black)) serverTexts.black.set(Number(k), v);
+  for (const [k, v] of Object.entries(t.white)) serverTexts.white.set(Number(k), v);
+}
+export const blackText = (i: number | null) => (i === null ? '' : (serverTexts.black.get(i) ?? BLACK_CARDS[i] ?? '???'));
+export const whiteText = (i: number | null) => (i === null ? '' : (serverTexts.white.get(i) ?? WHITE_CARDS[i] ?? '???'));
 
 function BlackCardText({ text }: { text: string }) {
   const parts = text.split('____');
@@ -295,7 +303,7 @@ export function Toast({ message, onDone }: { message: string | null; onDone: () 
   }, [message, onDone]);
   if (!message) return null;
   return (
-    <div className="pointer-events-none fixed inset-x-0 top-4 z-[60] flex justify-center px-4" role="status">
+    <div className="pointer-events-none fixed inset-x-0 top-[calc(env(safe-area-inset-top)+1rem)] z-[60] flex justify-center px-4" role="status">
       <div className="anim-pop rounded-full border border-white/10 bg-smoke/95 px-5 py-3 text-sm font-semibold shadow-2xl backdrop-blur">
         {message}
       </div>
@@ -324,12 +332,12 @@ export const vibrate = (pattern: number | number[]) => {
   }
 };
 
-/** Versão de arquivo único (sem servidor): só o modo presencial. */
-export const STANDALONE = import.meta.env.VITE_STANDALONE === '1';
+/** Sem servidor: só o modo presencial. */
+export const STANDALONE = LOCAL_ONLY;
 
-/** Confirmação; onde diálogos são bloqueados (versão de arquivo único), segue direto. */
+/** Confirmação; onde diálogos são bloqueados (página do claude.ai), segue direto. */
 export const ask = (msg: string) => {
-  if (STANDALONE) return true;
+  if (NO_DIALOGS) return true;
   try {
     return window.confirm(msg);
   } catch {

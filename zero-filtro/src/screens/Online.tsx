@@ -15,6 +15,7 @@ import {
 } from '../components/game.tsx';
 import { AVATARS, Avatar, Button, Pill, Sheet, ask, cx, saveLocal } from '../components/ui.tsx';
 import type { ConnStatus } from '../online/useOnline.ts';
+import { PUBLIC_URL } from '../config.ts';
 
 /* ---------- Perfil (nome + avatar) ---------- */
 const PROFILE_KEY = 'zf-profile';
@@ -137,7 +138,7 @@ export function OnlineEntry({
 /* ---------- Lobby ---------- */
 function Lobby({ view, call, onLeave }: { view: PublicView; call: (ev: string, p?: unknown) => Promise<unknown>; onLeave: () => void }) {
   const isHost = view.hostId === view.me?.id;
-  const link = `${location.origin}/?sala=${view.code}`;
+  const link = `${PUBLIC_URL}/?sala=${view.code}`;
   const [qr, setQr] = useState('');
   const [copied, setCopied] = useState(false);
   useEffect(() => {

@@ -55,6 +55,17 @@ docker run -p 3001:3001 -v zf-data:/data zero-filtro
 
 No Railway: *New Project → Deploy from GitHub*, *Root Directory* `zero-filtro`; ele detecta o Dockerfile. Adicione um volume em `/data` para o banco persistir.
 
+## App de iPhone (App Store)
+
+A pasta `ios/` tem o projeto do app (Capacitor). Para gerar e enviar para a Apple você precisa de um Mac com Xcode e de uma conta Apple Developer. O passo a passo completo, com os textos da loja prontos, está em **[APP-STORE.md](APP-STORE.md)**. Resumo:
+
+```bash
+VITE_SERVER_URL=https://SEU-ENDERECO npm run build:ios   # monta o app apontando para o servidor
+npx cap open ios                                         # abre no Xcode
+```
+
+Ícone e capturas de tela para a loja ficam em `app-store/`. A política de privacidade fica em `public/privacidade.html` (publicada junto com o servidor).
+
 ## Como funciona
 
 | Pasta | O que tem |

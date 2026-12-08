@@ -56,17 +56,11 @@ export class RoomStore {
     this.db.prepare('DELETE FROM rooms WHERE updated_at <= ?').run(Date.now() - maxAgeMs);
   }
 
+  /** Estatística anônima: nenhum nome de jogador é guardado depois que a sala expira. */
   recordFinished(s: GameState) {
-    const winner = s.players.find((p) => p.id === s.gameWinnerId)?.name ?? null;
     this.db
       .prepare('INSERT INTO finished_games (code, winner, rounds, players, finished_at) VALUES (?, ?, ?, ?, ?)')
-      .run(
-        s.code,
-        winner,
-        s.history.length,
-        JSON.stringify(s.players.map((p) => ({ name: p.name, score: p.score }))),
-        Date.now(),
-      );
+      .run('', null, s.history.length, JSON.stringify({ count: s.players.length }), Date.now());
   }
 
   stats() {

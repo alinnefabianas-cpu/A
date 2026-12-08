@@ -1,0 +1,23 @@
+{
+  "appId": "com.zerofiltro.app",
+  "appName": "Zero Filtro",
+  "webDir": "dist/app",
+  "backgroundColor": "#0c0a0f",
+  "ios": {
+    "backgroundColor": "#0c0a0f",
+    "contentInset": "never",
+    "scheme": "Zero Filtro"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "launchAutoHide": false,
+      "backgroundColor": "#0c0a0f",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "overlaysWebView": true
+    }
+  }
+}

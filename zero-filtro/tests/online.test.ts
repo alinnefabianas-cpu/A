@@ -91,15 +91,23 @@ test('partida online completa com 4 celulares, segredo das cartas e reconexão',
     // cada um só enxerga a própria mão
     for (const c of all) {
       assert.equal(c.view!.me!.hand.length, 7);
+      const keys = new Set(Object.keys(c.view!.texts!.white).map(Number));
+      const allowed = new Set([...c.view!.me!.hand, ...c.view!.history.flatMap((h) => h.entries.map((e) => e.card))]);
+      assert.ok(c.view!.me!.hand.every((x) => keys.has(x)), 'textos da mão presentes');
+      assert.ok([...keys].every((x) => allowed.has(x)), 'nenhum texto além da mão e do histórico');
       assert.equal(JSON.stringify(c.view).includes('"token"'), false);
     }
 
+    const played: number[] = [];
     for (const c of players) {
+      played.push(c.view!.me!.hand[0]);
       const r = await c.emit('game:submit', { card: c.view!.me!.hand[0] });
       assert.equal(r.ok, true, r.error);
     }
     const jv = await judge.until((v) => v.phase === 'judging');
     assert.equal(jv.submissions.length, 3);
+    // o texto das cartas jogadas não vem junto enquanto estão viradas
+    assert.ok(played.every((x) => !(x in jv.texts!.white)), 'texto das cartas viradas não vaza');
     assert.ok(jv.submissions.every((s) => s.card === null && s.playerId === null));
 
     // revelação sincronizada para todos

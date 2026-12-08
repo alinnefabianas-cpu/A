@@ -116,8 +116,8 @@ export function App() {
       <Toast message={toast} onDone={() => setToast(null)} />
       <Sheet open={onlineInfo} onClose={() => setOnlineInfo(false)} title="Modo online">
         <p className="text-sm leading-relaxed text-paper/80">
-          Esta é a versão de teste, que roda só no navegador. O modo online precisa do servidor do jogo publicado (por exemplo, no Render) para os celulares
-          conversarem entre si. Enquanto isso, teste tudo no modo <b className="text-acid">Mesmo celular</b>.
+          O modo online ainda não está disponível nesta versão: ele precisa do servidor do jogo para os celulares conversarem entre si. Enquanto isso, jogue no
+          modo <b className="text-acid">Mesmo celular</b>.
         </p>
       </Sheet>
     </>

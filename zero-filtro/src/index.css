@@ -204,6 +204,13 @@
   padding-bottom: max(1rem, env(safe-area-inset-bottom));
 }
 
+/* Telas sem cabeçalho (início, modos, lobby…): espaço para o notch do iPhone.
+   Fora de @layer, para valer sobre o py-* dessas telas. */
+#root > main {
+  padding-top: max(1.5rem, calc(env(safe-area-inset-top) + 0.75rem));
+  padding-bottom: max(1.5rem, calc(env(safe-area-inset-bottom) + 0.75rem));
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

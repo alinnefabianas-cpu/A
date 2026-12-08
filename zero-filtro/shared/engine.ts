@@ -493,6 +493,29 @@ export function viewFor(s: GameState, playerId: string | null): PublicView {
     gameWinnerId: s.gameWinnerId,
     notice: s.notice,
     version: s.version,
+    texts: s.mode === 'online' ? collectTexts(s, me?.hand ?? []) : undefined,
     me: me ? { id: me.id, hand: [...me.hand], submittedCard: mySub?.card ?? null } : null,
   };
+}
+
+/** Textos das cartas que aparecem numa visão (só as que o jogador pode ver). */
+function collectTexts(s: GameState, hand: number[]) {
+  const black: Record<number, string> = {};
+  const white: Record<number, string> = {};
+  const b = (i: number | null) => {
+    if (i !== null && BLACK_CARDS[i] !== undefined) black[i] = BLACK_CARDS[i];
+  };
+  const w = (i: number | null) => {
+    if (i !== null && WHITE_CARDS[i] !== undefined) white[i] = WHITE_CARDS[i];
+  };
+  b(s.black);
+  hand.forEach(w);
+  const showOwners = s.phase === 'result' || s.phase === 'gameover';
+  if (s.phase !== 'playing') s.submissions.forEach((x, i) => (showOwners || i < s.revealed) && w(x.card));
+  for (const h of s.history) {
+    b(h.black);
+    w(h.winningCard);
+    h.entries.forEach((e) => w(e.card));
+  }
+  return { black, white };
 }

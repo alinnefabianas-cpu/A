@@ -28,7 +28,7 @@ export function GameHeader({
   const judge = playerById(view, view.judgeId);
   const me = playerById(view, view.me?.id);
   return (
-    <header className="sticky top-0 z-30 border-b border-white/5 bg-ink/80 backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b border-white/5 bg-ink/80 pt-[env(safe-area-inset-top)] backdrop-blur-md">
       <div className="mx-auto flex max-w-5xl items-center gap-2 px-3 py-2.5 sm:px-5">
         {left}
         <div className="ml-1 hidden items-center gap-2 sm:flex">

@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { io, type Socket } from 'socket.io-client';
 import type { PublicView } from '../../shared/types.ts';
+import { LOCAL_ONLY, SERVER_URL } from '../config.ts';
+import { registerTexts } from '../components/ui.tsx';
 
 const SESSION_KEY = 'zf-session';
 
@@ -28,7 +30,9 @@ const saveSession = (s: Session | null) => {
 
 let socketSingleton: Socket | null = null;
 function getSocket() {
-  socketSingleton ??= io({ autoConnect: import.meta.env.VITE_STANDALONE !== '1', reconnection: true, reconnectionDelay: 500, reconnectionDelayMax: 3000 });
+  socketSingleton ??= io(SERVER_URL || undefined, {
+    autoConnect: !LOCAL_ONLY,
+    transports: ['websocket', 'polling'], reconnection: true, reconnectionDelay: 500, reconnectionDelayMax: 3000 });
   return socketSingleton;
 }
 
@@ -68,7 +72,10 @@ export function useOnline(onError: (msg: string) => void) {
       rejoin();
     };
     const onDisconnect = () => setStatus('offline');
-    const onState = (v: PublicView) => setView(v);
+    const onState = (v: PublicView) => {
+      registerTexts(v.texts);
+      setView(v);
+    };
     const onKicked = ({ reason }: { reason: string }) => {
       saveSession(null);
       setSession(null);

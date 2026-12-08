@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 
 const out = 'dist/standalone';
-execSync(`npx vite build --base ./ --outDir ${out}`, { stdio: 'inherit', env: { ...process.env, VITE_STANDALONE: '1' } });
+execSync(`npx vite build --base ./ --outDir ${out}`, { stdio: 'inherit', env: { ...process.env, VITE_STANDALONE: '1', VITE_NO_DIALOGS: '1' } });
 const assets = path.join(out, 'assets');
 let html = readFileSync(path.join(out, 'index.html'), 'utf8');
 const files = readdirSync(assets);

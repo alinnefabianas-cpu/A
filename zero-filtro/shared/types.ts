@@ -114,6 +114,9 @@ export interface PublicView {
   gameWinnerId: string | null;
   notice: string | null;
   version: number;
+  /** Texto de cada carta citada nesta visão, para o app mostrar o texto do servidor
+   *  mesmo que o baralho embutido nele seja de outra versão. */
+  texts?: { black: Record<number, string>; white: Record<number, string> };
   me: {
     id: string;
     hand: number[];
