@@ -473,4 +473,8 @@ export const WHITE_CARDS: string[] = [
   'Um peixe dourado que já viu três divórcios.',
   'A dança do acasalamento de um contador.',
   'Um testamento que deixa tudo para o papagaio.',
+  'Um divórcio em que a única coisa disputada é a senha do Netflix.',
+  'Um velório patrocinado por uma marca de energético.',
+  'Um plano de fuga elaborado por uma galinha com MBA.',
+  'Um advogado que representa exclusivamente pessoas culpadas.',
 ];
