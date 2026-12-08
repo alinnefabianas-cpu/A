@@ -265,8 +265,7 @@ t(11, "This is called petting induced aggression, and it's very common. Your cat
 t(11, "Cats are very sensitive to touch, and repeated stroking in the same spot can go from pleasant to irritating, and then to overwhelming.",
   BP('touchMap'))
 t(11, "But your cat almost always warns you first. Watch for a twitching tail, ears turning sideways, skin rippling on the back, or a sudden stop in purring.",
-  BP('warning2'),
-  CF('smug'))
+  BP('biteSigns'))
 t(11, "When you see those signs, stop petting, and let your cat decide what happens next. Short sessions of petting on the cheeks and chin usually work best.",
   R(human={'pose': 'sit', 'expr': 'smile'}, cat={'mode': 'floor', 'pose': 'rub', 'expr': 'happy'}, cam='push'))
 

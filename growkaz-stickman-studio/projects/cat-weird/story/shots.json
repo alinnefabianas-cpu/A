@@ -4486,9 +4486,9 @@
   {
    "id": "s170",
    "start": 742.228,
-   "end": 746.752,
-   "line": "But your cat almost always warns you first Watch for a twitching tail ears",
-   "scene": "bp  warning2",
+   "end": 752.138,
+   "line": "But your cat almost always warns you first Watch for a twitching tail ears turning sideways skin rippling on the back or a sudden stop in purring",
+   "scene": "bp  biteSigns",
    "set": null,
    "bars": "none",
    "in": {
@@ -4503,29 +4503,11 @@
    ],
    "params": {
     "tpl": "bp",
-    "diagram": "warning2"
+    "diagram": "biteSigns"
    }
   },
   {
    "id": "s171",
-   "start": 746.752,
-   "end": 752.138,
-   "line": "turning sideways skin rippling on the back or a sudden stop in purring",
-   "scene": "catface living",
-   "set": "living",
-   "bars": null,
-   "in": {
-    "type": "cut"
-   },
-   "sfx": [],
-   "params": {
-    "tpl": "catface",
-    "set": "living",
-    "expr": "smug"
-   }
-  },
-  {
-   "id": "s172",
    "start": 752.138,
    "end": 755.13,
    "line": "When you see those signs stop petting and let",
@@ -4558,7 +4540,7 @@
    }
   },
   {
-   "id": "s173",
+   "id": "s172",
    "start": 755.13,
    "end": 758.365,
    "line": "your cat decide what happens next Short sessions",
@@ -4590,7 +4572,7 @@
    }
   },
   {
-   "id": "s174",
+   "id": "s173",
    "start": 758.365,
    "end": 761.904,
    "line": "of petting on the cheeks and chin usually work best",
@@ -4623,7 +4605,7 @@
    }
   },
   {
-   "id": "s175",
+   "id": "s174",
    "start": 761.904,
    "end": 764.447,
    "line": "Every cat has a different limit Some love",
@@ -4656,7 +4638,7 @@
    }
   },
   {
-   "id": "s176",
+   "id": "s175",
    "start": 764.447,
    "end": 768.25,
    "line": "long petting sessions Others only want a few strokes",
@@ -4688,7 +4670,7 @@
    }
   },
   {
-   "id": "s177",
+   "id": "s176",
    "start": 768.25,
    "end": 774.858,
    "line": "Count how many your cat enjoys before the warning signs appear and stop just before that number",
@@ -4706,7 +4688,7 @@
    }
   },
   {
-   "id": "s178",
+   "id": "s177",
    "start": 774.858,
    "end": 778.744,
    "line": "And weird thing number twelve the butt in your face",
@@ -4733,7 +4715,7 @@
    }
   },
   {
-   "id": "s179",
+   "id": "s178",
    "start": 778.744,
    "end": 783.292,
    "line": "You're relaxing on the sofa and your cat walks over turns around",
@@ -4765,7 +4747,7 @@
    }
   },
   {
-   "id": "s180",
+   "id": "s179",
    "start": 783.292,
    "end": 787.166,
    "line": "lifts its tail and puts its rear end right in your face",
@@ -4783,7 +4765,7 @@
    }
   },
   {
-   "id": "s181",
+   "id": "s180",
    "start": 787.166,
    "end": 791.124,
    "line": "As rude as it feels this is actually a compliment",
@@ -4801,7 +4783,7 @@
    }
   },
   {
-   "id": "s182",
+   "id": "s181",
    "start": 791.124,
    "end": 795.353,
    "line": "When two friendly cats meet they sniff each other's faces and then each other's",
@@ -4825,7 +4807,7 @@
    }
   },
   {
-   "id": "s183",
+   "id": "s182",
    "start": 795.353,
    "end": 801.058,
    "line": "rear ends Glands back there carry a chemical ID card like a name tag",
@@ -4849,7 +4831,7 @@
    }
   },
   {
-   "id": "s184",
+   "id": "s183",
    "start": 801.058,
    "end": 803.784,
    "line": "A raised tail is one of the clearest friendly signals",
@@ -4882,7 +4864,7 @@
    }
   },
   {
-   "id": "s185",
+   "id": "s184",
    "start": 803.784,
    "end": 806.261,
    "line": "a cat can give Cats that are scared or",
@@ -4914,7 +4896,7 @@
    }
   },
   {
-   "id": "s186",
+   "id": "s185",
    "start": 806.261,
    "end": 809.984,
    "line": "unsure keep their tail low and their rear end hidden",
@@ -4947,7 +4929,7 @@
    }
   },
   {
-   "id": "s187",
+   "id": "s186",
    "start": 809.984,
    "end": 812.963,
    "line": "Some cats even do it with their tail curled at the tip",
@@ -4977,7 +4959,7 @@
    }
   },
   {
-   "id": "s188",
+   "id": "s187",
    "start": 812.963,
    "end": 817.398,
    "line": "like a question mark That little hook is an extra happy hello",
@@ -5006,7 +4988,7 @@
    }
   },
   {
-   "id": "s189",
+   "id": "s188",
    "start": 817.398,
    "end": 821.401,
    "line": "So when your cat shows you its butt it's saying I trust you",
@@ -5024,7 +5006,7 @@
    }
   },
   {
-   "id": "s190",
+   "id": "s189",
    "start": 821.401,
    "end": 826.084,
    "line": "and you're welcome to check my ID You don't have to accept the offer",
@@ -5062,7 +5044,7 @@
    }
   },
   {
-   "id": "s191",
+   "id": "s190",
    "start": 826.084,
    "end": 830.116,
    "line": "It also goes back to kittenhood Kittens lift their tails so their mother can",
@@ -5079,7 +5061,7 @@
    }
   },
   {
-   "id": "s192",
+   "id": "s191",
    "start": 830.116,
    "end": 835.318,
    "line": "clean them and some adult cats may still offer you the same trust",
@@ -5097,7 +5079,7 @@
    }
   },
   {
-   "id": "s193",
+   "id": "s192",
    "start": 835.318,
    "end": 839.18,
    "line": "So here's what all twelve weird behaviors have in common",
@@ -5120,7 +5102,7 @@
    }
   },
   {
-   "id": "s194",
+   "id": "s193",
    "start": 839.18,
    "end": 841.693,
    "line": "Your cat is a tiny wild hunter living",
@@ -5147,7 +5129,7 @@
    }
   },
   {
-   "id": "s195",
+   "id": "s194",
    "start": 841.693,
    "end": 844.369,
    "line": "in a human world Kneading bunting",
@@ -5174,7 +5156,7 @@
    }
   },
   {
-   "id": "s196",
+   "id": "s195",
    "start": 844.369,
    "end": 847.787,
    "line": "and bringing gifts come from family life Pushing things",
@@ -5202,7 +5184,7 @@
    }
   },
   {
-   "id": "s197",
+   "id": "s196",
    "start": 847.787,
    "end": 850.938,
    "line": "chattering and zoomies come from the hunt",
@@ -5229,7 +5211,7 @@
    }
   },
   {
-   "id": "s198",
+   "id": "s197",
    "start": 850.938,
    "end": 855.379,
    "line": "And the slow blink the love bite and even the butt in your face are all",
@@ -5247,7 +5229,7 @@
    }
   },
   {
-   "id": "s199",
+   "id": "s198",
    "start": 855.379,
    "end": 860.584,
    "line": "your cat's way of talking to you in a language we're only starting to understand",
@@ -5285,7 +5267,7 @@
    }
   },
   {
-   "id": "s200",
+   "id": "s199",
    "start": 860.584,
    "end": 864.23,
    "line": "Your cat isn't weird It's just being a cat",
@@ -5313,7 +5295,7 @@
    }
   },
   {
-   "id": "s201",
+   "id": "s200",
    "start": 864.23,
    "end": 872.436,
    "line": "Which of these twelve does your cat do the most Tell me in the comments and subscribe for more cat science",

@@ -423,6 +423,12 @@ function bp(g, t, info, P) {
         items.forEach(([s0, w], i) => { const t0 = T(w, 0.8 + i * 0.7), a = A(t0), y = E.H * (0.26 + i * 0.16), x = E.W * 0.33; ring(g, x, y, 34, 4, a > 0.5 ? acc : alpha(c, 0.5)); if (a > 0.5) seg(g, [[x - 14, y], [x - 2, y + 12], [x + 18, y - 14]], 6, acc); label(g, s0, x + 70, y, Math.max(0.3, a), a > 0.5 ? cream : c, 'left'); });
         lineCat(g, E.W * 0.76, E.H * 0.78, 2.4, gold, 'stand');
         break; }
+      case 'biteSigns': { g.save(); { const k0 = V(1, 1.4); g.translate(E.W / 2, E.H / 2); g.scale(k0, k0); g.translate(-E.W / 2, -E.H / 2); }
+        const items = [['TAIL TWITCHING', 'twitching'], ['EARS SIDEWAYS', 'ears'], ['SKIN RIPPLING', 'rippling'], ['PURRING STOPS', 'purring']];
+        label(g, 'WARNING SIGNS', E.W / 2, E.H * V(0.12, 0.2), A(0.1), acc);
+        items.forEach(([s0, w], i) => { const t0 = T(w, w === 'purring' ? info.dur * 0.92 : 0.8 + i * 0.7), a = A(t0), y = E.H * (V(0.28, 0.27) + i * V(0.15, 0.12)), x = E.W * V(0.3, 0.24); ring(g, x, y, 34, 4, a > 0.5 ? acc : alpha(c, 0.5)); if (a > 0.5) seg(g, [[x - 14, y], [x - 2, y + 12], [x + 18, y - 14]], 6, acc); label(g, s0, x + 70, y, Math.max(0.3, a), a > 0.5 ? cream : c, 'left'); });
+        g.restore(); if (V(1, 0)) lineCat(g, E.W * 0.76, E.H * 0.82, 2.4, gold, 'sit');
+        break; }
       case 'blinkEyes': {
         const cx = E.W / 2, cy = E.H * 0.45, ex = V(220, 160), er = V(110, 90);
         const ph = (t % 2.4) / 2.4, close = ph < 0.25 ? 0 : ph < 0.55 ? (ph - 0.25) / 0.3 : ph < 0.75 ? 1 : 1 - (ph - 0.75) / 0.25;
@@ -461,14 +467,14 @@ function bp(g, t, info, P) {
         label(g, '2021 STUDY', cx, cy - half - V(130, 160), A(0.3), gold);
         if (P.catIn) { const k = A(T('sat', 2.6), 0.5); if (k > 0) lineCat(g, cx + 20, cy + half * 0.6, V(2.4, 2.6) * (0.8 + 0.2 * k), gold, 'sit'); }
         break; }
-      case 'petMeter': {
+      case 'petMeter': { g.save(); { const k0 = V(1, 1.5); g.translate(E.W / 2, E.H / 2); g.scale(k0, k0); g.translate(-E.W / 2, -E.H / 2); }
         const x0 = E.W * 0.2, x1 = E.W * 0.8, y = E.H * 0.5, lvl = clamp((t - 0.3) / Math.max(1, info.dur * 0.7)), cut = T('bite', info.dur * 0.75);
         rr(g, x0, y - 40, x1 - x0, 80, 40); g.strokeStyle = c; g.lineWidth = 5; g.stroke();
         const col = lvl < 0.5 ? '#3fb950' : lvl < 0.8 ? gold : '#ff6b6b'; rr(g, x0 + 8, y - 32, (x1 - x0 - 16) * lvl, 64, 32); g.fillStyle = col; g.fill();
         label(g, 'PET-O-METER', E.W / 2, y - 110, A(0.1), cream); label(g, 'HAPPY', x0 + 80, y + 100, A(0.4), '#3fb950'); label(g, 'TOO MUCH', x1 - 110, y + 100, A(0.8), '#ff6b6b');
-        for (let i = 0; i < Math.floor(lvl * 6); i++) text(g, 'pet', x0 + 60 + i * 120, y - 190 - (i % 2) * 30, { size: 34, color: cream, font: FONTS.ui, weight: 900, alpha: 0.8 });
+        for (let i = 0; i < Math.floor(lvl * 6); i++) text(g, 'pet', x0 + 60 + i * 110, y - 190 - (i % 2) * 30, { size: 34, color: cream, font: FONTS.ui, weight: 900, alpha: 0.8 });
         if (t > cut) text(g, 'BITE!', E.W / 2, E.H * 0.8, { size: 96, color: '#ff6b6b', font: FONTS.ui, weight: 900, glow: 18, glowColor: 'rgba(255,80,80,.6)', alpha: A(cut, 0.2) });
-        break; }
+        g.restore(); break; }
       case 'preyCycle': {
         const steps = [['STALK', 'stalk'], ['POUNCE', 'pounce'], ['CATCH', 'catch'], ['BRING HOME', 'home']], y = E.H * 0.5;
         steps.forEach(([s0, w], i) => { const x = E.W * (0.16 + i * 0.226), a = A(T(w, 0.4 + i * 0.7)); ring(g, x, y, V(80, 70), 5, a > 0.5 ? (i === 3 ? acc : gold) : alpha(c, 0.4)); lineCat(g, x, y + 40, 0.75, alpha(a > 0.5 ? gold : c, 0.4 + 0.6 * a), ['crouch', 'jump', 'sit', 'walk'][i]); label(g, s0, x, y + V(130, 120), a, i === 3 ? acc : cream); if (i < 3) { const k = A(T(steps[i + 1][1], 1 + i * 0.7)); seg(g, [[x + 95, y], [x + 95 + (E.W * 0.226 - 190) * k, y]], 5, alpha(gold, k)); } });
