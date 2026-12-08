@@ -4,7 +4,7 @@ Jogo de cartas de festa **+16**, com humor ácido, absurdo e de péssimo gosto. 
 
 - **Modo presencial:** todos num celular só, passando de mão em mão (com tela de "passe o celular para…" para ninguém espiar).
 - **Modo online:** cada um no seu celular. Sala com código de 4 letras, link e QR code. Sincronização em tempo real.
-- 125 cartas pretas e 340 cartas brancas em `shared/cards.ts`.
+- 125 cartas pretas e 199 cartas brancas em `shared/cards.ts`.
 
 ## Como rodar no seu computador
 

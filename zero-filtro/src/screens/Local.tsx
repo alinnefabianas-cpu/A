@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { BLACK_CARDS, WHITE_CARDS } from '../../shared/cards.ts';
 import * as G from '../../shared/engine.ts';
 import { MAX_PLAYERS, MIN_PLAYERS, POINTS_OPTIONS, type GameState } from '../../shared/types.ts';
 import {
@@ -17,9 +18,13 @@ import { AVATARS, Avatar, Button, GameCard, Pill, Sheet, ask, cx, saveLocal } fr
 
 const LOCAL_KEY = 'zf-local';
 const LOCAL_SETUP_KEY = 'zf-local-setup';
+/** Assinatura do baralho: partidas salvas com outro baralho não são retomadas. */
+const DECK_KEY = 'zf-local-deck';
+const DECK_SIG = `${BLACK_CARDS.length}:${BLACK_CARDS.at(-1)}|${WHITE_CARDS.length}:${WHITE_CARDS.at(-1)}`;
 
 export const loadLocalGame = (): GameState | null => {
   try {
+    if (localStorage.getItem(DECK_KEY) !== DECK_SIG) return null;
     const s = JSON.parse(localStorage.getItem(LOCAL_KEY) ?? 'null') as GameState | null;
     return s && s.phase !== 'lobby' ? s : null;
   } catch {
@@ -175,6 +180,11 @@ export function LocalGame({
 
   useEffect(() => {
     saveLocal(LOCAL_KEY, state);
+    try {
+      localStorage.setItem(DECK_KEY, DECK_SIG);
+    } catch {
+      /* indisponível */
+    }
   }, [state]);
   useEffect(() => {
     setJudgeReady(false);
