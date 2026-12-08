@@ -6,7 +6,7 @@
 ## Legenda do carrossel
 
 ```
-Seu ex te trocou por quê? 👀
+Qual dessas você teria coragem de contar pros seus pais? 👀
 
 Zero Filtro é o jogo de cartas pra quem tem amigos que aguentam: uma carta pergunta, todo mundo responde em segredo com a pior carta da mão, e o juiz escolhe a mais absurda.
 
@@ -15,7 +15,7 @@ Zero Filtro é o jogo de cartas pra quem tem amigos que aguentam: uma carta perg
 👥 De 3 a 10 jogadores · grátis · sem baixar nada
 
 Agora me diz: qual vence no slide 4? Comenta 1, 2 ou 3 👇
-Marca aquele amigo que ia escolher a pior.
+Marca aquele amigo que já passou pela número 1.
 
 🔗 Link na bio · +16
 
@@ -25,7 +25,7 @@ Marca aquele amigo que ia escolher a pior.
 ## Stories (mesmo dia, 1 hora depois do post)
 
 1. Publique `stories-qual-vence.png`.
-2. Coloque a figurinha **Enquete** no espaço vazio embaixo, com as opções `1 · Pombos`, `2 · Cavalo` (enquete do Instagram aceita 2 opções; use **Quiz** para ter as 3).
+2. Coloque a figurinha **Enquete** no espaço vazio embaixo, com as opções `1 · Nude`, `2 · DNA` (enquete do Instagram aceita 2 opções; use **Quiz** para ter as 3: `Nude no grupo`, `DNA de presente`, `Pai no app`).
 3. No story seguinte, use a figurinha **Link** com o endereço do jogo e escreva "testa com a galera hoje".
 
 ## Primeira hora depois de postar
