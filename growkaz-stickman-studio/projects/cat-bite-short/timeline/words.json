@@ -1,0 +1,575 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "You're",
+   "start": 0.5,
+   "end": 0.704
+  },
+  {
+   "word": "petting",
+   "start": 0.716,
+   "end": 0.957
+  },
+  {
+   "word": "your",
+   "start": 0.969,
+   "end": 1.077
+  },
+  {
+   "word": "cat",
+   "start": 1.089,
+   "end": 1.413
+  },
+  {
+   "word": "It's",
+   "start": 1.76,
+   "end": 1.964
+  },
+  {
+   "word": "purring",
+   "start": 1.976,
+   "end": 2.349
+  },
+  {
+   "word": "Everything",
+   "start": 2.698,
+   "end": 3.166
+  },
+  {
+   "word": "is",
+   "start": 3.178,
+   "end": 3.275
+  },
+  {
+   "word": "perfect",
+   "start": 3.287,
+   "end": 3.791
+  },
+  {
+   "word": "And",
+   "start": 4.794,
+   "end": 4.986
+  },
+  {
+   "word": "then",
+   "start": 4.998,
+   "end": 5.239
+  },
+  {
+   "word": "CHOMP",
+   "start": 5.91,
+   "end": 6.355
+  },
+  {
+   "word": "It",
+   "start": 6.703,
+   "end": 6.883
+  },
+  {
+   "word": "bites",
+   "start": 6.895,
+   "end": 7.148
+  },
+  {
+   "word": "you",
+   "start": 7.16,
+   "end": 7.34
+  },
+  {
+   "word": "But",
+   "start": 8.344,
+   "end": 8.524
+  },
+  {
+   "word": "why",
+   "start": 8.536,
+   "end": 8.825
+  },
+  {
+   "word": "Scientists",
+   "start": 11.266,
+   "end": 11.867
+  },
+  {
+   "word": "call",
+   "start": 11.879,
+   "end": 12.095
+  },
+  {
+   "word": "this",
+   "start": 12.107,
+   "end": 12.252
+  },
+  {
+   "word": "petting",
+   "start": 12.264,
+   "end": 12.528
+  },
+  {
+   "word": "induced",
+   "start": 12.54,
+   "end": 12.865
+  },
+  {
+   "word": "aggression",
+   "start": 12.877,
+   "end": 13.345
+  },
+  {
+   "word": "and",
+   "start": 13.682,
+   "end": 13.754
+  },
+  {
+   "word": "it's",
+   "start": 13.766,
+   "end": 13.886
+  },
+  {
+   "word": "super",
+   "start": 13.898,
+   "end": 14.211
+  },
+  {
+   "word": "common",
+   "start": 14.223,
+   "end": 14.571
+  },
+  {
+   "word": "Your",
+   "start": 14.918,
+   "end": 15.134
+  },
+  {
+   "word": "cat",
+   "start": 15.146,
+   "end": 15.375
+  },
+  {
+   "word": "isn't",
+   "start": 15.387,
+   "end": 15.579
+  },
+  {
+   "word": "being",
+   "start": 15.591,
+   "end": 15.819
+  },
+  {
+   "word": "mean",
+   "start": 15.831,
+   "end": 16.12
+  },
+  {
+   "word": "It",
+   "start": 16.468,
+   "end": 16.637
+  },
+  {
+   "word": "just",
+   "start": 16.649,
+   "end": 16.805
+  },
+  {
+   "word": "had",
+   "start": 16.817,
+   "end": 16.949
+  },
+  {
+   "word": "too",
+   "start": 16.961,
+   "end": 17.166
+  },
+  {
+   "word": "much",
+   "start": 17.178,
+   "end": 17.562
+  },
+  {
+   "word": "Cats",
+   "start": 19.06,
+   "end": 19.397
+  },
+  {
+   "word": "are",
+   "start": 19.409,
+   "end": 19.505
+  },
+  {
+   "word": "extremely",
+   "start": 19.517,
+   "end": 20.034
+  },
+  {
+   "word": "sensitive",
+   "start": 20.046,
+   "end": 20.538
+  },
+  {
+   "word": "to",
+   "start": 20.55,
+   "end": 20.61
+  },
+  {
+   "word": "touch",
+   "start": 20.623,
+   "end": 21.031
+  },
+  {
+   "word": "Stroking",
+   "start": 21.378,
+   "end": 21.871
+  },
+  {
+   "word": "the",
+   "start": 21.883,
+   "end": 21.943
+  },
+  {
+   "word": "same",
+   "start": 21.955,
+   "end": 22.243
+  },
+  {
+   "word": "spot",
+   "start": 22.255,
+   "end": 22.556
+  },
+  {
+   "word": "over",
+   "start": 22.616,
+   "end": 23.012
+  },
+  {
+   "word": "and",
+   "start": 23.036,
+   "end": 23.145
+  },
+  {
+   "word": "over",
+   "start": 23.157,
+   "end": 23.397
+  },
+  {
+   "word": "goes",
+   "start": 23.409,
+   "end": 23.673
+  },
+  {
+   "word": "from",
+   "start": 23.686,
+   "end": 23.83
+  },
+  {
+   "word": "nice",
+   "start": 23.842,
+   "end": 24.238
+  },
+  {
+   "word": "to",
+   "start": 24.335,
+   "end": 24.455
+  },
+  {
+   "word": "annoying",
+   "start": 24.467,
+   "end": 24.924
+  },
+  {
+   "word": "to",
+   "start": 25.056,
+   "end": 25.128
+  },
+  {
+   "word": "way",
+   "start": 25.14,
+   "end": 25.272
+  },
+  {
+   "word": "too",
+   "start": 25.284,
+   "end": 25.464
+  },
+  {
+   "word": "much",
+   "start": 25.476,
+   "end": 25.885
+  },
+  {
+   "word": "But",
+   "start": 27.382,
+   "end": 27.538
+  },
+  {
+   "word": "your",
+   "start": 27.55,
+   "end": 27.658
+  },
+  {
+   "word": "cat",
+   "start": 27.67,
+   "end": 27.875
+  },
+  {
+   "word": "almost",
+   "start": 27.887,
+   "end": 28.235
+  },
+  {
+   "word": "always",
+   "start": 28.247,
+   "end": 28.656
+  },
+  {
+   "word": "warns",
+   "start": 28.668,
+   "end": 28.956
+  },
+  {
+   "word": "you",
+   "start": 28.969,
+   "end": 29.065
+  },
+  {
+   "word": "first",
+   "start": 29.077,
+   "end": 29.569
+  },
+  {
+   "word": "A",
+   "start": 29.916,
+   "end": 30.072
+  },
+  {
+   "word": "twitching",
+   "start": 30.084,
+   "end": 30.445
+  },
+  {
+   "word": "tail",
+   "start": 30.457,
+   "end": 30.818
+  },
+  {
+   "word": "Ears",
+   "start": 31.166,
+   "end": 31.431
+  },
+  {
+   "word": "turning",
+   "start": 31.443,
+   "end": 31.731
+  },
+  {
+   "word": "sideways",
+   "start": 31.743,
+   "end": 32.44
+  },
+  {
+   "word": "Skin",
+   "start": 32.789,
+   "end": 33.173
+  },
+  {
+   "word": "rippling",
+   "start": 33.185,
+   "end": 33.45
+  },
+  {
+   "word": "on",
+   "start": 33.462,
+   "end": 33.534
+  },
+  {
+   "word": "the",
+   "start": 33.546,
+   "end": 33.618
+  },
+  {
+   "word": "back",
+   "start": 33.63,
+   "end": 33.991
+  },
+  {
+   "word": "And",
+   "start": 34.988,
+   "end": 35.168
+  },
+  {
+   "word": "the",
+   "start": 35.18,
+   "end": 35.252
+  },
+  {
+   "word": "purring",
+   "start": 35.264,
+   "end": 35.577
+  },
+  {
+   "word": "stops",
+   "start": 35.589,
+   "end": 36.082
+  },
+  {
+   "word": "When",
+   "start": 37.91,
+   "end": 38.09
+  },
+  {
+   "word": "you",
+   "start": 38.102,
+   "end": 38.174
+  },
+  {
+   "word": "see",
+   "start": 38.186,
+   "end": 38.391
+  },
+  {
+   "word": "the",
+   "start": 38.403,
+   "end": 38.487
+  },
+  {
+   "word": "signs",
+   "start": 38.499,
+   "end": 38.992
+  },
+  {
+   "word": "stop",
+   "start": 39.22,
+   "end": 39.605
+  },
+  {
+   "word": "Pet",
+   "start": 39.951,
+   "end": 40.144
+  },
+  {
+   "word": "the",
+   "start": 40.156,
+   "end": 40.216
+  },
+  {
+   "word": "cheeks",
+   "start": 40.228,
+   "end": 40.588
+  },
+  {
+   "word": "and",
+   "start": 40.6,
+   "end": 40.684
+  },
+  {
+   "word": "chin",
+   "start": 40.697,
+   "end": 41.009
+  },
+  {
+   "word": "keep",
+   "start": 41.346,
+   "end": 41.514
+  },
+  {
+   "word": "it",
+   "start": 41.526,
+   "end": 41.586
+  },
+  {
+   "word": "short",
+   "start": 41.598,
+   "end": 41.935
+  },
+  {
+   "word": "and",
+   "start": 42.283,
+   "end": 42.355
+  },
+  {
+   "word": "let",
+   "start": 42.367,
+   "end": 42.475
+  },
+  {
+   "word": "your",
+   "start": 42.487,
+   "end": 42.584
+  },
+  {
+   "word": "cat",
+   "start": 42.596,
+   "end": 42.812
+  },
+  {
+   "word": "ask",
+   "start": 42.824,
+   "end": 43.04
+  },
+  {
+   "word": "for",
+   "start": 43.052,
+   "end": 43.148
+  },
+  {
+   "word": "more",
+   "start": 43.16,
+   "end": 43.485
+  },
+  {
+   "word": "Has",
+   "start": 44.984,
+   "end": 45.2
+  },
+  {
+   "word": "your",
+   "start": 45.212,
+   "end": 45.309
+  },
+  {
+   "word": "cat",
+   "start": 45.321,
+   "end": 45.549
+  },
+  {
+   "word": "ever",
+   "start": 45.573,
+   "end": 45.741
+  },
+  {
+   "word": "bitten",
+   "start": 45.753,
+   "end": 45.958
+  },
+  {
+   "word": "you",
+   "start": 45.97,
+   "end": 46.054
+  },
+  {
+   "word": "like",
+   "start": 46.066,
+   "end": 46.246
+  },
+  {
+   "word": "this",
+   "start": 46.258,
+   "end": 46.595
+  },
+  {
+   "word": "Tell",
+   "start": 46.941,
+   "end": 47.158
+  },
+  {
+   "word": "me",
+   "start": 47.17,
+   "end": 47.242
+  },
+  {
+   "word": "below",
+   "start": 47.254,
+   "end": 47.626
+  }
+ ]
+}
