@@ -477,4 +477,12 @@ export const WHITE_CARDS: string[] = [
   'Um velório patrocinado por uma marca de energético.',
   'Um plano de fuga elaborado por uma galinha com MBA.',
   'Um advogado que representa exclusivamente pessoas culpadas.',
+  'Um ex que volta porque a terapia ficou cara demais.',
+  'Uma pessoa que chama de química o fato de vocês dois precisarem de terapia.',
+  'Uma pessoa que te chama de amor da vida, mas não consegue te colocar nos melhores amigos.',
+  'Um ex que manda "oi, sumida" como se tivesse voltado de uma guerra.',
+  'Descobrir que o amor da sua vida também era o maior fã da sua amiga.',
+  'Enviar uma mensagem romântica para o grupo da família.',
+  'Um beijo tão ruim que até o silêncio pede desculpas.',
+  'O bigode do Hitler.',
 ];
