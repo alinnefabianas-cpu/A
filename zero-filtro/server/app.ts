@@ -1,3 +1,4 @@
+import { timingSafeEqual } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { createServer as createHttpServer } from 'node:http';
 import path from 'node:path';
@@ -6,7 +7,7 @@ import express from 'express';
 import { Server, type Socket } from 'socket.io';
 import * as G from '../shared/engine.ts';
 import type { Ack, GameState, Settings } from '../shared/types.ts';
-import { RoomStore } from './db.ts';
+import { RoomStore, type Suggestion, type TrackEvent } from './db.ts';
 
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 const AWAY_AFTER_MS = Number(process.env.AWAY_AFTER_MS ?? 15_000);
@@ -39,6 +40,7 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
 
   const app = express();
   app.disable('x-powered-by');
+  app.set('trust proxy', 1);
   const http = createHttpServer(app);
   const io = new Server(http, { cors: { origin: true }, pingInterval: 10_000, pingTimeout: 8_000 });
 
@@ -90,6 +92,103 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
   app.get('/api/health', (_req, res) => {
     res.json({ ok: true, activeRooms: rooms.size, ...store.stats() });
   });
+
+  // O app de iPhone chama a API de outro endereço (capacitor://localhost).
+  app.use('/api', (req, res, next) => {
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+    if (req.method === 'OPTIONS') return res.sendStatus(204);
+    next();
+  });
+  app.use('/api', express.json({ limit: '4kb', type: ['application/json', 'text/plain'] }));
+
+  /** Limite simples por IP: no máximo `max` chamadas por janela. */
+  const limiter = (max: number, windowMs: number) => {
+    const hits = new Map<string, { n: number; until: number }>();
+    return (ip: string) => {
+      const now = Date.now();
+      if (hits.size > 50_000) hits.clear();
+      const h = hits.get(ip);
+      if (!h || h.until < now) {
+        hits.set(ip, { n: 1, until: now + windowMs });
+        return true;
+      }
+      return ++h.n <= max;
+    };
+  };
+  const eventLimit = limiter(120, 60_000);
+  const suggestLimit = limiter(15, 60 * 60_000);
+  const loginLimit = limiter(20, 15 * 60_000);
+
+  const clean = (v: unknown, max: number) =>
+    String(v ?? '')
+      .replace(/[<>\u0000-\u001f]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, max);
+
+  // estatísticas anônimas vindas dos aparelhos (acessos e partidas presenciais)
+  app.post('/api/event', (req, res) => {
+    if (!eventLimit(req.ip ?? '')) return res.status(429).json({ ok: false });
+    const b = req.body ?? {};
+    const platform: TrackEvent['platform'] = b.platform === 'ios' ? 'ios' : 'web';
+    const visitor = clean(b.visitor, 32).replace(/[^a-zA-Z0-9]/g, '') || undefined;
+    if (b.type === 'visit') store.track({ type: 'visit', platform, visitor });
+    // partidas online são contadas pelo próprio servidor
+    else if ((b.type === 'game_start' || b.type === 'game_finish') && b.mode === 'local')
+      store.track({ type: b.type, mode: 'local', platform, visitor });
+    else return res.status(400).json({ ok: false });
+    res.json({ ok: true });
+  });
+
+  app.post('/api/suggestions', (req, res) => {
+    if (!suggestLimit(req.ip ?? '')) return res.status(429).json({ ok: false, error: 'Muitas sugestões seguidas. Tente mais tarde.' });
+    const b = req.body ?? {};
+    const kind = b.kind === 'black' ? 'black' : 'white';
+    const text = clean(b.text, 160);
+    const author = clean(b.author, 40);
+    if (text.length < 3) return res.status(400).json({ ok: false, error: 'Escreva a carta.' });
+    store.addSuggestion(kind, text, author);
+    res.json({ ok: true });
+  });
+
+  /* ---------- Painel (protegido pela senha ADMIN_PASSWORD) ---------- */
+  const adminOk = (req: express.Request) => {
+    const pw = process.env.ADMIN_PASSWORD ?? '';
+    const given = String(req.headers.authorization ?? '').replace(/^Bearer /, '');
+    const a = Buffer.from(pw);
+    const b = Buffer.from(given);
+    return pw.length > 0 && a.length === b.length && timingSafeEqual(a, b);
+  };
+  app.use('/api/admin', (req, res, next) => {
+    if (!process.env.ADMIN_PASSWORD)
+      return res.status(503).json({ ok: false, error: 'Painel desligado: defina a variável ADMIN_PASSWORD no servidor.' });
+    if (!loginLimit(req.ip ?? '') && !adminOk(req))
+      return res.status(429).json({ ok: false, error: 'Muitas tentativas. Espere 15 minutos.' });
+    if (!adminOk(req)) return res.status(401).json({ ok: false, error: 'Senha incorreta.' });
+    next();
+  });
+  app.get('/api/admin/report', (req, res) => {
+    const days = Math.max(1, Math.min(365, Math.floor(Number(req.query.days) || 30)));
+    let players = 0;
+    let connected = 0;
+    let playing = 0;
+    for (const r of rooms.values()) {
+      players += r.players.length;
+      connected += r.players.filter((p) => p.connected).length;
+      if (r.phase !== 'lobby' && r.phase !== 'gameover') playing++;
+    }
+    res.json({ ok: true, days: store.report(days), now: { rooms: rooms.size, playing, players, connected } });
+  });
+  app.get('/api/admin/suggestions', (_req, res) => {
+    res.json({ ok: true, suggestions: store.listSuggestions() });
+  });
+  app.post('/api/admin/suggestions/:id', (req, res) => {
+    const status = req.body?.status as Suggestion['status'];
+    if (!['new', 'approved', 'rejected'].includes(status)) return res.status(400).json({ ok: false });
+    res.json({ ok: store.setSuggestionStatus(Number(req.params.id), status) });
+  });
   app.get('/api/rooms/:code', (req, res) => {
     const s = rooms.get(String(req.params.code).toUpperCase());
     if (!s) return res.status(404).json({ ok: false });
@@ -121,7 +220,7 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
           ack?.({ ok: true });
           if (s.phase === 'gameover' && s.gameWinnerId && !recorded.has(s.code)) {
             recorded.add(s.code);
-            store.recordFinished(s);
+            store.track({ type: 'game_finish', mode: 'online' });
           }
           await broadcast(s);
         } catch (e) {
@@ -153,6 +252,7 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
       const s = G.createGame(newCode(), 'online');
       const player = G.addPlayer(s, { id: G.randomId(12), name, avatar: cleanAvatar(p?.avatar) });
       rooms.set(s.code, s);
+      store.track({ type: 'room_create', mode: 'online' });
       attach(socket, s, player.id);
       ack({ ok: true, code: s.code, playerId: player.id, token: player.token });
       await broadcast(s);
@@ -253,6 +353,7 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
       action((s, pid) => {
         hostOnly(s, pid);
         G.startGame(s);
+        store.track({ type: 'game_start', mode: 'online' });
       }),
     );
     socket.on('game:submit', action<{ card: number }>((s, pid, { card }) => G.submitCard(s, pid, Number(card))));
@@ -281,6 +382,7 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
         recorded.delete(s.code);
         s.phase = 'gameover'; // permite reiniciar de qualquer fase
         G.startGame(s);
+        store.track({ type: 'game_start', mode: 'online' });
       }),
     );
     socket.on(
@@ -371,7 +473,10 @@ export function createGameServer(opts: { dbFile?: string; tickMs?: number } = {}
     }
   };
   const interval = setInterval(() => void tick(), opts.tickMs ?? 2_000);
-  const cleanup = setInterval(() => store.deleteOlderThan(ROOM_TTL_MS), 60 * 60_000);
+  const cleanup = setInterval(() => {
+    store.deleteOlderThan(ROOM_TTL_MS);
+    store.deleteOldEvents(400);
+  }, 60 * 60_000);
 
   return {
     http,

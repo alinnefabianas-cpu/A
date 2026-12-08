@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { RulesContent } from '../components/game.tsx';
+import { CAN_SUGGEST, SuggestSheet } from '../components/suggest.tsx';
 import { Button, GameCard, Logo, Pill, Sheet } from '../components/ui.tsx';
 
 const FLOATERS = [
@@ -12,11 +13,14 @@ const FLOATERS = [
 export function Home({
   onPlay,
   resume,
+  notify,
 }: {
   onPlay: () => void;
   resume: { label: string; action: () => void }[];
+  notify: (m: string) => void;
 }) {
   const [rules, setRules] = useState(false);
+  const [suggest, setSuggest] = useState(false);
   return (
     <main className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-6 py-10">
       {FLOATERS.map((f, i) => (
@@ -50,9 +54,16 @@ export function Home({
               {r.label}
             </Button>
           ))}
-          <Button variant="ghost" size="sm" onClick={() => setRules(true)}>
-            Como jogar?
-          </Button>
+          <div className="flex justify-center gap-1">
+            <Button variant="ghost" size="sm" onClick={() => setRules(true)}>
+              Como jogar?
+            </Button>
+            {CAN_SUGGEST && (
+              <Button variant="ghost" size="sm" onClick={() => setSuggest(true)}>
+                💡 Sugerir carta
+              </Button>
+            )}
+          </div>
         </div>
 
         <p className="mt-10 text-xs text-paper/35">3 a 10 jogadores · mesmo celular ou cada um no seu</p>
@@ -61,6 +72,7 @@ export function Home({
       <Sheet open={rules} onClose={() => setRules(false)} title="Como jogar">
         <RulesContent />
       </Sheet>
+      <SuggestSheet open={suggest} onClose={() => setSuggest(false)} notify={notify} />
     </main>
   );
 }

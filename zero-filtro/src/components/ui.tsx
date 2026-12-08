@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { BLACK_CARDS, WHITE_CARDS } from '../../shared/cards.ts';
 import { LOCAL_ONLY, NO_DIALOGS } from '../config.ts';
 
@@ -201,7 +202,8 @@ export function BlackStrip({ card, className }: { card: number | null; className
 }
 
 /** Junta a carta preta com a resposta, para a tela de resultado. */
-export function Combo({ black, white, className }: { black: number; white: number; className?: string }) {
+/** Divide a combinação em: texto antes, resposta (destacada) e texto depois. */
+export function comboParts(black: number, white: number) {
   const b = blackText(black);
   let w = whiteText(white).trim();
   if (b.includes('____')) {
@@ -209,18 +211,18 @@ export function Combo({ black, white, className }: { black: number; white: numbe
     const rest = after.join('____');
     if (rest.trim().length > 0 && /^[.!?]/.test(rest.trim())) w = w.replace(/[.!]$/, '');
     if (before.trim().length > 0 && !/[.!?:"]\s*$/.test(before)) w = w.charAt(0).toLowerCase() + w.slice(1);
-    return (
-      <p className={cx('font-display leading-tight', className)}>
-        {before}
-        <span className="rounded-md bg-acid px-1.5 text-ink [box-decoration-break:clone] [-webkit-box-decoration-break:clone]">{w}</span>
-        {rest}
-      </p>
-    );
+    return { before, answer: w, after: rest };
   }
+  return { before: b + ' ', answer: w, after: '' };
+}
+
+export function Combo({ black, white, className }: { black: number; white: number; className?: string }) {
+  const { before, answer, after } = comboParts(black, white);
   return (
     <p className={cx('font-display leading-tight', className)}>
-      {b}{' '}
-      <span className="rounded-md bg-acid px-1.5 text-ink [box-decoration-break:clone] [-webkit-box-decoration-break:clone]">{w}</span>
+      {before}
+      <span className="rounded-md bg-acid px-1.5 text-ink [box-decoration-break:clone] [-webkit-box-decoration-break:clone]">{answer}</span>
+      {after}
     </p>
   );
 }
@@ -234,7 +236,7 @@ export function Sheet({ open, onClose, title, children }: { open: boolean; onClo
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
   if (!open) return null;
-  return (
+  return createPortal(
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center" role="dialog" aria-modal="true" aria-label={title}>
       <button aria-label="Fechar" className="absolute inset-0 bg-black/70 backdrop-blur-sm" onClick={onClose} />
       <div className="anim-fade-up relative max-h-[88vh] w-full max-w-lg overflow-y-auto rounded-t-3xl border border-white/10 bg-coal p-5 safe-bottom sm:rounded-3xl">
@@ -246,7 +248,8 @@ export function Sheet({ open, onClose, title, children }: { open: boolean; onClo
         </div>
         {children}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

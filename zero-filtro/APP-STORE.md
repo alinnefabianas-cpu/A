@@ -117,10 +117,10 @@ A Apple calcula a idade a partir das respostas; espere **16+ ou 18+**.
 
 O app não tem cadastro, anúncios nem rastreamento. Responda:
 
-- **Coleta dados?** Sim, apenas no modo online: **Conteúdo do usuário → Outro conteúdo do usuário** (o apelido digitado).
-  - Usado para: **Funcionalidade do app**
-  - Vinculado à identidade: **Não**
-  - Usado para rastreamento: **Não**
+- **Coleta dados?** Sim. Marque:
+  - **Conteúdo do usuário → Outro conteúdo do usuário** (o apelido no modo online e as cartas sugeridas). Usado para: **Funcionalidade do app**.
+  - **Dados de uso → Interação com o produto** (contagem anônima de acessos e partidas). Usado para: **Análises**.
+  - Nos dois: vinculado à identidade **Não**, usado para rastreamento **Não**.
 - Todo o resto: **não coletado**.
 
 ## Passo 5: enviar

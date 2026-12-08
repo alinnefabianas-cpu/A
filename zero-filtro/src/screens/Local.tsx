@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { track } from '../analytics.ts';
 import { BLACK_CARDS, WHITE_CARDS } from '../../shared/cards.ts';
 import * as G from '../../shared/engine.ts';
 import { MAX_PLAYERS, MIN_PLAYERS, POINTS_OPTIONS, type GameState } from '../../shared/types.ts';
@@ -74,6 +75,7 @@ export function LocalSetup({ onBack, onStart }: { onBack: () => void; onStart: (
     const s = G.createGame('LOCAL', 'local', { pointsToWin: points, allowHandSwap: swap });
     filled.forEach((p, i) => G.addPlayer(s, { id: `p${i}`, name: p.name, avatar: p.avatar }));
     G.startGame(s);
+    track('game_start', 'local');
     onStart(s);
   };
 
@@ -186,6 +188,14 @@ export function LocalGame({
       /* indisponível */
     }
   }, [state]);
+  // estatística anônima: partida presencial terminada
+  const prevPhase = useRef(initial.phase);
+  useEffect(() => {
+    if (state.phase === 'gameover' && prevPhase.current !== 'gameover') track('game_finish', 'local');
+    if (state.phase === 'playing' && state.round === 1 && prevPhase.current === 'gameover') track('game_start', 'local');
+    prevPhase.current = state.phase;
+  }, [state.phase, state.round]);
+
   useEffect(() => {
     setJudgeReady(false);
     setPrivateFor(null);
@@ -355,6 +365,7 @@ export function LocalGame({
             onClick={() => {
               if (ask('Reiniciar a partida? O placar volta a zero.')) {
                 setMenu(false);
+                if (state.phase !== 'gameover') track('game_start', 'local');
                 apply((s) => {
                   s.phase = 'gameover';
                   G.startGame(s);

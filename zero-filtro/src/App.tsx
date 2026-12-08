@@ -48,7 +48,7 @@ export function App() {
   let content: React.ReactNode;
   switch (screen) {
     case 'home':
-      content = <Home onPlay={() => setScreen('mode')} resume={resume} />;
+      content = <Home onPlay={() => setScreen('mode')} resume={resume} notify={notify} />;
       break;
     case 'mode':
       content = <ModeSelect onBack={() => setScreen('home')} onLocal={() => setScreen(localGame ? 'local' : 'local-setup')} onOnline={() => (STANDALONE ? setOnlineInfo(true) : setScreen('online'))} />;

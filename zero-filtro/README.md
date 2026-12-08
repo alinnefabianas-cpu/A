@@ -55,6 +55,10 @@ docker run -p 3001:3001 -v zf-data:/data zero-filtro
 
 No Railway: *New Project → Deploy from GitHub*, *Root Directory* `zero-filtro`; ele detecta o Dockerfile. Adicione um volume em `/data` para o banco persistir.
 
+## Painel de números e cartas sugeridas
+
+Abra `https://SEU-ENDERECO/painel` e entre com a senha definida na variável `ADMIN_PASSWORD` do servidor (no Render: serviço → **Environment**). O painel mostra acessos, visitantes, partidas criadas e finalizadas por modo (online e presencial), salas abertas agora, e as cartas que os jogadores sugeriram, com botões para aprovar ou recusar. Os números são anônimos (nenhum nome é guardado).
+
 ## App de iPhone (App Store)
 
 A pasta `ios/` tem o projeto do app (Capacitor). Para gerar e enviar para a Apple você precisa de um Mac com Xcode e de uma conta Apple Developer. O passo a passo completo, com os textos da loja prontos, está em **[APP-STORE.md](APP-STORE.md)**. Resumo:

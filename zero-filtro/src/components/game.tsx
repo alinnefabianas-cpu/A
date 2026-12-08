@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { CARDS_RENEWED_PER_ROUND, type PublicPlayer, type PublicView } from '../../shared/types.ts';
+import { ShareComboButton } from './share.tsx';
 import { Avatar, BlackStrip, Button, Combo, Confetti, GameCard, Pill, Sheet, ask, cx, vibrate } from './ui.tsx';
 
 export interface GameActions {
@@ -106,6 +107,7 @@ export function HistoryList({ view }: { view: PublicView }) {
               {w && <Avatar avatar={w.avatar} size={22} />}
               <span className="font-semibold">{w?.name ?? 'Jogador que saiu'}</span>
               <span className="text-paper/40">+1</span>
+              <ShareComboButton black={h.black} white={h.winningCard} label="📸" className="ml-auto !px-2.5 !py-1.5" />
             </div>
           </li>
         );
@@ -401,6 +403,9 @@ export function ResultPhase({
       {win && view.black !== null && (
         <div className="anim-fade-up w-full max-w-xl rounded-3xl bg-[#0f0e12] p-6 ring-1 ring-white/10 shadow-2xl sm:p-8" style={{ animationDelay: '150ms' }}>
           <Combo black={view.black} white={win.card!} className="text-2xl sm:text-3xl" />
+          <div className="mt-5 flex justify-end">
+            <ShareComboButton black={view.black} white={win.card!} />
+          </div>
         </div>
       )}
 

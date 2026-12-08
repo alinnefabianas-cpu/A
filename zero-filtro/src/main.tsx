@@ -1,6 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { App } from './App.tsx';
+import { track } from './analytics.ts';
+import { Admin } from './screens/Admin.tsx';
 import './index.css';
 import { Capacitor } from '@capacitor/core';
 import { SplashScreen } from '@capacitor/splash-screen';
@@ -12,8 +14,7 @@ if (Capacitor.isNativePlatform()) {
   SplashScreen.hide().catch(() => {});
 }
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+const isPanel = !Capacitor.isNativePlatform() && /^\/painel\/?$/.test(location.pathname);
+if (!isPanel) track('visit');
+
+createRoot(document.getElementById('root')!).render(<StrictMode>{isPanel ? <Admin /> : <App />}</StrictMode>);
