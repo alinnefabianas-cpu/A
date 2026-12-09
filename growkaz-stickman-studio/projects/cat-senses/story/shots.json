@@ -1,0 +1,4495 @@
+{
+ "title": "Your Cat Has 9 Superpowers",
+ "duration": 879.132,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.305,
+   "line": "It's the middle of the night The lights are off",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "stare"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.305,
+   "end": 6.031,
+   "line": "You can't see your own hand But your cat walks",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.031,
+   "end": 10.644,
+   "line": "across the room jumps onto a shelf and lands perfectly",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "up"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 10.644,
+   "end": 13.024,
+   "line": "Then it suddenly freezes and stares at",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "fx": "wallMouse",
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 13.024,
+   "end": 16.594,
+   "line": "a blank wall as if it hears something you can't",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 16.594,
+   "end": 20.56,
+   "line": "It's not magic Your cat is living in a completely different world than",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "awe"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 20.56,
+   "end": 25.976,
+   "line": "you A world of sounds smells and signals that are invisible to us",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s008",
+   "start": 25.976,
+   "end": 35.646,
+   "line": "Today we're exploring nine real superpowers hiding inside your cat plus one surprising weakness and what each one means for how you live together",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "YOUR CAT HAS",
+     "9 SUPERPOWERS"
+    ],
+    "sub": "CAT SENSES EXPLAINED BY SCIENCE"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 35.646,
+   "end": 40.224,
+   "line": "By the end you'll never look at your cat the same way again",
+   "scene": "bp  senses9",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "senses9"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 40.224,
+   "end": 43.654,
+   "line": "Superpower number one night vision",
+   "scene": "chapter bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 1,
+    "str": "NIGHT VISION",
+    "set": "bedroom",
+    "kicker": "SUPERPOWER #1"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 43.654,
+   "end": 47.434,
+   "line": "Cats are crepuscular That means they're most active at dawn",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "sun": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s012",
+   "start": 47.434,
+   "end": 51.692,
+   "line": "and dusk when the light is low and their prey is moving",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s013",
+   "start": 51.692,
+   "end": 58.557,
+   "line": "To hunt in that half light evolution gave them some incredible eyes First the pupil A cat's pupil",
+   "scene": "bp  eyeshine",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "eyeshine",
+    "w": "open"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 58.557,
+   "end": 64.914,
+   "line": "can shrink to a thin slit in bright sun and open into a huge black circle in the dark",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 64.914,
+   "end": 71.44,
+   "line": "A wide open pupil lets in as much light as possible But the real secret is behind the eye",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 71.44,
+   "end": 80.822,
+   "line": "Cats have a mirror-like layer called the tapetum lucidum Light that passes through the eye bounces off this mirror and gets a second chance to be detected",
+   "scene": "bp  eyeshine",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "eyeshine",
+    "w": "tapetum"
+   }
+  },
+  {
+   "id": "s017",
+   "start": 80.822,
+   "end": 84.612,
+   "line": "That's why your cat's eyes glow green or gold in photos or when",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 84.612,
+   "end": 90.156,
+   "line": "a car's headlights hit them at night You're literally seeing the reflection of that mirror",
+   "scene": "room bedroom  bedFoot",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "bedFoot",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "human": {
+     "pose": "lie",
+     "expr": "surprised"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s019",
+   "start": 90.156,
+   "end": 95.252,
+   "line": "Cat eyes are also packed with rod cells the cells that work in dim light Put all of this",
+   "scene": "bp  eyeshine",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "eyeshine",
+    "w": "rod"
+   }
+  },
+  {
+   "id": "s020",
+   "start": 95.252,
+   "end": 101.866,
+   "line": "together and scientists estimate that cats need only about one sixth of the light that we need to see",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s021",
+   "start": 101.866,
+   "end": 107.654,
+   "line": "But here's a myth to bust Cats can't see in total darkness No animal can If there's",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s022",
+   "start": 107.654,
+   "end": 113.36,
+   "line": "no light at all your cat relies on its other senses instead and we'll get to those",
+   "scene": "room bedroom  nightstand",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "nightstand",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s023",
+   "start": 113.36,
+   "end": 116.767,
+   "line": "So that midnight sprint across your bedroom To your cat",
+   "scene": "room bedroom  zoom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "zoom"
+    },
+    "fx": "zoom",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s024",
+   "start": 116.767,
+   "end": 121.154,
+   "line": "the room isn't dark at all It's just a little dim",
+   "scene": "room bedroom  zoom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "lie",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "zoom"
+    },
+    "fx": "zoom",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s025",
+   "start": 121.154,
+   "end": 124.728,
+   "line": "Superpower number two motion vision",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 2,
+    "str": "MOTION VISION",
+    "set": "living",
+    "kicker": "SUPERPOWER #2"
+   }
+  },
+  {
+   "id": "s026",
+   "start": 124.728,
+   "end": 134.158,
+   "line": "Now you might think your cat sees everything better than you Not quite In daylight a cat's vision is actually blurrier than ours",
+   "scene": "bp  visionCompare",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "visionCompare",
+    "w": "colors"
+   }
+  },
+  {
+   "id": "s027",
+   "start": 134.158,
+   "end": 141.212,
+   "line": "Something you can see clearly from thirty meters away a cat might need to be much closer to see in the same detail",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s028",
+   "start": 141.212,
+   "end": 149.682,
+   "line": "Cats also see fewer colors They see blues and yellows quite well but reds and pinks probably look dull and grayish to them",
+   "scene": "bp  visionCompare",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "visionCompare",
+    "w": "reds"
+   }
+  },
+  {
+   "id": "s029",
+   "start": 149.682,
+   "end": 154.296,
+   "line": "Scientists believe cats have two main types of color cones in their eyes while we have",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s030",
+   "start": 154.296,
+   "end": 160.288,
+   "line": "three So their color vision is a bit like a person with red-green color blindness",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s031",
+   "start": 160.288,
+   "end": 163.057,
+   "line": "So that bright red toy you bought Your cat doesn't",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s032",
+   "start": 163.057,
+   "end": 167.702,
+   "line": "care about the color It cares about something else movement",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s033",
+   "start": 167.702,
+   "end": 174.83,
+   "line": "A cat's eyes are tuned to detect motion especially small fast jerky movements exactly like a mouse running",
+   "scene": "bp  motion",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "motion"
+   }
+  },
+  {
+   "id": "s034",
+   "start": 174.83,
+   "end": 177.652,
+   "line": "through grass If it moves your cat sees",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s035",
+   "start": 177.652,
+   "end": 182.052,
+   "line": "it instantly If it stays still it can almost disappear",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s036",
+   "start": 182.052,
+   "end": 190.57,
+   "line": "Cats also have a wider field of view than we do We see about one hundred eighty degrees around us Cats see about two hundred",
+   "scene": "bp  fieldOfView",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "fieldOfView"
+   }
+  },
+  {
+   "id": "s037",
+   "start": 190.57,
+   "end": 201.68,
+   "line": "But there's one strange blind spot Cats can't focus well on things that are very close to their face If you drop a treat right under your cat's nose it may honestly not see it",
+   "scene": "bp  blindSpot",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "blindSpot",
+    "w": "close"
+   }
+  },
+  {
+   "id": "s038",
+   "start": 201.68,
+   "end": 205.59,
+   "line": "That's when you see your cat sniffing around searching for the treat that's right",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "open"
+    },
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s039",
+   "start": 205.59,
+   "end": 211.494,
+   "line": "in front of it Up close it switches to touch and smell using its whiskers",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s040",
+   "start": 211.494,
+   "end": 214.529,
+   "line": "This is why wand toys work so well Don't just wave",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s041",
+   "start": 214.529,
+   "end": 218.04,
+   "line": "a toy in the air Make it move like prey Hide it",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s042",
+   "start": 218.04,
+   "end": 223.2,
+   "line": "stop then dart away That's what your cat's eyes were built for",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "jump",
+     "expr": "wide"
+    },
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s043",
+   "start": 223.2,
+   "end": 227.206,
+   "line": "Superpower number three seeing the invisible",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 3,
+    "str": "UV VISION",
+    "set": "living",
+    "kicker": "SUPERPOWER #3"
+   }
+  },
+  {
+   "id": "s044",
+   "start": 227.206,
+   "end": 231.249,
+   "line": "For a long time scientists assumed cats couldn't see ultraviolet",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s045",
+   "start": 231.249,
+   "end": 236.292,
+   "line": "light just like us Then in 2014 a study looked",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s046",
+   "start": 236.292,
+   "end": 240.596,
+   "line": "at the eyes of many mammals and found something surprising",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s047",
+   "start": 240.596,
+   "end": 251.346,
+   "line": "In humans the lens of the eye blocks ultraviolet light But in cats the lens lets a lot of it through That suggests cats can see at least some ultraviolet light",
+   "scene": "bp  uvSpectrum",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "uvSpectrum"
+   }
+  },
+  {
+   "id": "s048",
+   "start": 251.346,
+   "end": 255.844,
+   "line": "What would that look like Things that look plain to us like certain urine marks",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "fx": "uv",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s049",
+   "start": 255.844,
+   "end": 261.928,
+   "line": "some white fabrics or patterns on flowers and feathers may stand out to your cat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s050",
+   "start": 261.928,
+   "end": 265.226,
+   "line": "So when your cat stares at a spot on the floor or the wall that",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "fx": "corner",
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s051",
+   "start": 265.226,
+   "end": 270.422,
+   "line": "looks totally empty to you it might be seeing a mark you simply can't see",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s052",
+   "start": 270.422,
+   "end": 275.648,
+   "line": "Scientists still don't know exactly how much ultraviolet light cats really see or how",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "confused",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s053",
+   "start": 275.648,
+   "end": 281.624,
+   "line": "they use it But it's another reminder that your cat's world has layers that ours doesn't",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s054",
+   "start": 281.624,
+   "end": 285.126,
+   "line": "Superpower number four super hearing",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 4,
+    "str": "SUPER HEARING",
+    "set": "living",
+    "kicker": "SUPERPOWER #4"
+   }
+  },
+  {
+   "id": "s055",
+   "start": 285.126,
+   "end": 292.42,
+   "line": "If cat vision is impressive cat hearing is on another level It's one of the widest hearing ranges of any mammal",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s056",
+   "start": 292.42,
+   "end": 301.586,
+   "line": "Humans hear sounds up to about twenty kilohertz Dogs reach about forty five Cats Up to around sixty four kilohertz",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "HUMAN",
+      0.31,
+      "20 kHz"
+     ],
+     [
+      "DOG",
+      0.7,
+      "45 kHz"
+     ],
+     [
+      "CAT",
+      1.0,
+      "64 kHz"
+     ]
+    ],
+    "w": "Humans"
+   }
+  },
+  {
+   "id": "s057",
+   "start": 301.586,
+   "end": 306.11,
+   "line": "The shape of the outer ear helps too That tall cone works like a funnel catching",
+   "scene": "bp  earRadar",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "earRadar",
+    "w": "funnel"
+   }
+  },
+  {
+   "id": "s058",
+   "start": 306.11,
+   "end": 311.76,
+   "line": "sound waves and directing them deep into the ear making faint sounds easier to hear",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s059",
+   "start": 311.76,
+   "end": 314.476,
+   "line": "Why so high Because mice and other rodents",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s060",
+   "start": 314.476,
+   "end": 317.122,
+   "line": "squeak to each other in ultrasonic sounds far",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true,
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s061",
+   "start": 317.122,
+   "end": 322.894,
+   "line": "too high for us to hear Your cat's ears evolved to catch those secret conversations",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s062",
+   "start": 322.894,
+   "end": 324.623,
+   "line": "That's why your cat sometimes stares at",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "fx": "wallMouse",
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s063",
+   "start": 324.623,
+   "end": 327.804,
+   "line": "a wall or a closet completely focused It",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "fx": "wallMouse",
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s064",
+   "start": 327.804,
+   "end": 333.788,
+   "line": "might be hearing a tiny animal a bug or even electricity humming inside the wall",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s065",
+   "start": 333.788,
+   "end": 338.632,
+   "line": "Cats also hear very quiet sounds Your cat knows you're home long before you open",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "door": true,
+    "human": {
+     "pose": "walk",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s066",
+   "start": 338.632,
+   "end": 344.706,
+   "line": "the door It recognizes the sound of your car your footsteps and even your keys",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s067",
+   "start": 344.706,
+   "end": 347.951,
+   "line": "And in a 2013 study researchers",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s068",
+   "start": 347.951,
+   "end": 350.132,
+   "line": "in Japan found that cats can tell their",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s069",
+   "start": 350.132,
+   "end": 355.48,
+   "line": "owner's voice apart from the voices of strangers even when they don't come running",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "smug"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s070",
+   "start": 355.48,
+   "end": 357.129,
+   "line": "So yes your cat heard",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s071",
+   "start": 357.129,
+   "end": 360.734,
+   "line": "you call It just decided not to answer",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s072",
+   "start": 360.734,
+   "end": 365.405,
+   "line": "There's a downside though Sounds that seem normal to you like a vacuum cleaner",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s073",
+   "start": 365.405,
+   "end": 371.388,
+   "line": "a loud TV or a smoke alarm beeping can be painfully intense for your cat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s074",
+   "start": 371.388,
+   "end": 373.782,
+   "line": "A calm home with a quiet hiding place makes",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s075",
+   "start": 373.782,
+   "end": 378.078,
+   "line": "a big difference to a creature with ears this powerful",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "expr": "sleepy"
+    },
+    "cam": "left",
+    "fx": "hearts",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s076",
+   "start": 378.078,
+   "end": 381.796,
+   "line": "Superpower number five radar ears",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 5,
+    "str": "RADAR EARS",
+    "set": "living",
+    "kicker": "SUPERPOWER #5"
+   }
+  },
+  {
+   "id": "s077",
+   "start": 381.796,
+   "end": 388.874,
+   "line": "Hearing a sound is one thing Knowing exactly where it came from is another And cats are experts at that",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s078",
+   "start": 388.874,
+   "end": 397.128,
+   "line": "Each cat ear is controlled by about thirty two muscles Humans have six and most of us can barely wiggle our ears at all",
+   "scene": "bp  earRadar",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "earRadar",
+    "w": "rotate"
+   }
+  },
+  {
+   "id": "s079",
+   "start": 397.128,
+   "end": 406.99,
+   "line": "Those muscles let your cat rotate each ear independently up to about one hundred eighty degrees One ear can point forward while the other points behind",
+   "scene": "bp  earRadar",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "earRadar",
+    "w": "independently"
+   }
+  },
+  {
+   "id": "s080",
+   "start": 406.99,
+   "end": 411.794,
+   "line": "Watch your cat while it's sleeping When a noise happens one ear swivels toward it",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s081",
+   "start": 411.794,
+   "end": 417.26,
+   "line": "while the cat doesn't even open its eyes It's like a satellite dish scanning the room",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s082",
+   "start": 417.26,
+   "end": 424.694,
+   "line": "With both ears working together a cat can pinpoint a sound with incredible accuracy often to within a few centimeters",
+   "scene": "bp  earRadar",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "earRadar",
+    "w": "pinpoint"
+   }
+  },
+  {
+   "id": "s083",
+   "start": 424.694,
+   "end": 427.343,
+   "line": "from a meter away That's how a cat can pounce",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "jump"
+    },
+    "mouse": true,
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s084",
+   "start": 427.343,
+   "end": 430.986,
+   "line": "on a mouse hidden under leaves without ever seeing it",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "jump"
+    },
+    "mouse": true,
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s085",
+   "start": 430.986,
+   "end": 435.258,
+   "line": "Your cat's ears are also a mood display Forward means curious",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s086",
+   "start": 435.258,
+   "end": 439.114,
+   "line": "Sideways or flat means annoyed or scared Learning to read",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s087",
+   "start": 439.114,
+   "end": 443.46,
+   "line": "the ears is one of the easiest ways to understand your cat",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s088",
+   "start": 443.46,
+   "end": 447.25,
+   "line": "Superpower number six the super nose",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 6,
+    "str": "SUPER NOSE",
+    "set": "living",
+    "kicker": "SUPERPOWER #6"
+   }
+  },
+  {
+   "id": "s089",
+   "start": 447.25,
+   "end": 451.017,
+   "line": "For cats smell might be the most important sense of all It's",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "open"
+    },
+    "fx": "scent",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s090",
+   "start": 451.017,
+   "end": 456.728,
+   "line": "how they recognize friends find food mark territory and judge danger",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s091",
+   "start": 456.728,
+   "end": 464.934,
+   "line": "Humans have around five million scent receptors in our noses Estimates for cats range from about forty five to eighty million",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "YOU",
+      0.07,
+      "~5 MILLION"
+     ],
+     [
+      "YOUR CAT",
+      0.75,
+      "45-80 MILLION"
+     ]
+    ],
+    "w": "Humans"
+   }
+  },
+  {
+   "id": "s092",
+   "start": 464.934,
+   "end": 468.631,
+   "line": "That's why your cat sniffs your shoes your bag and your hands when",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "door": true,
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "open"
+    },
+    "fx": "scent",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s093",
+   "start": 468.631,
+   "end": 474.1,
+   "line": "you come home It's reading a complete report of where you've been and who you've met",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "smile"
+   }
+  },
+  {
+   "id": "s094",
+   "start": 474.1,
+   "end": 479.09,
+   "line": "Smell is also the first sense that kittens use Newborn kittens can't see or",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "knead"
+   }
+  },
+  {
+   "id": "s095",
+   "start": 479.09,
+   "end": 484.658,
+   "line": "hear yet but they find their mother and their favorite feeding spot by smell alone",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s096",
+   "start": 484.658,
+   "end": 489.581,
+   "line": "And smell controls appetite If a cat has a blocked nose from a cold it often",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s097",
+   "start": 489.581,
+   "end": 494.568,
+   "line": "stops eating because if it can't smell the food it doesn't really want it Warming",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s098",
+   "start": 494.568,
+   "end": 500.136,
+   "line": "wet food slightly can help but a cat that stops eating should always see a vet",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s099",
+   "start": 500.136,
+   "end": 506.293,
+   "line": "This super nose also explains why cats hate strong perfumes air fresheners citrus and harsh",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s100",
+   "start": 506.293,
+   "end": 509.195,
+   "line": "cleaning products To them it's not a nice",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "smug"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s101",
+   "start": 509.195,
+   "end": 512.974,
+   "line": "smell It's an overwhelming wall of chemicals",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "smug"
+    },
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s102",
+   "start": 512.974,
+   "end": 515.73,
+   "line": "And your own scent matters too Your cat finds",
+   "scene": "room bedroom  bedNext",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "bedNext",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s103",
+   "start": 515.73,
+   "end": 518.243,
+   "line": "comfort in things that smell like you That's why",
+   "scene": "room bedroom  bedNext",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "bedNext",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "hearts",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s104",
+   "start": 518.243,
+   "end": 522.428,
+   "line": "it sleeps on your clothes your pillow and your laptop",
+   "scene": "room bedroom  bedNext",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "bedNext",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s105",
+   "start": 522.428,
+   "end": 524.09,
+   "line": "Cats also use scent to sort their",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "boxes": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s106",
+   "start": 524.09,
+   "end": 527.312,
+   "line": "world into safe and unsafe A familiar smell",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "boxes": true,
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s107",
+   "start": 527.312,
+   "end": 529.772,
+   "line": "says this is home A new smell",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "boxes": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s108",
+   "start": 529.772,
+   "end": 537.902,
+   "line": "says be careful That's why a new piece of furniture or a visitor can make your cat nervous for a while",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s109",
+   "start": 537.902,
+   "end": 542.076,
+   "line": "Superpower number seven a secret second nose",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 7,
+    "str": "THE SECRET NOSE",
+    "set": "living",
+    "kicker": "SUPERPOWER #7"
+   }
+  },
+  {
+   "id": "s110",
+   "start": 542.076,
+   "end": 545.361,
+   "line": "Have you ever seen your cat sniff something then freeze with its mouth",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s111",
+   "start": 545.361,
+   "end": 550.81,
+   "line": "slightly open and its lip curled up like it just smelled something disgusting",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s112",
+   "start": 550.81,
+   "end": 559.136,
+   "line": "That funny face has a name the flehmen response And your cat isn't disgusted at all It's using a hidden sense organ",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s113",
+   "start": 559.136,
+   "end": 569.046,
+   "line": "In the roof of a cat's mouth behind the front teeth there are two tiny openings They lead to the vomeronasal organ also called Jacobson's organ",
+   "scene": "bp  jacobson",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "jacobson",
+    "w": "vomeronasal"
+   }
+  },
+  {
+   "id": "s114",
+   "start": 569.046,
+   "end": 576.676,
+   "line": "By opening its mouth the cat pulls scent molecules up into this organ It's something between smelling and tasting",
+   "scene": "bp  jacobson",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "jacobson",
+    "w": "opening"
+   }
+  },
+  {
+   "id": "s115",
+   "start": 576.676,
+   "end": 582.637,
+   "line": "This organ is specialized for pheromones the chemical messages that animals leave for each other It",
+   "scene": "bp  pheromone",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "pheromone"
+   }
+  },
+  {
+   "id": "s116",
+   "start": 582.637,
+   "end": 584.578,
+   "line": "tells your cat who was here whether",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s117",
+   "start": 584.578,
+   "end": 588.578,
+   "line": "it was male or female and sometimes even its mood",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s118",
+   "start": 588.578,
+   "end": 591.357,
+   "line": "Genetic research on the cat genome found that cats",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s119",
+   "start": 591.357,
+   "end": 594.309,
+   "line": "have more genes for these pheromone receptors than dogs",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s120",
+   "start": 594.309,
+   "end": 600.408,
+   "line": "do So in this one way your cat's chemical world may be even richer than a dog's",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s121",
+   "start": 600.408,
+   "end": 602.323,
+   "line": "So next time your cat makes that weird",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s122",
+   "start": 602.323,
+   "end": 605.195,
+   "line": "open mouth face after sniffing your shoe don't laugh",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s123",
+   "start": 605.195,
+   "end": 609.738,
+   "line": "too hard It's running a full chemical analysis",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s124",
+   "start": 609.738,
+   "end": 613.384,
+   "line": "Superpower number eight whisker radar",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 8,
+    "str": "WHISKER RADAR",
+    "set": "living",
+    "kicker": "SUPERPOWER #8"
+   }
+  },
+  {
+   "id": "s125",
+   "start": 613.384,
+   "end": 619.039,
+   "line": "Whiskers aren't just cute decorations They're thick deeply rooted hairs surrounded",
+   "scene": "bp  whiskers",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "whiskers",
+    "w": "sensor"
+   }
+  },
+  {
+   "id": "s126",
+   "start": 619.039,
+   "end": 624.446,
+   "line": "by nerves and blood vessels Each one is a super sensitive touch sensor",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s127",
+   "start": 624.446,
+   "end": 634.62,
+   "line": "Whiskers can detect tiny changes in air currents When something moves nearby even in the dark the air shifts and your cat feels it through its whiskers",
+   "scene": "bp  whiskers",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "whiskers",
+    "w": "currents"
+   }
+  },
+  {
+   "id": "s128",
+   "start": 634.62,
+   "end": 638.613,
+   "line": "Some researchers compare whiskers to fingertips on the face They",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s129",
+   "start": 638.613,
+   "end": 642.778,
+   "line": "let a cat feel its surroundings without touching anything at all",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s130",
+   "start": 642.778,
+   "end": 647.768,
+   "line": "They also help your cat judge spaces The whiskers on a cat's face are often roughly",
+   "scene": "bp  whiskers",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "whiskers",
+    "w": "wide"
+   }
+  },
+  {
+   "id": "s131",
+   "start": 647.768,
+   "end": 650.427,
+   "line": "as wide as its body so before squeezing",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "open"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s132",
+   "start": 650.427,
+   "end": 653.912,
+   "line": "through a gap it can feel whether it fits",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "open"
+    },
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s133",
+   "start": 653.912,
+   "end": 658.503,
+   "line": "Remember that blind spot right under the nose When a cat pounces its whiskers",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "jump"
+    },
+    "mouse": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s134",
+   "start": 658.503,
+   "end": 664.038,
+   "line": "swing forward around the prey like a net feeling exactly where it is",
+   "scene": "bp  whiskers",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "whiskers",
+    "w": "forward"
+   }
+  },
+  {
+   "id": "s135",
+   "start": 664.038,
+   "end": 670.996,
+   "line": "Cats even have small whiskers on the back of their front legs They help sense prey that's being held in the paws",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "paws"
+   }
+  },
+  {
+   "id": "s136",
+   "start": 670.996,
+   "end": 673.951,
+   "line": "Never trim your cat's whiskers Without them",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s137",
+   "start": 673.951,
+   "end": 678.314,
+   "line": "a cat can become confused and less confident moving around",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s138",
+   "start": 678.314,
+   "end": 685.538,
+   "line": "Some cats also seem to dislike eating from deep narrow bowls where their whiskers keep brushing the sides Vets sometimes",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s139",
+   "start": 685.538,
+   "end": 688.118,
+   "line": "call this whisker stress The science",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "happy"
+    },
+    "bowlPush": true,
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s140",
+   "start": 688.118,
+   "end": 690.671,
+   "line": "is still debated but a wide shallow",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "happy"
+    },
+    "bowlPush": true,
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s141",
+   "start": 690.671,
+   "end": 693.836,
+   "line": "dish is an easy thing to try",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "happy"
+    },
+    "bowlPush": true,
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s142",
+   "start": 693.836,
+   "end": 697.53,
+   "line": "Superpower number nine the perfect landing",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 9,
+    "str": "PERFECT LANDING",
+    "set": "living",
+    "kicker": "SUPERPOWER #9"
+   }
+  },
+  {
+   "id": "s143",
+   "start": 697.53,
+   "end": 700.392,
+   "line": "Cats are famous for landing on their feet And there's",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "up"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s144",
+   "start": 700.392,
+   "end": 704.944,
+   "line": "real science behind it It's called the righting reflex",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s145",
+   "start": 704.944,
+   "end": 708.747,
+   "line": "Deep inside the inner ear there's a balance system that tells the cat which",
+   "scene": "bp  brain",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "brain"
+   }
+  },
+  {
+   "id": "s146",
+   "start": 708.747,
+   "end": 713.942,
+   "line": "way is up When a cat falls it reacts in a fraction of a second",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s147",
+   "start": 713.942,
+   "end": 726.564,
+   "line": "First the head turns toward the ground Then the front of the body twists to follow Then the back legs turn too Finally the feet point down and the back arches to absorb the impact",
+   "scene": "bp  righting",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "righting"
+   }
+  },
+  {
+   "id": "s148",
+   "start": 726.564,
+   "end": 732.309,
+   "line": "Cats can do this because their spine is incredibly flexible and their collarbone isn't firmly attached",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s149",
+   "start": 732.309,
+   "end": 737.29,
+   "line": "to the rest of the skeleton so the front of the body can rotate freely",
+   "scene": "bp  righting",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "righting",
+    "w": "spine"
+   }
+  },
+  {
+   "id": "s150",
+   "start": 737.29,
+   "end": 740.814,
+   "line": "Kittens start developing this reflex at around three to four weeks",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "play"
+   }
+  },
+  {
+   "id": "s151",
+   "start": 740.814,
+   "end": 745.304,
+   "line": "old and most have it fully working by about seven weeks",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s152",
+   "start": 745.304,
+   "end": 749.509,
+   "line": "But here's the important part Landing on their feet doesn't mean cats can't",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s153",
+   "start": 749.509,
+   "end": 752.302,
+   "line": "get hurt Vets see many injured cats every year",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s154",
+   "start": 752.302,
+   "end": 755.478,
+   "line": "from falls out of windows and balconies",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s155",
+   "start": 755.478,
+   "end": 757.712,
+   "line": "If you live in an apartment use secure",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s156",
+   "start": 757.712,
+   "end": 763.032,
+   "line": "screens on open windows Your cat's superpower has limits",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s157",
+   "start": 763.032,
+   "end": 767.494,
+   "line": "And now the weakness Every superhero has one",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 10,
+    "str": "NO SWEET TOOTH",
+    "set": "living",
+    "kicker": "THE WEAKNESS"
+   }
+  },
+  {
+   "id": "s158",
+   "start": 767.494,
+   "end": 771.068,
+   "line": "Cats can't taste sweetness At all",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s159",
+   "start": 771.068,
+   "end": 775.164,
+   "line": "In 2005 scientists discovered that the gene cats would need",
+   "scene": "bp  noSweet",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "noSweet",
+    "w": "sweet"
+   }
+  },
+  {
+   "id": "s160",
+   "start": 775.164,
+   "end": 780.138,
+   "line": "to build a sweet taste receptor is broken It simply doesn't work",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s161",
+   "start": 780.138,
+   "end": 786.072,
+   "line": "This makes sense for an animal that eats almost only meat Cats are obligate carnivores Sugar",
+   "scene": "bp  noSweet",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "noSweet",
+    "w": "taste",
+    "w2": "meat"
+   }
+  },
+  {
+   "id": "s162",
+   "start": 786.072,
+   "end": 791.632,
+   "line": "was never part of their diet so evolution never needed to keep that sense alive",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s163",
+   "start": 791.632,
+   "end": 800.006,
+   "line": "Cats also have far fewer taste buds than we do Humans have about nine thousand Cats have only around four hundred seventy",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "YOU",
+      1.0,
+      "~9,000"
+     ],
+     [
+      "YOUR CAT",
+      0.06,
+      "~470"
+     ]
+    ],
+    "w": "Humans"
+   }
+  },
+  {
+   "id": "s164",
+   "start": 800.006,
+   "end": 802.4,
+   "line": "So if your cat seems interested in ice cream",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s165",
+   "start": 802.4,
+   "end": 805.594,
+   "line": "or cake it's not the sweet taste It's probably",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s166",
+   "start": 805.594,
+   "end": 812.436,
+   "line": "the fat or the smell And many human desserts are not safe for cats so it's better to say no",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s167",
+   "start": 812.436,
+   "end": 816.532,
+   "line": "Instead cats are very sensitive to bitter tastes and to the taste",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s168",
+   "start": 816.532,
+   "end": 822.846,
+   "line": "of meaty compounds Their whole taste system is built for one thing fresh meat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s169",
+   "start": 822.846,
+   "end": 825.388,
+   "line": "So let's put it all together",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 11,
+    "str": "YOUR CAT'S WORLD",
+    "set": "living",
+    "kicker": "THE BIG PICTURE"
+   }
+  },
+  {
+   "id": "s170",
+   "start": 825.388,
+   "end": 836.738,
+   "line": "Your cat sees in the dark spots the smallest movement and may see ultraviolet marks you can't It hears the squeak of a mouse inside a wall and turns its ears like radar",
+   "scene": "bp  senses9",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "senses9"
+   }
+  },
+  {
+   "id": "s171",
+   "start": 836.738,
+   "end": 840.209,
+   "line": "It smells your whole day on your shoes tastes the air with a secret",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "fx": "scent",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s172",
+   "start": 840.209,
+   "end": 845.448,
+   "line": "organ feels the room with its whiskers and lands on its feet when it falls",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "up"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s173",
+   "start": 845.448,
+   "end": 848.722,
+   "line": "Knowing this can change how you care for your cat Keep the house",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s174",
+   "start": 848.722,
+   "end": 854.6,
+   "line": "calm and quiet Skip strong perfumes and air fresheners Use a wide shallow",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s175",
+   "start": 854.6,
+   "end": 860.158,
+   "line": "food bowl Play with toys that move like prey And secure your windows",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump",
+     "expr": "wide"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s176",
+   "start": 860.158,
+   "end": 861.9,
+   "line": "Your cat isn't ignoring you",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s177",
+   "start": 861.9,
+   "end": 865.081,
+   "line": "or being strange It's simply experiencing a world",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s178",
+   "start": 865.081,
+   "end": 870.764,
+   "line": "far richer than ours full of sounds smells and signals we'll never notice",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s179",
+   "start": 870.764,
+   "end": 879.132,
+   "line": "Which superpower surprised you the most Tell me in the comments and subscribe for more cat science",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Which superpower surprised YOU?"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 40.224,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 40.224,
+   "end": 121.154,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 121.154,
+   "end": 223.2,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 223.2,
+   "end": 281.624,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 281.624,
+   "end": 378.078,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 378.078,
+   "end": 443.46,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 443.46,
+   "end": 537.902,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 537.902,
+   "end": 609.738,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 609.738,
+   "end": 693.836,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 693.836,
+   "end": 763.032,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 763.032,
+   "end": 822.846,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 822.846,
+   "end": 879.132,
+   "mood": "triumph",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": []
+}
