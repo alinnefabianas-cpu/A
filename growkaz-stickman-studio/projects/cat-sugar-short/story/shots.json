@@ -1,0 +1,523 @@
+{
+ "title": "Your Cat Has Never Tasted Sugar",
+ "duration": 47.82,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.427,
+   "line": "Your cat has never tasted sugar",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.427,
+   "end": 5.676,
+   "line": "Not once Not in its entire life",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "shocked"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.676,
+   "end": 7.106,
+   "line": "Cake ice cream",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.106,
+   "end": 8.595,
+   "line": "candy To",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 8.595,
+   "end": 12.462,
+   "line": "your cat sweet tastes like absolutely nothing",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 12.462,
+   "end": 14.662,
+   "line": "In 2005 scientists found",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s007",
+   "start": 14.662,
+   "end": 15.633,
+   "line": "out why The",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s008",
+   "start": 15.633,
+   "end": 16.402,
+   "line": "gene cats need",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s009",
+   "start": 16.402,
+   "end": 20.832,
+   "line": "to taste sweetness is broken It simply doesn't work",
+   "scene": "bp  noSweet",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "noSweet",
+    "w": "sweetness"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 20.832,
+   "end": 23.462,
+   "line": "Cats are pure meat eaters Sugar was never",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "mouse": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s011",
+   "start": 23.462,
+   "end": 27.594,
+   "line": "on the menu so evolution just switched that sense off",
+   "scene": "bp  noSweet",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "noSweet",
+    "w": "Cats",
+    "w2": "meat"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 27.594,
+   "end": 35.34,
+   "line": "They also have way fewer taste buds You have about nine thousand Your cat Only around four hundred seventy",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "YOU",
+      0.78,
+      "~9,000"
+     ],
+     [
+      "YOUR CAT",
+      0.06,
+      "~470"
+     ]
+    ],
+    "w": "You"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 35.34,
+   "end": 37.131,
+   "line": "So if your cat begs for ice cream",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sit",
+     "expr": "neutral"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "smug"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 37.131,
+   "end": 39.785,
+   "line": "it wants the fat not the sugar And sweets",
+   "scene": "insert",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bowl"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 39.785,
+   "end": 43.374,
+   "line": "aren't safe for cats so just say no",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 43.374,
+   "end": 47.82,
+   "line": "Did you know this Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Did YOU know this?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 12.462,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 12.462,
+   "end": 20.832,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 20.832,
+   "end": 27.594,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 27.594,
+   "end": 35.34,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 35.34,
+   "end": 43.374,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 43.374,
+   "end": 47.82,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
