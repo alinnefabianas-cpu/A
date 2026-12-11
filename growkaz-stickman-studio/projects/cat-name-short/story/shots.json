@@ -1,0 +1,551 @@
+{
+ "title": "Your Cat Knows Its Name",
+ "duration": 52.644,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.959,
+   "line": "Your cat knows its name It's",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 1.959,
+   "end": 4.568,
+   "line": "just choosing to ignore you",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 4.568,
+   "end": 9.061,
+   "line": "In 2019 scientists in Japan tested seventy eight cats",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 9.061,
+   "end": 13.016,
+   "line": "First they played four ordinary words one after another",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "WORD 1",
+      "four"
+     ],
+     [
+      "WORD 2",
+      "ordinary"
+     ],
+     [
+      "WORD 3",
+      "another"
+     ],
+     [
+      "WORD 4",
+      "Each"
+     ]
+    ],
+    "title": "SAITO ET AL., 2019"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 13.016,
+   "end": 16.658,
+   "line": "Each time the cats cared a little less",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 16.658,
+   "end": 19.372,
+   "line": "Then they played the cat's name Ears turned",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 19.372,
+   "end": 21.115,
+   "line": "Heads moved Suddenly",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s008",
+   "start": 21.115,
+   "end": 23.04,
+   "line": "they were paying attention",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 23.04,
+   "end": 26.802,
+   "line": "It even worked when a total stranger said the name",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 26.802,
+   "end": 28.965,
+   "line": "But most cats only showed it with their ears and",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "confused"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "smug"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 28.965,
+   "end": 34.308,
+   "line": "their head No running over They heard you They just didn't come",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 34.308,
+   "end": 38.238,
+   "line": "And in 2022 another study found that cats also learn the names",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 38.238,
+   "end": 42.726,
+   "line": "of the other cats they live with and even the names of their humans",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "THEIR OWN NAME",
+      "learn"
+     ],
+     [
+      "OTHER CATS' NAMES",
+      "other"
+     ],
+     [
+      "THEIR HUMANS' NAMES",
+      "humans"
+     ]
+    ],
+    "title": "CATS KNOW..."
+   }
+  },
+  {
+   "id": "s014",
+   "start": 42.726,
+   "end": 44.06,
+   "line": "So next time your cat ignores",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 44.06,
+   "end": 47.808,
+   "line": "you it heard you Loud and clear",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 47.808,
+   "end": 52.644,
+   "line": "Does your cat come when you call Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Does YOUR cat come?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.568,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 4.568,
+   "end": 16.658,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 16.658,
+   "end": 26.802,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 26.802,
+   "end": 34.308,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 34.308,
+   "end": 42.726,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 42.726,
+   "end": 47.808,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 47.808,
+   "end": 52.644,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
