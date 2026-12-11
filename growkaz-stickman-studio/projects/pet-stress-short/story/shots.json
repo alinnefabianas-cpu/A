@@ -1,0 +1,608 @@
+{
+ "title": "Your Dog Can Feel Your Stress",
+ "duration": 47.388,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.175,
+   "line": "Your dog can feel your stress",
+   "scene": "dogface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "dogface",
+    "set": "living",
+    "expr": "sad",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.175,
+   "end": 5.48,
+   "line": "Not just today For months",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "sad",
+    "who": "dogp"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.48,
+   "end": 7.704,
+   "line": "In 2019 scientists",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.704,
+   "end": 8.497,
+   "line": "in Sweden measured",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s005",
+   "start": 8.497,
+   "end": 9.338,
+   "line": "a stress hormone",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s006",
+   "start": 9.338,
+   "end": 12.054,
+   "line": "in the hair of dogs and their owners",
+   "scene": "bp  cortisol",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cortisol"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 12.054,
+   "end": 15.093,
+   "line": "The levels moved together When the owner was stressed",
+   "scene": "bp  cortisol",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cortisol"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 15.093,
+   "end": 17.148,
+   "line": "the dog was stressed too And it was the",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "dogp",
+     "pose": "stand",
+     "expr": "worried"
+    },
+    "dog": {
+     "pose": "lie",
+     "expr": "sad"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 17.148,
+   "end": 21.24,
+   "line": "owners affecting the dogs not the other way around",
+   "scene": "dogface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "dogface",
+    "set": "living",
+    "expr": "sad"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 21.24,
+   "end": 22.981,
+   "line": "Cats feel it too A study",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "catp",
+     "pose": "sitBack",
+     "expr": "sad"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 22.981,
+   "end": 24.147,
+   "line": "of more than three thousand",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "catp",
+     "pose": "sitBack",
+     "expr": "sad"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s012",
+   "start": 24.147,
+   "end": 27.452,
+   "line": "cat owners found that anxious neurotic owners were more likely",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "ANXIOUS BEHAVIOR",
+      "behavior"
+     ],
+     [
+      "STRESS ILLNESS",
+      "illness"
+     ],
+     [
+      "WEIGHT PROBLEMS",
+      "weight"
+     ]
+    ],
+    "title": "NEUROTIC OWNERS"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 27.452,
+   "end": 33.09,
+   "line": "to have cats with behavior problems stress illness and even weight problems",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 33.09,
+   "end": 34.819,
+   "line": "Calm kind owners",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "catp",
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 34.819,
+   "end": 37.86,
+   "line": "Calmer happier cats",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 37.86,
+   "end": 39.711,
+   "line": "So taking care of your own stress is",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "awe",
+    "who": "catp"
+   }
+  },
+  {
+   "id": "s017",
+   "start": 39.711,
+   "end": 42.678,
+   "line": "also a way of taking care of them",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "dogp",
+     "pose": "kneel",
+     "expr": "happy"
+    },
+    "dog": {
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s018",
+   "start": 42.678,
+   "end": 47.388,
+   "line": "Is your pet just like you Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Is your pet just like YOU?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.48,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 5.48,
+   "end": 21.24,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 21.24,
+   "end": 33.09,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 33.09,
+   "end": 37.86,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 37.86,
+   "end": 42.678,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 42.678,
+   "end": 47.388,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

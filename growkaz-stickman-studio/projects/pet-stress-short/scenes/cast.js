@@ -1,0 +1,10 @@
+// cast.js — one outfit per recurring character. Signature colour = identity.
+export const YOU = { top: 'tshirt', color: '#3a6ea5', head: 'none' };
+export const CATP = { top: 'hoodie', color: '#8a5ab8', head: 'bun' };                  // the cat person (purple hoodie)
+export const DOGP = { top: 'tshirt', color: '#e07a2a', head: 'cap', headColor: '#e07a2a' }; // the dog person (orange tee + cap)
+export const BOTHP = { top: 'tshirt', color: '#3a9a7a', head: 'curly' };              // loves both (green)
+export const KID = { top: 'tshirt', color: '#d6b04a', head: 'spiky', kid: true };
+export const DOC = { top: 'labcoat', face: 'glasses', head: 'none' };
+export const GUESTS = [{ top: 'tshirt', color: '#5a7ab8', head: 'ponytail' }, { top: 'suit', color: '#2a2833', head: 'none' }, { top: 'dress', color: '#c0507a', head: 'bun' }, { top: 'hoodie', color: '#4a8a6a', head: 'beanie' }];
+export const OUTFITS = { catp: CATP, dogp: DOGP, both: BOTHP, kid: KID, you: YOU, doc: DOC };
+export const CAST = [CATP, DOGP, DOC];
