@@ -1,0 +1,11925 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.5,
+   "end": 0.739
+  },
+  {
+   "word": "cat",
+   "start": 0.753,
+   "end": 0.992
+  },
+  {
+   "word": "stares",
+   "start": 1.005,
+   "end": 1.338
+  },
+  {
+   "word": "at",
+   "start": 1.351,
+   "end": 1.431
+  },
+  {
+   "word": "you",
+   "start": 1.444,
+   "end": 1.524
+  },
+  {
+   "word": "from",
+   "start": 1.537,
+   "end": 1.684
+  },
+  {
+   "word": "across",
+   "start": 1.697,
+   "end": 2.069
+  },
+  {
+   "word": "the",
+   "start": 2.082,
+   "end": 2.176
+  },
+  {
+   "word": "room",
+   "start": 2.189,
+   "end": 2.481
+  },
+  {
+   "word": "Then",
+   "start": 2.87,
+   "end": 3.216
+  },
+  {
+   "word": "very",
+   "start": 3.522,
+   "end": 3.788
+  },
+  {
+   "word": "slowly",
+   "start": 3.801,
+   "end": 4.413
+  },
+  {
+   "word": "it",
+   "start": 4.599,
+   "end": 4.652
+  },
+  {
+   "word": "closes",
+   "start": 4.665,
+   "end": 5.091
+  },
+  {
+   "word": "its",
+   "start": 5.104,
+   "end": 5.251
+  },
+  {
+   "word": "eyes",
+   "start": 5.264,
+   "end": 5.703
+  },
+  {
+   "word": "A",
+   "start": 6.088,
+   "end": 6.248
+  },
+  {
+   "word": "few",
+   "start": 6.261,
+   "end": 6.434
+  },
+  {
+   "word": "minutes",
+   "start": 6.447,
+   "end": 6.727
+  },
+  {
+   "word": "later",
+   "start": 6.74,
+   "end": 7.126
+  },
+  {
+   "word": "it",
+   "start": 7.245,
+   "end": 7.325
+  },
+  {
+   "word": "flops",
+   "start": 7.338,
+   "end": 7.751
+  },
+  {
+   "word": "onto",
+   "start": 7.764,
+   "end": 8.07
+  },
+  {
+   "word": "its",
+   "start": 8.083,
+   "end": 8.216
+  },
+  {
+   "word": "back",
+   "start": 8.229,
+   "end": 8.575
+  },
+  {
+   "word": "right",
+   "start": 8.588,
+   "end": 8.814
+  },
+  {
+   "word": "in",
+   "start": 8.828,
+   "end": 8.907
+  },
+  {
+   "word": "front",
+   "start": 8.921,
+   "end": 9.187
+  },
+  {
+   "word": "of",
+   "start": 9.2,
+   "end": 9.293
+  },
+  {
+   "word": "you",
+   "start": 9.306,
+   "end": 9.519
+  },
+  {
+   "word": "And",
+   "start": 9.905,
+   "end": 10.104
+  },
+  {
+   "word": "that",
+   "start": 10.118,
+   "end": 10.277
+  },
+  {
+   "word": "night",
+   "start": 10.29,
+   "end": 10.596
+  },
+  {
+   "word": "it",
+   "start": 10.849,
+   "end": 10.942
+  },
+  {
+   "word": "pushes",
+   "start": 10.955,
+   "end": 11.301
+  },
+  {
+   "word": "your",
+   "start": 11.314,
+   "end": 11.421
+  },
+  {
+   "word": "glass",
+   "start": 11.434,
+   "end": 11.793
+  },
+  {
+   "word": "off",
+   "start": 11.806,
+   "end": 11.953
+  },
+  {
+   "word": "the",
+   "start": 11.966,
+   "end": 12.046
+  },
+  {
+   "word": "table",
+   "start": 12.059,
+   "end": 12.445
+  },
+  {
+   "word": "while",
+   "start": 12.697,
+   "end": 12.844
+  },
+  {
+   "word": "looking",
+   "start": 12.857,
+   "end": 13.123
+  },
+  {
+   "word": "straight",
+   "start": 13.136,
+   "end": 13.482
+  },
+  {
+   "word": "into",
+   "start": 13.495,
+   "end": 13.655
+  },
+  {
+   "word": "your",
+   "start": 13.668,
+   "end": 13.841
+  },
+  {
+   "word": "eyes",
+   "start": 13.854,
+   "end": 14.346
+  },
+  {
+   "word": "It",
+   "start": 15.402,
+   "end": 15.615
+  },
+  {
+   "word": "all",
+   "start": 15.628,
+   "end": 15.801
+  },
+  {
+   "word": "looks",
+   "start": 15.814,
+   "end": 16.054
+  },
+  {
+   "word": "random",
+   "start": 16.067,
+   "end": 16.492
+  },
+  {
+   "word": "But",
+   "start": 16.881,
+   "end": 17.067
+  },
+  {
+   "word": "your",
+   "start": 17.081,
+   "end": 17.187
+  },
+  {
+   "word": "cat",
+   "start": 17.2,
+   "end": 17.453
+  },
+  {
+   "word": "is",
+   "start": 17.466,
+   "end": 17.546
+  },
+  {
+   "word": "watching",
+   "start": 17.559,
+   "end": 17.958
+  },
+  {
+   "word": "you",
+   "start": 17.972,
+   "end": 18.078
+  },
+  {
+   "word": "very",
+   "start": 18.091,
+   "end": 18.384
+  },
+  {
+   "word": "closely",
+   "start": 18.397,
+   "end": 19.009
+  },
+  {
+   "word": "and",
+   "start": 19.301,
+   "end": 19.461
+  },
+  {
+   "word": "every",
+   "start": 19.474,
+   "end": 19.714
+  },
+  {
+   "word": "reaction",
+   "start": 19.727,
+   "end": 20.272
+  },
+  {
+   "word": "you",
+   "start": 20.286,
+   "end": 20.365
+  },
+  {
+   "word": "give",
+   "start": 20.379,
+   "end": 20.605
+  },
+  {
+   "word": "teaches",
+   "start": 20.618,
+   "end": 21.043
+  },
+  {
+   "word": "it",
+   "start": 21.057,
+   "end": 21.15
+  },
+  {
+   "word": "something",
+   "start": 21.163,
+   "end": 21.496
+  },
+  {
+   "word": "about",
+   "start": 21.509,
+   "end": 21.841
+  },
+  {
+   "word": "you",
+   "start": 21.855,
+   "end": 22.041
+  },
+  {
+   "word": "Most",
+   "start": 23.08,
+   "end": 23.452
+  },
+  {
+   "word": "people",
+   "start": 23.466,
+   "end": 23.785
+  },
+  {
+   "word": "never",
+   "start": 23.798,
+   "end": 24.011
+  },
+  {
+   "word": "notice",
+   "start": 24.024,
+   "end": 24.357
+  },
+  {
+   "word": "these",
+   "start": 24.37,
+   "end": 24.569
+  },
+  {
+   "word": "tests",
+   "start": 24.583,
+   "end": 25.075
+  },
+  {
+   "word": "And",
+   "start": 25.463,
+   "end": 25.636
+  },
+  {
+   "word": "many",
+   "start": 25.65,
+   "end": 25.916
+  },
+  {
+   "word": "fail",
+   "start": 25.929,
+   "end": 26.248
+  },
+  {
+   "word": "them",
+   "start": 26.261,
+   "end": 26.394
+  },
+  {
+   "word": "without",
+   "start": 26.408,
+   "end": 26.753
+  },
+  {
+   "word": "ever",
+   "start": 26.767,
+   "end": 26.926
+  },
+  {
+   "word": "knowing",
+   "start": 26.94,
+   "end": 27.272
+  },
+  {
+   "word": "it",
+   "start": 27.285,
+   "end": 27.405
+  },
+  {
+   "word": "Can",
+   "start": 28.454,
+   "end": 28.68
+  },
+  {
+   "word": "I",
+   "start": 28.693,
+   "end": 28.747
+  },
+  {
+   "word": "trust",
+   "start": 28.76,
+   "end": 29.066
+  },
+  {
+   "word": "this",
+   "start": 29.079,
+   "end": 29.225
+  },
+  {
+   "word": "human",
+   "start": 29.239,
+   "end": 29.584
+  },
+  {
+   "word": "Is",
+   "start": 29.973,
+   "end": 30.173
+  },
+  {
+   "word": "this",
+   "start": 30.186,
+   "end": 30.332
+  },
+  {
+   "word": "human",
+   "start": 30.346,
+   "end": 30.611
+  },
+  {
+   "word": "safe",
+   "start": 30.625,
+   "end": 31.117
+  },
+  {
+   "word": "Does",
+   "start": 31.502,
+   "end": 31.728
+  },
+  {
+   "word": "this",
+   "start": 31.742,
+   "end": 31.915
+  },
+  {
+   "word": "human",
+   "start": 31.928,
+   "end": 32.207
+  },
+  {
+   "word": "understand",
+   "start": 32.221,
+   "end": 32.726
+  },
+  {
+   "word": "me",
+   "start": 32.739,
+   "end": 32.899
+  },
+  {
+   "word": "Today",
+   "start": 33.948,
+   "end": 34.36
+  },
+  {
+   "word": "we're",
+   "start": 34.573,
+   "end": 34.706
+  },
+  {
+   "word": "looking",
+   "start": 34.719,
+   "end": 35.012
+  },
+  {
+   "word": "at",
+   "start": 35.025,
+   "end": 35.105
+  },
+  {
+   "word": "six",
+   "start": 35.118,
+   "end": 35.464
+  },
+  {
+   "word": "tests",
+   "start": 35.477,
+   "end": 35.823
+  },
+  {
+   "word": "cats",
+   "start": 35.836,
+   "end": 36.155
+  },
+  {
+   "word": "give",
+   "start": 36.169,
+   "end": 36.328
+  },
+  {
+   "word": "to",
+   "start": 36.342,
+   "end": 36.421
+  },
+  {
+   "word": "their",
+   "start": 36.435,
+   "end": 36.621
+  },
+  {
+   "word": "favorite",
+   "start": 36.634,
+   "end": 37.006
+  },
+  {
+   "word": "human",
+   "start": 37.02,
+   "end": 37.419
+  },
+  {
+   "word": "what",
+   "start": 37.818,
+   "end": 37.951
+  },
+  {
+   "word": "science",
+   "start": 37.964,
+   "end": 38.403
+  },
+  {
+   "word": "says",
+   "start": 38.416,
+   "end": 38.629
+  },
+  {
+   "word": "about",
+   "start": 38.642,
+   "end": 38.908
+  },
+  {
+   "word": "each",
+   "start": 38.921,
+   "end": 39.147
+  },
+  {
+   "word": "one",
+   "start": 39.161,
+   "end": 39.427
+  },
+  {
+   "word": "and",
+   "start": 39.866,
+   "end": 39.945
+  },
+  {
+   "word": "exactly",
+   "start": 39.959,
+   "end": 40.504
+  },
+  {
+   "word": "how",
+   "start": 40.517,
+   "end": 40.65
+  },
+  {
+   "word": "to",
+   "start": 40.663,
+   "end": 40.717
+  },
+  {
+   "word": "pass",
+   "start": 40.73,
+   "end": 41.076
+  },
+  {
+   "word": "them",
+   "start": 41.089,
+   "end": 41.222
+  },
+  {
+   "word": "all",
+   "start": 41.235,
+   "end": 41.541
+  },
+  {
+   "word": "Quick",
+   "start": 42.586,
+   "end": 42.932
+  },
+  {
+   "word": "note",
+   "start": 42.945,
+   "end": 43.224
+  },
+  {
+   "word": "cats",
+   "start": 43.597,
+   "end": 43.876
+  },
+  {
+   "word": "don't",
+   "start": 43.889,
+   "end": 44.102
+  },
+  {
+   "word": "sit",
+   "start": 44.115,
+   "end": 44.355
+  },
+  {
+   "word": "down",
+   "start": 44.368,
+   "end": 44.714
+  },
+  {
+   "word": "and",
+   "start": 44.754,
+   "end": 44.86
+  },
+  {
+   "word": "plan",
+   "start": 44.873,
+   "end": 45.312
+  },
+  {
+   "word": "tests",
+   "start": 45.339,
+   "end": 45.658
+  },
+  {
+   "word": "the",
+   "start": 45.671,
+   "end": 45.764
+  },
+  {
+   "word": "way",
+   "start": 45.777,
+   "end": 45.937
+  },
+  {
+   "word": "a",
+   "start": 45.95,
+   "end": 46.004
+  },
+  {
+   "word": "teacher",
+   "start": 46.017,
+   "end": 46.442
+  },
+  {
+   "word": "would",
+   "start": 46.456,
+   "end": 46.682
+  },
+  {
+   "word": "But",
+   "start": 47.071,
+   "end": 47.257
+  },
+  {
+   "word": "they're",
+   "start": 47.27,
+   "end": 47.416
+  },
+  {
+   "word": "always",
+   "start": 47.43,
+   "end": 47.829
+  },
+  {
+   "word": "learning",
+   "start": 47.842,
+   "end": 48.161
+  },
+  {
+   "word": "from",
+   "start": 48.174,
+   "end": 48.321
+  },
+  {
+   "word": "how",
+   "start": 48.334,
+   "end": 48.48
+  },
+  {
+   "word": "we",
+   "start": 48.493,
+   "end": 48.626
+  },
+  {
+   "word": "respond",
+   "start": 48.64,
+   "end": 49.265
+  },
+  {
+   "word": "So",
+   "start": 49.65,
+   "end": 49.916
+  },
+  {
+   "word": "think",
+   "start": 49.93,
+   "end": 50.156
+  },
+  {
+   "word": "of",
+   "start": 50.169,
+   "end": 50.249
+  },
+  {
+   "word": "these",
+   "start": 50.262,
+   "end": 50.422
+  },
+  {
+   "word": "as",
+   "start": 50.435,
+   "end": 50.581
+  },
+  {
+   "word": "everyday",
+   "start": 50.594,
+   "end": 50.993
+  },
+  {
+   "word": "moments",
+   "start": 51.007,
+   "end": 51.432
+  },
+  {
+   "word": "where",
+   "start": 51.446,
+   "end": 51.579
+  },
+  {
+   "word": "your",
+   "start": 51.592,
+   "end": 51.725
+  },
+  {
+   "word": "cat",
+   "start": 51.738,
+   "end": 52.017
+  },
+  {
+   "word": "is",
+   "start": 52.031,
+   "end": 52.15
+  },
+  {
+   "word": "figuring",
+   "start": 52.164,
+   "end": 52.602
+  },
+  {
+   "word": "you",
+   "start": 52.616,
+   "end": 52.762
+  },
+  {
+   "word": "out",
+   "start": 52.775,
+   "end": 53.121
+  },
+  {
+   "word": "And",
+   "start": 54.176,
+   "end": 54.362
+  },
+  {
+   "word": "stay",
+   "start": 54.375,
+   "end": 54.615
+  },
+  {
+   "word": "until",
+   "start": 54.628,
+   "end": 54.921
+  },
+  {
+   "word": "the",
+   "start": 54.934,
+   "end": 55.027
+  },
+  {
+   "word": "end",
+   "start": 55.04,
+   "end": 55.386
+  },
+  {
+   "word": "because",
+   "start": 55.665,
+   "end": 55.931
+  },
+  {
+   "word": "one",
+   "start": 55.945,
+   "end": 56.131
+  },
+  {
+   "word": "study",
+   "start": 56.144,
+   "end": 56.423
+  },
+  {
+   "word": "shows",
+   "start": 56.437,
+   "end": 56.822
+  },
+  {
+   "word": "just",
+   "start": 56.836,
+   "end": 57.075
+  },
+  {
+   "word": "how",
+   "start": 57.088,
+   "end": 57.195
+  },
+  {
+   "word": "deep",
+   "start": 57.208,
+   "end": 57.447
+  },
+  {
+   "word": "your",
+   "start": 57.461,
+   "end": 57.58
+  },
+  {
+   "word": "cat's",
+   "start": 57.594,
+   "end": 57.926
+  },
+  {
+   "word": "bond",
+   "start": 57.939,
+   "end": 58.312
+  },
+  {
+   "word": "with",
+   "start": 58.325,
+   "end": 58.431
+  },
+  {
+   "word": "you",
+   "start": 58.445,
+   "end": 58.524
+  },
+  {
+   "word": "can",
+   "start": 58.538,
+   "end": 58.697
+  },
+  {
+   "word": "really",
+   "start": 58.711,
+   "end": 59.003
+  },
+  {
+   "word": "go",
+   "start": 59.016,
+   "end": 59.336
+  },
+  {
+   "word": "Test",
+   "start": 60.89,
+   "end": 61.236
+  },
+  {
+   "word": "number",
+   "start": 61.249,
+   "end": 61.542
+  },
+  {
+   "word": "one",
+   "start": 61.555,
+   "end": 61.781
+  },
+  {
+   "word": "the",
+   "start": 62.113,
+   "end": 62.206
+  },
+  {
+   "word": "slow",
+   "start": 62.22,
+   "end": 62.526
+  },
+  {
+   "word": "blink",
+   "start": 62.539,
+   "end": 62.871
+  },
+  {
+   "word": "test",
+   "start": 62.885,
+   "end": 63.323
+  },
+  {
+   "word": "You're",
+   "start": 64.368,
+   "end": 64.581
+  },
+  {
+   "word": "relaxing",
+   "start": 64.594,
+   "end": 65.126
+  },
+  {
+   "word": "on",
+   "start": 65.139,
+   "end": 65.219
+  },
+  {
+   "word": "the",
+   "start": 65.232,
+   "end": 65.312
+  },
+  {
+   "word": "couch",
+   "start": 65.325,
+   "end": 65.844
+  },
+  {
+   "word": "and",
+   "start": 66.163,
+   "end": 66.243
+  },
+  {
+   "word": "your",
+   "start": 66.256,
+   "end": 66.376
+  },
+  {
+   "word": "cat",
+   "start": 66.389,
+   "end": 66.642
+  },
+  {
+   "word": "is",
+   "start": 66.655,
+   "end": 66.735
+  },
+  {
+   "word": "sitting",
+   "start": 66.748,
+   "end": 67.014
+  },
+  {
+   "word": "across",
+   "start": 67.028,
+   "end": 67.4
+  },
+  {
+   "word": "the",
+   "start": 67.413,
+   "end": 67.52
+  },
+  {
+   "word": "room",
+   "start": 67.533,
+   "end": 67.839
+  },
+  {
+   "word": "looking",
+   "start": 68.238,
+   "end": 68.504
+  },
+  {
+   "word": "at",
+   "start": 68.517,
+   "end": 68.623
+  },
+  {
+   "word": "you",
+   "start": 68.637,
+   "end": 68.809
+  },
+  {
+   "word": "Its",
+   "start": 69.198,
+   "end": 69.438
+  },
+  {
+   "word": "eyes",
+   "start": 69.451,
+   "end": 69.637
+  },
+  {
+   "word": "narrow",
+   "start": 69.65,
+   "end": 70.089
+  },
+  {
+   "word": "and",
+   "start": 70.395,
+   "end": 70.515
+  },
+  {
+   "word": "it",
+   "start": 70.528,
+   "end": 70.648
+  },
+  {
+   "word": "gives",
+   "start": 70.661,
+   "end": 70.874
+  },
+  {
+   "word": "you",
+   "start": 70.887,
+   "end": 70.98
+  },
+  {
+   "word": "a",
+   "start": 70.994,
+   "end": 71.073
+  },
+  {
+   "word": "long",
+   "start": 71.087,
+   "end": 71.605
+  },
+  {
+   "word": "slow",
+   "start": 71.964,
+   "end": 72.23
+  },
+  {
+   "word": "blink",
+   "start": 72.244,
+   "end": 72.709
+  },
+  {
+   "word": "Then",
+   "start": 73.095,
+   "end": 73.321
+  },
+  {
+   "word": "it",
+   "start": 73.334,
+   "end": 73.427
+  },
+  {
+   "word": "waits",
+   "start": 73.44,
+   "end": 73.866
+  },
+  {
+   "word": "This",
+   "start": 74.926,
+   "end": 75.179
+  },
+  {
+   "word": "is",
+   "start": 75.192,
+   "end": 75.298
+  },
+  {
+   "word": "one",
+   "start": 75.312,
+   "end": 75.431
+  },
+  {
+   "word": "of",
+   "start": 75.445,
+   "end": 75.511
+  },
+  {
+   "word": "the",
+   "start": 75.524,
+   "end": 75.591
+  },
+  {
+   "word": "clearest",
+   "start": 75.604,
+   "end": 76.096
+  },
+  {
+   "word": "trust",
+   "start": 76.109,
+   "end": 76.415
+  },
+  {
+   "word": "signals",
+   "start": 76.429,
+   "end": 76.814
+  },
+  {
+   "word": "a",
+   "start": 76.841,
+   "end": 76.907
+  },
+  {
+   "word": "cat",
+   "start": 76.921,
+   "end": 77.173
+  },
+  {
+   "word": "can",
+   "start": 77.187,
+   "end": 77.306
+  },
+  {
+   "word": "give",
+   "start": 77.32,
+   "end": 77.692
+  },
+  {
+   "word": "In",
+   "start": 78.081,
+   "end": 78.294
+  },
+  {
+   "word": "nature",
+   "start": 78.307,
+   "end": 78.839
+  },
+  {
+   "word": "closing",
+   "start": 79.012,
+   "end": 79.411
+  },
+  {
+   "word": "your",
+   "start": 79.424,
+   "end": 79.57
+  },
+  {
+   "word": "eyes",
+   "start": 79.583,
+   "end": 79.836
+  },
+  {
+   "word": "in",
+   "start": 79.849,
+   "end": 79.929
+  },
+  {
+   "word": "front",
+   "start": 79.942,
+   "end": 80.235
+  },
+  {
+   "word": "of",
+   "start": 80.248,
+   "end": 80.315
+  },
+  {
+   "word": "another",
+   "start": 80.328,
+   "end": 80.7
+  },
+  {
+   "word": "animal",
+   "start": 80.714,
+   "end": 81.099
+  },
+  {
+   "word": "is",
+   "start": 81.113,
+   "end": 81.272
+  },
+  {
+   "word": "risky",
+   "start": 81.286,
+   "end": 81.764
+  },
+  {
+   "word": "It",
+   "start": 82.15,
+   "end": 82.336
+  },
+  {
+   "word": "means",
+   "start": 82.349,
+   "end": 82.562
+  },
+  {
+   "word": "you're",
+   "start": 82.575,
+   "end": 82.669
+  },
+  {
+   "word": "not",
+   "start": 82.682,
+   "end": 82.921
+  },
+  {
+   "word": "watching",
+   "start": 82.934,
+   "end": 83.24
+  },
+  {
+   "word": "for",
+   "start": 83.254,
+   "end": 83.373
+  },
+  {
+   "word": "danger",
+   "start": 83.387,
+   "end": 83.852
+  },
+  {
+   "word": "So",
+   "start": 84.908,
+   "end": 85.187
+  },
+  {
+   "word": "a",
+   "start": 85.201,
+   "end": 85.267
+  },
+  {
+   "word": "cat",
+   "start": 85.28,
+   "end": 85.573
+  },
+  {
+   "word": "that",
+   "start": 85.586,
+   "end": 85.719
+  },
+  {
+   "word": "slowly",
+   "start": 85.732,
+   "end": 86.211
+  },
+  {
+   "word": "closes",
+   "start": 86.224,
+   "end": 86.73
+  },
+  {
+   "word": "its",
+   "start": 86.743,
+   "end": 86.903
+  },
+  {
+   "word": "eyes",
+   "start": 86.916,
+   "end": 87.142
+  },
+  {
+   "word": "near",
+   "start": 87.155,
+   "end": 87.435
+  },
+  {
+   "word": "you",
+   "start": 87.448,
+   "end": 87.594
+  },
+  {
+   "word": "is",
+   "start": 87.607,
+   "end": 87.701
+  },
+  {
+   "word": "basically",
+   "start": 87.714,
+   "end": 88.299
+  },
+  {
+   "word": "saying",
+   "start": 88.312,
+   "end": 88.751
+  },
+  {
+   "word": "I",
+   "start": 89.296,
+   "end": 89.323
+  },
+  {
+   "word": "don't",
+   "start": 89.336,
+   "end": 89.602
+  },
+  {
+   "word": "see",
+   "start": 89.615,
+   "end": 89.802
+  },
+  {
+   "word": "you",
+   "start": 89.815,
+   "end": 89.961
+  },
+  {
+   "word": "as",
+   "start": 89.974,
+   "end": 90.081
+  },
+  {
+   "word": "a",
+   "start": 90.094,
+   "end": 90.147
+  },
+  {
+   "word": "threat",
+   "start": 90.161,
+   "end": 90.573
+  },
+  {
+   "word": "I",
+   "start": 90.962,
+   "end": 91.135
+  },
+  {
+   "word": "feel",
+   "start": 91.148,
+   "end": 91.401
+  },
+  {
+   "word": "relaxed",
+   "start": 91.414,
+   "end": 91.853
+  },
+  {
+   "word": "around",
+   "start": 91.866,
+   "end": 92.185
+  },
+  {
+   "word": "you",
+   "start": 92.198,
+   "end": 92.398
+  },
+  {
+   "word": "And",
+   "start": 93.45,
+   "end": 93.649
+  },
+  {
+   "word": "here's",
+   "start": 93.663,
+   "end": 93.889
+  },
+  {
+   "word": "where",
+   "start": 93.902,
+   "end": 94.008
+  },
+  {
+   "word": "the",
+   "start": 94.022,
+   "end": 94.102
+  },
+  {
+   "word": "test",
+   "start": 94.115,
+   "end": 94.394
+  },
+  {
+   "word": "comes",
+   "start": 94.407,
+   "end": 94.7
+  },
+  {
+   "word": "in",
+   "start": 94.713,
+   "end": 94.899
+  },
+  {
+   "word": "Your",
+   "start": 95.288,
+   "end": 95.528
+  },
+  {
+   "word": "cat",
+   "start": 95.541,
+   "end": 95.807
+  },
+  {
+   "word": "is",
+   "start": 95.82,
+   "end": 95.927
+  },
+  {
+   "word": "waiting",
+   "start": 95.94,
+   "end": 96.232
+  },
+  {
+   "word": "to",
+   "start": 96.246,
+   "end": 96.312
+  },
+  {
+   "word": "see",
+   "start": 96.326,
+   "end": 96.552
+  },
+  {
+   "word": "what",
+   "start": 96.565,
+   "end": 96.724
+  },
+  {
+   "word": "you",
+   "start": 96.738,
+   "end": 96.831
+  },
+  {
+   "word": "do",
+   "start": 96.844,
+   "end": 97.03
+  },
+  {
+   "word": "next",
+   "start": 97.044,
+   "end": 97.536
+  },
+  {
+   "word": "Do",
+   "start": 97.921,
+   "end": 98.094
+  },
+  {
+   "word": "you",
+   "start": 98.107,
+   "end": 98.214
+  },
+  {
+   "word": "stare",
+   "start": 98.227,
+   "end": 98.506
+  },
+  {
+   "word": "back",
+   "start": 98.52,
+   "end": 98.746
+  },
+  {
+   "word": "with",
+   "start": 98.759,
+   "end": 98.879
+  },
+  {
+   "word": "wide",
+   "start": 98.892,
+   "end": 99.304
+  },
+  {
+   "word": "unblinking",
+   "start": 99.743,
+   "end": 100.208
+  },
+  {
+   "word": "eyes",
+   "start": 100.222,
+   "end": 100.621
+  },
+  {
+   "word": "To",
+   "start": 101.006,
+   "end": 101.206
+  },
+  {
+   "word": "a",
+   "start": 101.219,
+   "end": 101.299
+  },
+  {
+   "word": "cat",
+   "start": 101.312,
+   "end": 101.724
+  },
+  {
+   "word": "a",
+   "start": 102.15,
+   "end": 102.177
+  },
+  {
+   "word": "hard",
+   "start": 102.19,
+   "end": 102.642
+  },
+  {
+   "word": "direct",
+   "start": 103.014,
+   "end": 103.387
+  },
+  {
+   "word": "stare",
+   "start": 103.4,
+   "end": 103.732
+  },
+  {
+   "word": "can",
+   "start": 103.746,
+   "end": 103.892
+  },
+  {
+   "word": "feel",
+   "start": 103.905,
+   "end": 104.131
+  },
+  {
+   "word": "like",
+   "start": 104.145,
+   "end": 104.291
+  },
+  {
+   "word": "a",
+   "start": 104.304,
+   "end": 104.344
+  },
+  {
+   "word": "challenge",
+   "start": 104.357,
+   "end": 104.943
+  },
+  {
+   "word": "or",
+   "start": 105.262,
+   "end": 105.368
+  },
+  {
+   "word": "even",
+   "start": 105.381,
+   "end": 105.594
+  },
+  {
+   "word": "a",
+   "start": 105.607,
+   "end": 105.647
+  },
+  {
+   "word": "threat",
+   "start": 105.661,
+   "end": 106.06
+  },
+  {
+   "word": "In 2020",
+   "start": 107.104,
+   "end": 108.008
+  },
+  {
+   "word": "researchers",
+   "start": 108.168,
+   "end": 108.806
+  },
+  {
+   "word": "at",
+   "start": 108.819,
+   "end": 108.912
+  },
+  {
+   "word": "the",
+   "start": 108.926,
+   "end": 108.992
+  },
+  {
+   "word": "University",
+   "start": 109.006,
+   "end": 109.803
+  },
+  {
+   "word": "of",
+   "start": 109.817,
+   "end": 109.91
+  },
+  {
+   "word": "Sussex",
+   "start": 109.923,
+   "end": 110.415
+  },
+  {
+   "word": "put",
+   "start": 110.428,
+   "end": 110.615
+  },
+  {
+   "word": "this",
+   "start": 110.628,
+   "end": 110.774
+  },
+  {
+   "word": "to",
+   "start": 110.787,
+   "end": 110.881
+  },
+  {
+   "word": "the",
+   "start": 110.894,
+   "end": 110.987
+  },
+  {
+   "word": "test",
+   "start": 111.0,
+   "end": 111.439
+  },
+  {
+   "word": "When",
+   "start": 111.828,
+   "end": 112.041
+  },
+  {
+   "word": "owners",
+   "start": 112.054,
+   "end": 112.36
+  },
+  {
+   "word": "slow",
+   "start": 112.373,
+   "end": 112.626
+  },
+  {
+   "word": "blinked",
+   "start": 112.639,
+   "end": 112.985
+  },
+  {
+   "word": "at",
+   "start": 112.998,
+   "end": 113.078
+  },
+  {
+   "word": "their",
+   "start": 113.091,
+   "end": 113.238
+  },
+  {
+   "word": "cats",
+   "start": 113.251,
+   "end": 113.783
+  },
+  {
+   "word": "the",
+   "start": 113.982,
+   "end": 114.089
+  },
+  {
+   "word": "cats",
+   "start": 114.102,
+   "end": 114.434
+  },
+  {
+   "word": "were",
+   "start": 114.448,
+   "end": 114.581
+  },
+  {
+   "word": "more",
+   "start": 114.594,
+   "end": 114.886
+  },
+  {
+   "word": "likely",
+   "start": 114.9,
+   "end": 115.285
+  },
+  {
+   "word": "to",
+   "start": 115.299,
+   "end": 115.378
+  },
+  {
+   "word": "slow",
+   "start": 115.392,
+   "end": 115.711
+  },
+  {
+   "word": "blink",
+   "start": 115.724,
+   "end": 116.057
+  },
+  {
+   "word": "back",
+   "start": 116.07,
+   "end": 116.456
+  },
+  {
+   "word": "Then",
+   "start": 117.494,
+   "end": 117.72
+  },
+  {
+   "word": "a",
+   "start": 117.733,
+   "end": 117.787
+  },
+  {
+   "word": "researcher",
+   "start": 117.8,
+   "end": 118.332
+  },
+  {
+   "word": "the",
+   "start": 118.345,
+   "end": 118.438
+  },
+  {
+   "word": "cats",
+   "start": 118.451,
+   "end": 118.837
+  },
+  {
+   "word": "had",
+   "start": 118.85,
+   "end": 119.023
+  },
+  {
+   "word": "never",
+   "start": 119.037,
+   "end": 119.356
+  },
+  {
+   "word": "met",
+   "start": 119.369,
+   "end": 119.555
+  },
+  {
+   "word": "tried",
+   "start": 119.568,
+   "end": 119.874
+  },
+  {
+   "word": "it",
+   "start": 119.888,
+   "end": 120.034
+  },
+  {
+   "word": "After",
+   "start": 120.423,
+   "end": 120.848
+  },
+  {
+   "word": "a",
+   "start": 120.862,
+   "end": 120.915
+  },
+  {
+   "word": "few",
+   "start": 120.928,
+   "end": 121.141
+  },
+  {
+   "word": "slow",
+   "start": 121.154,
+   "end": 121.473
+  },
+  {
+   "word": "blinks",
+   "start": 121.487,
+   "end": 122.018
+  },
+  {
+   "word": "the",
+   "start": 122.231,
+   "end": 122.324
+  },
+  {
+   "word": "cats",
+   "start": 122.338,
+   "end": 122.643
+  },
+  {
+   "word": "were",
+   "start": 122.657,
+   "end": 122.79
+  },
+  {
+   "word": "more",
+   "start": 122.803,
+   "end": 123.082
+  },
+  {
+   "word": "likely",
+   "start": 123.096,
+   "end": 123.481
+  },
+  {
+   "word": "to",
+   "start": 123.495,
+   "end": 123.588
+  },
+  {
+   "word": "walk",
+   "start": 123.601,
+   "end": 123.947
+  },
+  {
+   "word": "over",
+   "start": 123.96,
+   "end": 124.346
+  },
+  {
+   "word": "and",
+   "start": 124.412,
+   "end": 124.505
+  },
+  {
+   "word": "approach",
+   "start": 124.518,
+   "end": 124.931
+  },
+  {
+   "word": "this",
+   "start": 124.944,
+   "end": 125.104
+  },
+  {
+   "word": "stranger",
+   "start": 125.117,
+   "end": 125.662
+  },
+  {
+   "word": "The",
+   "start": 126.708,
+   "end": 126.894
+  },
+  {
+   "word": "researchers",
+   "start": 126.907,
+   "end": 127.599
+  },
+  {
+   "word": "think",
+   "start": 127.612,
+   "end": 127.838
+  },
+  {
+   "word": "cats",
+   "start": 127.852,
+   "end": 128.211
+  },
+  {
+   "word": "may",
+   "start": 128.224,
+   "end": 128.384
+  },
+  {
+   "word": "have",
+   "start": 128.397,
+   "end": 128.543
+  },
+  {
+   "word": "learned",
+   "start": 128.556,
+   "end": 128.849
+  },
+  {
+   "word": "that",
+   "start": 128.862,
+   "end": 128.982
+  },
+  {
+   "word": "humans",
+   "start": 128.995,
+   "end": 129.434
+  },
+  {
+   "word": "react",
+   "start": 129.447,
+   "end": 129.86
+  },
+  {
+   "word": "well",
+   "start": 129.873,
+   "end": 130.112
+  },
+  {
+   "word": "to",
+   "start": 130.126,
+   "end": 130.205
+  },
+  {
+   "word": "slow",
+   "start": 130.219,
+   "end": 130.591
+  },
+  {
+   "word": "blinking",
+   "start": 130.604,
+   "end": 131.189
+  },
+  {
+   "word": "maybe",
+   "start": 131.602,
+   "end": 131.854
+  },
+  {
+   "word": "because",
+   "start": 131.868,
+   "end": 132.2
+  },
+  {
+   "word": "we",
+   "start": 132.213,
+   "end": 132.36
+  },
+  {
+   "word": "reward",
+   "start": 132.373,
+   "end": 132.825
+  },
+  {
+   "word": "it",
+   "start": 132.838,
+   "end": 132.918
+  },
+  {
+   "word": "with",
+   "start": 132.931,
+   "end": 133.051
+  },
+  {
+   "word": "attention",
+   "start": 133.064,
+   "end": 133.583
+  },
+  {
+   "word": "Either",
+   "start": 133.972,
+   "end": 134.291
+  },
+  {
+   "word": "way",
+   "start": 134.304,
+   "end": 134.597
+  },
+  {
+   "word": "it",
+   "start": 134.703,
+   "end": 134.81
+  },
+  {
+   "word": "now",
+   "start": 134.823,
+   "end": 135.076
+  },
+  {
+   "word": "works",
+   "start": 135.089,
+   "end": 135.421
+  },
+  {
+   "word": "in",
+   "start": 135.435,
+   "end": 135.541
+  },
+  {
+   "word": "both",
+   "start": 135.554,
+   "end": 135.834
+  },
+  {
+   "word": "directions",
+   "start": 135.847,
+   "end": 136.578
+  },
+  {
+   "word": "It's",
+   "start": 137.626,
+   "end": 137.852
+  },
+  {
+   "word": "especially",
+   "start": 137.865,
+   "end": 138.437
+  },
+  {
+   "word": "useful",
+   "start": 138.45,
+   "end": 138.863
+  },
+  {
+   "word": "with",
+   "start": 138.876,
+   "end": 138.996
+  },
+  {
+   "word": "shy",
+   "start": 139.009,
+   "end": 139.262
+  },
+  {
+   "word": "cats",
+   "start": 139.275,
+   "end": 139.833
+  },
+  {
+   "word": "If",
+   "start": 140.222,
+   "end": 140.408
+  },
+  {
+   "word": "you",
+   "start": 140.422,
+   "end": 140.502
+  },
+  {
+   "word": "meet",
+   "start": 140.515,
+   "end": 140.688
+  },
+  {
+   "word": "a",
+   "start": 140.701,
+   "end": 140.728
+  },
+  {
+   "word": "nervous",
+   "start": 140.741,
+   "end": 141.153
+  },
+  {
+   "word": "cat",
+   "start": 141.166,
+   "end": 141.432
+  },
+  {
+   "word": "at",
+   "start": 141.446,
+   "end": 141.525
+  },
+  {
+   "word": "a",
+   "start": 141.539,
+   "end": 141.592
+  },
+  {
+   "word": "friend's",
+   "start": 141.605,
+   "end": 141.938
+  },
+  {
+   "word": "house",
+   "start": 141.951,
+   "end": 142.35
+  },
+  {
+   "word": "don't",
+   "start": 142.563,
+   "end": 142.749
+  },
+  {
+   "word": "walk",
+   "start": 142.762,
+   "end": 142.948
+  },
+  {
+   "word": "straight",
+   "start": 142.962,
+   "end": 143.281
+  },
+  {
+   "word": "up",
+   "start": 143.294,
+   "end": 143.427
+  },
+  {
+   "word": "to",
+   "start": 143.44,
+   "end": 143.573
+  },
+  {
+   "word": "it",
+   "start": 143.587,
+   "end": 143.72
+  },
+  {
+   "word": "Sit",
+   "start": 144.105,
+   "end": 144.438
+  },
+  {
+   "word": "down",
+   "start": 144.451,
+   "end": 144.797
+  },
+  {
+   "word": "look",
+   "start": 145.156,
+   "end": 145.262
+  },
+  {
+   "word": "a",
+   "start": 145.275,
+   "end": 145.329
+  },
+  {
+   "word": "little",
+   "start": 145.342,
+   "end": 145.595
+  },
+  {
+   "word": "to",
+   "start": 145.608,
+   "end": 145.674
+  },
+  {
+   "word": "the",
+   "start": 145.688,
+   "end": 145.794
+  },
+  {
+   "word": "side",
+   "start": 145.807,
+   "end": 146.313
+  },
+  {
+   "word": "and",
+   "start": 146.579,
+   "end": 146.685
+  },
+  {
+   "word": "slow",
+   "start": 146.698,
+   "end": 147.004
+  },
+  {
+   "word": "blink",
+   "start": 147.017,
+   "end": 147.496
+  },
+  {
+   "word": "Then",
+   "start": 147.882,
+   "end": 148.148
+  },
+  {
+   "word": "let",
+   "start": 148.161,
+   "end": 148.281
+  },
+  {
+   "word": "the",
+   "start": 148.294,
+   "end": 148.387
+  },
+  {
+   "word": "cat",
+   "start": 148.4,
+   "end": 148.653
+  },
+  {
+   "word": "decide",
+   "start": 148.666,
+   "end": 149.105
+  },
+  {
+   "word": "when",
+   "start": 149.119,
+   "end": 149.225
+  },
+  {
+   "word": "to",
+   "start": 149.238,
+   "end": 149.305
+  },
+  {
+   "word": "come",
+   "start": 149.318,
+   "end": 149.478
+  },
+  {
+   "word": "closer",
+   "start": 149.491,
+   "end": 150.049
+  },
+  {
+   "word": "So",
+   "start": 151.088,
+   "end": 151.367
+  },
+  {
+   "word": "how",
+   "start": 151.381,
+   "end": 151.527
+  },
+  {
+   "word": "do",
+   "start": 151.54,
+   "end": 151.607
+  },
+  {
+   "word": "you",
+   "start": 151.62,
+   "end": 151.686
+  },
+  {
+   "word": "pass",
+   "start": 151.7,
+   "end": 152.258
+  },
+  {
+   "word": "Look",
+   "start": 152.647,
+   "end": 152.913
+  },
+  {
+   "word": "at",
+   "start": 152.926,
+   "end": 153.006
+  },
+  {
+   "word": "your",
+   "start": 153.019,
+   "end": 153.112
+  },
+  {
+   "word": "cat",
+   "start": 153.126,
+   "end": 153.325
+  },
+  {
+   "word": "with",
+   "start": 153.339,
+   "end": 153.445
+  },
+  {
+   "word": "soft",
+   "start": 153.458,
+   "end": 153.91
+  },
+  {
+   "word": "relaxed",
+   "start": 154.23,
+   "end": 154.668
+  },
+  {
+   "word": "eyes",
+   "start": 154.682,
+   "end": 155.054
+  },
+  {
+   "word": "Narrow",
+   "start": 155.44,
+   "end": 155.825
+  },
+  {
+   "word": "them",
+   "start": 155.839,
+   "end": 155.971
+  },
+  {
+   "word": "a",
+   "start": 155.985,
+   "end": 156.038
+  },
+  {
+   "word": "little",
+   "start": 156.051,
+   "end": 156.37
+  },
+  {
+   "word": "like",
+   "start": 156.636,
+   "end": 156.743
+  },
+  {
+   "word": "a",
+   "start": 156.756,
+   "end": 156.809
+  },
+  {
+   "word": "gentle",
+   "start": 156.823,
+   "end": 157.142
+  },
+  {
+   "word": "smile",
+   "start": 157.155,
+   "end": 157.62
+  },
+  {
+   "word": "Then close",
+   "start": 158.006,
+   "end": 158.631
+  },
+  {
+   "word": "them",
+   "start": 158.644,
+   "end": 158.777
+  },
+  {
+   "word": "slowly",
+   "start": 158.791,
+   "end": 159.229
+  },
+  {
+   "word": "for",
+   "start": 159.243,
+   "end": 159.416
+  },
+  {
+   "word": "a",
+   "start": 159.429,
+   "end": 159.482
+  },
+  {
+   "word": "second",
+   "start": 159.495,
+   "end": 159.948
+  },
+  {
+   "word": "or",
+   "start": 159.974,
+   "end": 160.094
+  },
+  {
+   "word": "two",
+   "start": 160.107,
+   "end": 160.479
+  },
+  {
+   "word": "and",
+   "start": 160.799,
+   "end": 160.945
+  },
+  {
+   "word": "look",
+   "start": 160.958,
+   "end": 161.118
+  },
+  {
+   "word": "slightly",
+   "start": 161.131,
+   "end": 161.583
+  },
+  {
+   "word": "away",
+   "start": 161.596,
+   "end": 161.969
+  },
+  {
+   "word": "If",
+   "start": 163.014,
+   "end": 163.213
+  },
+  {
+   "word": "your",
+   "start": 163.227,
+   "end": 163.333
+  },
+  {
+   "word": "cat",
+   "start": 163.346,
+   "end": 163.599
+  },
+  {
+   "word": "blinks",
+   "start": 163.612,
+   "end": 163.932
+  },
+  {
+   "word": "back",
+   "start": 163.945,
+   "end": 164.384
+  },
+  {
+   "word": "congratulations",
+   "start": 164.517,
+   "end": 165.567
+  },
+  {
+   "word": "You",
+   "start": 165.956,
+   "end": 166.142
+  },
+  {
+   "word": "just",
+   "start": 166.156,
+   "end": 166.368
+  },
+  {
+   "word": "had",
+   "start": 166.382,
+   "end": 166.514
+  },
+  {
+   "word": "a",
+   "start": 166.528,
+   "end": 166.568
+  },
+  {
+   "word": "real",
+   "start": 166.581,
+   "end": 166.887
+  },
+  {
+   "word": "conversation",
+   "start": 166.9,
+   "end": 167.645
+  },
+  {
+   "word": "in",
+   "start": 167.658,
+   "end": 167.804
+  },
+  {
+   "word": "cat",
+   "start": 167.818,
+   "end": 168.137
+  },
+  {
+   "word": "language",
+   "start": 168.15,
+   "end": 168.655
+  },
+  {
+   "word": "Test",
+   "start": 170.208,
+   "end": 170.567
+  },
+  {
+   "word": "number",
+   "start": 170.58,
+   "end": 170.82
+  },
+  {
+   "word": "two",
+   "start": 170.833,
+   "end": 171.152
+  },
+  {
+   "word": "the",
+   "start": 171.511,
+   "end": 171.591
+  },
+  {
+   "word": "belly",
+   "start": 171.604,
+   "end": 171.897
+  },
+  {
+   "word": "test",
+   "start": 171.91,
+   "end": 172.336
+  },
+  {
+   "word": "Your",
+   "start": 173.398,
+   "end": 173.624
+  },
+  {
+   "word": "cat",
+   "start": 173.637,
+   "end": 173.85
+  },
+  {
+   "word": "walks",
+   "start": 173.863,
+   "end": 174.156
+  },
+  {
+   "word": "up",
+   "start": 174.169,
+   "end": 174.289
+  },
+  {
+   "word": "to",
+   "start": 174.302,
+   "end": 174.395
+  },
+  {
+   "word": "you",
+   "start": 174.409,
+   "end": 174.582
+  },
+  {
+   "word": "flops",
+   "start": 174.927,
+   "end": 175.246
+  },
+  {
+   "word": "down",
+   "start": 175.26,
+   "end": 175.459
+  },
+  {
+   "word": "on",
+   "start": 175.472,
+   "end": 175.539
+  },
+  {
+   "word": "the",
+   "start": 175.552,
+   "end": 175.632
+  },
+  {
+   "word": "floor",
+   "start": 175.645,
+   "end": 176.097
+  },
+  {
+   "word": "and",
+   "start": 176.523,
+   "end": 176.629
+  },
+  {
+   "word": "rolls",
+   "start": 176.643,
+   "end": 177.028
+  },
+  {
+   "word": "over",
+   "start": 177.042,
+   "end": 177.361
+  },
+  {
+   "word": "showing",
+   "start": 177.773,
+   "end": 177.999
+  },
+  {
+   "word": "off",
+   "start": 178.012,
+   "end": 178.172
+  },
+  {
+   "word": "its",
+   "start": 178.185,
+   "end": 178.318
+  },
+  {
+   "word": "soft",
+   "start": 178.332,
+   "end": 178.784
+  },
+  {
+   "word": "fluffy",
+   "start": 179.156,
+   "end": 179.542
+  },
+  {
+   "word": "belly",
+   "start": 179.555,
+   "end": 179.927
+  },
+  {
+   "word": "It",
+   "start": 180.316,
+   "end": 180.529
+  },
+  {
+   "word": "looks",
+   "start": 180.542,
+   "end": 180.755
+  },
+  {
+   "word": "like",
+   "start": 180.768,
+   "end": 180.928
+  },
+  {
+   "word": "an",
+   "start": 180.941,
+   "end": 181.021
+  },
+  {
+   "word": "invitation",
+   "start": 181.034,
+   "end": 181.699
+  },
+  {
+   "word": "So",
+   "start": 182.085,
+   "end": 182.324
+  },
+  {
+   "word": "you",
+   "start": 182.337,
+   "end": 182.47
+  },
+  {
+   "word": "reach",
+   "start": 182.484,
+   "end": 182.736
+  },
+  {
+   "word": "down",
+   "start": 182.75,
+   "end": 182.949
+  },
+  {
+   "word": "to",
+   "start": 182.962,
+   "end": 183.055
+  },
+  {
+   "word": "rub",
+   "start": 183.069,
+   "end": 183.268
+  },
+  {
+   "word": "it",
+   "start": 183.282,
+   "end": 183.388
+  },
+  {
+   "word": "and",
+   "start": 183.734,
+   "end": 183.813
+  },
+  {
+   "word": "suddenly",
+   "start": 183.827,
+   "end": 184.266
+  },
+  {
+   "word": "your",
+   "start": 184.279,
+   "end": 184.425
+  },
+  {
+   "word": "hand",
+   "start": 184.438,
+   "end": 184.771
+  },
+  {
+   "word": "is",
+   "start": 184.784,
+   "end": 184.904
+  },
+  {
+   "word": "grabbed",
+   "start": 184.917,
+   "end": 185.449
+  },
+  {
+   "word": "kicked",
+   "start": 185.768,
+   "end": 186.18
+  },
+  {
+   "word": "and",
+   "start": 186.42,
+   "end": 186.5
+  },
+  {
+   "word": "bitten",
+   "start": 186.513,
+   "end": 186.925
+  },
+  {
+   "word": "Sound",
+   "start": 187.964,
+   "end": 188.323
+  },
+  {
+   "word": "familiar",
+   "start": 188.336,
+   "end": 188.842
+  },
+  {
+   "word": "This",
+   "start": 189.231,
+   "end": 189.47
+  },
+  {
+   "word": "is",
+   "start": 189.483,
+   "end": 189.576
+  },
+  {
+   "word": "the",
+   "start": 189.59,
+   "end": 189.683
+  },
+  {
+   "word": "test",
+   "start": 189.696,
+   "end": 189.988
+  },
+  {
+   "word": "most",
+   "start": 190.002,
+   "end": 190.281
+  },
+  {
+   "word": "cat",
+   "start": 190.294,
+   "end": 190.507
+  },
+  {
+   "word": "owners",
+   "start": 190.534,
+   "end": 190.853
+  },
+  {
+   "word": "fail",
+   "start": 190.866,
+   "end": 191.265
+  },
+  {
+   "word": "and",
+   "start": 191.558,
+   "end": 191.677
+  },
+  {
+   "word": "honestly",
+   "start": 191.691,
+   "end": 192.222
+  },
+  {
+   "word": "it's",
+   "start": 192.528,
+   "end": 192.648
+  },
+  {
+   "word": "not",
+   "start": 192.661,
+   "end": 192.887
+  },
+  {
+   "word": "your",
+   "start": 192.901,
+   "end": 193.007
+  },
+  {
+   "word": "fault",
+   "start": 193.02,
+   "end": 193.366
+  },
+  {
+   "word": "The",
+   "start": 194.418,
+   "end": 194.604
+  },
+  {
+   "word": "belly",
+   "start": 194.617,
+   "end": 194.95
+  },
+  {
+   "word": "is",
+   "start": 194.963,
+   "end": 195.07
+  },
+  {
+   "word": "the",
+   "start": 195.083,
+   "end": 195.163
+  },
+  {
+   "word": "most",
+   "start": 195.176,
+   "end": 195.508
+  },
+  {
+   "word": "vulnerable",
+   "start": 195.522,
+   "end": 196.093
+  },
+  {
+   "word": "part",
+   "start": 196.107,
+   "end": 196.426
+  },
+  {
+   "word": "of",
+   "start": 196.439,
+   "end": 196.519
+  },
+  {
+   "word": "a",
+   "start": 196.532,
+   "end": 196.599
+  },
+  {
+   "word": "cat's",
+   "start": 196.612,
+   "end": 196.958
+  },
+  {
+   "word": "body",
+   "start": 196.971,
+   "end": 197.357
+  },
+  {
+   "word": "The",
+   "start": 197.746,
+   "end": 197.932
+  },
+  {
+   "word": "vital",
+   "start": 197.945,
+   "end": 198.357
+  },
+  {
+   "word": "organs",
+   "start": 198.371,
+   "end": 198.676
+  },
+  {
+   "word": "are",
+   "start": 198.69,
+   "end": 198.796
+  },
+  {
+   "word": "right",
+   "start": 198.81,
+   "end": 199.049
+  },
+  {
+   "word": "there",
+   "start": 199.062,
+   "end": 199.395
+  },
+  {
+   "word": "with",
+   "start": 199.634,
+   "end": 199.794
+  },
+  {
+   "word": "no",
+   "start": 199.807,
+   "end": 200.099
+  },
+  {
+   "word": "ribs",
+   "start": 200.113,
+   "end": 200.392
+  },
+  {
+   "word": "to",
+   "start": 200.405,
+   "end": 200.498
+  },
+  {
+   "word": "protect",
+   "start": 200.512,
+   "end": 200.911
+  },
+  {
+   "word": "them",
+   "start": 200.924,
+   "end": 201.123
+  },
+  {
+   "word": "In",
+   "start": 201.509,
+   "end": 201.682
+  },
+  {
+   "word": "a",
+   "start": 201.695,
+   "end": 201.748
+  },
+  {
+   "word": "fight",
+   "start": 201.762,
+   "end": 202.174
+  },
+  {
+   "word": "that's",
+   "start": 202.373,
+   "end": 202.573
+  },
+  {
+   "word": "the",
+   "start": 202.586,
+   "end": 202.692
+  },
+  {
+   "word": "one",
+   "start": 202.706,
+   "end": 202.905
+  },
+  {
+   "word": "place",
+   "start": 202.919,
+   "end": 203.238
+  },
+  {
+   "word": "a",
+   "start": 203.251,
+   "end": 203.304
+  },
+  {
+   "word": "cat",
+   "start": 203.317,
+   "end": 203.69
+  },
+  {
+   "word": "never",
+   "start": 203.703,
+   "end": 203.982
+  },
+  {
+   "word": "wants",
+   "start": 203.996,
+   "end": 204.248
+  },
+  {
+   "word": "to",
+   "start": 204.262,
+   "end": 204.395
+  },
+  {
+   "word": "expose",
+   "start": 204.408,
+   "end": 205.139
+  },
+  {
+   "word": "So",
+   "start": 206.2,
+   "end": 206.453
+  },
+  {
+   "word": "when",
+   "start": 206.466,
+   "end": 206.586
+  },
+  {
+   "word": "a",
+   "start": 206.599,
+   "end": 206.665
+  },
+  {
+   "word": "cat",
+   "start": 206.679,
+   "end": 206.931
+  },
+  {
+   "word": "shows",
+   "start": 206.945,
+   "end": 207.29
+  },
+  {
+   "word": "you",
+   "start": 207.304,
+   "end": 207.423
+  },
+  {
+   "word": "its",
+   "start": 207.437,
+   "end": 207.583
+  },
+  {
+   "word": "belly",
+   "start": 207.596,
+   "end": 208.035
+  },
+  {
+   "word": "it's",
+   "start": 208.102,
+   "end": 208.248
+  },
+  {
+   "word": "usually",
+   "start": 208.261,
+   "end": 208.7
+  },
+  {
+   "word": "not",
+   "start": 208.713,
+   "end": 209.046
+  },
+  {
+   "word": "asking",
+   "start": 209.072,
+   "end": 209.498
+  },
+  {
+   "word": "for",
+   "start": 209.511,
+   "end": 209.657
+  },
+  {
+   "word": "a",
+   "start": 209.671,
+   "end": 209.711
+  },
+  {
+   "word": "belly",
+   "start": 209.724,
+   "end": 210.043
+  },
+  {
+   "word": "rub",
+   "start": 210.056,
+   "end": 210.362
+  },
+  {
+   "word": "It's",
+   "start": 210.751,
+   "end": 210.964
+  },
+  {
+   "word": "showing",
+   "start": 210.977,
+   "end": 211.203
+  },
+  {
+   "word": "trust",
+   "start": 211.217,
+   "end": 211.735
+  },
+  {
+   "word": "It's",
+   "start": 212.121,
+   "end": 212.36
+  },
+  {
+   "word": "saying",
+   "start": 212.373,
+   "end": 212.719
+  },
+  {
+   "word": "I",
+   "start": 213.185,
+   "end": 213.224
+  },
+  {
+   "word": "feel",
+   "start": 213.238,
+   "end": 213.49
+  },
+  {
+   "word": "safe",
+   "start": 213.504,
+   "end": 213.783
+  },
+  {
+   "word": "enough",
+   "start": 213.796,
+   "end": 214.076
+  },
+  {
+   "word": "around",
+   "start": 214.089,
+   "end": 214.395
+  },
+  {
+   "word": "you",
+   "start": 214.408,
+   "end": 214.474
+  },
+  {
+   "word": "to",
+   "start": 214.488,
+   "end": 214.541
+  },
+  {
+   "word": "be",
+   "start": 214.554,
+   "end": 214.714
+  },
+  {
+   "word": "this",
+   "start": 214.727,
+   "end": 214.913
+  },
+  {
+   "word": "exposed",
+   "start": 214.927,
+   "end": 215.631
+  },
+  {
+   "word": "Behavior",
+   "start": 216.686,
+   "end": 217.258
+  },
+  {
+   "word": "experts",
+   "start": 217.271,
+   "end": 217.723
+  },
+  {
+   "word": "sometimes",
+   "start": 217.737,
+   "end": 218.335
+  },
+  {
+   "word": "call",
+   "start": 218.348,
+   "end": 218.614
+  },
+  {
+   "word": "this",
+   "start": 218.628,
+   "end": 218.8
+  },
+  {
+   "word": "the",
+   "start": 218.814,
+   "end": 218.907
+  },
+  {
+   "word": "social",
+   "start": 218.92,
+   "end": 219.359
+  },
+  {
+   "word": "roll",
+   "start": 219.372,
+   "end": 219.691
+  },
+  {
+   "word": "Cats",
+   "start": 220.08,
+   "end": 220.399
+  },
+  {
+   "word": "often",
+   "start": 220.413,
+   "end": 220.758
+  },
+  {
+   "word": "do",
+   "start": 220.772,
+   "end": 220.931
+  },
+  {
+   "word": "it",
+   "start": 220.945,
+   "end": 221.024
+  },
+  {
+   "word": "as",
+   "start": 221.038,
+   "end": 221.171
+  },
+  {
+   "word": "a",
+   "start": 221.184,
+   "end": 221.25
+  },
+  {
+   "word": "greeting",
+   "start": 221.264,
+   "end": 221.716
+  },
+  {
+   "word": "when",
+   "start": 221.729,
+   "end": 221.889
+  },
+  {
+   "word": "you",
+   "start": 221.902,
+   "end": 221.982
+  },
+  {
+   "word": "come",
+   "start": 221.995,
+   "end": 222.168
+  },
+  {
+   "word": "home",
+   "start": 222.181,
+   "end": 222.567
+  },
+  {
+   "word": "or",
+   "start": 222.992,
+   "end": 223.059
+  },
+  {
+   "word": "when",
+   "start": 223.072,
+   "end": 223.179
+  },
+  {
+   "word": "they",
+   "start": 223.192,
+   "end": 223.285
+  },
+  {
+   "word": "simply",
+   "start": 223.298,
+   "end": 223.737
+  },
+  {
+   "word": "want",
+   "start": 223.75,
+   "end": 223.963
+  },
+  {
+   "word": "your",
+   "start": 223.976,
+   "end": 224.109
+  },
+  {
+   "word": "attention",
+   "start": 224.123,
+   "end": 224.641
+  },
+  {
+   "word": "But",
+   "start": 225.684,
+   "end": 225.87
+  },
+  {
+   "word": "watch",
+   "start": 225.883,
+   "end": 226.096
+  },
+  {
+   "word": "the",
+   "start": 226.11,
+   "end": 226.203
+  },
+  {
+   "word": "rest",
+   "start": 226.216,
+   "end": 226.508
+  },
+  {
+   "word": "of",
+   "start": 226.522,
+   "end": 226.588
+  },
+  {
+   "word": "the",
+   "start": 226.602,
+   "end": 226.681
+  },
+  {
+   "word": "body",
+   "start": 226.695,
+   "end": 227.04
+  },
+  {
+   "word": "too",
+   "start": 227.054,
+   "end": 227.373
+  },
+  {
+   "word": "A",
+   "start": 227.762,
+   "end": 227.921
+  },
+  {
+   "word": "relaxed",
+   "start": 227.935,
+   "end": 228.373
+  },
+  {
+   "word": "roll",
+   "start": 228.387,
+   "end": 228.639
+  },
+  {
+   "word": "comes",
+   "start": 228.653,
+   "end": 228.945
+  },
+  {
+   "word": "with",
+   "start": 228.958,
+   "end": 229.078
+  },
+  {
+   "word": "soft",
+   "start": 229.091,
+   "end": 229.517
+  },
+  {
+   "word": "eyes",
+   "start": 229.53,
+   "end": 229.889
+  },
+  {
+   "word": "a",
+   "start": 230.169,
+   "end": 230.195
+  },
+  {
+   "word": "loose",
+   "start": 230.208,
+   "end": 230.501
+  },
+  {
+   "word": "body",
+   "start": 230.514,
+   "end": 230.966
+  },
+  {
+   "word": "and",
+   "start": 231.219,
+   "end": 231.352
+  },
+  {
+   "word": "a",
+   "start": 231.365,
+   "end": 231.419
+  },
+  {
+   "word": "calm",
+   "start": 231.432,
+   "end": 231.711
+  },
+  {
+   "word": "tail",
+   "start": 231.724,
+   "end": 232.044
+  },
+  {
+   "word": "If",
+   "start": 232.429,
+   "end": 232.629
+  },
+  {
+   "word": "the",
+   "start": 232.642,
+   "end": 232.735
+  },
+  {
+   "word": "ears",
+   "start": 232.748,
+   "end": 232.988
+  },
+  {
+   "word": "go",
+   "start": 233.001,
+   "end": 233.2
+  },
+  {
+   "word": "flat",
+   "start": 233.214,
+   "end": 233.626
+  },
+  {
+   "word": "the",
+   "start": 233.985,
+   "end": 234.078
+  },
+  {
+   "word": "tail",
+   "start": 234.091,
+   "end": 234.344
+  },
+  {
+   "word": "starts",
+   "start": 234.357,
+   "end": 234.677
+  },
+  {
+   "word": "thumping",
+   "start": 234.69,
+   "end": 235.115
+  },
+  {
+   "word": "or",
+   "start": 235.594,
+   "end": 235.661
+  },
+  {
+   "word": "the",
+   "start": 235.687,
+   "end": 235.767
+  },
+  {
+   "word": "paws",
+   "start": 235.78,
+   "end": 236.166
+  },
+  {
+   "word": "pull",
+   "start": 236.179,
+   "end": 236.365
+  },
+  {
+   "word": "in",
+   "start": 236.379,
+   "end": 236.485
+  },
+  {
+   "word": "tight",
+   "start": 236.498,
+   "end": 236.831
+  },
+  {
+   "word": "the",
+   "start": 237.216,
+   "end": 237.323
+  },
+  {
+   "word": "cat",
+   "start": 237.336,
+   "end": 237.602
+  },
+  {
+   "word": "isn't",
+   "start": 237.615,
+   "end": 237.841
+  },
+  {
+   "word": "relaxed",
+   "start": 237.855,
+   "end": 238.36
+  },
+  {
+   "word": "anymore",
+   "start": 238.373,
+   "end": 238.852
+  },
+  {
+   "word": "That's",
+   "start": 239.238,
+   "end": 239.49
+  },
+  {
+   "word": "a",
+   "start": 239.504,
+   "end": 239.557
+  },
+  {
+   "word": "defensive",
+   "start": 239.57,
+   "end": 240.036
+  },
+  {
+   "word": "position",
+   "start": 240.049,
+   "end": 240.607
+  },
+  {
+   "word": "and",
+   "start": 240.98,
+   "end": 241.06
+  },
+  {
+   "word": "a",
+   "start": 241.073,
+   "end": 241.153
+  },
+  {
+   "word": "clear",
+   "start": 241.166,
+   "end": 241.472
+  },
+  {
+   "word": "sign",
+   "start": 241.485,
+   "end": 241.791
+  },
+  {
+   "word": "to",
+   "start": 241.804,
+   "end": 241.884
+  },
+  {
+   "word": "keep",
+   "start": 241.897,
+   "end": 242.097
+  },
+  {
+   "word": "your",
+   "start": 242.11,
+   "end": 242.23
+  },
+  {
+   "word": "hands",
+   "start": 242.243,
+   "end": 242.522
+  },
+  {
+   "word": "away",
+   "start": 242.536,
+   "end": 242.855
+  },
+  {
+   "word": "If",
+   "start": 243.898,
+   "end": 244.084
+  },
+  {
+   "word": "you",
+   "start": 244.097,
+   "end": 244.177
+  },
+  {
+   "word": "touch",
+   "start": 244.191,
+   "end": 244.417
+  },
+  {
+   "word": "the",
+   "start": 244.43,
+   "end": 244.536
+  },
+  {
+   "word": "belly",
+   "start": 244.55,
+   "end": 244.882
+  },
+  {
+   "word": "anyway",
+   "start": 244.895,
+   "end": 245.427
+  },
+  {
+   "word": "the",
+   "start": 245.494,
+   "end": 245.6
+  },
+  {
+   "word": "cat's",
+   "start": 245.613,
+   "end": 245.946
+  },
+  {
+   "word": "defensive",
+   "start": 245.959,
+   "end": 246.491
+  },
+  {
+   "word": "reflexes",
+   "start": 246.504,
+   "end": 247.169
+  },
+  {
+   "word": "can",
+   "start": 247.183,
+   "end": 247.355
+  },
+  {
+   "word": "switch",
+   "start": 247.369,
+   "end": 247.701
+  },
+  {
+   "word": "on",
+   "start": 247.715,
+   "end": 247.994
+  },
+  {
+   "word": "Those",
+   "start": 248.383,
+   "end": 248.675
+  },
+  {
+   "word": "strong",
+   "start": 248.688,
+   "end": 249.087
+  },
+  {
+   "word": "back",
+   "start": 249.101,
+   "end": 249.393
+  },
+  {
+   "word": "legs",
+   "start": 249.407,
+   "end": 249.752
+  },
+  {
+   "word": "and",
+   "start": 249.766,
+   "end": 249.819
+  },
+  {
+   "word": "sharp",
+   "start": 249.832,
+   "end": 250.204
+  },
+  {
+   "word": "claws",
+   "start": 250.218,
+   "end": 250.617
+  },
+  {
+   "word": "are",
+   "start": 250.63,
+   "end": 250.789
+  },
+  {
+   "word": "exactly",
+   "start": 250.803,
+   "end": 251.401
+  },
+  {
+   "word": "what",
+   "start": 251.415,
+   "end": 251.587
+  },
+  {
+   "word": "a",
+   "start": 251.601,
+   "end": 251.654
+  },
+  {
+   "word": "cat",
+   "start": 251.667,
+   "end": 251.973
+  },
+  {
+   "word": "would",
+   "start": 251.986,
+   "end": 252.093
+  },
+  {
+   "word": "use",
+   "start": 252.106,
+   "end": 252.292
+  },
+  {
+   "word": "to",
+   "start": 252.305,
+   "end": 252.385
+  },
+  {
+   "word": "protect",
+   "start": 252.399,
+   "end": 252.784
+  },
+  {
+   "word": "itself",
+   "start": 252.797,
+   "end": 253.303
+  },
+  {
+   "word": "How",
+   "start": 254.36,
+   "end": 254.533
+  },
+  {
+   "word": "a",
+   "start": 254.546,
+   "end": 254.586
+  },
+  {
+   "word": "cat",
+   "start": 254.599,
+   "end": 254.852
+  },
+  {
+   "word": "feels",
+   "start": 254.865,
+   "end": 255.145
+  },
+  {
+   "word": "about",
+   "start": 255.158,
+   "end": 255.411
+  },
+  {
+   "word": "touch",
+   "start": 255.424,
+   "end": 255.743
+  },
+  {
+   "word": "also",
+   "start": 255.756,
+   "end": 256.062
+  },
+  {
+   "word": "depends",
+   "start": 256.075,
+   "end": 256.461
+  },
+  {
+   "word": "on",
+   "start": 256.474,
+   "end": 256.554
+  },
+  {
+   "word": "its",
+   "start": 256.567,
+   "end": 256.687
+  },
+  {
+   "word": "past",
+   "start": 256.7,
+   "end": 257.206
+  },
+  {
+   "word": "Kittens",
+   "start": 257.595,
+   "end": 257.98
+  },
+  {
+   "word": "that",
+   "start": 257.994,
+   "end": 258.1
+  },
+  {
+   "word": "are",
+   "start": 258.113,
+   "end": 258.193
+  },
+  {
+   "word": "gently",
+   "start": 258.206,
+   "end": 258.565
+  },
+  {
+   "word": "handled",
+   "start": 258.579,
+   "end": 259.017
+  },
+  {
+   "word": "by",
+   "start": 259.031,
+   "end": 259.19
+  },
+  {
+   "word": "people",
+   "start": 259.204,
+   "end": 259.563
+  },
+  {
+   "word": "between",
+   "start": 259.576,
+   "end": 259.948
+  },
+  {
+   "word": "about",
+   "start": 259.962,
+   "end": 260.254
+  },
+  {
+   "word": "two",
+   "start": 260.267,
+   "end": 260.759
+  },
+  {
+   "word": "and",
+   "start": 260.892,
+   "end": 261.025
+  },
+  {
+   "word": "seven",
+   "start": 261.039,
+   "end": 261.424
+  },
+  {
+   "word": "weeks",
+   "start": 261.438,
+   "end": 261.743
+  },
+  {
+   "word": "of",
+   "start": 261.757,
+   "end": 261.876
+  },
+  {
+   "word": "age",
+   "start": 261.89,
+   "end": 262.236
+  },
+  {
+   "word": "usually",
+   "start": 262.262,
+   "end": 262.701
+  },
+  {
+   "word": "grow",
+   "start": 262.714,
+   "end": 263.047
+  },
+  {
+   "word": "up",
+   "start": 263.06,
+   "end": 263.166
+  },
+  {
+   "word": "much",
+   "start": 263.193,
+   "end": 263.485
+  },
+  {
+   "word": "more",
+   "start": 263.499,
+   "end": 263.725
+  },
+  {
+   "word": "relaxed",
+   "start": 263.738,
+   "end": 264.257
+  },
+  {
+   "word": "about",
+   "start": 264.27,
+   "end": 264.523
+  },
+  {
+   "word": "being",
+   "start": 264.536,
+   "end": 264.802
+  },
+  {
+   "word": "touched",
+   "start": 264.815,
+   "end": 265.294
+  },
+  {
+   "word": "To",
+   "start": 266.334,
+   "end": 266.507
+  },
+  {
+   "word": "pass",
+   "start": 266.52,
+   "end": 266.799
+  },
+  {
+   "word": "the",
+   "start": 266.813,
+   "end": 266.919
+  },
+  {
+   "word": "belly",
+   "start": 266.932,
+   "end": 267.225
+  },
+  {
+   "word": "test",
+   "start": 267.238,
+   "end": 267.624
+  },
+  {
+   "word": "don't",
+   "start": 267.903,
+   "end": 268.076
+  },
+  {
+   "word": "go",
+   "start": 268.089,
+   "end": 268.222
+  },
+  {
+   "word": "straight",
+   "start": 268.236,
+   "end": 268.568
+  },
+  {
+   "word": "for",
+   "start": 268.581,
+   "end": 268.701
+  },
+  {
+   "word": "the",
+   "start": 268.714,
+   "end": 268.794
+  },
+  {
+   "word": "belly",
+   "start": 268.807,
+   "end": 269.193
+  },
+  {
+   "word": "Enjoy",
+   "start": 269.582,
+   "end": 270.034
+  },
+  {
+   "word": "the",
+   "start": 270.047,
+   "end": 270.127
+  },
+  {
+   "word": "moment",
+   "start": 270.14,
+   "end": 270.566
+  },
+  {
+   "word": "talk",
+   "start": 270.912,
+   "end": 271.124
+  },
+  {
+   "word": "softly",
+   "start": 271.138,
+   "end": 271.696
+  },
+  {
+   "word": "and",
+   "start": 271.976,
+   "end": 272.108
+  },
+  {
+   "word": "pet",
+   "start": 272.122,
+   "end": 272.308
+  },
+  {
+   "word": "the",
+   "start": 272.321,
+   "end": 272.414
+  },
+  {
+   "word": "places",
+   "start": 272.428,
+   "end": 272.88
+  },
+  {
+   "word": "most",
+   "start": 272.893,
+   "end": 273.225
+  },
+  {
+   "word": "cats",
+   "start": 273.239,
+   "end": 273.545
+  },
+  {
+   "word": "love",
+   "start": 273.558,
+   "end": 273.771
+  },
+  {
+   "word": "instead",
+   "start": 273.784,
+   "end": 274.276
+  },
+  {
+   "word": "the",
+   "start": 274.635,
+   "end": 274.728
+  },
+  {
+   "word": "cheeks",
+   "start": 274.741,
+   "end": 275.3
+  },
+  {
+   "word": "the",
+   "start": 275.513,
+   "end": 275.592
+  },
+  {
+   "word": "chin",
+   "start": 275.606,
+   "end": 276.045
+  },
+  {
+   "word": "and",
+   "start": 276.39,
+   "end": 276.457
+  },
+  {
+   "word": "the",
+   "start": 276.47,
+   "end": 276.55
+  },
+  {
+   "word": "base",
+   "start": 276.563,
+   "end": 276.869
+  },
+  {
+   "word": "of",
+   "start": 276.882,
+   "end": 276.949
+  },
+  {
+   "word": "the",
+   "start": 276.962,
+   "end": 277.055
+  },
+  {
+   "word": "ears",
+   "start": 277.069,
+   "end": 277.494
+  },
+  {
+   "word": "Some",
+   "start": 278.548,
+   "end": 278.88
+  },
+  {
+   "word": "cats",
+   "start": 278.894,
+   "end": 279.2
+  },
+  {
+   "word": "really",
+   "start": 279.213,
+   "end": 279.519
+  },
+  {
+   "word": "do",
+   "start": 279.532,
+   "end": 279.731
+  },
+  {
+   "word": "enjoy",
+   "start": 279.745,
+   "end": 280.117
+  },
+  {
+   "word": "belly",
+   "start": 280.13,
+   "end": 280.45
+  },
+  {
+   "word": "rubs",
+   "start": 280.463,
+   "end": 280.915
+  },
+  {
+   "word": "and",
+   "start": 281.061,
+   "end": 281.154
+  },
+  {
+   "word": "that's",
+   "start": 281.168,
+   "end": 281.354
+  },
+  {
+   "word": "great",
+   "start": 281.367,
+   "end": 281.819
+  },
+  {
+   "word": "But",
+   "start": 282.208,
+   "end": 282.421
+  },
+  {
+   "word": "let",
+   "start": 282.434,
+   "end": 282.58
+  },
+  {
+   "word": "your",
+   "start": 282.594,
+   "end": 282.713
+  },
+  {
+   "word": "cat",
+   "start": 282.727,
+   "end": 282.966
+  },
+  {
+   "word": "be",
+   "start": 282.979,
+   "end": 283.086
+  },
+  {
+   "word": "the",
+   "start": 283.099,
+   "end": 283.192
+  },
+  {
+   "word": "one",
+   "start": 283.205,
+   "end": 283.352
+  },
+  {
+   "word": "to",
+   "start": 283.365,
+   "end": 283.418
+  },
+  {
+   "word": "tell",
+   "start": 283.432,
+   "end": 283.724
+  },
+  {
+   "word": "you",
+   "start": 283.737,
+   "end": 283.937
+  },
+  {
+   "word": "A",
+   "start": 284.322,
+   "end": 284.522
+  },
+  {
+   "word": "cat",
+   "start": 284.535,
+   "end": 284.828
+  },
+  {
+   "word": "that",
+   "start": 284.841,
+   "end": 284.961
+  },
+  {
+   "word": "trusts",
+   "start": 284.974,
+   "end": 285.386
+  },
+  {
+   "word": "you",
+   "start": 285.4,
+   "end": 285.479
+  },
+  {
+   "word": "with",
+   "start": 285.493,
+   "end": 285.626
+  },
+  {
+   "word": "its",
+   "start": 285.639,
+   "end": 285.785
+  },
+  {
+   "word": "belly",
+   "start": 285.799,
+   "end": 286.251
+  },
+  {
+   "word": "is",
+   "start": 286.291,
+   "end": 286.477
+  },
+  {
+   "word": "already",
+   "start": 286.49,
+   "end": 286.889
+  },
+  {
+   "word": "paying",
+   "start": 286.902,
+   "end": 287.328
+  },
+  {
+   "word": "you",
+   "start": 287.341,
+   "end": 287.474
+  },
+  {
+   "word": "one",
+   "start": 287.487,
+   "end": 287.62
+  },
+  {
+   "word": "of",
+   "start": 287.634,
+   "end": 287.713
+  },
+  {
+   "word": "its",
+   "start": 287.727,
+   "end": 287.86
+  },
+  {
+   "word": "biggest",
+   "start": 287.886,
+   "end": 288.272
+  },
+  {
+   "word": "compliments",
+   "start": 288.285,
+   "end": 289.03
+  },
+  {
+   "word": "Test",
+   "start": 290.566,
+   "end": 290.898
+  },
+  {
+   "word": "number",
+   "start": 290.912,
+   "end": 291.164
+  },
+  {
+   "word": "three",
+   "start": 291.178,
+   "end": 291.63
+  },
+  {
+   "word": "the",
+   "start": 292.015,
+   "end": 292.082
+  },
+  {
+   "word": "meow",
+   "start": 292.095,
+   "end": 292.375
+  },
+  {
+   "word": "test",
+   "start": 292.388,
+   "end": 292.853
+  },
+  {
+   "word": "Here's",
+   "start": 293.9,
+   "end": 294.193
+  },
+  {
+   "word": "something",
+   "start": 294.206,
+   "end": 294.498
+  },
+  {
+   "word": "surprising",
+   "start": 294.512,
+   "end": 295.123
+  },
+  {
+   "word": "Adult",
+   "start": 295.512,
+   "end": 295.964
+  },
+  {
+   "word": "cats",
+   "start": 295.978,
+   "end": 296.31
+  },
+  {
+   "word": "almost",
+   "start": 296.323,
+   "end": 296.776
+  },
+  {
+   "word": "never",
+   "start": 296.789,
+   "end": 297.135
+  },
+  {
+   "word": "meow",
+   "start": 297.148,
+   "end": 297.48
+  },
+  {
+   "word": "at",
+   "start": 297.494,
+   "end": 297.56
+  },
+  {
+   "word": "each",
+   "start": 297.573,
+   "end": 297.733
+  },
+  {
+   "word": "other",
+   "start": 297.746,
+   "end": 298.065
+  },
+  {
+   "word": "Kittens",
+   "start": 299.106,
+   "end": 299.465
+  },
+  {
+   "word": "meow",
+   "start": 299.478,
+   "end": 299.731
+  },
+  {
+   "word": "to",
+   "start": 299.744,
+   "end": 299.824
+  },
+  {
+   "word": "get",
+   "start": 299.837,
+   "end": 300.01
+  },
+  {
+   "word": "their",
+   "start": 300.024,
+   "end": 300.13
+  },
+  {
+   "word": "mother's",
+   "start": 300.143,
+   "end": 300.462
+  },
+  {
+   "word": "attention",
+   "start": 300.476,
+   "end": 300.981
+  },
+  {
+   "word": "But",
+   "start": 301.37,
+   "end": 301.543
+  },
+  {
+   "word": "as",
+   "start": 301.556,
+   "end": 301.702
+  },
+  {
+   "word": "cats",
+   "start": 301.716,
+   "end": 301.995
+  },
+  {
+   "word": "grow",
+   "start": 302.008,
+   "end": 302.314
+  },
+  {
+   "word": "up",
+   "start": 302.327,
+   "end": 302.474
+  },
+  {
+   "word": "they",
+   "start": 302.766,
+   "end": 302.859
+  },
+  {
+   "word": "mostly",
+   "start": 302.873,
+   "end": 303.271
+  },
+  {
+   "word": "talk",
+   "start": 303.285,
+   "end": 303.524
+  },
+  {
+   "word": "to",
+   "start": 303.537,
+   "end": 303.591
+  },
+  {
+   "word": "other",
+   "start": 303.604,
+   "end": 303.857
+  },
+  {
+   "word": "cats",
+   "start": 303.87,
+   "end": 304.176
+  },
+  {
+   "word": "with",
+   "start": 304.189,
+   "end": 304.322
+  },
+  {
+   "word": "scent",
+   "start": 304.335,
+   "end": 304.721
+  },
+  {
+   "word": "body",
+   "start": 305.12,
+   "end": 305.452
+  },
+  {
+   "word": "language",
+   "start": 305.466,
+   "end": 305.958
+  },
+  {
+   "word": "and",
+   "start": 306.277,
+   "end": 306.33
+  },
+  {
+   "word": "the",
+   "start": 306.343,
+   "end": 306.436
+  },
+  {
+   "word": "occasional",
+   "start": 306.45,
+   "end": 307.048
+  },
+  {
+   "word": "hiss",
+   "start": 307.061,
+   "end": 307.327
+  },
+  {
+   "word": "or",
+   "start": 307.341,
+   "end": 307.46
+  },
+  {
+   "word": "growl",
+   "start": 307.474,
+   "end": 307.912
+  },
+  {
+   "word": "So",
+   "start": 308.968,
+   "end": 309.261
+  },
+  {
+   "word": "why",
+   "start": 309.274,
+   "end": 309.447
+  },
+  {
+   "word": "does",
+   "start": 309.46,
+   "end": 309.593
+  },
+  {
+   "word": "your",
+   "start": 309.606,
+   "end": 309.713
+  },
+  {
+   "word": "cat",
+   "start": 309.726,
+   "end": 309.992
+  },
+  {
+   "word": "meow",
+   "start": 310.005,
+   "end": 310.298
+  },
+  {
+   "word": "at",
+   "start": 310.311,
+   "end": 310.391
+  },
+  {
+   "word": "you",
+   "start": 310.404,
+   "end": 310.484
+  },
+  {
+   "word": "so",
+   "start": 310.497,
+   "end": 310.71
+  },
+  {
+   "word": "much",
+   "start": 310.723,
+   "end": 311.149
+  },
+  {
+   "word": "Because",
+   "start": 311.538,
+   "end": 311.857
+  },
+  {
+   "word": "it",
+   "start": 311.87,
+   "end": 311.977
+  },
+  {
+   "word": "learned",
+   "start": 311.99,
+   "end": 312.216
+  },
+  {
+   "word": "that",
+   "start": 312.229,
+   "end": 312.322
+  },
+  {
+   "word": "you",
+   "start": 312.336,
+   "end": 312.415
+  },
+  {
+   "word": "respond",
+   "start": 312.429,
+   "end": 312.854
+  },
+  {
+   "word": "to",
+   "start": 312.867,
+   "end": 312.921
+  },
+  {
+   "word": "sound",
+   "start": 312.934,
+   "end": 313.426
+  },
+  {
+   "word": "The",
+   "start": 313.812,
+   "end": 313.985
+  },
+  {
+   "word": "meow",
+   "start": 313.998,
+   "end": 314.383
+  },
+  {
+   "word": "is",
+   "start": 314.41,
+   "end": 314.649
+  },
+  {
+   "word": "in",
+   "start": 314.809,
+   "end": 314.929
+  },
+  {
+   "word": "many",
+   "start": 314.942,
+   "end": 315.234
+  },
+  {
+   "word": "ways",
+   "start": 315.248,
+   "end": 315.633
+  },
+  {
+   "word": "a",
+   "start": 315.913,
+   "end": 315.939
+  },
+  {
+   "word": "language",
+   "start": 315.953,
+   "end": 316.431
+  },
+  {
+   "word": "cats",
+   "start": 316.445,
+   "end": 316.737
+  },
+  {
+   "word": "use",
+   "start": 316.75,
+   "end": 316.91
+  },
+  {
+   "word": "mainly",
+   "start": 316.923,
+   "end": 317.375
+  },
+  {
+   "word": "with",
+   "start": 317.389,
+   "end": 317.548
+  },
+  {
+   "word": "humans",
+   "start": 317.562,
+   "end": 318.094
+  },
+  {
+   "word": "And",
+   "start": 319.142,
+   "end": 319.368
+  },
+  {
+   "word": "every",
+   "start": 319.381,
+   "end": 319.621
+  },
+  {
+   "word": "cat",
+   "start": 319.634,
+   "end": 319.927
+  },
+  {
+   "word": "builds",
+   "start": 319.94,
+   "end": 320.193
+  },
+  {
+   "word": "its",
+   "start": 320.206,
+   "end": 320.365
+  },
+  {
+   "word": "own",
+   "start": 320.405,
+   "end": 320.618
+  },
+  {
+   "word": "set",
+   "start": 320.631,
+   "end": 320.844
+  },
+  {
+   "word": "of",
+   "start": 320.857,
+   "end": 320.937
+  },
+  {
+   "word": "meows",
+   "start": 320.951,
+   "end": 321.429
+  },
+  {
+   "word": "for",
+   "start": 321.443,
+   "end": 321.615
+  },
+  {
+   "word": "its",
+   "start": 321.629,
+   "end": 321.775
+  },
+  {
+   "word": "own",
+   "start": 321.788,
+   "end": 321.935
+  },
+  {
+   "word": "human",
+   "start": 321.948,
+   "end": 322.347
+  },
+  {
+   "word": "A",
+   "start": 322.736,
+   "end": 322.909
+  },
+  {
+   "word": "short",
+   "start": 322.922,
+   "end": 323.241
+  },
+  {
+   "word": "chirp",
+   "start": 323.254,
+   "end": 323.547
+  },
+  {
+   "word": "for",
+   "start": 323.56,
+   "end": 323.693
+  },
+  {
+   "word": "hello",
+   "start": 323.706,
+   "end": 324.119
+  },
+  {
+   "word": "A",
+   "start": 324.504,
+   "end": 324.651
+  },
+  {
+   "word": "long",
+   "start": 324.664,
+   "end": 325.142
+  },
+  {
+   "word": "loud",
+   "start": 325.262,
+   "end": 325.555
+  },
+  {
+   "word": "meow",
+   "start": 325.568,
+   "end": 325.807
+  },
+  {
+   "word": "for",
+   "start": 325.821,
+   "end": 325.967
+  },
+  {
+   "word": "food",
+   "start": 325.98,
+   "end": 326.393
+  },
+  {
+   "word": "A",
+   "start": 326.778,
+   "end": 326.938
+  },
+  {
+   "word": "soft",
+   "start": 326.951,
+   "end": 327.323
+  },
+  {
+   "word": "little",
+   "start": 327.337,
+   "end": 327.549
+  },
+  {
+   "word": "mew",
+   "start": 327.563,
+   "end": 327.776
+  },
+  {
+   "word": "when",
+   "start": 327.789,
+   "end": 327.908
+  },
+  {
+   "word": "it",
+   "start": 327.922,
+   "end": 327.988
+  },
+  {
+   "word": "wants",
+   "start": 328.002,
+   "end": 328.201
+  },
+  {
+   "word": "to",
+   "start": 328.214,
+   "end": 328.281
+  },
+  {
+   "word": "be",
+   "start": 328.294,
+   "end": 328.44
+  },
+  {
+   "word": "let",
+   "start": 328.454,
+   "end": 328.706
+  },
+  {
+   "word": "in",
+   "start": 328.72,
+   "end": 328.972
+  },
+  {
+   "word": "Cats",
+   "start": 330.012,
+   "end": 330.344
+  },
+  {
+   "word": "also",
+   "start": 330.358,
+   "end": 330.69
+  },
+  {
+   "word": "learn",
+   "start": 330.704,
+   "end": 330.916
+  },
+  {
+   "word": "the",
+   "start": 330.93,
+   "end": 330.996
+  },
+  {
+   "word": "sounds",
+   "start": 331.009,
+   "end": 331.382
+  },
+  {
+   "word": "of",
+   "start": 331.395,
+   "end": 331.448
+  },
+  {
+   "word": "your",
+   "start": 331.461,
+   "end": 331.594
+  },
+  {
+   "word": "routine",
+   "start": 331.608,
+   "end": 332.153
+  },
+  {
+   "word": "The",
+   "start": 332.542,
+   "end": 332.728
+  },
+  {
+   "word": "rattle",
+   "start": 332.741,
+   "end": 333.074
+  },
+  {
+   "word": "of",
+   "start": 333.087,
+   "end": 333.154
+  },
+  {
+   "word": "the",
+   "start": 333.167,
+   "end": 333.247
+  },
+  {
+   "word": "food",
+   "start": 333.26,
+   "end": 333.539
+  },
+  {
+   "word": "bag",
+   "start": 333.552,
+   "end": 333.885
+  },
+  {
+   "word": "the",
+   "start": 334.164,
+   "end": 334.257
+  },
+  {
+   "word": "click",
+   "start": 334.271,
+   "end": 334.55
+  },
+  {
+   "word": "of",
+   "start": 334.563,
+   "end": 334.63
+  },
+  {
+   "word": "a",
+   "start": 334.643,
+   "end": 334.709
+  },
+  {
+   "word": "can",
+   "start": 334.723,
+   "end": 334.856
+  },
+  {
+   "word": "opening",
+   "start": 334.869,
+   "end": 335.321
+  },
+  {
+   "word": "even",
+   "start": 335.64,
+   "end": 335.853
+  },
+  {
+   "word": "your",
+   "start": 335.866,
+   "end": 335.973
+  },
+  {
+   "word": "footsteps",
+   "start": 335.986,
+   "end": 336.518
+  },
+  {
+   "word": "in",
+   "start": 336.531,
+   "end": 336.598
+  },
+  {
+   "word": "the",
+   "start": 336.611,
+   "end": 336.677
+  },
+  {
+   "word": "hallway",
+   "start": 336.691,
+   "end": 337.196
+  },
+  {
+   "word": "To",
+   "start": 337.582,
+   "end": 337.755
+  },
+  {
+   "word": "your",
+   "start": 337.768,
+   "end": 337.914
+  },
+  {
+   "word": "cat",
+   "start": 337.927,
+   "end": 338.313
+  },
+  {
+   "word": "all",
+   "start": 338.685,
+   "end": 338.818
+  },
+  {
+   "word": "of",
+   "start": 338.832,
+   "end": 338.898
+  },
+  {
+   "word": "these",
+   "start": 338.911,
+   "end": 339.084
+  },
+  {
+   "word": "are",
+   "start": 339.098,
+   "end": 339.191
+  },
+  {
+   "word": "part",
+   "start": 339.204,
+   "end": 339.576
+  },
+  {
+   "word": "of",
+   "start": 339.59,
+   "end": 339.656
+  },
+  {
+   "word": "the",
+   "start": 339.669,
+   "end": 339.749
+  },
+  {
+   "word": "conversation",
+   "start": 339.763,
+   "end": 340.574
+  },
+  {
+   "word": "That's",
+   "start": 341.626,
+   "end": 341.905
+  },
+  {
+   "word": "the",
+   "start": 341.919,
+   "end": 342.025
+  },
+  {
+   "word": "test",
+   "start": 342.038,
+   "end": 342.451
+  },
+  {
+   "word": "Your",
+   "start": 342.839,
+   "end": 343.065
+  },
+  {
+   "word": "cat",
+   "start": 343.079,
+   "end": 343.345
+  },
+  {
+   "word": "is",
+   "start": 343.358,
+   "end": 343.464
+  },
+  {
+   "word": "experimenting",
+   "start": 343.478,
+   "end": 344.209
+  },
+  {
+   "word": "with",
+   "start": 344.222,
+   "end": 344.369
+  },
+  {
+   "word": "sounds",
+   "start": 344.382,
+   "end": 344.994
+  },
+  {
+   "word": "and",
+   "start": 345.193,
+   "end": 345.313
+  },
+  {
+   "word": "carefully",
+   "start": 345.326,
+   "end": 345.818
+  },
+  {
+   "word": "watching",
+   "start": 345.831,
+   "end": 346.257
+  },
+  {
+   "word": "which",
+   "start": 346.27,
+   "end": 346.416
+  },
+  {
+   "word": "ones",
+   "start": 346.43,
+   "end": 346.682
+  },
+  {
+   "word": "get",
+   "start": 346.696,
+   "end": 346.829
+  },
+  {
+   "word": "a",
+   "start": 346.842,
+   "end": 346.869
+  },
+  {
+   "word": "reaction",
+   "start": 346.882,
+   "end": 347.427
+  },
+  {
+   "word": "from",
+   "start": 347.44,
+   "end": 347.627
+  },
+  {
+   "word": "you",
+   "start": 347.64,
+   "end": 347.853
+  },
+  {
+   "word": "Some",
+   "start": 348.896,
+   "end": 349.215
+  },
+  {
+   "word": "cats",
+   "start": 349.228,
+   "end": 349.521
+  },
+  {
+   "word": "even",
+   "start": 349.534,
+   "end": 349.734
+  },
+  {
+   "word": "hide",
+   "start": 349.747,
+   "end": 350.026
+  },
+  {
+   "word": "a",
+   "start": 350.04,
+   "end": 350.08
+  },
+  {
+   "word": "high",
+   "start": 350.093,
+   "end": 350.359
+  },
+  {
+   "word": "pitched",
+   "start": 350.372,
+   "end": 350.665
+  },
+  {
+   "word": "cry",
+   "start": 350.678,
+   "end": 350.97
+  },
+  {
+   "word": "inside",
+   "start": 350.984,
+   "end": 351.383
+  },
+  {
+   "word": "their",
+   "start": 351.396,
+   "end": 351.516
+  },
+  {
+   "word": "purr",
+   "start": 351.529,
+   "end": 351.835
+  },
+  {
+   "word": "when",
+   "start": 351.861,
+   "end": 351.981
+  },
+  {
+   "word": "they",
+   "start": 351.994,
+   "end": 352.074
+  },
+  {
+   "word": "want",
+   "start": 352.088,
+   "end": 352.287
+  },
+  {
+   "word": "food",
+   "start": 352.3,
+   "end": 352.726
+  },
+  {
+   "word": "Scientists",
+   "start": 353.115,
+   "end": 353.806
+  },
+  {
+   "word": "found",
+   "start": 353.819,
+   "end": 354.072
+  },
+  {
+   "word": "this",
+   "start": 354.085,
+   "end": 354.232
+  },
+  {
+   "word": "cry",
+   "start": 354.245,
+   "end": 354.498
+  },
+  {
+   "word": "sounds",
+   "start": 354.511,
+   "end": 354.897
+  },
+  {
+   "word": "a",
+   "start": 354.91,
+   "end": 354.963
+  },
+  {
+   "word": "bit",
+   "start": 354.99,
+   "end": 355.202
+  },
+  {
+   "word": "like",
+   "start": 355.216,
+   "end": 355.362
+  },
+  {
+   "word": "a",
+   "start": 355.375,
+   "end": 355.415
+  },
+  {
+   "word": "human",
+   "start": 355.428,
+   "end": 355.881
+  },
+  {
+   "word": "baby's",
+   "start": 355.894,
+   "end": 356.492
+  },
+  {
+   "word": "which",
+   "start": 356.732,
+   "end": 356.891
+  },
+  {
+   "word": "makes",
+   "start": 356.905,
+   "end": 357.131
+  },
+  {
+   "word": "it",
+   "start": 357.144,
+   "end": 357.237
+  },
+  {
+   "word": "very",
+   "start": 357.25,
+   "end": 357.53
+  },
+  {
+   "word": "hard",
+   "start": 357.543,
+   "end": 357.915
+  },
+  {
+   "word": "for",
+   "start": 357.928,
+   "end": 358.101
+  },
+  {
+   "word": "us",
+   "start": 358.115,
+   "end": 358.221
+  },
+  {
+   "word": "to",
+   "start": 358.234,
+   "end": 358.341
+  },
+  {
+   "word": "ignore",
+   "start": 358.354,
+   "end": 358.846
+  },
+  {
+   "word": "And",
+   "start": 359.886,
+   "end": 360.085
+  },
+  {
+   "word": "the",
+   "start": 360.099,
+   "end": 360.179
+  },
+  {
+   "word": "communication",
+   "start": 360.192,
+   "end": 360.99
+  },
+  {
+   "word": "goes",
+   "start": 361.003,
+   "end": 361.269
+  },
+  {
+   "word": "both",
+   "start": 361.282,
+   "end": 361.588
+  },
+  {
+   "word": "ways",
+   "start": 361.601,
+   "end": 362.08
+  },
+  {
+   "word": "Researchers",
+   "start": 362.469,
+   "end": 363.24
+  },
+  {
+   "word": "in",
+   "start": 363.254,
+   "end": 363.32
+  },
+  {
+   "word": "Japan",
+   "start": 363.333,
+   "end": 363.799
+  },
+  {
+   "word": "found",
+   "start": 363.812,
+   "end": 364.264
+  },
+  {
+   "word": "that",
+   "start": 364.278,
+   "end": 364.41
+  },
+  {
+   "word": "cats",
+   "start": 364.424,
+   "end": 364.809
+  },
+  {
+   "word": "can",
+   "start": 364.823,
+   "end": 365.035
+  },
+  {
+   "word": "recognize",
+   "start": 365.049,
+   "end": 365.634
+  },
+  {
+   "word": "their",
+   "start": 365.647,
+   "end": 365.82
+  },
+  {
+   "word": "owner's",
+   "start": 365.833,
+   "end": 366.152
+  },
+  {
+   "word": "voice",
+   "start": 366.166,
+   "end": 366.711
+  },
+  {
+   "word": "When",
+   "start": 367.097,
+   "end": 367.309
+  },
+  {
+   "word": "cats",
+   "start": 367.323,
+   "end": 367.629
+  },
+  {
+   "word": "heard",
+   "start": 367.642,
+   "end": 367.841
+  },
+  {
+   "word": "their",
+   "start": 367.855,
+   "end": 368.014
+  },
+  {
+   "word": "owner",
+   "start": 368.028,
+   "end": 368.293
+  },
+  {
+   "word": "call",
+   "start": 368.307,
+   "end": 368.533
+  },
+  {
+   "word": "their",
+   "start": 368.546,
+   "end": 368.692
+  },
+  {
+   "word": "name",
+   "start": 368.706,
+   "end": 369.011
+  },
+  {
+   "word": "they",
+   "start": 369.251,
+   "end": 369.344
+  },
+  {
+   "word": "reacted",
+   "start": 369.357,
+   "end": 369.863
+  },
+  {
+   "word": "more",
+   "start": 369.876,
+   "end": 370.182
+  },
+  {
+   "word": "moving",
+   "start": 370.554,
+   "end": 370.82
+  },
+  {
+   "word": "their",
+   "start": 370.833,
+   "end": 370.966
+  },
+  {
+   "word": "ears",
+   "start": 370.98,
+   "end": 371.339
+  },
+  {
+   "word": "and",
+   "start": 371.352,
+   "end": 371.445
+  },
+  {
+   "word": "heads",
+   "start": 371.458,
+   "end": 371.937
+  },
+  {
+   "word": "than",
+   "start": 372.163,
+   "end": 372.296
+  },
+  {
+   "word": "when",
+   "start": 372.309,
+   "end": 372.402
+  },
+  {
+   "word": "a",
+   "start": 372.416,
+   "end": 372.469
+  },
+  {
+   "word": "stranger",
+   "start": 372.482,
+   "end": 373.001
+  },
+  {
+   "word": "called",
+   "start": 373.014,
+   "end": 373.267
+  },
+  {
+   "word": "them",
+   "start": 373.28,
+   "end": 373.48
+  },
+  {
+   "word": "They",
+   "start": 374.524,
+   "end": 374.71
+  },
+  {
+   "word": "might",
+   "start": 374.723,
+   "end": 374.936
+  },
+  {
+   "word": "not",
+   "start": 374.95,
+   "end": 375.162
+  },
+  {
+   "word": "come",
+   "start": 375.176,
+   "end": 375.402
+  },
+  {
+   "word": "running",
+   "start": 375.415,
+   "end": 375.747
+  },
+  {
+   "word": "Cats",
+   "start": 376.136,
+   "end": 376.429
+  },
+  {
+   "word": "are",
+   "start": 376.442,
+   "end": 376.535
+  },
+  {
+   "word": "cats",
+   "start": 376.548,
+   "end": 377.08
+  },
+  {
+   "word": "But",
+   "start": 377.466,
+   "end": 377.652
+  },
+  {
+   "word": "they",
+   "start": 377.666,
+   "end": 377.759
+  },
+  {
+   "word": "know",
+   "start": 377.772,
+   "end": 377.971
+  },
+  {
+   "word": "exactly",
+   "start": 377.985,
+   "end": 378.57
+  },
+  {
+   "word": "who's",
+   "start": 378.583,
+   "end": 378.796
+  },
+  {
+   "word": "talking",
+   "start": 378.809,
+   "end": 379.261
+  },
+  {
+   "word": "Some",
+   "start": 380.306,
+   "end": 380.665
+  },
+  {
+   "word": "cats",
+   "start": 380.678,
+   "end": 381.037
+  },
+  {
+   "word": "are",
+   "start": 381.051,
+   "end": 381.157
+  },
+  {
+   "word": "naturally",
+   "start": 381.17,
+   "end": 381.662
+  },
+  {
+   "word": "chatty",
+   "start": 381.676,
+   "end": 382.181
+  },
+  {
+   "word": "Siamese",
+   "start": 382.57,
+   "end": 383.195
+  },
+  {
+   "word": "cats",
+   "start": 383.208,
+   "end": 383.607
+  },
+  {
+   "word": "for",
+   "start": 383.647,
+   "end": 383.767
+  },
+  {
+   "word": "example",
+   "start": 383.78,
+   "end": 384.272
+  },
+  {
+   "word": "are",
+   "start": 384.604,
+   "end": 384.684
+  },
+  {
+   "word": "famous",
+   "start": 384.698,
+   "end": 385.123
+  },
+  {
+   "word": "for",
+   "start": 385.136,
+   "end": 385.322
+  },
+  {
+   "word": "it",
+   "start": 385.336,
+   "end": 385.455
+  },
+  {
+   "word": "Others",
+   "start": 385.841,
+   "end": 386.213
+  },
+  {
+   "word": "hardly",
+   "start": 386.227,
+   "end": 386.612
+  },
+  {
+   "word": "make",
+   "start": 386.626,
+   "end": 386.838
+  },
+  {
+   "word": "a",
+   "start": 386.852,
+   "end": 386.892
+  },
+  {
+   "word": "sound",
+   "start": 386.905,
+   "end": 387.384
+  },
+  {
+   "word": "Neither",
+   "start": 387.769,
+   "end": 388.195
+  },
+  {
+   "word": "one",
+   "start": 388.208,
+   "end": 388.421
+  },
+  {
+   "word": "loves",
+   "start": 388.434,
+   "end": 388.687
+  },
+  {
+   "word": "you",
+   "start": 388.7,
+   "end": 388.78
+  },
+  {
+   "word": "more",
+   "start": 388.793,
+   "end": 389.152
+  },
+  {
+   "word": "They",
+   "start": 389.538,
+   "end": 389.724
+  },
+  {
+   "word": "just",
+   "start": 389.737,
+   "end": 389.95
+  },
+  {
+   "word": "have",
+   "start": 389.963,
+   "end": 390.057
+  },
+  {
+   "word": "different",
+   "start": 390.07,
+   "end": 390.389
+  },
+  {
+   "word": "ways",
+   "start": 390.402,
+   "end": 390.655
+  },
+  {
+   "word": "of",
+   "start": 390.668,
+   "end": 390.748
+  },
+  {
+   "word": "talking",
+   "start": 390.761,
+   "end": 391.213
+  },
+  {
+   "word": "To",
+   "start": 392.256,
+   "end": 392.429
+  },
+  {
+   "word": "pass",
+   "start": 392.442,
+   "end": 392.721
+  },
+  {
+   "word": "the",
+   "start": 392.735,
+   "end": 392.814
+  },
+  {
+   "word": "meow",
+   "start": 392.828,
+   "end": 393.08
+  },
+  {
+   "word": "test",
+   "start": 393.094,
+   "end": 393.506
+  },
+  {
+   "word": "talk",
+   "start": 393.705,
+   "end": 393.971
+  },
+  {
+   "word": "back",
+   "start": 393.985,
+   "end": 394.317
+  },
+  {
+   "word": "Answer",
+   "start": 394.706,
+   "end": 395.065
+  },
+  {
+   "word": "your",
+   "start": 395.078,
+   "end": 395.185
+  },
+  {
+   "word": "cat's",
+   "start": 395.198,
+   "end": 395.504
+  },
+  {
+   "word": "meows",
+   "start": 395.517,
+   "end": 395.956
+  },
+  {
+   "word": "use",
+   "start": 396.182,
+   "end": 396.315
+  },
+  {
+   "word": "a",
+   "start": 396.328,
+   "end": 396.395
+  },
+  {
+   "word": "calm",
+   "start": 396.408,
+   "end": 396.767
+  },
+  {
+   "word": "and",
+   "start": 396.78,
+   "end": 396.86
+  },
+  {
+   "word": "friendly",
+   "start": 396.874,
+   "end": 397.233
+  },
+  {
+   "word": "tone",
+   "start": 397.246,
+   "end": 397.671
+  },
+  {
+   "word": "and",
+   "start": 398.097,
+   "end": 398.163
+  },
+  {
+   "word": "say",
+   "start": 398.177,
+   "end": 398.403
+  },
+  {
+   "word": "its",
+   "start": 398.416,
+   "end": 398.562
+  },
+  {
+   "word": "name",
+   "start": 398.576,
+   "end": 398.802
+  },
+  {
+   "word": "the",
+   "start": 398.815,
+   "end": 398.882
+  },
+  {
+   "word": "same",
+   "start": 398.895,
+   "end": 399.214
+  },
+  {
+   "word": "gentle",
+   "start": 399.227,
+   "end": 399.56
+  },
+  {
+   "word": "way",
+   "start": 399.573,
+   "end": 399.786
+  },
+  {
+   "word": "every",
+   "start": 399.799,
+   "end": 400.052
+  },
+  {
+   "word": "time",
+   "start": 400.065,
+   "end": 400.437
+  },
+  {
+   "word": "Many",
+   "start": 400.823,
+   "end": 401.195
+  },
+  {
+   "word": "cats",
+   "start": 401.209,
+   "end": 401.568
+  },
+  {
+   "word": "seem",
+   "start": 401.581,
+   "end": 401.754
+  },
+  {
+   "word": "to",
+   "start": 401.767,
+   "end": 401.847
+  },
+  {
+   "word": "pay",
+   "start": 401.86,
+   "end": 402.126
+  },
+  {
+   "word": "extra",
+   "start": 402.14,
+   "end": 402.485
+  },
+  {
+   "word": "attention",
+   "start": 402.499,
+   "end": 402.977
+  },
+  {
+   "word": "when",
+   "start": 402.991,
+   "end": 403.124
+  },
+  {
+   "word": "we",
+   "start": 403.137,
+   "end": 403.243
+  },
+  {
+   "word": "speak",
+   "start": 403.257,
+   "end": 403.642
+  },
+  {
+   "word": "in",
+   "start": 403.655,
+   "end": 403.722
+  },
+  {
+   "word": "a",
+   "start": 403.735,
+   "end": 403.788
+  },
+  {
+   "word": "slightly",
+   "start": 403.802,
+   "end": 404.294
+  },
+  {
+   "word": "higher",
+   "start": 404.307,
+   "end": 404.733
+  },
+  {
+   "word": "softer",
+   "start": 405.038,
+   "end": 405.437
+  },
+  {
+   "word": "voice",
+   "start": 405.451,
+   "end": 405.903
+  },
+  {
+   "word": "Test",
+   "start": 407.442,
+   "end": 407.788
+  },
+  {
+   "word": "number",
+   "start": 407.801,
+   "end": 408.08
+  },
+  {
+   "word": "four",
+   "start": 408.094,
+   "end": 408.439
+  },
+  {
+   "word": "the",
+   "start": 408.825,
+   "end": 408.918
+  },
+  {
+   "word": "gravity",
+   "start": 408.931,
+   "end": 409.33
+  },
+  {
+   "word": "test",
+   "start": 409.344,
+   "end": 409.742
+  },
+  {
+   "word": "You",
+   "start": 410.8,
+   "end": 410.999
+  },
+  {
+   "word": "put",
+   "start": 411.013,
+   "end": 411.186
+  },
+  {
+   "word": "your",
+   "start": 411.199,
+   "end": 411.319
+  },
+  {
+   "word": "glass",
+   "start": 411.332,
+   "end": 411.704
+  },
+  {
+   "word": "on",
+   "start": 411.718,
+   "end": 411.784
+  },
+  {
+   "word": "the",
+   "start": 411.797,
+   "end": 411.877
+  },
+  {
+   "word": "table",
+   "start": 411.89,
+   "end": 412.303
+  },
+  {
+   "word": "Your",
+   "start": 412.692,
+   "end": 412.904
+  },
+  {
+   "word": "cat",
+   "start": 412.918,
+   "end": 413.157
+  },
+  {
+   "word": "jumps",
+   "start": 413.17,
+   "end": 413.463
+  },
+  {
+   "word": "up",
+   "start": 413.476,
+   "end": 413.662
+  },
+  {
+   "word": "sits",
+   "start": 413.995,
+   "end": 414.194
+  },
+  {
+   "word": "right",
+   "start": 414.207,
+   "end": 414.447
+  },
+  {
+   "word": "next",
+   "start": 414.46,
+   "end": 414.726
+  },
+  {
+   "word": "to",
+   "start": 414.739,
+   "end": 414.872
+  },
+  {
+   "word": "it",
+   "start": 414.886,
+   "end": 414.979
+  },
+  {
+   "word": "and",
+   "start": 415.378,
+   "end": 415.457
+  },
+  {
+   "word": "looks",
+   "start": 415.471,
+   "end": 415.684
+  },
+  {
+   "word": "at",
+   "start": 415.697,
+   "end": 415.803
+  },
+  {
+   "word": "you",
+   "start": 415.817,
+   "end": 415.989
+  },
+  {
+   "word": "Then",
+   "start": 416.375,
+   "end": 416.747
+  },
+  {
+   "word": "very",
+   "start": 417.08,
+   "end": 417.359
+  },
+  {
+   "word": "slowly",
+   "start": 417.372,
+   "end": 417.918
+  },
+  {
+   "word": "one",
+   "start": 418.21,
+   "end": 418.396
+  },
+  {
+   "word": "paw",
+   "start": 418.41,
+   "end": 418.622
+  },
+  {
+   "word": "reaches",
+   "start": 418.636,
+   "end": 419.061
+  },
+  {
+   "word": "out",
+   "start": 419.074,
+   "end": 419.327
+  },
+  {
+   "word": "Tap",
+   "start": 420.374,
+   "end": 420.839
+  },
+  {
+   "word": "Tap",
+   "start": 421.228,
+   "end": 421.694
+  },
+  {
+   "word": "Push",
+   "start": 422.079,
+   "end": 422.558
+  },
+  {
+   "word": "Part",
+   "start": 423.612,
+   "end": 423.865
+  },
+  {
+   "word": "of",
+   "start": 423.878,
+   "end": 423.958
+  },
+  {
+   "word": "this",
+   "start": 423.971,
+   "end": 424.144
+  },
+  {
+   "word": "is",
+   "start": 424.157,
+   "end": 424.29
+  },
+  {
+   "word": "pure",
+   "start": 424.304,
+   "end": 424.609
+  },
+  {
+   "word": "instinct",
+   "start": 424.623,
+   "end": 425.141
+  },
+  {
+   "word": "For",
+   "start": 425.53,
+   "end": 425.769
+  },
+  {
+   "word": "a",
+   "start": 425.783,
+   "end": 425.809
+  },
+  {
+   "word": "hunter",
+   "start": 425.823,
+   "end": 426.261
+  },
+  {
+   "word": "tapping",
+   "start": 426.474,
+   "end": 426.807
+  },
+  {
+   "word": "a",
+   "start": 426.82,
+   "end": 426.873
+  },
+  {
+   "word": "small",
+   "start": 426.886,
+   "end": 427.312
+  },
+  {
+   "word": "object",
+   "start": 427.325,
+   "end": 427.804
+  },
+  {
+   "word": "is",
+   "start": 427.817,
+   "end": 427.937
+  },
+  {
+   "word": "how",
+   "start": 427.95,
+   "end": 428.11
+  },
+  {
+   "word": "you",
+   "start": 428.123,
+   "end": 428.269
+  },
+  {
+   "word": "check",
+   "start": 428.283,
+   "end": 428.549
+  },
+  {
+   "word": "it",
+   "start": 428.562,
+   "end": 428.642
+  },
+  {
+   "word": "out",
+   "start": 428.655,
+   "end": 428.894
+  },
+  {
+   "word": "Is",
+   "start": 429.28,
+   "end": 429.493
+  },
+  {
+   "word": "it",
+   "start": 429.506,
+   "end": 429.573
+  },
+  {
+   "word": "alive",
+   "start": 429.586,
+   "end": 430.091
+  },
+  {
+   "word": "Will",
+   "start": 430.477,
+   "end": 430.69
+  },
+  {
+   "word": "it",
+   "start": 430.703,
+   "end": 430.809
+  },
+  {
+   "word": "run",
+   "start": 430.823,
+   "end": 431.115
+  },
+  {
+   "word": "Will",
+   "start": 431.501,
+   "end": 431.74
+  },
+  {
+   "word": "it",
+   "start": 431.754,
+   "end": 431.847
+  },
+  {
+   "word": "bite",
+   "start": 431.86,
+   "end": 432.179
+  },
+  {
+   "word": "But",
+   "start": 433.234,
+   "end": 433.433
+  },
+  {
+   "word": "there's",
+   "start": 433.447,
+   "end": 433.606
+  },
+  {
+   "word": "a",
+   "start": 433.62,
+   "end": 433.686
+  },
+  {
+   "word": "second",
+   "start": 433.699,
+   "end": 434.098
+  },
+  {
+   "word": "part",
+   "start": 434.112,
+   "end": 434.417
+  },
+  {
+   "word": "and",
+   "start": 434.79,
+   "end": 434.856
+  },
+  {
+   "word": "it's",
+   "start": 434.87,
+   "end": 435.003
+  },
+  {
+   "word": "all",
+   "start": 435.016,
+   "end": 435.189
+  },
+  {
+   "word": "about",
+   "start": 435.202,
+   "end": 435.521
+  },
+  {
+   "word": "you",
+   "start": 435.535,
+   "end": 435.707
+  },
+  {
+   "word": "The",
+   "start": 436.096,
+   "end": 436.282
+  },
+  {
+   "word": "first",
+   "start": 436.296,
+   "end": 436.668
+  },
+  {
+   "word": "time",
+   "start": 436.681,
+   "end": 436.894
+  },
+  {
+   "word": "your",
+   "start": 436.907,
+   "end": 437.027
+  },
+  {
+   "word": "cat",
+   "start": 437.04,
+   "end": 437.333
+  },
+  {
+   "word": "knocked",
+   "start": 437.346,
+   "end": 437.639
+  },
+  {
+   "word": "something",
+   "start": 437.652,
+   "end": 437.985
+  },
+  {
+   "word": "over",
+   "start": 437.998,
+   "end": 438.29
+  },
+  {
+   "word": "you",
+   "start": 438.623,
+   "end": 438.689
+  },
+  {
+   "word": "probably",
+   "start": 438.703,
+   "end": 439.195
+  },
+  {
+   "word": "jumped",
+   "start": 439.208,
+   "end": 439.54
+  },
+  {
+   "word": "up",
+   "start": 439.554,
+   "end": 439.766
+  },
+  {
+   "word": "shouted",
+   "start": 440.139,
+   "end": 440.458
+  },
+  {
+   "word": "its",
+   "start": 440.471,
+   "end": 440.604
+  },
+  {
+   "word": "name",
+   "start": 440.618,
+   "end": 440.977
+  },
+  {
+   "word": "and",
+   "start": 441.349,
+   "end": 441.429
+  },
+  {
+   "word": "came",
+   "start": 441.442,
+   "end": 441.721
+  },
+  {
+   "word": "running",
+   "start": 441.735,
+   "end": 442.08
+  },
+  {
+   "word": "To",
+   "start": 442.466,
+   "end": 442.639
+  },
+  {
+   "word": "your",
+   "start": 442.652,
+   "end": 442.785
+  },
+  {
+   "word": "cat",
+   "start": 442.798,
+   "end": 443.131
+  },
+  {
+   "word": "that",
+   "start": 443.503,
+   "end": 443.623
+  },
+  {
+   "word": "was",
+   "start": 443.636,
+   "end": 443.743
+  },
+  {
+   "word": "a",
+   "start": 443.756,
+   "end": 443.796
+  },
+  {
+   "word": "huge",
+   "start": 443.809,
+   "end": 444.288
+  },
+  {
+   "word": "success",
+   "start": 444.301,
+   "end": 445.046
+  },
+  {
+   "word": "Cats",
+   "start": 446.096,
+   "end": 446.428
+  },
+  {
+   "word": "learn",
+   "start": 446.442,
+   "end": 446.655
+  },
+  {
+   "word": "very",
+   "start": 446.668,
+   "end": 447.0
+  },
+  {
+   "word": "quickly",
+   "start": 447.014,
+   "end": 447.466
+  },
+  {
+   "word": "which",
+   "start": 447.479,
+   "end": 447.678
+  },
+  {
+   "word": "actions",
+   "start": 447.758,
+   "end": 448.21
+  },
+  {
+   "word": "get",
+   "start": 448.224,
+   "end": 448.37
+  },
+  {
+   "word": "your",
+   "start": 448.383,
+   "end": 448.503
+  },
+  {
+   "word": "attention",
+   "start": 448.516,
+   "end": 449.048
+  },
+  {
+   "word": "If",
+   "start": 449.437,
+   "end": 449.636
+  },
+  {
+   "word": "knocking",
+   "start": 449.65,
+   "end": 450.022
+  },
+  {
+   "word": "things",
+   "start": 450.035,
+   "end": 450.381
+  },
+  {
+   "word": "down",
+   "start": 450.394,
+   "end": 450.674
+  },
+  {
+   "word": "is",
+   "start": 450.687,
+   "end": 450.78
+  },
+  {
+   "word": "the",
+   "start": 450.793,
+   "end": 450.886
+  },
+  {
+   "word": "fastest",
+   "start": 450.9,
+   "end": 451.498
+  },
+  {
+   "word": "way",
+   "start": 451.511,
+   "end": 451.644
+  },
+  {
+   "word": "to",
+   "start": 451.658,
+   "end": 451.764
+  },
+  {
+   "word": "make",
+   "start": 451.777,
+   "end": 451.964
+  },
+  {
+   "word": "you",
+   "start": 451.977,
+   "end": 452.07
+  },
+  {
+   "word": "look",
+   "start": 452.083,
+   "end": 452.243
+  },
+  {
+   "word": "up",
+   "start": 452.256,
+   "end": 452.349
+  },
+  {
+   "word": "from",
+   "start": 452.363,
+   "end": 452.509
+  },
+  {
+   "word": "your",
+   "start": 452.522,
+   "end": 452.628
+  },
+  {
+   "word": "phone",
+   "start": 452.642,
+   "end": 453.041
+  },
+  {
+   "word": "guess",
+   "start": 453.453,
+   "end": 453.666
+  },
+  {
+   "word": "what",
+   "start": 453.679,
+   "end": 453.825
+  },
+  {
+   "word": "your",
+   "start": 453.839,
+   "end": 453.958
+  },
+  {
+   "word": "cat",
+   "start": 453.972,
+   "end": 454.237
+  },
+  {
+   "word": "will",
+   "start": 454.251,
+   "end": 454.331
+  },
+  {
+   "word": "do",
+   "start": 454.344,
+   "end": 454.49
+  },
+  {
+   "word": "the",
+   "start": 454.503,
+   "end": 454.583
+  },
+  {
+   "word": "next",
+   "start": 454.597,
+   "end": 454.876
+  },
+  {
+   "word": "time",
+   "start": 454.889,
+   "end": 455.089
+  },
+  {
+   "word": "it's",
+   "start": 455.102,
+   "end": 455.235
+  },
+  {
+   "word": "bored",
+   "start": 455.248,
+   "end": 455.594
+  },
+  {
+   "word": "And",
+   "start": 456.63,
+   "end": 456.843
+  },
+  {
+   "word": "cats",
+   "start": 456.856,
+   "end": 457.122
+  },
+  {
+   "word": "may",
+   "start": 457.135,
+   "end": 457.295
+  },
+  {
+   "word": "understand",
+   "start": 457.308,
+   "end": 457.84
+  },
+  {
+   "word": "more",
+   "start": 457.853,
+   "end": 458.026
+  },
+  {
+   "word": "physics",
+   "start": 458.04,
+   "end": 458.492
+  },
+  {
+   "word": "than",
+   "start": 458.505,
+   "end": 458.651
+  },
+  {
+   "word": "we",
+   "start": 458.665,
+   "end": 458.744
+  },
+  {
+   "word": "think",
+   "start": 458.758,
+   "end": 459.223
+  },
+  {
+   "word": "In",
+   "start": 459.612,
+   "end": 459.811
+  },
+  {
+   "word": "a",
+   "start": 459.825,
+   "end": 459.891
+  },
+  {
+   "word": "2016",
+   "start": 459.904,
+   "end": 461.115
+  },
+  {
+   "word": "study",
+   "start": 461.128,
+   "end": 461.527
+  },
+  {
+   "word": "from",
+   "start": 461.54,
+   "end": 461.713
+  },
+  {
+   "word": "Kyoto",
+   "start": 461.726,
+   "end": 462.125
+  },
+  {
+   "word": "University",
+   "start": 462.139,
+   "end": 462.976
+  },
+  {
+   "word": "researchers",
+   "start": 463.109,
+   "end": 463.654
+  },
+  {
+   "word": "shook",
+   "start": 463.681,
+   "end": 463.881
+  },
+  {
+   "word": "a",
+   "start": 463.894,
+   "end": 463.947
+  },
+  {
+   "word": "container",
+   "start": 463.96,
+   "end": 464.572
+  },
+  {
+   "word": "Sometimes",
+   "start": 464.958,
+   "end": 465.556
+  },
+  {
+   "word": "it",
+   "start": 465.569,
+   "end": 465.676
+  },
+  {
+   "word": "rattled",
+   "start": 465.689,
+   "end": 466.141
+  },
+  {
+   "word": "and",
+   "start": 466.447,
+   "end": 466.567
+  },
+  {
+   "word": "sometimes",
+   "start": 466.58,
+   "end": 467.059
+  },
+  {
+   "word": "it",
+   "start": 467.072,
+   "end": 467.152
+  },
+  {
+   "word": "didn't",
+   "start": 467.165,
+   "end": 467.524
+  },
+  {
+   "word": "Then",
+   "start": 467.91,
+   "end": 468.149
+  },
+  {
+   "word": "they",
+   "start": 468.162,
+   "end": 468.256
+  },
+  {
+   "word": "turned",
+   "start": 468.269,
+   "end": 468.628
+  },
+  {
+   "word": "it",
+   "start": 468.641,
+   "end": 468.708
+  },
+  {
+   "word": "over",
+   "start": 468.721,
+   "end": 469.12
+  },
+  {
+   "word": "The",
+   "start": 469.506,
+   "end": 469.705
+  },
+  {
+   "word": "cats",
+   "start": 469.718,
+   "end": 470.037
+  },
+  {
+   "word": "looked",
+   "start": 470.051,
+   "end": 470.25
+  },
+  {
+   "word": "longer",
+   "start": 470.264,
+   "end": 470.649
+  },
+  {
+   "word": "when",
+   "start": 470.662,
+   "end": 470.782
+  },
+  {
+   "word": "the",
+   "start": 470.795,
+   "end": 470.888
+  },
+  {
+   "word": "result",
+   "start": 470.902,
+   "end": 471.301
+  },
+  {
+   "word": "didn't",
+   "start": 471.314,
+   "end": 471.553
+  },
+  {
+   "word": "match",
+   "start": 471.567,
+   "end": 471.873
+  },
+  {
+   "word": "the",
+   "start": 471.886,
+   "end": 471.979
+  },
+  {
+   "word": "sound",
+   "start": 471.992,
+   "end": 472.471
+  },
+  {
+   "word": "like",
+   "start": 472.817,
+   "end": 472.936
+  },
+  {
+   "word": "when",
+   "start": 472.95,
+   "end": 473.056
+  },
+  {
+   "word": "it",
+   "start": 473.069,
+   "end": 473.162
+  },
+  {
+   "word": "rattled",
+   "start": 473.176,
+   "end": 473.615
+  },
+  {
+   "word": "but",
+   "start": 473.974,
+   "end": 474.12
+  },
+  {
+   "word": "nothing",
+   "start": 474.133,
+   "end": 474.439
+  },
+  {
+   "word": "fell",
+   "start": 474.452,
+   "end": 474.732
+  },
+  {
+   "word": "out",
+   "start": 474.745,
+   "end": 475.024
+  },
+  {
+   "word": "It",
+   "start": 476.068,
+   "end": 476.267
+  },
+  {
+   "word": "seems",
+   "start": 476.281,
+   "end": 476.6
+  },
+  {
+   "word": "cats",
+   "start": 476.613,
+   "end": 476.972
+  },
+  {
+   "word": "have",
+   "start": 476.986,
+   "end": 477.118
+  },
+  {
+   "word": "a",
+   "start": 477.132,
+   "end": 477.212
+  },
+  {
+   "word": "basic",
+   "start": 477.225,
+   "end": 477.677
+  },
+  {
+   "word": "sense",
+   "start": 477.69,
+   "end": 478.009
+  },
+  {
+   "word": "that",
+   "start": 478.023,
+   "end": 478.182
+  },
+  {
+   "word": "things",
+   "start": 478.196,
+   "end": 478.475
+  },
+  {
+   "word": "fall",
+   "start": 478.488,
+   "end": 478.9
+  },
+  {
+   "word": "and",
+   "start": 479.206,
+   "end": 479.259
+  },
+  {
+   "word": "they",
+   "start": 479.273,
+   "end": 479.366
+  },
+  {
+   "word": "notice",
+   "start": 479.379,
+   "end": 479.791
+  },
+  {
+   "word": "when",
+   "start": 479.805,
+   "end": 479.924
+  },
+  {
+   "word": "the",
+   "start": 479.938,
+   "end": 480.044
+  },
+  {
+   "word": "world",
+   "start": 480.057,
+   "end": 480.496
+  },
+  {
+   "word": "doesn't",
+   "start": 480.51,
+   "end": 480.829
+  },
+  {
+   "word": "behave",
+   "start": 480.842,
+   "end": 481.214
+  },
+  {
+   "word": "the",
+   "start": 481.228,
+   "end": 481.307
+  },
+  {
+   "word": "way",
+   "start": 481.321,
+   "end": 481.48
+  },
+  {
+   "word": "it",
+   "start": 481.494,
+   "end": 481.573
+  },
+  {
+   "word": "should",
+   "start": 481.587,
+   "end": 481.999
+  },
+  {
+   "word": "Some",
+   "start": 483.05,
+   "end": 483.382
+  },
+  {
+   "word": "cats",
+   "start": 483.396,
+   "end": 483.702
+  },
+  {
+   "word": "also",
+   "start": 483.715,
+   "end": 484.047
+  },
+  {
+   "word": "push",
+   "start": 484.061,
+   "end": 484.273
+  },
+  {
+   "word": "things",
+   "start": 484.287,
+   "end": 484.553
+  },
+  {
+   "word": "off",
+   "start": 484.566,
+   "end": 484.819
+  },
+  {
+   "word": "when",
+   "start": 484.832,
+   "end": 484.938
+  },
+  {
+   "word": "they",
+   "start": 484.952,
+   "end": 485.031
+  },
+  {
+   "word": "want",
+   "start": 485.045,
+   "end": 485.231
+  },
+  {
+   "word": "breakfast",
+   "start": 485.244,
+   "end": 485.803
+  },
+  {
+   "word": "If",
+   "start": 486.192,
+   "end": 486.404
+  },
+  {
+   "word": "knocking",
+   "start": 486.418,
+   "end": 486.777
+  },
+  {
+   "word": "your",
+   "start": 486.79,
+   "end": 486.896
+  },
+  {
+   "word": "pen",
+   "start": 486.91,
+   "end": 487.122
+  },
+  {
+   "word": "to",
+   "start": 487.136,
+   "end": 487.215
+  },
+  {
+   "word": "the",
+   "start": 487.229,
+   "end": 487.335
+  },
+  {
+   "word": "floor",
+   "start": 487.348,
+   "end": 487.761
+  },
+  {
+   "word": "gets",
+   "start": 487.774,
+   "end": 488.013
+  },
+  {
+   "word": "you",
+   "start": 488.027,
+   "end": 488.146
+  },
+  {
+   "word": "out",
+   "start": 488.16,
+   "end": 488.306
+  },
+  {
+   "word": "of",
+   "start": 488.319,
+   "end": 488.412
+  },
+  {
+   "word": "bed",
+   "start": 488.426,
+   "end": 488.625
+  },
+  {
+   "word": "to",
+   "start": 488.638,
+   "end": 488.705
+  },
+  {
+   "word": "fill",
+   "start": 488.718,
+   "end": 488.984
+  },
+  {
+   "word": "the",
+   "start": 488.997,
+   "end": 489.09
+  },
+  {
+   "word": "bowl",
+   "start": 489.104,
+   "end": 489.436
+  },
+  {
+   "word": "your",
+   "start": 489.702,
+   "end": 489.822
+  },
+  {
+   "word": "cat",
+   "start": 489.835,
+   "end": 490.088
+  },
+  {
+   "word": "just",
+   "start": 490.101,
+   "end": 490.34
+  },
+  {
+   "word": "learned",
+   "start": 490.354,
+   "end": 490.593
+  },
+  {
+   "word": "a",
+   "start": 490.606,
+   "end": 490.646
+  },
+  {
+   "word": "very",
+   "start": 490.66,
+   "end": 490.992
+  },
+  {
+   "word": "powerful",
+   "start": 491.005,
+   "end": 491.551
+  },
+  {
+   "word": "trick",
+   "start": 491.564,
+   "end": 491.936
+  },
+  {
+   "word": "So",
+   "start": 492.984,
+   "end": 493.223
+  },
+  {
+   "word": "this",
+   "start": 493.237,
+   "end": 493.463
+  },
+  {
+   "word": "test",
+   "start": 493.476,
+   "end": 493.782
+  },
+  {
+   "word": "is",
+   "start": 493.822,
+   "end": 493.968
+  },
+  {
+   "word": "really",
+   "start": 493.981,
+   "end": 494.354
+  },
+  {
+   "word": "asking",
+   "start": 494.367,
+   "end": 494.792
+  },
+  {
+   "word": "one",
+   "start": 494.806,
+   "end": 494.939
+  },
+  {
+   "word": "question",
+   "start": 494.952,
+   "end": 495.431
+  },
+  {
+   "word": "will",
+   "start": 495.79,
+   "end": 495.909
+  },
+  {
+   "word": "you",
+   "start": 495.923,
+   "end": 496.003
+  },
+  {
+   "word": "play",
+   "start": 496.016,
+   "end": 496.229
+  },
+  {
+   "word": "with",
+   "start": 496.242,
+   "end": 496.402
+  },
+  {
+   "word": "me",
+   "start": 496.415,
+   "end": 496.601
+  },
+  {
+   "word": "A",
+   "start": 496.99,
+   "end": 497.176
+  },
+  {
+   "word": "bored",
+   "start": 497.189,
+   "end": 497.482
+  },
+  {
+   "word": "cat",
+   "start": 497.495,
+   "end": 497.774
+  },
+  {
+   "word": "will",
+   "start": 497.788,
+   "end": 497.894
+  },
+  {
+   "word": "make",
+   "start": 497.907,
+   "end": 498.094
+  },
+  {
+   "word": "its",
+   "start": 498.107,
+   "end": 498.28
+  },
+  {
+   "word": "own",
+   "start": 498.306,
+   "end": 498.506
+  },
+  {
+   "word": "entertainment",
+   "start": 498.519,
+   "end": 499.157
+  },
+  {
+   "word": "usually",
+   "start": 499.543,
+   "end": 499.955
+  },
+  {
+   "word": "at",
+   "start": 499.969,
+   "end": 500.048
+  },
+  {
+   "word": "the",
+   "start": 500.062,
+   "end": 500.141
+  },
+  {
+   "word": "expense",
+   "start": 500.155,
+   "end": 500.673
+  },
+  {
+   "word": "of",
+   "start": 500.687,
+   "end": 500.766
+  },
+  {
+   "word": "your",
+   "start": 500.78,
+   "end": 500.913
+  },
+  {
+   "word": "things",
+   "start": 500.926,
+   "end": 501.471
+  },
+  {
+   "word": "To",
+   "start": 502.51,
+   "end": 502.67
+  },
+  {
+   "word": "pass",
+   "start": 502.683,
+   "end": 503.268
+  },
+  {
+   "word": "don't",
+   "start": 503.574,
+   "end": 503.787
+  },
+  {
+   "word": "yell",
+   "start": 503.8,
+   "end": 504.092
+  },
+  {
+   "word": "chase",
+   "start": 504.385,
+   "end": 504.93
+  },
+  {
+   "word": "or",
+   "start": 505.209,
+   "end": 505.316
+  },
+  {
+   "word": "spray",
+   "start": 505.329,
+   "end": 505.622
+  },
+  {
+   "word": "water",
+   "start": 505.635,
+   "end": 506.047
+  },
+  {
+   "word": "That",
+   "start": 506.436,
+   "end": 506.662
+  },
+  {
+   "word": "only",
+   "start": 506.675,
+   "end": 506.915
+  },
+  {
+   "word": "teaches",
+   "start": 506.928,
+   "end": 507.354
+  },
+  {
+   "word": "your",
+   "start": 507.367,
+   "end": 507.473
+  },
+  {
+   "word": "cat",
+   "start": 507.487,
+   "end": 507.739
+  },
+  {
+   "word": "to",
+   "start": 507.753,
+   "end": 507.846
+  },
+  {
+   "word": "fear",
+   "start": 507.859,
+   "end": 508.205
+  },
+  {
+   "word": "you",
+   "start": 508.218,
+   "end": 508.364
+  },
+  {
+   "word": "not",
+   "start": 508.816,
+   "end": 508.976
+  },
+  {
+   "word": "to",
+   "start": 508.989,
+   "end": 509.082
+  },
+  {
+   "word": "leave",
+   "start": 509.096,
+   "end": 509.322
+  },
+  {
+   "word": "the",
+   "start": 509.335,
+   "end": 509.402
+  },
+  {
+   "word": "table",
+   "start": 509.415,
+   "end": 509.747
+  },
+  {
+   "word": "alone",
+   "start": 509.761,
+   "end": 510.213
+  },
+  {
+   "word": "Instead",
+   "start": 511.268,
+   "end": 511.906
+  },
+  {
+   "word": "calmly",
+   "start": 512.225,
+   "end": 512.651
+  },
+  {
+   "word": "move",
+   "start": 512.664,
+   "end": 512.944
+  },
+  {
+   "word": "breakables",
+   "start": 512.957,
+   "end": 513.542
+  },
+  {
+   "word": "out",
+   "start": 513.555,
+   "end": 513.715
+  },
+  {
+   "word": "of",
+   "start": 513.728,
+   "end": 513.835
+  },
+  {
+   "word": "reach",
+   "start": 513.848,
+   "end": 514.207
+  },
+  {
+   "word": "and",
+   "start": 514.539,
+   "end": 514.592
+  },
+  {
+   "word": "give",
+   "start": 514.619,
+   "end": 514.752
+  },
+  {
+   "word": "your",
+   "start": 514.765,
+   "end": 514.872
+  },
+  {
+   "word": "cat",
+   "start": 514.885,
+   "end": 515.191
+  },
+  {
+   "word": "two",
+   "start": 515.204,
+   "end": 515.404
+  },
+  {
+   "word": "short",
+   "start": 515.417,
+   "end": 515.749
+  },
+  {
+   "word": "play",
+   "start": 515.763,
+   "end": 516.042
+  },
+  {
+   "word": "sessions",
+   "start": 516.055,
+   "end": 516.534
+  },
+  {
+   "word": "a",
+   "start": 516.547,
+   "end": 516.614
+  },
+  {
+   "word": "day",
+   "start": 516.627,
+   "end": 516.973
+  },
+  {
+   "word": "with",
+   "start": 516.999,
+   "end": 517.146
+  },
+  {
+   "word": "a",
+   "start": 517.159,
+   "end": 517.212
+  },
+  {
+   "word": "toy",
+   "start": 517.225,
+   "end": 517.531
+  },
+  {
+   "word": "that",
+   "start": 517.545,
+   "end": 517.691
+  },
+  {
+   "word": "moves",
+   "start": 517.704,
+   "end": 518.037
+  },
+  {
+   "word": "like",
+   "start": 518.05,
+   "end": 518.183
+  },
+  {
+   "word": "prey",
+   "start": 518.196,
+   "end": 518.608
+  },
+  {
+   "word": "A",
+   "start": 518.997,
+   "end": 519.17
+  },
+  {
+   "word": "tired",
+   "start": 519.183,
+   "end": 519.609
+  },
+  {
+   "word": "happy",
+   "start": 519.915,
+   "end": 520.181
+  },
+  {
+   "word": "cat",
+   "start": 520.194,
+   "end": 520.433
+  },
+  {
+   "word": "has",
+   "start": 520.447,
+   "end": 520.593
+  },
+  {
+   "word": "much",
+   "start": 520.606,
+   "end": 520.899
+  },
+  {
+   "word": "less",
+   "start": 520.912,
+   "end": 521.165
+  },
+  {
+   "word": "reason",
+   "start": 521.178,
+   "end": 521.511
+  },
+  {
+   "word": "to",
+   "start": 521.524,
+   "end": 521.577
+  },
+  {
+   "word": "test",
+   "start": 521.59,
+   "end": 521.896
+  },
+  {
+   "word": "gravity",
+   "start": 521.91,
+   "end": 522.375
+  },
+  {
+   "word": "Test",
+   "start": 523.91,
+   "end": 524.269
+  },
+  {
+   "word": "number",
+   "start": 524.282,
+   "end": 524.548
+  },
+  {
+   "word": "five",
+   "start": 524.562,
+   "end": 524.96
+  },
+  {
+   "word": "the",
+   "start": 525.293,
+   "end": 525.373
+  },
+  {
+   "word": "gift",
+   "start": 525.386,
+   "end": 525.652
+  },
+  {
+   "word": "test",
+   "start": 525.665,
+   "end": 526.064
+  },
+  {
+   "word": "You",
+   "start": 527.124,
+   "end": 527.337
+  },
+  {
+   "word": "wake",
+   "start": 527.35,
+   "end": 527.55
+  },
+  {
+   "word": "up",
+   "start": 527.563,
+   "end": 527.736
+  },
+  {
+   "word": "step",
+   "start": 528.095,
+   "end": 528.347
+  },
+  {
+   "word": "out",
+   "start": 528.361,
+   "end": 528.48
+  },
+  {
+   "word": "of",
+   "start": 528.494,
+   "end": 528.587
+  },
+  {
+   "word": "bed",
+   "start": 528.6,
+   "end": 528.933
+  },
+  {
+   "word": "and",
+   "start": 529.198,
+   "end": 529.318
+  },
+  {
+   "word": "there",
+   "start": 529.331,
+   "end": 529.491
+  },
+  {
+   "word": "it",
+   "start": 529.504,
+   "end": 529.584
+  },
+  {
+   "word": "is",
+   "start": 529.597,
+   "end": 529.93
+  },
+  {
+   "word": "A",
+   "start": 530.319,
+   "end": 530.478
+  },
+  {
+   "word": "mouse",
+   "start": 530.492,
+   "end": 531.063
+  },
+  {
+   "word": "Or",
+   "start": 531.449,
+   "end": 531.648
+  },
+  {
+   "word": "a",
+   "start": 531.662,
+   "end": 531.728
+  },
+  {
+   "word": "bird",
+   "start": 531.742,
+   "end": 532.14
+  },
+  {
+   "word": "Or",
+   "start": 532.526,
+   "end": 533.005
+  },
+  {
+   "word": "if",
+   "start": 533.164,
+   "end": 533.257
+  },
+  {
+   "word": "you're",
+   "start": 533.271,
+   "end": 533.364
+  },
+  {
+   "word": "lucky",
+   "start": 533.377,
+   "end": 533.869
+  },
+  {
+   "word": "a",
+   "start": 534.069,
+   "end": 534.122
+  },
+  {
+   "word": "toy",
+   "start": 534.135,
+   "end": 534.454
+  },
+  {
+   "word": "And",
+   "start": 534.84,
+   "end": 535.039
+  },
+  {
+   "word": "your",
+   "start": 535.053,
+   "end": 535.172
+  },
+  {
+   "word": "cat",
+   "start": 535.186,
+   "end": 535.465
+  },
+  {
+   "word": "is",
+   "start": 535.478,
+   "end": 535.571
+  },
+  {
+   "word": "sitting",
+   "start": 535.585,
+   "end": 535.864
+  },
+  {
+   "word": "right",
+   "start": 535.877,
+   "end": 536.09
+  },
+  {
+   "word": "next",
+   "start": 536.103,
+   "end": 536.396
+  },
+  {
+   "word": "to",
+   "start": 536.409,
+   "end": 536.542
+  },
+  {
+   "word": "it",
+   "start": 536.555,
+   "end": 536.662
+  },
+  {
+   "word": "looking",
+   "start": 537.061,
+   "end": 537.34
+  },
+  {
+   "word": "very",
+   "start": 537.353,
+   "end": 537.686
+  },
+  {
+   "word": "proud",
+   "start": 537.699,
+   "end": 538.058
+  },
+  {
+   "word": "of",
+   "start": 538.071,
+   "end": 538.138
+  },
+  {
+   "word": "itself",
+   "start": 538.151,
+   "end": 538.656
+  },
+  {
+   "word": "It",
+   "start": 539.698,
+   "end": 539.884
+  },
+  {
+   "word": "might",
+   "start": 539.897,
+   "end": 540.097
+  },
+  {
+   "word": "feel",
+   "start": 540.11,
+   "end": 540.323
+  },
+  {
+   "word": "gross",
+   "start": 540.336,
+   "end": 540.921
+  },
+  {
+   "word": "but",
+   "start": 541.147,
+   "end": 541.28
+  },
+  {
+   "word": "this",
+   "start": 541.294,
+   "end": 541.467
+  },
+  {
+   "word": "is",
+   "start": 541.48,
+   "end": 541.586
+  },
+  {
+   "word": "one",
+   "start": 541.6,
+   "end": 541.719
+  },
+  {
+   "word": "of",
+   "start": 541.733,
+   "end": 541.786
+  },
+  {
+   "word": "the",
+   "start": 541.799,
+   "end": 541.852
+  },
+  {
+   "word": "most",
+   "start": 541.866,
+   "end": 542.145
+  },
+  {
+   "word": "fascinating",
+   "start": 542.158,
+   "end": 542.903
+  },
+  {
+   "word": "things",
+   "start": 542.916,
+   "end": 543.209
+  },
+  {
+   "word": "cats",
+   "start": 543.222,
+   "end": 543.514
+  },
+  {
+   "word": "do",
+   "start": 543.528,
+   "end": 543.82
+  },
+  {
+   "word": "Hunting",
+   "start": 544.209,
+   "end": 544.648
+  },
+  {
+   "word": "is",
+   "start": 544.661,
+   "end": 544.781
+  },
+  {
+   "word": "deeply",
+   "start": 544.794,
+   "end": 545.193
+  },
+  {
+   "word": "wired",
+   "start": 545.207,
+   "end": 545.592
+  },
+  {
+   "word": "into",
+   "start": 545.605,
+   "end": 545.818
+  },
+  {
+   "word": "every",
+   "start": 545.832,
+   "end": 546.124
+  },
+  {
+   "word": "cat",
+   "start": 546.137,
+   "end": 546.523
+  },
+  {
+   "word": "even",
+   "start": 546.909,
+   "end": 547.108
+  },
+  {
+   "word": "well",
+   "start": 547.121,
+   "end": 547.334
+  },
+  {
+   "word": "fed",
+   "start": 547.347,
+   "end": 547.613
+  },
+  {
+   "word": "indoor",
+   "start": 547.627,
+   "end": 547.986
+  },
+  {
+   "word": "cats",
+   "start": 547.999,
+   "end": 548.358
+  },
+  {
+   "word": "that",
+   "start": 548.371,
+   "end": 548.478
+  },
+  {
+   "word": "have",
+   "start": 548.491,
+   "end": 548.611
+  },
+  {
+   "word": "never",
+   "start": 548.624,
+   "end": 548.983
+  },
+  {
+   "word": "been",
+   "start": 548.996,
+   "end": 549.129
+  },
+  {
+   "word": "hungry",
+   "start": 549.143,
+   "end": 549.595
+  },
+  {
+   "word": "a",
+   "start": 549.608,
+   "end": 549.688
+  },
+  {
+   "word": "day",
+   "start": 549.701,
+   "end": 549.927
+  },
+  {
+   "word": "in",
+   "start": 549.941,
+   "end": 550.034
+  },
+  {
+   "word": "their",
+   "start": 550.047,
+   "end": 550.167
+  },
+  {
+   "word": "lives",
+   "start": 550.18,
+   "end": 550.685
+  },
+  {
+   "word": "In",
+   "start": 551.744,
+   "end": 551.917
+  },
+  {
+   "word": "the",
+   "start": 551.93,
+   "end": 552.023
+  },
+  {
+   "word": "wild",
+   "start": 552.037,
+   "end": 552.502
+  },
+  {
+   "word": "cats",
+   "start": 552.675,
+   "end": 552.981
+  },
+  {
+   "word": "often",
+   "start": 552.994,
+   "end": 553.366
+  },
+  {
+   "word": "carry",
+   "start": 553.38,
+   "end": 553.725
+  },
+  {
+   "word": "their",
+   "start": 553.739,
+   "end": 553.885
+  },
+  {
+   "word": "catch",
+   "start": 553.898,
+   "end": 554.191
+  },
+  {
+   "word": "back",
+   "start": 554.204,
+   "end": 554.457
+  },
+  {
+   "word": "to",
+   "start": 554.47,
+   "end": 554.576
+  },
+  {
+   "word": "a",
+   "start": 554.59,
+   "end": 554.67
+  },
+  {
+   "word": "safe",
+   "start": 554.683,
+   "end": 555.042
+  },
+  {
+   "word": "place",
+   "start": 555.055,
+   "end": 555.56
+  },
+  {
+   "word": "their",
+   "start": 555.667,
+   "end": 555.813
+  },
+  {
+   "word": "home",
+   "start": 555.826,
+   "end": 556.092
+  },
+  {
+   "word": "base",
+   "start": 556.106,
+   "end": 556.571
+  },
+  {
+   "word": "to",
+   "start": 556.678,
+   "end": 556.797
+  },
+  {
+   "word": "eat",
+   "start": 556.811,
+   "end": 556.943
+  },
+  {
+   "word": "in",
+   "start": 556.957,
+   "end": 557.063
+  },
+  {
+   "word": "peace",
+   "start": 557.076,
+   "end": 557.608
+  },
+  {
+   "word": "Your",
+   "start": 557.997,
+   "end": 558.21
+  },
+  {
+   "word": "home",
+   "start": 558.223,
+   "end": 558.476
+  },
+  {
+   "word": "is",
+   "start": 558.503,
+   "end": 558.622
+  },
+  {
+   "word": "your",
+   "start": 558.636,
+   "end": 558.742
+  },
+  {
+   "word": "cat's",
+   "start": 558.755,
+   "end": 559.048
+  },
+  {
+   "word": "safe",
+   "start": 559.061,
+   "end": 559.354
+  },
+  {
+   "word": "base",
+   "start": 559.367,
+   "end": 559.819
+  },
+  {
+   "word": "and",
+   "start": 559.992,
+   "end": 560.098
+  },
+  {
+   "word": "you're",
+   "start": 560.112,
+   "end": 560.231
+  },
+  {
+   "word": "part",
+   "start": 560.245,
+   "end": 560.471
+  },
+  {
+   "word": "of",
+   "start": 560.484,
+   "end": 560.564
+  },
+  {
+   "word": "it",
+   "start": 560.577,
+   "end": 560.723
+  },
+  {
+   "word": "Some",
+   "start": 561.774,
+   "end": 562.106
+  },
+  {
+   "word": "experts",
+   "start": 562.12,
+   "end": 562.612
+  },
+  {
+   "word": "also",
+   "start": 562.625,
+   "end": 563.024
+  },
+  {
+   "word": "think",
+   "start": 563.037,
+   "end": 563.263
+  },
+  {
+   "word": "it's",
+   "start": 563.277,
+   "end": 563.423
+  },
+  {
+   "word": "linked",
+   "start": 563.436,
+   "end": 563.662
+  },
+  {
+   "word": "to",
+   "start": 563.676,
+   "end": 563.755
+  },
+  {
+   "word": "the",
+   "start": 563.769,
+   "end": 563.902
+  },
+  {
+   "word": "way",
+   "start": 563.915,
+   "end": 564.061
+  },
+  {
+   "word": "mother",
+   "start": 564.075,
+   "end": 564.354
+  },
+  {
+   "word": "cats",
+   "start": 564.367,
+   "end": 564.739
+  },
+  {
+   "word": "bring",
+   "start": 564.753,
+   "end": 565.019
+  },
+  {
+   "word": "prey",
+   "start": 565.032,
+   "end": 565.285
+  },
+  {
+   "word": "to",
+   "start": 565.298,
+   "end": 565.391
+  },
+  {
+   "word": "their",
+   "start": 565.404,
+   "end": 565.577
+  },
+  {
+   "word": "kittens",
+   "start": 565.591,
+   "end": 566.096
+  },
+  {
+   "word": "to",
+   "start": 566.322,
+   "end": 566.402
+  },
+  {
+   "word": "teach",
+   "start": 566.415,
+   "end": 566.707
+  },
+  {
+   "word": "them",
+   "start": 566.721,
+   "end": 566.854
+  },
+  {
+   "word": "how",
+   "start": 566.867,
+   "end": 566.973
+  },
+  {
+   "word": "to",
+   "start": 566.987,
+   "end": 567.04
+  },
+  {
+   "word": "hunt",
+   "start": 567.053,
+   "end": 567.439
+  },
+  {
+   "word": "So",
+   "start": 567.828,
+   "end": 568.054
+  },
+  {
+   "word": "your",
+   "start": 568.067,
+   "end": 568.213
+  },
+  {
+   "word": "cat",
+   "start": 568.227,
+   "end": 568.479
+  },
+  {
+   "word": "might",
+   "start": 568.493,
+   "end": 568.652
+  },
+  {
+   "word": "be",
+   "start": 568.666,
+   "end": 568.772
+  },
+  {
+   "word": "treating",
+   "start": 568.785,
+   "end": 569.157
+  },
+  {
+   "word": "you",
+   "start": 569.171,
+   "end": 569.264
+  },
+  {
+   "word": "like",
+   "start": 569.277,
+   "end": 569.463
+  },
+  {
+   "word": "a",
+   "start": 569.477,
+   "end": 569.53
+  },
+  {
+   "word": "very",
+   "start": 569.543,
+   "end": 569.862
+  },
+  {
+   "word": "large",
+   "start": 569.876,
+   "end": 570.394
+  },
+  {
+   "word": "very",
+   "start": 570.487,
+   "end": 570.793
+  },
+  {
+   "word": "clumsy",
+   "start": 570.806,
+   "end": 571.219
+  },
+  {
+   "word": "kitten",
+   "start": 571.232,
+   "end": 571.564
+  },
+  {
+   "word": "who",
+   "start": 571.578,
+   "end": 571.697
+  },
+  {
+   "word": "can't",
+   "start": 571.711,
+   "end": 572.003
+  },
+  {
+   "word": "catch",
+   "start": 572.017,
+   "end": 572.296
+  },
+  {
+   "word": "anything",
+   "start": 572.429,
+   "end": 572.788
+  },
+  {
+   "word": "on",
+   "start": 572.801,
+   "end": 572.921
+  },
+  {
+   "word": "its",
+   "start": 572.934,
+   "end": 573.08
+  },
+  {
+   "word": "own",
+   "start": 573.094,
+   "end": 573.36
+  },
+  {
+   "word": "And",
+   "start": 574.396,
+   "end": 574.622
+  },
+  {
+   "word": "indoor",
+   "start": 574.635,
+   "end": 575.034
+  },
+  {
+   "word": "cats",
+   "start": 575.048,
+   "end": 575.34
+  },
+  {
+   "word": "give",
+   "start": 575.353,
+   "end": 575.5
+  },
+  {
+   "word": "gifts",
+   "start": 575.513,
+   "end": 575.766
+  },
+  {
+   "word": "too",
+   "start": 575.779,
+   "end": 576.085
+  },
+  {
+   "word": "A",
+   "start": 576.474,
+   "end": 576.633
+  },
+  {
+   "word": "hair",
+   "start": 576.647,
+   "end": 576.819
+  },
+  {
+   "word": "tie",
+   "start": 576.833,
+   "end": 577.059
+  },
+  {
+   "word": "on",
+   "start": 577.072,
+   "end": 577.165
+  },
+  {
+   "word": "your",
+   "start": 577.178,
+   "end": 577.298
+  },
+  {
+   "word": "pillow",
+   "start": 577.311,
+   "end": 577.737
+  },
+  {
+   "word": "a",
+   "start": 578.03,
+   "end": 578.056
+  },
+  {
+   "word": "sock",
+   "start": 578.069,
+   "end": 578.402
+  },
+  {
+   "word": "in",
+   "start": 578.415,
+   "end": 578.495
+  },
+  {
+   "word": "your",
+   "start": 578.508,
+   "end": 578.601
+  },
+  {
+   "word": "shoe",
+   "start": 578.615,
+   "end": 579.0
+  },
+  {
+   "word": "or",
+   "start": 579.426,
+   "end": 579.572
+  },
+  {
+   "word": "a",
+   "start": 579.585,
+   "end": 579.652
+  },
+  {
+   "word": "toy",
+   "start": 579.665,
+   "end": 579.931
+  },
+  {
+   "word": "dropped",
+   "start": 579.944,
+   "end": 580.357
+  },
+  {
+   "word": "right",
+   "start": 580.383,
+   "end": 580.649
+  },
+  {
+   "word": "at",
+   "start": 580.663,
+   "end": 580.742
+  },
+  {
+   "word": "your",
+   "start": 580.756,
+   "end": 580.862
+  },
+  {
+   "word": "feet",
+   "start": 580.875,
+   "end": 581.155
+  },
+  {
+   "word": "at",
+   "start": 581.168,
+   "end": 581.248
+  },
+  {
+   "word": "three",
+   "start": 581.261,
+   "end": 581.553
+  },
+  {
+   "word": "in",
+   "start": 581.567,
+   "end": 581.647
+  },
+  {
+   "word": "the",
+   "start": 581.66,
+   "end": 581.726
+  },
+  {
+   "word": "morning",
+   "start": 581.74,
+   "end": 582.112
+  },
+  {
+   "word": "It's",
+   "start": 582.498,
+   "end": 582.75
+  },
+  {
+   "word": "the",
+   "start": 582.764,
+   "end": 582.87
+  },
+  {
+   "word": "same",
+   "start": 582.883,
+   "end": 583.163
+  },
+  {
+   "word": "instinct",
+   "start": 583.176,
+   "end": 583.601
+  },
+  {
+   "word": "just",
+   "start": 583.854,
+   "end": 584.053
+  },
+  {
+   "word": "with",
+   "start": 584.067,
+   "end": 584.173
+  },
+  {
+   "word": "much",
+   "start": 584.186,
+   "end": 584.386
+  },
+  {
+   "word": "safer",
+   "start": 584.399,
+   "end": 584.785
+  },
+  {
+   "word": "prey",
+   "start": 584.798,
+   "end": 585.104
+  },
+  {
+   "word": "And",
+   "start": 586.154,
+   "end": 586.327
+  },
+  {
+   "word": "don't",
+   "start": 586.34,
+   "end": 586.553
+  },
+  {
+   "word": "worry",
+   "start": 586.566,
+   "end": 586.832
+  },
+  {
+   "word": "if",
+   "start": 586.846,
+   "end": 586.952
+  },
+  {
+   "word": "your",
+   "start": 586.965,
+   "end": 587.085
+  },
+  {
+   "word": "cat",
+   "start": 587.098,
+   "end": 587.377
+  },
+  {
+   "word": "never",
+   "start": 587.391,
+   "end": 587.643
+  },
+  {
+   "word": "brings",
+   "start": 587.657,
+   "end": 587.936
+  },
+  {
+   "word": "you",
+   "start": 587.949,
+   "end": 588.056
+  },
+  {
+   "word": "anything",
+   "start": 588.069,
+   "end": 588.548
+  },
+  {
+   "word": "Plenty",
+   "start": 588.936,
+   "end": 589.335
+  },
+  {
+   "word": "of",
+   "start": 589.349,
+   "end": 589.442
+  },
+  {
+   "word": "loving",
+   "start": 589.455,
+   "end": 589.721
+  },
+  {
+   "word": "cats",
+   "start": 589.734,
+   "end": 590.04
+  },
+  {
+   "word": "never",
+   "start": 590.053,
+   "end": 590.293
+  },
+  {
+   "word": "do",
+   "start": 590.306,
+   "end": 590.559
+  },
+  {
+   "word": "It",
+   "start": 590.944,
+   "end": 591.131
+  },
+  {
+   "word": "doesn't",
+   "start": 591.144,
+   "end": 591.423
+  },
+  {
+   "word": "mean",
+   "start": 591.436,
+   "end": 591.609
+  },
+  {
+   "word": "they",
+   "start": 591.623,
+   "end": 591.729
+  },
+  {
+   "word": "care",
+   "start": 591.742,
+   "end": 592.035
+  },
+  {
+   "word": "about",
+   "start": 592.048,
+   "end": 592.288
+  },
+  {
+   "word": "you",
+   "start": 592.301,
+   "end": 592.394
+  },
+  {
+   "word": "any",
+   "start": 592.407,
+   "end": 592.58
+  },
+  {
+   "word": "less",
+   "start": 592.593,
+   "end": 593.112
+  },
+  {
+   "word": "They're",
+   "start": 593.498,
+   "end": 593.737
+  },
+  {
+   "word": "just",
+   "start": 593.75,
+   "end": 593.95
+  },
+  {
+   "word": "a",
+   "start": 593.963,
+   "end": 594.016
+  },
+  {
+   "word": "different",
+   "start": 594.03,
+   "end": 594.362
+  },
+  {
+   "word": "kind",
+   "start": 594.375,
+   "end": 594.628
+  },
+  {
+   "word": "of",
+   "start": 594.641,
+   "end": 594.694
+  },
+  {
+   "word": "hunter",
+   "start": 594.708,
+   "end": 595.067
+  },
+  {
+   "word": "Either",
+   "start": 596.112,
+   "end": 596.431
+  },
+  {
+   "word": "way",
+   "start": 596.444,
+   "end": 596.75
+  },
+  {
+   "word": "your",
+   "start": 596.976,
+   "end": 597.109
+  },
+  {
+   "word": "reaction",
+   "start": 597.123,
+   "end": 597.628
+  },
+  {
+   "word": "matters",
+   "start": 597.641,
+   "end": 598.133
+  },
+  {
+   "word": "If",
+   "start": 598.522,
+   "end": 598.722
+  },
+  {
+   "word": "you",
+   "start": 598.735,
+   "end": 598.815
+  },
+  {
+   "word": "scream",
+   "start": 598.828,
+   "end": 599.347
+  },
+  {
+   "word": "scold",
+   "start": 599.746,
+   "end": 600.251
+  },
+  {
+   "word": "or",
+   "start": 600.504,
+   "end": 600.597
+  },
+  {
+   "word": "punish",
+   "start": 600.61,
+   "end": 600.942
+  },
+  {
+   "word": "your",
+   "start": 600.956,
+   "end": 601.062
+  },
+  {
+   "word": "cat",
+   "start": 601.075,
+   "end": 601.474
+  },
+  {
+   "word": "it",
+   "start": 601.82,
+   "end": 601.886
+  },
+  {
+   "word": "can't",
+   "start": 601.9,
+   "end": 602.152
+  },
+  {
+   "word": "understand",
+   "start": 602.166,
+   "end": 602.644
+  },
+  {
+   "word": "why",
+   "start": 602.658,
+   "end": 602.964
+  },
+  {
+   "word": "In",
+   "start": 603.349,
+   "end": 603.522
+  },
+  {
+   "word": "its",
+   "start": 603.535,
+   "end": 603.695
+  },
+  {
+   "word": "mind",
+   "start": 603.708,
+   "end": 604.134
+  },
+  {
+   "word": "it",
+   "start": 604.293,
+   "end": 604.373
+  },
+  {
+   "word": "did",
+   "start": 604.386,
+   "end": 604.519
+  },
+  {
+   "word": "something",
+   "start": 604.533,
+   "end": 604.865
+  },
+  {
+   "word": "good",
+   "start": 604.879,
+   "end": 605.251
+  },
+  {
+   "word": "and",
+   "start": 605.597,
+   "end": 605.73
+  },
+  {
+   "word": "you",
+   "start": 605.743,
+   "end": 605.862
+  },
+  {
+   "word": "answered",
+   "start": 605.876,
+   "end": 606.261
+  },
+  {
+   "word": "with",
+   "start": 606.275,
+   "end": 606.421
+  },
+  {
+   "word": "fear",
+   "start": 606.434,
+   "end": 606.86
+  },
+  {
+   "word": "and",
+   "start": 606.886,
+   "end": 606.993
+  },
+  {
+   "word": "anger",
+   "start": 607.006,
+   "end": 607.472
+  },
+  {
+   "word": "To",
+   "start": 608.518,
+   "end": 608.691
+  },
+  {
+   "word": "pass",
+   "start": 608.704,
+   "end": 608.983
+  },
+  {
+   "word": "the",
+   "start": 608.997,
+   "end": 609.103
+  },
+  {
+   "word": "gift",
+   "start": 609.116,
+   "end": 609.356
+  },
+  {
+   "word": "test",
+   "start": 609.369,
+   "end": 609.702
+  },
+  {
+   "word": "stay",
+   "start": 609.954,
+   "end": 610.207
+  },
+  {
+   "word": "calm",
+   "start": 610.22,
+   "end": 610.619
+  },
+  {
+   "word": "Don't",
+   "start": 611.008,
+   "end": 611.3
+  },
+  {
+   "word": "punish",
+   "start": 611.314,
+   "end": 611.66
+  },
+  {
+   "word": "your",
+   "start": 611.673,
+   "end": 611.792
+  },
+  {
+   "word": "cat",
+   "start": 611.806,
+   "end": 612.191
+  },
+  {
+   "word": "Wait",
+   "start": 612.577,
+   "end": 612.83
+  },
+  {
+   "word": "until",
+   "start": 612.843,
+   "end": 613.109
+  },
+  {
+   "word": "it",
+   "start": 613.122,
+   "end": 613.202
+  },
+  {
+   "word": "walks",
+   "start": 613.215,
+   "end": 613.508
+  },
+  {
+   "word": "away",
+   "start": 613.521,
+   "end": 613.947
+  },
+  {
+   "word": "then",
+   "start": 614.173,
+   "end": 614.332
+  },
+  {
+   "word": "quietly",
+   "start": 614.346,
+   "end": 614.931
+  },
+  {
+   "word": "remove",
+   "start": 614.944,
+   "end": 615.33
+  },
+  {
+   "word": "the",
+   "start": 615.343,
+   "end": 615.423
+  },
+  {
+   "word": "gift",
+   "start": 615.436,
+   "end": 615.795
+  },
+  {
+   "word": "And",
+   "start": 616.181,
+   "end": 616.367
+  },
+  {
+   "word": "if",
+   "start": 616.38,
+   "end": 616.473
+  },
+  {
+   "word": "your",
+   "start": 616.487,
+   "end": 616.593
+  },
+  {
+   "word": "cat",
+   "start": 616.606,
+   "end": 616.859
+  },
+  {
+   "word": "goes",
+   "start": 616.872,
+   "end": 617.098
+  },
+  {
+   "word": "outside",
+   "start": 617.112,
+   "end": 617.763
+  },
+  {
+   "word": "keeping",
+   "start": 618.029,
+   "end": 618.348
+  },
+  {
+   "word": "it",
+   "start": 618.362,
+   "end": 618.455
+  },
+  {
+   "word": "indoors",
+   "start": 618.468,
+   "end": 618.96
+  },
+  {
+   "word": "at",
+   "start": 618.973,
+   "end": 619.08
+  },
+  {
+   "word": "dawn",
+   "start": 619.093,
+   "end": 619.519
+  },
+  {
+   "word": "and",
+   "start": 619.572,
+   "end": 619.665
+  },
+  {
+   "word": "dusk",
+   "start": 619.678,
+   "end": 619.957
+  },
+  {
+   "word": "helps",
+   "start": 619.971,
+   "end": 620.21
+  },
+  {
+   "word": "protect",
+   "start": 620.223,
+   "end": 620.649
+  },
+  {
+   "word": "local",
+   "start": 620.662,
+   "end": 621.008
+  },
+  {
+   "word": "wildlife",
+   "start": 621.021,
+   "end": 621.726
+  },
+  {
+   "word": "Even",
+   "start": 622.772,
+   "end": 623.078
+  },
+  {
+   "word": "better",
+   "start": 623.091,
+   "end": 623.477
+  },
+  {
+   "word": "give",
+   "start": 623.796,
+   "end": 623.942
+  },
+  {
+   "word": "your",
+   "start": 623.956,
+   "end": 624.075
+  },
+  {
+   "word": "cat",
+   "start": 624.089,
+   "end": 624.381
+  },
+  {
+   "word": "daily",
+   "start": 624.394,
+   "end": 624.74
+  },
+  {
+   "word": "play",
+   "start": 624.753,
+   "end": 624.993
+  },
+  {
+   "word": "hunts",
+   "start": 625.006,
+   "end": 625.352
+  },
+  {
+   "word": "with",
+   "start": 625.365,
+   "end": 625.485
+  },
+  {
+   "word": "a",
+   "start": 625.498,
+   "end": 625.538
+  },
+  {
+   "word": "wand",
+   "start": 625.551,
+   "end": 625.817
+  },
+  {
+   "word": "toy",
+   "start": 625.831,
+   "end": 626.11
+  },
+  {
+   "word": "Let",
+   "start": 626.499,
+   "end": 626.698
+  },
+  {
+   "word": "it",
+   "start": 626.711,
+   "end": 626.791
+  },
+  {
+   "word": "stalk",
+   "start": 626.804,
+   "end": 627.243
+  },
+  {
+   "word": "chase",
+   "start": 627.496,
+   "end": 627.988
+  },
+  {
+   "word": "and",
+   "start": 628.201,
+   "end": 628.307
+  },
+  {
+   "word": "finally",
+   "start": 628.32,
+   "end": 628.746
+  },
+  {
+   "word": "catch",
+   "start": 628.759,
+   "end": 629.025
+  },
+  {
+   "word": "the",
+   "start": 629.038,
+   "end": 629.145
+  },
+  {
+   "word": "toy",
+   "start": 629.158,
+   "end": 629.53
+  },
+  {
+   "word": "then",
+   "start": 629.783,
+   "end": 629.903
+  },
+  {
+   "word": "offer",
+   "start": 629.916,
+   "end": 630.249
+  },
+  {
+   "word": "a",
+   "start": 630.262,
+   "end": 630.302
+  },
+  {
+   "word": "small",
+   "start": 630.315,
+   "end": 630.648
+  },
+  {
+   "word": "treat",
+   "start": 630.661,
+   "end": 631.033
+  },
+  {
+   "word": "That",
+   "start": 631.419,
+   "end": 631.645
+  },
+  {
+   "word": "completes",
+   "start": 631.658,
+   "end": 632.07
+  },
+  {
+   "word": "the",
+   "start": 632.084,
+   "end": 632.177
+  },
+  {
+   "word": "hunt",
+   "start": 632.19,
+   "end": 632.536
+  },
+  {
+   "word": "and",
+   "start": 632.895,
+   "end": 632.988
+  },
+  {
+   "word": "your",
+   "start": 633.001,
+   "end": 633.108
+  },
+  {
+   "word": "cat",
+   "start": 633.121,
+   "end": 633.387
+  },
+  {
+   "word": "gets",
+   "start": 633.4,
+   "end": 633.586
+  },
+  {
+   "word": "all",
+   "start": 633.6,
+   "end": 633.799
+  },
+  {
+   "word": "the",
+   "start": 633.812,
+   "end": 633.892
+  },
+  {
+   "word": "satisfaction",
+   "start": 633.906,
+   "end": 634.796
+  },
+  {
+   "word": "with",
+   "start": 634.996,
+   "end": 635.142
+  },
+  {
+   "word": "no",
+   "start": 635.156,
+   "end": 635.382
+  },
+  {
+   "word": "real",
+   "start": 635.395,
+   "end": 635.621
+  },
+  {
+   "word": "victims",
+   "start": 635.634,
+   "end": 636.166
+  },
+  {
+   "word": "Test",
+   "start": 637.718,
+   "end": 638.104
+  },
+  {
+   "word": "number",
+   "start": 638.117,
+   "end": 638.383
+  },
+  {
+   "word": "six",
+   "start": 638.396,
+   "end": 638.875
+  },
+  {
+   "word": "the",
+   "start": 639.061,
+   "end": 639.154
+  },
+  {
+   "word": "sleep",
+   "start": 639.167,
+   "end": 639.487
+  },
+  {
+   "word": "test",
+   "start": 639.5,
+   "end": 639.925
+  },
+  {
+   "word": "Cats",
+   "start": 640.98,
+   "end": 641.286
+  },
+  {
+   "word": "sleep",
+   "start": 641.299,
+   "end": 641.525
+  },
+  {
+   "word": "around",
+   "start": 641.538,
+   "end": 641.818
+  },
+  {
+   "word": "twelve",
+   "start": 641.831,
+   "end": 642.137
+  },
+  {
+   "word": "to",
+   "start": 642.15,
+   "end": 642.23
+  },
+  {
+   "word": "sixteen",
+   "start": 642.243,
+   "end": 642.788
+  },
+  {
+   "word": "hours",
+   "start": 642.802,
+   "end": 643.041
+  },
+  {
+   "word": "a",
+   "start": 643.054,
+   "end": 643.121
+  },
+  {
+   "word": "day",
+   "start": 643.134,
+   "end": 643.413
+  },
+  {
+   "word": "And",
+   "start": 643.802,
+   "end": 644.015
+  },
+  {
+   "word": "for",
+   "start": 644.028,
+   "end": 644.188
+  },
+  {
+   "word": "an",
+   "start": 644.201,
+   "end": 644.308
+  },
+  {
+   "word": "animal",
+   "start": 644.321,
+   "end": 644.76
+  },
+  {
+   "word": "that",
+   "start": 644.773,
+   "end": 644.919
+  },
+  {
+   "word": "is",
+   "start": 644.933,
+   "end": 645.039
+  },
+  {
+   "word": "both",
+   "start": 645.052,
+   "end": 645.305
+  },
+  {
+   "word": "a",
+   "start": 645.318,
+   "end": 645.385
+  },
+  {
+   "word": "hunter",
+   "start": 645.398,
+   "end": 645.877
+  },
+  {
+   "word": "and",
+   "start": 645.917,
+   "end": 646.023
+  },
+  {
+   "word": "prey",
+   "start": 646.036,
+   "end": 646.488
+  },
+  {
+   "word": "sleep",
+   "start": 646.821,
+   "end": 647.207
+  },
+  {
+   "word": "is",
+   "start": 647.233,
+   "end": 647.313
+  },
+  {
+   "word": "the",
+   "start": 647.326,
+   "end": 647.406
+  },
+  {
+   "word": "most",
+   "start": 647.419,
+   "end": 647.725
+  },
+  {
+   "word": "dangerous",
+   "start": 647.738,
+   "end": 648.231
+  },
+  {
+   "word": "time",
+   "start": 648.244,
+   "end": 648.51
+  },
+  {
+   "word": "of",
+   "start": 648.523,
+   "end": 648.643
+  },
+  {
+   "word": "all",
+   "start": 648.656,
+   "end": 648.949
+  },
+  {
+   "word": "A",
+   "start": 649.334,
+   "end": 649.494
+  },
+  {
+   "word": "sleeping",
+   "start": 649.507,
+   "end": 649.946
+  },
+  {
+   "word": "cat",
+   "start": 649.959,
+   "end": 650.225
+  },
+  {
+   "word": "can't",
+   "start": 650.238,
+   "end": 650.504
+  },
+  {
+   "word": "watch",
+   "start": 650.518,
+   "end": 650.717
+  },
+  {
+   "word": "for",
+   "start": 650.731,
+   "end": 650.863
+  },
+  {
+   "word": "threats",
+   "start": 650.877,
+   "end": 651.422
+  },
+  {
+   "word": "So",
+   "start": 652.474,
+   "end": 652.727
+  },
+  {
+   "word": "when",
+   "start": 652.74,
+   "end": 652.846
+  },
+  {
+   "word": "a",
+   "start": 652.86,
+   "end": 652.926
+  },
+  {
+   "word": "cat",
+   "start": 652.939,
+   "end": 653.192
+  },
+  {
+   "word": "chooses",
+   "start": 653.205,
+   "end": 653.591
+  },
+  {
+   "word": "where",
+   "start": 653.604,
+   "end": 653.777
+  },
+  {
+   "word": "to",
+   "start": 653.79,
+   "end": 653.857
+  },
+  {
+   "word": "sleep",
+   "start": 653.87,
+   "end": 654.336
+  },
+  {
+   "word": "it",
+   "start": 654.628,
+   "end": 654.708
+  },
+  {
+   "word": "chooses",
+   "start": 654.721,
+   "end": 655.12
+  },
+  {
+   "word": "carefully",
+   "start": 655.134,
+   "end": 655.665
+  },
+  {
+   "word": "Somewhere",
+   "start": 656.054,
+   "end": 656.56
+  },
+  {
+   "word": "warm",
+   "start": 656.573,
+   "end": 656.852
+  },
+  {
+   "word": "somewhere",
+   "start": 657.118,
+   "end": 657.437
+  },
+  {
+   "word": "quiet",
+   "start": 657.451,
+   "end": 657.889
+  },
+  {
+   "word": "and",
+   "start": 658.182,
+   "end": 658.262
+  },
+  {
+   "word": "above",
+   "start": 658.275,
+   "end": 658.634
+  },
+  {
+   "word": "all",
+   "start": 658.647,
+   "end": 658.9
+  },
+  {
+   "word": "somewhere",
+   "start": 659.193,
+   "end": 659.552
+  },
+  {
+   "word": "safe",
+   "start": 659.565,
+   "end": 660.057
+  },
+  {
+   "word": "Now",
+   "start": 661.112,
+   "end": 661.378
+  },
+  {
+   "word": "think",
+   "start": 661.391,
+   "end": 661.617
+  },
+  {
+   "word": "about",
+   "start": 661.631,
+   "end": 661.883
+  },
+  {
+   "word": "where",
+   "start": 661.897,
+   "end": 662.016
+  },
+  {
+   "word": "your",
+   "start": 662.03,
+   "end": 662.162
+  },
+  {
+   "word": "cat",
+   "start": 662.176,
+   "end": 662.428
+  },
+  {
+   "word": "sleeps",
+   "start": 662.442,
+   "end": 662.947
+  },
+  {
+   "word": "On",
+   "start": 663.336,
+   "end": 663.535
+  },
+  {
+   "word": "your",
+   "start": 663.549,
+   "end": 663.642
+  },
+  {
+   "word": "lap",
+   "start": 663.655,
+   "end": 664.001
+  },
+  {
+   "word": "On",
+   "start": 664.386,
+   "end": 664.586
+  },
+  {
+   "word": "your",
+   "start": 664.599,
+   "end": 664.692
+  },
+  {
+   "word": "chest",
+   "start": 664.706,
+   "end": 665.158
+  },
+  {
+   "word": "Curled",
+   "start": 665.543,
+   "end": 665.942
+  },
+  {
+   "word": "up",
+   "start": 665.956,
+   "end": 666.049
+  },
+  {
+   "word": "next",
+   "start": 666.062,
+   "end": 666.288
+  },
+  {
+   "word": "to",
+   "start": 666.301,
+   "end": 666.355
+  },
+  {
+   "word": "your",
+   "start": 666.368,
+   "end": 666.487
+  },
+  {
+   "word": "pillow",
+   "start": 666.501,
+   "end": 666.9
+  },
+  {
+   "word": "Pressed",
+   "start": 667.285,
+   "end": 667.631
+  },
+  {
+   "word": "against",
+   "start": 667.644,
+   "end": 667.937
+  },
+  {
+   "word": "your",
+   "start": 667.95,
+   "end": 668.03
+  },
+  {
+   "word": "legs",
+   "start": 668.043,
+   "end": 668.336
+  },
+  {
+   "word": "at",
+   "start": 668.349,
+   "end": 668.429
+  },
+  {
+   "word": "the",
+   "start": 668.442,
+   "end": 668.535
+  },
+  {
+   "word": "foot",
+   "start": 668.549,
+   "end": 668.722
+  },
+  {
+   "word": "of",
+   "start": 668.735,
+   "end": 668.788
+  },
+  {
+   "word": "the",
+   "start": 668.801,
+   "end": 668.881
+  },
+  {
+   "word": "bed",
+   "start": 668.894,
+   "end": 669.253
+  },
+  {
+   "word": "When",
+   "start": 670.302,
+   "end": 670.515
+  },
+  {
+   "word": "a",
+   "start": 670.528,
+   "end": 670.581
+  },
+  {
+   "word": "cat",
+   "start": 670.595,
+   "end": 670.847
+  },
+  {
+   "word": "falls",
+   "start": 670.86,
+   "end": 671.166
+  },
+  {
+   "word": "asleep",
+   "start": 671.18,
+   "end": 671.632
+  },
+  {
+   "word": "on",
+   "start": 671.645,
+   "end": 671.818
+  },
+  {
+   "word": "you",
+   "start": 671.831,
+   "end": 672.031
+  },
+  {
+   "word": "it's",
+   "start": 672.19,
+   "end": 672.323
+  },
+  {
+   "word": "trusting",
+   "start": 672.337,
+   "end": 672.802
+  },
+  {
+   "word": "you",
+   "start": 672.815,
+   "end": 672.908
+  },
+  {
+   "word": "with",
+   "start": 672.922,
+   "end": 673.055
+  },
+  {
+   "word": "its",
+   "start": 673.068,
+   "end": 673.201
+  },
+  {
+   "word": "safety",
+   "start": 673.214,
+   "end": 673.68
+  },
+  {
+   "word": "at",
+   "start": 673.693,
+   "end": 673.773
+  },
+  {
+   "word": "its",
+   "start": 673.786,
+   "end": 673.919
+  },
+  {
+   "word": "most",
+   "start": 673.932,
+   "end": 674.251
+  },
+  {
+   "word": "vulnerable",
+   "start": 674.265,
+   "end": 674.77
+  },
+  {
+   "word": "moment",
+   "start": 674.783,
+   "end": 675.182
+  },
+  {
+   "word": "You're",
+   "start": 675.571,
+   "end": 675.797
+  },
+  {
+   "word": "not",
+   "start": 675.81,
+   "end": 675.997
+  },
+  {
+   "word": "just",
+   "start": 676.01,
+   "end": 676.183
+  },
+  {
+   "word": "a",
+   "start": 676.196,
+   "end": 676.249
+  },
+  {
+   "word": "warm",
+   "start": 676.263,
+   "end": 676.595
+  },
+  {
+   "word": "bed",
+   "start": 676.608,
+   "end": 676.914
+  },
+  {
+   "word": "You're",
+   "start": 677.3,
+   "end": 677.539
+  },
+  {
+   "word": "its",
+   "start": 677.553,
+   "end": 677.685
+  },
+  {
+   "word": "bodyguard",
+   "start": 677.699,
+   "end": 678.39
+  },
+  {
+   "word": "And",
+   "start": 679.444,
+   "end": 679.643
+  },
+  {
+   "word": "there's",
+   "start": 679.657,
+   "end": 679.843
+  },
+  {
+   "word": "an",
+   "start": 679.856,
+   "end": 679.949
+  },
+  {
+   "word": "even",
+   "start": 679.963,
+   "end": 680.242
+  },
+  {
+   "word": "bigger",
+   "start": 680.308,
+   "end": 680.628
+  },
+  {
+   "word": "compliment",
+   "start": 680.641,
+   "end": 681.213
+  },
+  {
+   "word": "If",
+   "start": 681.601,
+   "end": 681.801
+  },
+  {
+   "word": "your",
+   "start": 681.814,
+   "end": 681.934
+  },
+  {
+   "word": "cat",
+   "start": 681.947,
+   "end": 682.2
+  },
+  {
+   "word": "sleeps",
+   "start": 682.213,
+   "end": 682.546
+  },
+  {
+   "word": "with",
+   "start": 682.559,
+   "end": 682.692
+  },
+  {
+   "word": "its",
+   "start": 682.705,
+   "end": 682.825
+  },
+  {
+   "word": "back",
+   "start": 682.838,
+   "end": 683.091
+  },
+  {
+   "word": "turned",
+   "start": 683.104,
+   "end": 683.423
+  },
+  {
+   "word": "toward",
+   "start": 683.437,
+   "end": 683.756
+  },
+  {
+   "word": "you",
+   "start": 683.769,
+   "end": 683.929
+  },
+  {
+   "word": "don't",
+   "start": 684.234,
+   "end": 684.447
+  },
+  {
+   "word": "feel",
+   "start": 684.46,
+   "end": 684.673
+  },
+  {
+   "word": "ignored",
+   "start": 684.687,
+   "end": 685.125
+  },
+  {
+   "word": "Many",
+   "start": 685.511,
+   "end": 685.857
+  },
+  {
+   "word": "cats",
+   "start": 685.87,
+   "end": 686.256
+  },
+  {
+   "word": "rest",
+   "start": 686.269,
+   "end": 686.535
+  },
+  {
+   "word": "with",
+   "start": 686.548,
+   "end": 686.668
+  },
+  {
+   "word": "their",
+   "start": 686.681,
+   "end": 686.814
+  },
+  {
+   "word": "back",
+   "start": 686.827,
+   "end": 687.054
+  },
+  {
+   "word": "to",
+   "start": 687.067,
+   "end": 687.147
+  },
+  {
+   "word": "someone",
+   "start": 687.16,
+   "end": 687.519
+  },
+  {
+   "word": "they",
+   "start": 687.532,
+   "end": 687.625
+  },
+  {
+   "word": "trust",
+   "start": 687.639,
+   "end": 688.131
+  },
+  {
+   "word": "as",
+   "start": 688.423,
+   "end": 688.516
+  },
+  {
+   "word": "if",
+   "start": 688.53,
+   "end": 688.609
+  },
+  {
+   "word": "that",
+   "start": 688.623,
+   "end": 688.796
+  },
+  {
+   "word": "person",
+   "start": 688.809,
+   "end": 689.208
+  },
+  {
+   "word": "is",
+   "start": 689.221,
+   "end": 689.341
+  },
+  {
+   "word": "watching",
+   "start": 689.354,
+   "end": 689.74
+  },
+  {
+   "word": "the",
+   "start": 689.753,
+   "end": 689.82
+  },
+  {
+   "word": "side",
+   "start": 689.833,
+   "end": 690.179
+  },
+  {
+   "word": "they",
+   "start": 690.192,
+   "end": 690.298
+  },
+  {
+   "word": "can't",
+   "start": 690.312,
+   "end": 690.71
+  },
+  {
+   "word": "It's",
+   "start": 691.754,
+   "end": 691.967
+  },
+  {
+   "word": "also",
+   "start": 691.98,
+   "end": 692.299
+  },
+  {
+   "word": "why",
+   "start": 692.312,
+   "end": 692.445
+  },
+  {
+   "word": "so",
+   "start": 692.459,
+   "end": 692.672
+  },
+  {
+   "word": "many",
+   "start": 692.685,
+   "end": 692.991
+  },
+  {
+   "word": "cats",
+   "start": 693.004,
+   "end": 693.35
+  },
+  {
+   "word": "follow",
+   "start": 693.363,
+   "end": 693.722
+  },
+  {
+   "word": "you",
+   "start": 693.735,
+   "end": 693.868
+  },
+  {
+   "word": "from",
+   "start": 693.882,
+   "end": 694.094
+  },
+  {
+   "word": "room",
+   "start": 694.108,
+   "end": 694.32
+  },
+  {
+   "word": "to",
+   "start": 694.334,
+   "end": 694.467
+  },
+  {
+   "word": "room",
+   "start": 694.48,
+   "end": 694.799
+  },
+  {
+   "word": "wait",
+   "start": 695.172,
+   "end": 695.344
+  },
+  {
+   "word": "outside",
+   "start": 695.358,
+   "end": 695.823
+  },
+  {
+   "word": "the",
+   "start": 695.836,
+   "end": 695.916
+  },
+  {
+   "word": "bathroom",
+   "start": 695.93,
+   "end": 696.395
+  },
+  {
+   "word": "door",
+   "start": 696.408,
+   "end": 696.741
+  },
+  {
+   "word": "or",
+   "start": 697.206,
+   "end": 697.312
+  },
+  {
+   "word": "nap",
+   "start": 697.326,
+   "end": 697.632
+  },
+  {
+   "word": "right",
+   "start": 697.645,
+   "end": 697.898
+  },
+  {
+   "word": "next",
+   "start": 697.911,
+   "end": 698.19
+  },
+  {
+   "word": "to",
+   "start": 698.203,
+   "end": 698.283
+  },
+  {
+   "word": "wherever",
+   "start": 698.297,
+   "end": 698.695
+  },
+  {
+   "word": "you",
+   "start": 698.709,
+   "end": 698.815
+  },
+  {
+   "word": "happen",
+   "start": 698.828,
+   "end": 699.161
+  },
+  {
+   "word": "to",
+   "start": 699.174,
+   "end": 699.241
+  },
+  {
+   "word": "be",
+   "start": 699.254,
+   "end": 699.374
+  },
+  {
+   "word": "working",
+   "start": 699.387,
+   "end": 699.866
+  },
+  {
+   "word": "Being close",
+   "start": 700.255,
+   "end": 700.88
+  },
+  {
+   "word": "to",
+   "start": 700.893,
+   "end": 700.973
+  },
+  {
+   "word": "you",
+   "start": 700.986,
+   "end": 701.092
+  },
+  {
+   "word": "simply",
+   "start": 701.106,
+   "end": 701.491
+  },
+  {
+   "word": "feels",
+   "start": 701.505,
+   "end": 701.837
+  },
+  {
+   "word": "safer",
+   "start": 701.85,
+   "end": 702.356
+  },
+  {
+   "word": "Your",
+   "start": 703.416,
+   "end": 703.642
+  },
+  {
+   "word": "cat",
+   "start": 703.655,
+   "end": 703.881
+  },
+  {
+   "word": "might",
+   "start": 703.895,
+   "end": 704.107
+  },
+  {
+   "word": "also",
+   "start": 704.121,
+   "end": 704.427
+  },
+  {
+   "word": "test",
+   "start": 704.44,
+   "end": 704.746
+  },
+  {
+   "word": "you",
+   "start": 704.759,
+   "end": 704.839
+  },
+  {
+   "word": "while",
+   "start": 704.852,
+   "end": 705.025
+  },
+  {
+   "word": "you",
+   "start": 705.038,
+   "end": 705.145
+  },
+  {
+   "word": "sleep",
+   "start": 705.158,
+   "end": 705.61
+  },
+  {
+   "word": "A",
+   "start": 705.999,
+   "end": 706.185
+  },
+  {
+   "word": "paw",
+   "start": 706.198,
+   "end": 706.491
+  },
+  {
+   "word": "on",
+   "start": 706.504,
+   "end": 706.624
+  },
+  {
+   "word": "your",
+   "start": 706.637,
+   "end": 706.73
+  },
+  {
+   "word": "face",
+   "start": 706.744,
+   "end": 707.089
+  },
+  {
+   "word": "at",
+   "start": 707.103,
+   "end": 707.196
+  },
+  {
+   "word": "five",
+   "start": 707.209,
+   "end": 707.595
+  },
+  {
+   "word": "in",
+   "start": 707.608,
+   "end": 707.688
+  },
+  {
+   "word": "the",
+   "start": 707.701,
+   "end": 707.768
+  },
+  {
+   "word": "morning",
+   "start": 707.781,
+   "end": 708.153
+  },
+  {
+   "word": "Kneading",
+   "start": 708.539,
+   "end": 708.911
+  },
+  {
+   "word": "on",
+   "start": 708.924,
+   "end": 709.018
+  },
+  {
+   "word": "your",
+   "start": 709.031,
+   "end": 709.111
+  },
+  {
+   "word": "chest",
+   "start": 709.124,
+   "end": 709.589
+  },
+  {
+   "word": "It's",
+   "start": 709.975,
+   "end": 710.201
+  },
+  {
+   "word": "checking",
+   "start": 710.214,
+   "end": 710.56
+  },
+  {
+   "word": "that",
+   "start": 710.573,
+   "end": 710.68
+  },
+  {
+   "word": "you're",
+   "start": 710.693,
+   "end": 710.813
+  },
+  {
+   "word": "still",
+   "start": 710.826,
+   "end": 711.105
+  },
+  {
+   "word": "there",
+   "start": 711.119,
+   "end": 711.424
+  },
+  {
+   "word": "and",
+   "start": 711.837,
+   "end": 711.917
+  },
+  {
+   "word": "maybe",
+   "start": 711.93,
+   "end": 712.236
+  },
+  {
+   "word": "reminding",
+   "start": 712.249,
+   "end": 712.741
+  },
+  {
+   "word": "you",
+   "start": 712.754,
+   "end": 712.861
+  },
+  {
+   "word": "that",
+   "start": 712.874,
+   "end": 713.047
+  },
+  {
+   "word": "breakfast",
+   "start": 713.06,
+   "end": 713.565
+  },
+  {
+   "word": "is",
+   "start": 713.579,
+   "end": 713.698
+  },
+  {
+   "word": "late",
+   "start": 713.712,
+   "end": 714.071
+  },
+  {
+   "word": "To",
+   "start": 715.126,
+   "end": 715.299
+  },
+  {
+   "word": "pass",
+   "start": 715.312,
+   "end": 715.591
+  },
+  {
+   "word": "the",
+   "start": 715.605,
+   "end": 715.698
+  },
+  {
+   "word": "sleep",
+   "start": 715.711,
+   "end": 716.057
+  },
+  {
+   "word": "test",
+   "start": 716.07,
+   "end": 716.442
+  },
+  {
+   "word": "try",
+   "start": 716.708,
+   "end": 716.895
+  },
+  {
+   "word": "not",
+   "start": 716.908,
+   "end": 717.107
+  },
+  {
+   "word": "to",
+   "start": 717.121,
+   "end": 717.187
+  },
+  {
+   "word": "move",
+   "start": 717.2,
+   "end": 717.466
+  },
+  {
+   "word": "your",
+   "start": 717.48,
+   "end": 717.599
+  },
+  {
+   "word": "cat",
+   "start": 717.613,
+   "end": 717.919
+  },
+  {
+   "word": "every",
+   "start": 718.052,
+   "end": 718.278
+  },
+  {
+   "word": "time",
+   "start": 718.291,
+   "end": 718.557
+  },
+  {
+   "word": "it",
+   "start": 718.57,
+   "end": 718.65
+  },
+  {
+   "word": "settles",
+   "start": 718.663,
+   "end": 719.022
+  },
+  {
+   "word": "on",
+   "start": 719.036,
+   "end": 719.222
+  },
+  {
+   "word": "you",
+   "start": 719.235,
+   "end": 719.421
+  },
+  {
+   "word": "Give",
+   "start": 719.81,
+   "end": 720.009
+  },
+  {
+   "word": "it",
+   "start": 720.023,
+   "end": 720.103
+  },
+  {
+   "word": "cozy",
+   "start": 720.116,
+   "end": 720.648
+  },
+  {
+   "word": "safe",
+   "start": 720.9,
+   "end": 721.153
+  },
+  {
+   "word": "spots",
+   "start": 721.166,
+   "end": 721.525
+  },
+  {
+   "word": "around",
+   "start": 721.539,
+   "end": 721.818
+  },
+  {
+   "word": "the",
+   "start": 721.831,
+   "end": 721.885
+  },
+  {
+   "word": "house",
+   "start": 721.898,
+   "end": 722.43
+  },
+  {
+   "word": "And",
+   "start": 722.815,
+   "end": 723.028
+  },
+  {
+   "word": "keep",
+   "start": 723.041,
+   "end": 723.241
+  },
+  {
+   "word": "a",
+   "start": 723.254,
+   "end": 723.307
+  },
+  {
+   "word": "calm",
+   "start": 723.321,
+   "end": 723.653
+  },
+  {
+   "word": "routine",
+   "start": 723.666,
+   "end": 724.225
+  },
+  {
+   "word": "especially",
+   "start": 724.597,
+   "end": 725.116
+  },
+  {
+   "word": "around",
+   "start": 725.129,
+   "end": 725.462
+  },
+  {
+   "word": "meals",
+   "start": 725.475,
+   "end": 725.807
+  },
+  {
+   "word": "so",
+   "start": 726.113,
+   "end": 726.206
+  },
+  {
+   "word": "those",
+   "start": 726.22,
+   "end": 726.432
+  },
+  {
+   "word": "five",
+   "start": 726.446,
+   "end": 726.778
+  },
+  {
+   "word": "a.m.",
+   "start": 726.791,
+   "end": 727.017
+  },
+  {
+   "word": "wake",
+   "start": 727.031,
+   "end": 727.244
+  },
+  {
+   "word": "up",
+   "start": 727.257,
+   "end": 727.363
+  },
+  {
+   "word": "calls",
+   "start": 727.377,
+   "end": 727.709
+  },
+  {
+   "word": "slowly",
+   "start": 727.722,
+   "end": 728.148
+  },
+  {
+   "word": "fade",
+   "start": 728.161,
+   "end": 728.414
+  },
+  {
+   "word": "away",
+   "start": 728.427,
+   "end": 728.76
+  },
+  {
+   "word": "So",
+   "start": 730.312,
+   "end": 730.777
+  },
+  {
+   "word": "did",
+   "start": 731.043,
+   "end": 731.176
+  },
+  {
+   "word": "you",
+   "start": 731.19,
+   "end": 731.243
+  },
+  {
+   "word": "pass",
+   "start": 731.256,
+   "end": 731.815
+  },
+  {
+   "word": "Here's",
+   "start": 732.854,
+   "end": 733.133
+  },
+  {
+   "word": "a",
+   "start": 733.147,
+   "end": 733.186
+  },
+  {
+   "word": "hint",
+   "start": 733.2,
+   "end": 733.559
+  },
+  {
+   "word": "In",
+   "start": 733.948,
+   "end": 734.134
+  },
+  {
+   "word": "a",
+   "start": 734.147,
+   "end": 734.214
+  },
+  {
+   "word": "2017",
+   "start": 734.227,
+   "end": 735.464
+  },
+  {
+   "word": "study",
+   "start": 735.477,
+   "end": 735.916
+  },
+  {
+   "word": "at",
+   "start": 735.929,
+   "end": 736.035
+  },
+  {
+   "word": "Oregon",
+   "start": 736.075,
+   "end": 736.448
+  },
+  {
+   "word": "State",
+   "start": 736.461,
+   "end": 736.767
+  },
+  {
+   "word": "University",
+   "start": 736.78,
+   "end": 737.498
+  },
+  {
+   "word": "cats",
+   "start": 737.924,
+   "end": 738.203
+  },
+  {
+   "word": "were",
+   "start": 738.216,
+   "end": 738.336
+  },
+  {
+   "word": "offered",
+   "start": 738.349,
+   "end": 738.682
+  },
+  {
+   "word": "a",
+   "start": 738.695,
+   "end": 738.735
+  },
+  {
+   "word": "choice",
+   "start": 738.748,
+   "end": 739.134
+  },
+  {
+   "word": "between",
+   "start": 739.147,
+   "end": 739.559
+  },
+  {
+   "word": "food",
+   "start": 739.573,
+   "end": 739.998
+  },
+  {
+   "word": "toys",
+   "start": 740.384,
+   "end": 740.902
+  },
+  {
+   "word": "interesting",
+   "start": 741.195,
+   "end": 741.687
+  },
+  {
+   "word": "smells",
+   "start": 741.7,
+   "end": 742.232
+  },
+  {
+   "word": "and",
+   "start": 742.485,
+   "end": 742.604
+  },
+  {
+   "word": "a",
+   "start": 742.618,
+   "end": 742.671
+  },
+  {
+   "word": "person",
+   "start": 742.684,
+   "end": 743.11
+  },
+  {
+   "word": "to",
+   "start": 743.123,
+   "end": 743.19
+  },
+  {
+   "word": "interact",
+   "start": 743.203,
+   "end": 743.682
+  },
+  {
+   "word": "with",
+   "start": 743.695,
+   "end": 743.948
+  },
+  {
+   "word": "Half",
+   "start": 744.333,
+   "end": 744.586
+  },
+  {
+   "word": "of",
+   "start": 744.599,
+   "end": 744.666
+  },
+  {
+   "word": "the",
+   "start": 744.679,
+   "end": 744.759
+  },
+  {
+   "word": "cats",
+   "start": 744.772,
+   "end": 745.038
+  },
+  {
+   "word": "chose",
+   "start": 745.051,
+   "end": 745.344
+  },
+  {
+   "word": "time",
+   "start": 745.357,
+   "end": 745.636
+  },
+  {
+   "word": "with",
+   "start": 745.65,
+   "end": 745.756
+  },
+  {
+   "word": "a",
+   "start": 745.769,
+   "end": 745.809
+  },
+  {
+   "word": "human",
+   "start": 745.823,
+   "end": 746.261
+  },
+  {
+   "word": "even",
+   "start": 746.594,
+   "end": 746.807
+  },
+  {
+   "word": "over",
+   "start": 746.82,
+   "end": 747.019
+  },
+  {
+   "word": "food",
+   "start": 747.033,
+   "end": 747.432
+  },
+  {
+   "word": "In 2019",
+   "start": 748.476,
+   "end": 749.832
+  },
+  {
+   "word": "the",
+   "start": 750.085,
+   "end": 750.191
+  },
+  {
+   "word": "same",
+   "start": 750.205,
+   "end": 750.537
+  },
+  {
+   "word": "team",
+   "start": 750.55,
+   "end": 750.83
+  },
+  {
+   "word": "ran",
+   "start": 750.843,
+   "end": 751.029
+  },
+  {
+   "word": "an",
+   "start": 751.042,
+   "end": 751.109
+  },
+  {
+   "word": "experiment",
+   "start": 751.122,
+   "end": 751.761
+  },
+  {
+   "word": "called",
+   "start": 751.774,
+   "end": 752.093
+  },
+  {
+   "word": "the",
+   "start": 752.106,
+   "end": 752.173
+  },
+  {
+   "word": "secure",
+   "start": 752.186,
+   "end": 752.545
+  },
+  {
+   "word": "base",
+   "start": 752.558,
+   "end": 752.851
+  },
+  {
+   "word": "test",
+   "start": 752.864,
+   "end": 753.25
+  },
+  {
+   "word": "Each",
+   "start": 753.639,
+   "end": 753.931
+  },
+  {
+   "word": "cat",
+   "start": 753.945,
+   "end": 754.157
+  },
+  {
+   "word": "spent",
+   "start": 754.171,
+   "end": 754.423
+  },
+  {
+   "word": "a",
+   "start": 754.437,
+   "end": 754.476
+  },
+  {
+   "word": "few",
+   "start": 754.49,
+   "end": 754.716
+  },
+  {
+   "word": "minutes",
+   "start": 754.729,
+   "end": 755.075
+  },
+  {
+   "word": "in",
+   "start": 755.088,
+   "end": 755.168
+  },
+  {
+   "word": "a",
+   "start": 755.181,
+   "end": 755.221
+  },
+  {
+   "word": "new",
+   "start": 755.234,
+   "end": 755.554
+  },
+  {
+   "word": "room",
+   "start": 755.567,
+   "end": 755.753
+  },
+  {
+   "word": "with",
+   "start": 755.766,
+   "end": 755.899
+  },
+  {
+   "word": "its",
+   "start": 755.913,
+   "end": 756.059
+  },
+  {
+   "word": "owner",
+   "start": 756.125,
+   "end": 756.471
+  },
+  {
+   "word": "then",
+   "start": 756.844,
+   "end": 756.937
+  },
+  {
+   "word": "alone",
+   "start": 756.95,
+   "end": 757.429
+  },
+  {
+   "word": "and",
+   "start": 757.801,
+   "end": 757.854
+  },
+  {
+   "word": "then",
+   "start": 757.867,
+   "end": 757.987
+  },
+  {
+   "word": "with",
+   "start": 758.0,
+   "end": 758.12
+  },
+  {
+   "word": "its",
+   "start": 758.133,
+   "end": 758.28
+  },
+  {
+   "word": "owner",
+   "start": 758.306,
+   "end": 758.546
+  },
+  {
+   "word": "again",
+   "start": 758.559,
+   "end": 758.945
+  },
+  {
+   "word": "Most",
+   "start": 759.994,
+   "end": 760.34
+  },
+  {
+   "word": "cats",
+   "start": 760.353,
+   "end": 760.832
+  },
+  {
+   "word": "about",
+   "start": 760.912,
+   "end": 761.177
+  },
+  {
+   "word": "two",
+   "start": 761.191,
+   "end": 761.443
+  },
+  {
+   "word": "out",
+   "start": 761.457,
+   "end": 761.59
+  },
+  {
+   "word": "of",
+   "start": 761.603,
+   "end": 761.696
+  },
+  {
+   "word": "three",
+   "start": 761.709,
+   "end": 762.095
+  },
+  {
+   "word": "showed",
+   "start": 762.281,
+   "end": 762.534
+  },
+  {
+   "word": "what",
+   "start": 762.547,
+   "end": 762.707
+  },
+  {
+   "word": "scientists",
+   "start": 762.72,
+   "end": 763.318
+  },
+  {
+   "word": "call",
+   "start": 763.332,
+   "end": 763.598
+  },
+  {
+   "word": "secure",
+   "start": 763.611,
+   "end": 763.97
+  },
+  {
+   "word": "attachment",
+   "start": 763.983,
+   "end": 764.542
+  },
+  {
+   "word": "When",
+   "start": 764.931,
+   "end": 765.117
+  },
+  {
+   "word": "their",
+   "start": 765.13,
+   "end": 765.276
+  },
+  {
+   "word": "owner",
+   "start": 765.29,
+   "end": 765.542
+  },
+  {
+   "word": "came",
+   "start": 765.556,
+   "end": 765.795
+  },
+  {
+   "word": "back",
+   "start": 765.808,
+   "end": 766.194
+  },
+  {
+   "word": "they",
+   "start": 766.42,
+   "end": 766.513
+  },
+  {
+   "word": "relaxed",
+   "start": 766.526,
+   "end": 767.165
+  },
+  {
+   "word": "greeted",
+   "start": 767.404,
+   "end": 767.763
+  },
+  {
+   "word": "them",
+   "start": 767.776,
+   "end": 768.003
+  },
+  {
+   "word": "and",
+   "start": 768.348,
+   "end": 768.441
+  },
+  {
+   "word": "calmly",
+   "start": 768.455,
+   "end": 768.88
+  },
+  {
+   "word": "went",
+   "start": 768.893,
+   "end": 769.093
+  },
+  {
+   "word": "back",
+   "start": 769.106,
+   "end": 769.319
+  },
+  {
+   "word": "to",
+   "start": 769.332,
+   "end": 769.452
+  },
+  {
+   "word": "exploring",
+   "start": 769.465,
+   "end": 770.09
+  },
+  {
+   "word": "That's",
+   "start": 770.476,
+   "end": 770.755
+  },
+  {
+   "word": "almost",
+   "start": 770.768,
+   "end": 771.154
+  },
+  {
+   "word": "exactly",
+   "start": 771.167,
+   "end": 771.713
+  },
+  {
+   "word": "the",
+   "start": 771.726,
+   "end": 771.819
+  },
+  {
+   "word": "same",
+   "start": 771.832,
+   "end": 772.231
+  },
+  {
+   "word": "rate",
+   "start": 772.245,
+   "end": 772.484
+  },
+  {
+   "word": "seen",
+   "start": 772.497,
+   "end": 772.816
+  },
+  {
+   "word": "in",
+   "start": 772.83,
+   "end": 772.923
+  },
+  {
+   "word": "human",
+   "start": 772.936,
+   "end": 773.255
+  },
+  {
+   "word": "babies",
+   "start": 773.268,
+   "end": 773.88
+  },
+  {
+   "word": "The",
+   "start": 774.92,
+   "end": 775.093
+  },
+  {
+   "word": "researchers",
+   "start": 775.106,
+   "end": 775.824
+  },
+  {
+   "word": "also",
+   "start": 775.838,
+   "end": 776.223
+  },
+  {
+   "word": "found",
+   "start": 776.236,
+   "end": 776.596
+  },
+  {
+   "word": "that",
+   "start": 776.609,
+   "end": 776.728
+  },
+  {
+   "word": "this",
+   "start": 776.742,
+   "end": 776.888
+  },
+  {
+   "word": "attachment",
+   "start": 776.901,
+   "end": 777.42
+  },
+  {
+   "word": "style",
+   "start": 777.433,
+   "end": 777.832
+  },
+  {
+   "word": "stayed",
+   "start": 777.846,
+   "end": 778.178
+  },
+  {
+   "word": "fairly",
+   "start": 778.191,
+   "end": 778.604
+  },
+  {
+   "word": "stable",
+   "start": 778.617,
+   "end": 779.095
+  },
+  {
+   "word": "even",
+   "start": 779.508,
+   "end": 779.694
+  },
+  {
+   "word": "after",
+   "start": 779.707,
+   "end": 780.0
+  },
+  {
+   "word": "the",
+   "start": 780.013,
+   "end": 780.106
+  },
+  {
+   "word": "cats",
+   "start": 780.119,
+   "end": 780.492
+  },
+  {
+   "word": "took",
+   "start": 780.505,
+   "end": 780.665
+  },
+  {
+   "word": "a",
+   "start": 780.678,
+   "end": 780.731
+  },
+  {
+   "word": "training",
+   "start": 780.744,
+   "end": 781.276
+  },
+  {
+   "word": "and",
+   "start": 781.396,
+   "end": 781.476
+  },
+  {
+   "word": "socialization",
+   "start": 781.489,
+   "end": 782.38
+  },
+  {
+   "word": "class",
+   "start": 782.393,
+   "end": 782.899
+  },
+  {
+   "word": "The",
+   "start": 783.288,
+   "end": 783.46
+  },
+  {
+   "word": "bond",
+   "start": 783.474,
+   "end": 783.78
+  },
+  {
+   "word": "a",
+   "start": 783.793,
+   "end": 783.833
+  },
+  {
+   "word": "cat",
+   "start": 783.846,
+   "end": 784.112
+  },
+  {
+   "word": "forms",
+   "start": 784.125,
+   "end": 784.511
+  },
+  {
+   "word": "with",
+   "start": 784.524,
+   "end": 784.657
+  },
+  {
+   "word": "its",
+   "start": 784.671,
+   "end": 784.817
+  },
+  {
+   "word": "human",
+   "start": 784.83,
+   "end": 785.229
+  },
+  {
+   "word": "seems",
+   "start": 785.242,
+   "end": 785.575
+  },
+  {
+   "word": "to",
+   "start": 785.588,
+   "end": 785.668
+  },
+  {
+   "word": "be",
+   "start": 785.681,
+   "end": 785.814
+  },
+  {
+   "word": "a",
+   "start": 785.827,
+   "end": 785.934
+  },
+  {
+   "word": "deep",
+   "start": 785.947,
+   "end": 786.24
+  },
+  {
+   "word": "and",
+   "start": 786.28,
+   "end": 786.426
+  },
+  {
+   "word": "lasting",
+   "start": 786.439,
+   "end": 786.918
+  },
+  {
+   "word": "part",
+   "start": 786.931,
+   "end": 787.157
+  },
+  {
+   "word": "of",
+   "start": 787.171,
+   "end": 787.25
+  },
+  {
+   "word": "who",
+   "start": 787.264,
+   "end": 787.45
+  },
+  {
+   "word": "it",
+   "start": 787.463,
+   "end": 787.556
+  },
+  {
+   "word": "is",
+   "start": 787.569,
+   "end": 787.902
+  },
+  {
+   "word": "In",
+   "start": 788.958,
+   "end": 789.171
+  },
+  {
+   "word": "other",
+   "start": 789.184,
+   "end": 789.41
+  },
+  {
+   "word": "words",
+   "start": 789.423,
+   "end": 789.849
+  },
+  {
+   "word": "for",
+   "start": 789.995,
+   "end": 790.115
+  },
+  {
+   "word": "many",
+   "start": 790.128,
+   "end": 790.461
+  },
+  {
+   "word": "cats",
+   "start": 790.474,
+   "end": 790.993
+  },
+  {
+   "word": "their",
+   "start": 791.205,
+   "end": 791.338
+  },
+  {
+   "word": "favorite",
+   "start": 791.352,
+   "end": 791.751
+  },
+  {
+   "word": "human",
+   "start": 791.764,
+   "end": 792.149
+  },
+  {
+   "word": "isn't",
+   "start": 792.229,
+   "end": 792.455
+  },
+  {
+   "word": "just",
+   "start": 792.469,
+   "end": 792.641
+  },
+  {
+   "word": "a",
+   "start": 792.655,
+   "end": 792.695
+  },
+  {
+   "word": "food",
+   "start": 792.708,
+   "end": 793.014
+  },
+  {
+   "word": "machine",
+   "start": 793.027,
+   "end": 793.426
+  },
+  {
+   "word": "You're",
+   "start": 793.815,
+   "end": 794.041
+  },
+  {
+   "word": "their",
+   "start": 794.054,
+   "end": 794.214
+  },
+  {
+   "word": "safe",
+   "start": 794.227,
+   "end": 794.56
+  },
+  {
+   "word": "base",
+   "start": 794.573,
+   "end": 794.852
+  },
+  {
+   "word": "in",
+   "start": 794.865,
+   "end": 794.945
+  },
+  {
+   "word": "a",
+   "start": 794.959,
+   "end": 795.025
+  },
+  {
+   "word": "big",
+   "start": 795.038,
+   "end": 795.437
+  },
+  {
+   "word": "unpredictable",
+   "start": 795.81,
+   "end": 796.461
+  },
+  {
+   "word": "world",
+   "start": 796.474,
+   "end": 796.86
+  },
+  {
+   "word": "So",
+   "start": 797.908,
+   "end": 798.161
+  },
+  {
+   "word": "let's",
+   "start": 798.174,
+   "end": 798.4
+  },
+  {
+   "word": "review",
+   "start": 798.413,
+   "end": 798.826
+  },
+  {
+   "word": "Slow",
+   "start": 799.214,
+   "end": 799.613
+  },
+  {
+   "word": "blink",
+   "start": 799.627,
+   "end": 799.932
+  },
+  {
+   "word": "back",
+   "start": 799.946,
+   "end": 800.305
+  },
+  {
+   "word": "Respect",
+   "start": 800.69,
+   "end": 801.196
+  },
+  {
+   "word": "the",
+   "start": 801.209,
+   "end": 801.289
+  },
+  {
+   "word": "belly",
+   "start": 801.302,
+   "end": 801.701
+  },
+  {
+   "word": "Talk",
+   "start": 802.087,
+   "end": 802.379
+  },
+  {
+   "word": "to",
+   "start": 802.393,
+   "end": 802.472
+  },
+  {
+   "word": "your",
+   "start": 802.486,
+   "end": 802.605
+  },
+  {
+   "word": "cat",
+   "start": 802.619,
+   "end": 803.004
+  },
+  {
+   "word": "Play",
+   "start": 803.39,
+   "end": 803.696
+  },
+  {
+   "word": "instead",
+   "start": 803.709,
+   "end": 804.121
+  },
+  {
+   "word": "of",
+   "start": 804.135,
+   "end": 804.228
+  },
+  {
+   "word": "punishing",
+   "start": 804.241,
+   "end": 804.76
+  },
+  {
+   "word": "Stay",
+   "start": 805.145,
+   "end": 805.531
+  },
+  {
+   "word": "calm",
+   "start": 805.544,
+   "end": 805.757
+  },
+  {
+   "word": "about",
+   "start": 805.77,
+   "end": 806.01
+  },
+  {
+   "word": "gifts",
+   "start": 806.023,
+   "end": 806.528
+  },
+  {
+   "word": "And",
+   "start": 806.914,
+   "end": 807.127
+  },
+  {
+   "word": "let",
+   "start": 807.14,
+   "end": 807.26
+  },
+  {
+   "word": "your",
+   "start": 807.273,
+   "end": 807.379
+  },
+  {
+   "word": "cat",
+   "start": 807.393,
+   "end": 807.659
+  },
+  {
+   "word": "sleep",
+   "start": 807.672,
+   "end": 807.991
+  },
+  {
+   "word": "near",
+   "start": 808.004,
+   "end": 808.177
+  },
+  {
+   "word": "you",
+   "start": 808.19,
+   "end": 808.31
+  },
+  {
+   "word": "in",
+   "start": 808.323,
+   "end": 808.443
+  },
+  {
+   "word": "peace",
+   "start": 808.456,
+   "end": 808.962
+  },
+  {
+   "word": "And",
+   "start": 810.002,
+   "end": 810.201
+  },
+  {
+   "word": "remember",
+   "start": 810.215,
+   "end": 810.707
+  },
+  {
+   "word": "every",
+   "start": 811.053,
+   "end": 811.305
+  },
+  {
+   "word": "cat",
+   "start": 811.318,
+   "end": 811.678
+  },
+  {
+   "word": "is",
+   "start": 811.704,
+   "end": 811.824
+  },
+  {
+   "word": "an",
+   "start": 811.837,
+   "end": 811.93
+  },
+  {
+   "word": "individual",
+   "start": 811.943,
+   "end": 812.568
+  },
+  {
+   "word": "Some",
+   "start": 812.957,
+   "end": 813.316
+  },
+  {
+   "word": "cats",
+   "start": 813.33,
+   "end": 813.635
+  },
+  {
+   "word": "will",
+   "start": 813.649,
+   "end": 813.755
+  },
+  {
+   "word": "give",
+   "start": 813.768,
+   "end": 813.901
+  },
+  {
+   "word": "you",
+   "start": 813.915,
+   "end": 814.021
+  },
+  {
+   "word": "all",
+   "start": 814.034,
+   "end": 814.221
+  },
+  {
+   "word": "six",
+   "start": 814.234,
+   "end": 814.54
+  },
+  {
+   "word": "tests",
+   "start": 814.553,
+   "end": 814.872
+  },
+  {
+   "word": "in",
+   "start": 814.885,
+   "end": 814.979
+  },
+  {
+   "word": "one",
+   "start": 814.992,
+   "end": 815.138
+  },
+  {
+   "word": "afternoon",
+   "start": 815.151,
+   "end": 815.723
+  },
+  {
+   "word": "Others",
+   "start": 816.109,
+   "end": 816.508
+  },
+  {
+   "word": "take",
+   "start": 816.521,
+   "end": 816.747
+  },
+  {
+   "word": "months",
+   "start": 816.76,
+   "end": 817.04
+  },
+  {
+   "word": "to",
+   "start": 817.053,
+   "end": 817.133
+  },
+  {
+   "word": "trust",
+   "start": 817.146,
+   "end": 817.439
+  },
+  {
+   "word": "someone",
+   "start": 817.452,
+   "end": 817.758
+  },
+  {
+   "word": "new",
+   "start": 817.771,
+   "end": 818.024
+  },
+  {
+   "word": "Go",
+   "start": 818.409,
+   "end": 818.609
+  },
+  {
+   "word": "at",
+   "start": 818.622,
+   "end": 818.702
+  },
+  {
+   "word": "your",
+   "start": 818.715,
+   "end": 818.822
+  },
+  {
+   "word": "cat's",
+   "start": 818.835,
+   "end": 819.114
+  },
+  {
+   "word": "pace",
+   "start": 819.128,
+   "end": 819.553
+  },
+  {
+   "word": "and",
+   "start": 819.846,
+   "end": 819.965
+  },
+  {
+   "word": "let",
+   "start": 819.979,
+   "end": 820.085
+  },
+  {
+   "word": "it",
+   "start": 820.098,
+   "end": 820.178
+  },
+  {
+   "word": "come",
+   "start": 820.191,
+   "end": 820.391
+  },
+  {
+   "word": "to",
+   "start": 820.404,
+   "end": 820.471
+  },
+  {
+   "word": "you",
+   "start": 820.484,
+   "end": 820.683
+  },
+  {
+   "word": "Every",
+   "start": 821.736,
+   "end": 822.042
+  },
+  {
+   "word": "one",
+   "start": 822.055,
+   "end": 822.215
+  },
+  {
+   "word": "of",
+   "start": 822.228,
+   "end": 822.281
+  },
+  {
+   "word": "these",
+   "start": 822.294,
+   "end": 822.494
+  },
+  {
+   "word": "tests",
+   "start": 822.507,
+   "end": 822.853
+  },
+  {
+   "word": "is",
+   "start": 822.866,
+   "end": 823.052
+  },
+  {
+   "word": "really",
+   "start": 823.066,
+   "end": 823.425
+  },
+  {
+   "word": "the",
+   "start": 823.438,
+   "end": 823.518
+  },
+  {
+   "word": "same",
+   "start": 823.531,
+   "end": 823.81
+  },
+  {
+   "word": "question",
+   "start": 823.824,
+   "end": 824.329
+  },
+  {
+   "word": "can",
+   "start": 824.648,
+   "end": 824.795
+  },
+  {
+   "word": "I",
+   "start": 824.808,
+   "end": 824.861
+  },
+  {
+   "word": "trust",
+   "start": 824.874,
+   "end": 825.22
+  },
+  {
+   "word": "you",
+   "start": 825.233,
+   "end": 825.393
+  },
+  {
+   "word": "And",
+   "start": 825.782,
+   "end": 826.008
+  },
+  {
+   "word": "every",
+   "start": 826.021,
+   "end": 826.234
+  },
+  {
+   "word": "time",
+   "start": 826.247,
+   "end": 826.487
+  },
+  {
+   "word": "you",
+   "start": 826.5,
+   "end": 826.593
+  },
+  {
+   "word": "answer",
+   "start": 826.606,
+   "end": 826.939
+  },
+  {
+   "word": "with",
+   "start": 826.952,
+   "end": 827.085
+  },
+  {
+   "word": "patience",
+   "start": 827.098,
+   "end": 827.723
+  },
+  {
+   "word": "your",
+   "start": 827.936,
+   "end": 828.056
+  },
+  {
+   "word": "cat",
+   "start": 828.069,
+   "end": 828.322
+  },
+  {
+   "word": "trusts",
+   "start": 828.335,
+   "end": 828.694
+  },
+  {
+   "word": "you",
+   "start": 828.707,
+   "end": 828.787
+  },
+  {
+   "word": "a",
+   "start": 828.8,
+   "end": 828.867
+  },
+  {
+   "word": "little",
+   "start": 828.88,
+   "end": 829.133
+  },
+  {
+   "word": "bit",
+   "start": 829.146,
+   "end": 829.306
+  },
+  {
+   "word": "more",
+   "start": 829.319,
+   "end": 829.665
+  },
+  {
+   "word": "Which",
+   "start": 830.71,
+   "end": 830.976
+  },
+  {
+   "word": "test",
+   "start": 830.989,
+   "end": 831.255
+  },
+  {
+   "word": "has",
+   "start": 831.268,
+   "end": 831.388
+  },
+  {
+   "word": "your",
+   "start": 831.401,
+   "end": 831.495
+  },
+  {
+   "word": "cat",
+   "start": 831.508,
+   "end": 831.761
+  },
+  {
+   "word": "given",
+   "start": 831.774,
+   "end": 832.026
+  },
+  {
+   "word": "you",
+   "start": 832.04,
+   "end": 832.239
+  },
+  {
+   "word": "Tell",
+   "start": 832.628,
+   "end": 832.881
+  },
+  {
+   "word": "me",
+   "start": 832.894,
+   "end": 832.974
+  },
+  {
+   "word": "in",
+   "start": 832.987,
+   "end": 833.054
+  },
+  {
+   "word": "the",
+   "start": 833.067,
+   "end": 833.147
+  },
+  {
+   "word": "comments",
+   "start": 833.16,
+   "end": 833.718
+  },
+  {
+   "word": "and",
+   "start": 833.945,
+   "end": 834.051
+  },
+  {
+   "word": "subscribe",
+   "start": 834.064,
+   "end": 834.609
+  },
+  {
+   "word": "for",
+   "start": 834.623,
+   "end": 834.742
+  },
+  {
+   "word": "more",
+   "start": 834.756,
+   "end": 834.942
+  },
+  {
+   "word": "cat",
+   "start": 834.955,
+   "end": 835.181
+  },
+  {
+   "word": "science",
+   "start": 835.195,
+   "end": 835.78
+  }
+ ]
+}
