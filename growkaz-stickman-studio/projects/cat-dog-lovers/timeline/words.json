@@ -1,0 +1,13145 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Two",
+   "start": 0.5,
+   "end": 0.739
+  },
+  {
+   "word": "strangers",
+   "start": 0.753,
+   "end": 1.298
+  },
+  {
+   "word": "meet",
+   "start": 1.311,
+   "end": 1.577
+  },
+  {
+   "word": "at",
+   "start": 1.59,
+   "end": 1.67
+  },
+  {
+   "word": "a",
+   "start": 1.683,
+   "end": 1.723
+  },
+  {
+   "word": "party",
+   "start": 1.737,
+   "end": 2.149
+  },
+  {
+   "word": "Within",
+   "start": 2.538,
+   "end": 2.937
+  },
+  {
+   "word": "five",
+   "start": 2.95,
+   "end": 3.296
+  },
+  {
+   "word": "minutes",
+   "start": 3.309,
+   "end": 3.721
+  },
+  {
+   "word": "one",
+   "start": 3.974,
+   "end": 4.12
+  },
+  {
+   "word": "of",
+   "start": 4.133,
+   "end": 4.213
+  },
+  {
+   "word": "them",
+   "start": 4.227,
+   "end": 4.36
+  },
+  {
+   "word": "asks",
+   "start": 4.386,
+   "end": 4.692
+  },
+  {
+   "word": "the",
+   "start": 4.705,
+   "end": 4.798
+  },
+  {
+   "word": "question",
+   "start": 4.812,
+   "end": 5.264
+  },
+  {
+   "word": "that",
+   "start": 5.277,
+   "end": 5.41
+  },
+  {
+   "word": "seems",
+   "start": 5.423,
+   "end": 5.716
+  },
+  {
+   "word": "to",
+   "start": 5.729,
+   "end": 5.809
+  },
+  {
+   "word": "say",
+   "start": 5.822,
+   "end": 6.155
+  },
+  {
+   "word": "everything",
+   "start": 6.235,
+   "end": 6.727
+  },
+  {
+   "word": "about",
+   "start": 6.74,
+   "end": 6.979
+  },
+  {
+   "word": "a",
+   "start": 6.993,
+   "end": 7.032
+  },
+  {
+   "word": "person",
+   "start": 7.046,
+   "end": 7.485
+  },
+  {
+   "word": "are",
+   "start": 7.897,
+   "end": 8.003
+  },
+  {
+   "word": "you",
+   "start": 8.017,
+   "end": 8.123
+  },
+  {
+   "word": "a",
+   "start": 8.136,
+   "end": 8.203
+  },
+  {
+   "word": "cat",
+   "start": 8.216,
+   "end": 8.469
+  },
+  {
+   "word": "person",
+   "start": 8.482,
+   "end": 8.881
+  },
+  {
+   "word": "or",
+   "start": 9.32,
+   "end": 9.386
+  },
+  {
+   "word": "a",
+   "start": 9.399,
+   "end": 9.466
+  },
+  {
+   "word": "dog",
+   "start": 9.479,
+   "end": 9.785
+  },
+  {
+   "word": "person",
+   "start": 9.798,
+   "end": 10.184
+  },
+  {
+   "word": "It",
+   "start": 11.226,
+   "end": 11.412
+  },
+  {
+   "word": "sounds",
+   "start": 11.425,
+   "end": 11.705
+  },
+  {
+   "word": "like",
+   "start": 11.718,
+   "end": 11.838
+  },
+  {
+   "word": "small",
+   "start": 11.851,
+   "end": 12.157
+  },
+  {
+   "word": "talk",
+   "start": 12.17,
+   "end": 12.582
+  },
+  {
+   "word": "But",
+   "start": 12.971,
+   "end": 13.171
+  },
+  {
+   "word": "psychologists",
+   "start": 13.184,
+   "end": 13.969
+  },
+  {
+   "word": "have",
+   "start": 13.982,
+   "end": 14.168
+  },
+  {
+   "word": "actually",
+   "start": 14.221,
+   "end": 14.713
+  },
+  {
+   "word": "studied",
+   "start": 14.727,
+   "end": 15.165
+  },
+  {
+   "word": "this",
+   "start": 15.179,
+   "end": 15.325
+  },
+  {
+   "word": "question",
+   "start": 15.338,
+   "end": 15.83
+  },
+  {
+   "word": "with",
+   "start": 16.096,
+   "end": 16.242
+  },
+  {
+   "word": "thousands",
+   "start": 16.256,
+   "end": 16.708
+  },
+  {
+   "word": "of",
+   "start": 16.721,
+   "end": 16.814
+  },
+  {
+   "word": "people",
+   "start": 16.828,
+   "end": 17.32
+  },
+  {
+   "word": "personality",
+   "start": 17.652,
+   "end": 18.357
+  },
+  {
+   "word": "tests",
+   "start": 18.37,
+   "end": 18.796
+  },
+  {
+   "word": "and",
+   "start": 19.102,
+   "end": 19.261
+  },
+  {
+   "word": "even",
+   "start": 19.288,
+   "end": 19.554
+  },
+  {
+   "word": "millions",
+   "start": 19.567,
+   "end": 20.019
+  },
+  {
+   "word": "of",
+   "start": 20.032,
+   "end": 20.125
+  },
+  {
+   "word": "social",
+   "start": 20.139,
+   "end": 20.524
+  },
+  {
+   "word": "media",
+   "start": 20.538,
+   "end": 20.897
+  },
+  {
+   "word": "posts",
+   "start": 20.91,
+   "end": 21.442
+  },
+  {
+   "word": "And",
+   "start": 22.48,
+   "end": 22.666
+  },
+  {
+   "word": "it's",
+   "start": 22.679,
+   "end": 22.826
+  },
+  {
+   "word": "a",
+   "start": 22.839,
+   "end": 22.906
+  },
+  {
+   "word": "question",
+   "start": 22.919,
+   "end": 23.344
+  },
+  {
+   "word": "that",
+   "start": 23.358,
+   "end": 23.504
+  },
+  {
+   "word": "matters",
+   "start": 23.517,
+   "end": 23.983
+  },
+  {
+   "word": "to",
+   "start": 23.996,
+   "end": 24.129
+  },
+  {
+   "word": "a",
+   "start": 24.142,
+   "end": 24.235
+  },
+  {
+   "word": "lot",
+   "start": 24.249,
+   "end": 24.554
+  },
+  {
+   "word": "of",
+   "start": 24.568,
+   "end": 24.661
+  },
+  {
+   "word": "people",
+   "start": 24.674,
+   "end": 25.113
+  },
+  {
+   "word": "In",
+   "start": 25.502,
+   "end": 25.675
+  },
+  {
+   "word": "the",
+   "start": 25.688,
+   "end": 25.754
+  },
+  {
+   "word": "United",
+   "start": 25.768,
+   "end": 26.193
+  },
+  {
+   "word": "States",
+   "start": 26.207,
+   "end": 26.566
+  },
+  {
+   "word": "alone",
+   "start": 26.579,
+   "end": 27.044
+  },
+  {
+   "word": "around",
+   "start": 27.39,
+   "end": 27.643
+  },
+  {
+   "word": "sixty",
+   "start": 27.656,
+   "end": 28.108
+  },
+  {
+   "word": "five",
+   "start": 28.122,
+   "end": 28.467
+  },
+  {
+   "word": "million",
+   "start": 28.481,
+   "end": 28.84
+  },
+  {
+   "word": "households",
+   "start": 28.853,
+   "end": 29.438
+  },
+  {
+   "word": "have",
+   "start": 29.451,
+   "end": 29.571
+  },
+  {
+   "word": "a",
+   "start": 29.584,
+   "end": 29.651
+  },
+  {
+   "word": "dog",
+   "start": 29.664,
+   "end": 30.076
+  },
+  {
+   "word": "and",
+   "start": 30.462,
+   "end": 30.528
+  },
+  {
+   "word": "about",
+   "start": 30.542,
+   "end": 30.794
+  },
+  {
+   "word": "forty",
+   "start": 30.808,
+   "end": 31.18
+  },
+  {
+   "word": "six",
+   "start": 31.193,
+   "end": 31.539
+  },
+  {
+   "word": "million",
+   "start": 31.552,
+   "end": 31.938
+  },
+  {
+   "word": "have",
+   "start": 31.951,
+   "end": 32.098
+  },
+  {
+   "word": "a",
+   "start": 32.111,
+   "end": 32.177
+  },
+  {
+   "word": "cat",
+   "start": 32.191,
+   "end": 32.576
+  },
+  {
+   "word": "And",
+   "start": 33.614,
+   "end": 33.8
+  },
+  {
+   "word": "the",
+   "start": 33.813,
+   "end": 33.893
+  },
+  {
+   "word": "results",
+   "start": 33.907,
+   "end": 34.359
+  },
+  {
+   "word": "are",
+   "start": 34.372,
+   "end": 34.492
+  },
+  {
+   "word": "surprising",
+   "start": 34.505,
+   "end": 35.13
+  },
+  {
+   "word": "The",
+   "start": 35.519,
+   "end": 35.732
+  },
+  {
+   "word": "animal",
+   "start": 35.745,
+   "end": 36.117
+  },
+  {
+   "word": "you",
+   "start": 36.13,
+   "end": 36.21
+  },
+  {
+   "word": "prefer",
+   "start": 36.224,
+   "end": 36.676
+  },
+  {
+   "word": "may",
+   "start": 36.689,
+   "end": 36.888
+  },
+  {
+   "word": "say",
+   "start": 36.902,
+   "end": 37.141
+  },
+  {
+   "word": "something",
+   "start": 37.154,
+   "end": 37.54
+  },
+  {
+   "word": "about",
+   "start": 37.553,
+   "end": 37.779
+  },
+  {
+   "word": "how",
+   "start": 37.793,
+   "end": 37.952
+  },
+  {
+   "word": "social",
+   "start": 37.966,
+   "end": 38.418
+  },
+  {
+   "word": "you",
+   "start": 38.431,
+   "end": 38.591
+  },
+  {
+   "word": "are",
+   "start": 38.604,
+   "end": 38.896
+  },
+  {
+   "word": "how",
+   "start": 39.269,
+   "end": 39.362
+  },
+  {
+   "word": "you",
+   "start": 39.375,
+   "end": 39.482
+  },
+  {
+   "word": "handle",
+   "start": 39.495,
+   "end": 39.841
+  },
+  {
+   "word": "stress",
+   "start": 39.854,
+   "end": 40.372
+  },
+  {
+   "word": "how",
+   "start": 40.692,
+   "end": 40.785
+  },
+  {
+   "word": "you",
+   "start": 40.798,
+   "end": 40.944
+  },
+  {
+   "word": "like",
+   "start": 40.958,
+   "end": 41.117
+  },
+  {
+   "word": "to",
+   "start": 41.13,
+   "end": 41.197
+  },
+  {
+   "word": "be",
+   "start": 41.21,
+   "end": 41.33
+  },
+  {
+   "word": "loved",
+   "start": 41.343,
+   "end": 41.809
+  },
+  {
+   "word": "and",
+   "start": 42.088,
+   "end": 42.221
+  },
+  {
+   "word": "even",
+   "start": 42.234,
+   "end": 42.487
+  },
+  {
+   "word": "whether",
+   "start": 42.5,
+   "end": 42.766
+  },
+  {
+   "word": "you're",
+   "start": 42.779,
+   "end": 42.912
+  },
+  {
+   "word": "single",
+   "start": 42.926,
+   "end": 43.404
+  },
+  {
+   "word": "Today",
+   "start": 44.46,
+   "end": 44.939
+  },
+  {
+   "word": "we're",
+   "start": 45.151,
+   "end": 45.298
+  },
+  {
+   "word": "looking",
+   "start": 45.311,
+   "end": 45.604
+  },
+  {
+   "word": "at",
+   "start": 45.617,
+   "end": 45.683
+  },
+  {
+   "word": "the",
+   "start": 45.697,
+   "end": 45.776
+  },
+  {
+   "word": "psychology",
+   "start": 45.79,
+   "end": 46.721
+  },
+  {
+   "word": "of",
+   "start": 46.734,
+   "end": 46.867
+  },
+  {
+   "word": "cat",
+   "start": 46.88,
+   "end": 47.173
+  },
+  {
+   "word": "people",
+   "start": 47.186,
+   "end": 47.558
+  },
+  {
+   "word": "versus",
+   "start": 47.572,
+   "end": 48.024
+  },
+  {
+   "word": "dog",
+   "start": 48.037,
+   "end": 48.343
+  },
+  {
+   "word": "people",
+   "start": 48.356,
+   "end": 48.729
+  },
+  {
+   "word": "What",
+   "start": 49.117,
+   "end": 49.344
+  },
+  {
+   "word": "science",
+   "start": 49.357,
+   "end": 49.769
+  },
+  {
+   "word": "says",
+   "start": 49.782,
+   "end": 50.195
+  },
+  {
+   "word": "what",
+   "start": 50.447,
+   "end": 50.58
+  },
+  {
+   "word": "it",
+   "start": 50.593,
+   "end": 50.673
+  },
+  {
+   "word": "doesn't",
+   "start": 50.687,
+   "end": 50.966
+  },
+  {
+   "word": "say",
+   "start": 50.979,
+   "end": 51.391
+  },
+  {
+   "word": "and",
+   "start": 51.75,
+   "end": 51.923
+  },
+  {
+   "word": "why",
+   "start": 51.937,
+   "end": 52.07
+  },
+  {
+   "word": "your",
+   "start": 52.083,
+   "end": 52.242
+  },
+  {
+   "word": "pet",
+   "start": 52.256,
+   "end": 52.495
+  },
+  {
+   "word": "might",
+   "start": 52.508,
+   "end": 52.721
+  },
+  {
+   "word": "be",
+   "start": 52.734,
+   "end": 52.854
+  },
+  {
+   "word": "more",
+   "start": 52.867,
+   "end": 53.107
+  },
+  {
+   "word": "like",
+   "start": 53.12,
+   "end": 53.28
+  },
+  {
+   "word": "you",
+   "start": 53.293,
+   "end": 53.426
+  },
+  {
+   "word": "than",
+   "start": 53.439,
+   "end": 53.586
+  },
+  {
+   "word": "you",
+   "start": 53.599,
+   "end": 53.692
+  },
+  {
+   "word": "think",
+   "start": 53.705,
+   "end": 54.117
+  },
+  {
+   "word": "Before",
+   "start": 55.162,
+   "end": 55.588
+  },
+  {
+   "word": "we",
+   "start": 55.601,
+   "end": 55.694
+  },
+  {
+   "word": "start",
+   "start": 55.707,
+   "end": 56.106
+  },
+  {
+   "word": "a",
+   "start": 56.478,
+   "end": 56.532
+  },
+  {
+   "word": "quick",
+   "start": 56.545,
+   "end": 56.798
+  },
+  {
+   "word": "warning",
+   "start": 56.811,
+   "end": 57.157
+  },
+  {
+   "word": "These",
+   "start": 57.545,
+   "end": 57.811
+  },
+  {
+   "word": "are",
+   "start": 57.825,
+   "end": 57.944
+  },
+  {
+   "word": "averages",
+   "start": 57.958,
+   "end": 58.41
+  },
+  {
+   "word": "across",
+   "start": 58.423,
+   "end": 58.875
+  },
+  {
+   "word": "big",
+   "start": 58.915,
+   "end": 59.181
+  },
+  {
+   "word": "groups",
+   "start": 59.194,
+   "end": 59.514
+  },
+  {
+   "word": "of",
+   "start": 59.527,
+   "end": 59.62
+  },
+  {
+   "word": "people",
+   "start": 59.633,
+   "end": 60.059
+  },
+  {
+   "word": "Nobody",
+   "start": 60.444,
+   "end": 61.03
+  },
+  {
+   "word": "is",
+   "start": 61.043,
+   "end": 61.162
+  },
+  {
+   "word": "a",
+   "start": 61.176,
+   "end": 61.216
+  },
+  {
+   "word": "stereotype",
+   "start": 61.229,
+   "end": 62.067
+  },
+  {
+   "word": "So",
+   "start": 62.452,
+   "end": 62.718
+  },
+  {
+   "word": "if",
+   "start": 62.732,
+   "end": 62.811
+  },
+  {
+   "word": "you",
+   "start": 62.825,
+   "end": 62.878
+  },
+  {
+   "word": "don't",
+   "start": 62.891,
+   "end": 63.104
+  },
+  {
+   "word": "recognize",
+   "start": 63.117,
+   "end": 63.663
+  },
+  {
+   "word": "yourself",
+   "start": 63.676,
+   "end": 64.128
+  },
+  {
+   "word": "in",
+   "start": 64.141,
+   "end": 64.248
+  },
+  {
+   "word": "every",
+   "start": 64.261,
+   "end": 64.514
+  },
+  {
+   "word": "detail",
+   "start": 64.527,
+   "end": 65.112
+  },
+  {
+   "word": "that's",
+   "start": 65.232,
+   "end": 65.418
+  },
+  {
+   "word": "completely",
+   "start": 65.431,
+   "end": 65.95
+  },
+  {
+   "word": "normal",
+   "start": 65.963,
+   "end": 66.402
+  },
+  {
+   "word": "But",
+   "start": 67.448,
+   "end": 67.647
+  },
+  {
+   "word": "stay",
+   "start": 67.661,
+   "end": 67.9
+  },
+  {
+   "word": "until",
+   "start": 67.913,
+   "end": 68.193
+  },
+  {
+   "word": "the",
+   "start": 68.206,
+   "end": 68.299
+  },
+  {
+   "word": "end",
+   "start": 68.312,
+   "end": 68.658
+  },
+  {
+   "word": "because",
+   "start": 68.951,
+   "end": 69.27
+  },
+  {
+   "word": "one",
+   "start": 69.283,
+   "end": 69.469
+  },
+  {
+   "word": "study",
+   "start": 69.483,
+   "end": 69.815
+  },
+  {
+   "word": "suggests",
+   "start": 69.828,
+   "end": 70.334
+  },
+  {
+   "word": "that",
+   "start": 70.347,
+   "end": 70.467
+  },
+  {
+   "word": "the",
+   "start": 70.48,
+   "end": 70.546
+  },
+  {
+   "word": "choice",
+   "start": 70.56,
+   "end": 70.919
+  },
+  {
+   "word": "between",
+   "start": 70.932,
+   "end": 71.291
+  },
+  {
+   "word": "a",
+   "start": 71.304,
+   "end": 71.371
+  },
+  {
+   "word": "cat",
+   "start": 71.384,
+   "end": 71.823
+  },
+  {
+   "word": "and",
+   "start": 71.876,
+   "end": 71.996
+  },
+  {
+   "word": "a",
+   "start": 72.009,
+   "end": 72.102
+  },
+  {
+   "word": "dog",
+   "start": 72.116,
+   "end": 72.514
+  },
+  {
+   "word": "may",
+   "start": 72.541,
+   "end": 72.714
+  },
+  {
+   "word": "be",
+   "start": 72.727,
+   "end": 72.927
+  },
+  {
+   "word": "written",
+   "start": 72.94,
+   "end": 73.193
+  },
+  {
+   "word": "partly",
+   "start": 73.206,
+   "end": 73.658
+  },
+  {
+   "word": "in",
+   "start": 73.671,
+   "end": 73.764
+  },
+  {
+   "word": "your",
+   "start": 73.778,
+   "end": 73.897
+  },
+  {
+   "word": "genes",
+   "start": 73.911,
+   "end": 74.483
+  },
+  {
+   "word": "Part",
+   "start": 76.034,
+   "end": 76.366
+  },
+  {
+   "word": "one",
+   "start": 76.38,
+   "end": 76.606
+  },
+  {
+   "word": "the",
+   "start": 76.978,
+   "end": 77.085
+  },
+  {
+   "word": "big",
+   "start": 77.098,
+   "end": 77.364
+  },
+  {
+   "word": "personality",
+   "start": 77.377,
+   "end": 78.069
+  },
+  {
+   "word": "test",
+   "start": 78.082,
+   "end": 78.467
+  },
+  {
+   "word": "In 2010",
+   "start": 79.512,
+   "end": 80.709
+  },
+  {
+   "word": "psychologist",
+   "start": 81.001,
+   "end": 81.786
+  },
+  {
+   "word": "Sam",
+   "start": 81.799,
+   "end": 82.078
+  },
+  {
+   "word": "Gosling",
+   "start": 82.092,
+   "end": 82.677
+  },
+  {
+   "word": "and",
+   "start": 82.69,
+   "end": 82.77
+  },
+  {
+   "word": "his",
+   "start": 82.783,
+   "end": 82.956
+  },
+  {
+   "word": "team",
+   "start": 82.969,
+   "end": 83.249
+  },
+  {
+   "word": "at",
+   "start": 83.262,
+   "end": 83.342
+  },
+  {
+   "word": "the",
+   "start": 83.355,
+   "end": 83.422
+  },
+  {
+   "word": "University",
+   "start": 83.435,
+   "end": 84.233
+  },
+  {
+   "word": "of",
+   "start": 84.246,
+   "end": 84.352
+  },
+  {
+   "word": "Texas",
+   "start": 84.366,
+   "end": 84.884
+  },
+  {
+   "word": "asked",
+   "start": 84.898,
+   "end": 85.297
+  },
+  {
+   "word": "more",
+   "start": 85.31,
+   "end": 85.576
+  },
+  {
+   "word": "than",
+   "start": 85.589,
+   "end": 85.749
+  },
+  {
+   "word": "four",
+   "start": 85.762,
+   "end": 86.148
+  },
+  {
+   "word": "thousand",
+   "start": 86.161,
+   "end": 86.6
+  },
+  {
+   "word": "five",
+   "start": 86.613,
+   "end": 86.972
+  },
+  {
+   "word": "hundred",
+   "start": 86.985,
+   "end": 87.305
+  },
+  {
+   "word": "people",
+   "start": 87.318,
+   "end": 87.69
+  },
+  {
+   "word": "a",
+   "start": 87.703,
+   "end": 87.757
+  },
+  {
+   "word": "simple",
+   "start": 87.77,
+   "end": 88.129
+  },
+  {
+   "word": "question",
+   "start": 88.142,
+   "end": 88.661
+  },
+  {
+   "word": "Are",
+   "start": 89.05,
+   "end": 89.262
+  },
+  {
+   "word": "you",
+   "start": 89.276,
+   "end": 89.382
+  },
+  {
+   "word": "a",
+   "start": 89.395,
+   "end": 89.462
+  },
+  {
+   "word": "dog",
+   "start": 89.475,
+   "end": 89.728
+  },
+  {
+   "word": "person",
+   "start": 89.741,
+   "end": 90.153
+  },
+  {
+   "word": "a",
+   "start": 90.499,
+   "end": 90.539
+  },
+  {
+   "word": "cat",
+   "start": 90.552,
+   "end": 90.778
+  },
+  {
+   "word": "person",
+   "start": 90.792,
+   "end": 91.204
+  },
+  {
+   "word": "both",
+   "start": 91.563,
+   "end": 91.962
+  },
+  {
+   "word": "or",
+   "start": 92.308,
+   "end": 92.414
+  },
+  {
+   "word": "neither",
+   "start": 92.427,
+   "end": 92.826
+  },
+  {
+   "word": "Dog",
+   "start": 93.886,
+   "end": 94.232
+  },
+  {
+   "word": "people",
+   "start": 94.245,
+   "end": 94.577
+  },
+  {
+   "word": "were",
+   "start": 94.591,
+   "end": 94.697
+  },
+  {
+   "word": "almost",
+   "start": 94.71,
+   "end": 95.136
+  },
+  {
+   "word": "four",
+   "start": 95.149,
+   "end": 95.389
+  },
+  {
+   "word": "times",
+   "start": 95.402,
+   "end": 95.774
+  },
+  {
+   "word": "more",
+   "start": 95.788,
+   "end": 96.027
+  },
+  {
+   "word": "common",
+   "start": 96.04,
+   "end": 96.492
+  },
+  {
+   "word": "than",
+   "start": 96.506,
+   "end": 96.652
+  },
+  {
+   "word": "cat",
+   "start": 96.665,
+   "end": 96.905
+  },
+  {
+   "word": "people",
+   "start": 96.918,
+   "end": 97.33
+  },
+  {
+   "word": "Then",
+   "start": 97.719,
+   "end": 98.011
+  },
+  {
+   "word": "every",
+   "start": 98.038,
+   "end": 98.291
+  },
+  {
+   "word": "participant",
+   "start": 98.304,
+   "end": 99.022
+  },
+  {
+   "word": "took",
+   "start": 99.035,
+   "end": 99.168
+  },
+  {
+   "word": "a",
+   "start": 99.182,
+   "end": 99.248
+  },
+  {
+   "word": "personality",
+   "start": 99.262,
+   "end": 100.086
+  },
+  {
+   "word": "test",
+   "start": 100.099,
+   "end": 100.458
+  },
+  {
+   "word": "based",
+   "start": 100.485,
+   "end": 100.777
+  },
+  {
+   "word": "on",
+   "start": 100.791,
+   "end": 100.871
+  },
+  {
+   "word": "the",
+   "start": 100.884,
+   "end": 100.964
+  },
+  {
+   "word": "Big",
+   "start": 100.977,
+   "end": 101.203
+  },
+  {
+   "word": "Five",
+   "start": 101.216,
+   "end": 101.655
+  },
+  {
+   "word": "the",
+   "start": 101.948,
+   "end": 102.027
+  },
+  {
+   "word": "model",
+   "start": 102.041,
+   "end": 102.413
+  },
+  {
+   "word": "most",
+   "start": 102.426,
+   "end": 102.719
+  },
+  {
+   "word": "psychologists",
+   "start": 102.732,
+   "end": 103.53
+  },
+  {
+   "word": "use",
+   "start": 103.543,
+   "end": 103.77
+  },
+  {
+   "word": "to",
+   "start": 103.783,
+   "end": 103.876
+  },
+  {
+   "word": "describe",
+   "start": 103.889,
+   "end": 104.341
+  },
+  {
+   "word": "personality",
+   "start": 104.355,
+   "end": 105.126
+  },
+  {
+   "word": "Openness",
+   "start": 106.172,
+   "end": 106.797
+  },
+  {
+   "word": "is",
+   "start": 106.824,
+   "end": 106.97
+  },
+  {
+   "word": "about",
+   "start": 106.983,
+   "end": 107.262
+  },
+  {
+   "word": "curiosity",
+   "start": 107.276,
+   "end": 108.127
+  },
+  {
+   "word": "and",
+   "start": 108.14,
+   "end": 108.26
+  },
+  {
+   "word": "new",
+   "start": 108.273,
+   "end": 108.486
+  },
+  {
+   "word": "ideas",
+   "start": 108.499,
+   "end": 109.164
+  },
+  {
+   "word": "Conscientiousness",
+   "start": 109.553,
+   "end": 110.603
+  },
+  {
+   "word": "is",
+   "start": 110.643,
+   "end": 110.776
+  },
+  {
+   "word": "about",
+   "start": 110.79,
+   "end": 111.082
+  },
+  {
+   "word": "being",
+   "start": 111.095,
+   "end": 111.361
+  },
+  {
+   "word": "organized",
+   "start": 111.388,
+   "end": 112.066
+  },
+  {
+   "word": "and",
+   "start": 112.079,
+   "end": 112.186
+  },
+  {
+   "word": "reliable",
+   "start": 112.199,
+   "end": 112.824
+  },
+  {
+   "word": "Extraversion",
+   "start": 113.21,
+   "end": 114.034
+  },
+  {
+   "word": "is",
+   "start": 114.048,
+   "end": 114.22
+  },
+  {
+   "word": "about",
+   "start": 114.234,
+   "end": 114.513
+  },
+  {
+   "word": "energy",
+   "start": 114.566,
+   "end": 115.032
+  },
+  {
+   "word": "and",
+   "start": 115.138,
+   "end": 115.271
+  },
+  {
+   "word": "social",
+   "start": 115.284,
+   "end": 115.71
+  },
+  {
+   "word": "life",
+   "start": 115.723,
+   "end": 116.162
+  },
+  {
+   "word": "Agreeableness",
+   "start": 116.548,
+   "end": 117.372
+  },
+  {
+   "word": "is",
+   "start": 117.385,
+   "end": 117.518
+  },
+  {
+   "word": "about",
+   "start": 117.532,
+   "end": 117.824
+  },
+  {
+   "word": "being",
+   "start": 117.837,
+   "end": 118.13
+  },
+  {
+   "word": "warm",
+   "start": 118.143,
+   "end": 118.529
+  },
+  {
+   "word": "and",
+   "start": 118.582,
+   "end": 118.675
+  },
+  {
+   "word": "cooperative",
+   "start": 118.688,
+   "end": 119.46
+  },
+  {
+   "word": "And",
+   "start": 119.845,
+   "end": 120.058
+  },
+  {
+   "word": "neuroticism",
+   "start": 120.071,
+   "end": 120.856
+  },
+  {
+   "word": "is",
+   "start": 120.936,
+   "end": 121.042
+  },
+  {
+   "word": "about",
+   "start": 121.055,
+   "end": 121.268
+  },
+  {
+   "word": "how",
+   "start": 121.282,
+   "end": 121.481
+  },
+  {
+   "word": "strongly",
+   "start": 121.494,
+   "end": 122.079
+  },
+  {
+   "word": "you",
+   "start": 122.093,
+   "end": 122.199
+  },
+  {
+   "word": "feel",
+   "start": 122.212,
+   "end": 122.492
+  },
+  {
+   "word": "stress",
+   "start": 122.505,
+   "end": 123.01
+  },
+  {
+   "word": "and",
+   "start": 123.024,
+   "end": 123.17
+  },
+  {
+   "word": "worry",
+   "start": 123.183,
+   "end": 123.569
+  },
+  {
+   "word": "So",
+   "start": 124.626,
+   "end": 124.892
+  },
+  {
+   "word": "what",
+   "start": 124.905,
+   "end": 125.012
+  },
+  {
+   "word": "did",
+   "start": 125.025,
+   "end": 125.118
+  },
+  {
+   "word": "they",
+   "start": 125.131,
+   "end": 125.224
+  },
+  {
+   "word": "find",
+   "start": 125.238,
+   "end": 125.703
+  },
+  {
+   "word": "Dog",
+   "start": 126.092,
+   "end": 126.424
+  },
+  {
+   "word": "people",
+   "start": 126.438,
+   "end": 126.77
+  },
+  {
+   "word": "scored",
+   "start": 126.783,
+   "end": 127.089
+  },
+  {
+   "word": "higher",
+   "start": 127.103,
+   "end": 127.555
+  },
+  {
+   "word": "on",
+   "start": 127.568,
+   "end": 127.701
+  },
+  {
+   "word": "extraversion",
+   "start": 127.714,
+   "end": 128.512
+  },
+  {
+   "word": "agreeableness",
+   "start": 128.831,
+   "end": 129.616
+  },
+  {
+   "word": "and",
+   "start": 129.869,
+   "end": 129.988
+  },
+  {
+   "word": "conscientiousness",
+   "start": 130.002,
+   "end": 131.052
+  },
+  {
+   "word": "On",
+   "start": 131.438,
+   "end": 131.69
+  },
+  {
+   "word": "average",
+   "start": 131.704,
+   "end": 132.209
+  },
+  {
+   "word": "they",
+   "start": 132.315,
+   "end": 132.408
+  },
+  {
+   "word": "were",
+   "start": 132.422,
+   "end": 132.541
+  },
+  {
+   "word": "more",
+   "start": 132.555,
+   "end": 132.887
+  },
+  {
+   "word": "outgoing",
+   "start": 132.9,
+   "end": 133.459
+  },
+  {
+   "word": "more",
+   "start": 133.712,
+   "end": 133.871
+  },
+  {
+   "word": "cooperative",
+   "start": 133.884,
+   "end": 134.563
+  },
+  {
+   "word": "and",
+   "start": 134.802,
+   "end": 134.882
+  },
+  {
+   "word": "more",
+   "start": 134.895,
+   "end": 135.148
+  },
+  {
+   "word": "organized",
+   "start": 135.161,
+   "end": 135.879
+  },
+  {
+   "word": "Cat",
+   "start": 136.936,
+   "end": 137.215
+  },
+  {
+   "word": "people",
+   "start": 137.229,
+   "end": 137.574
+  },
+  {
+   "word": "scored",
+   "start": 137.588,
+   "end": 137.907
+  },
+  {
+   "word": "higher",
+   "start": 137.92,
+   "end": 138.359
+  },
+  {
+   "word": "on",
+   "start": 138.372,
+   "end": 138.518
+  },
+  {
+   "word": "openness",
+   "start": 138.532,
+   "end": 139.143
+  },
+  {
+   "word": "They",
+   "start": 139.532,
+   "end": 139.718
+  },
+  {
+   "word": "were",
+   "start": 139.732,
+   "end": 139.865
+  },
+  {
+   "word": "more",
+   "start": 139.878,
+   "end": 140.104
+  },
+  {
+   "word": "curious",
+   "start": 140.117,
+   "end": 140.756
+  },
+  {
+   "word": "more",
+   "start": 140.862,
+   "end": 141.062
+  },
+  {
+   "word": "creative",
+   "start": 141.075,
+   "end": 141.58
+  },
+  {
+   "word": "and",
+   "start": 141.899,
+   "end": 141.966
+  },
+  {
+   "word": "more",
+   "start": 141.979,
+   "end": 142.165
+  },
+  {
+   "word": "drawn",
+   "start": 142.179,
+   "end": 142.484
+  },
+  {
+   "word": "to",
+   "start": 142.498,
+   "end": 142.591
+  },
+  {
+   "word": "art",
+   "start": 142.604,
+   "end": 142.937
+  },
+  {
+   "word": "ideas",
+   "start": 143.309,
+   "end": 143.921
+  },
+  {
+   "word": "and",
+   "start": 144.08,
+   "end": 144.2
+  },
+  {
+   "word": "unusual",
+   "start": 144.213,
+   "end": 144.745
+  },
+  {
+   "word": "experiences",
+   "start": 144.758,
+   "end": 145.702
+  },
+  {
+   "word": "But",
+   "start": 146.75,
+   "end": 146.976
+  },
+  {
+   "word": "cat",
+   "start": 146.989,
+   "end": 147.282
+  },
+  {
+   "word": "people",
+   "start": 147.295,
+   "end": 147.668
+  },
+  {
+   "word": "also",
+   "start": 147.681,
+   "end": 148.013
+  },
+  {
+   "word": "scored",
+   "start": 148.027,
+   "end": 148.372
+  },
+  {
+   "word": "higher",
+   "start": 148.386,
+   "end": 148.891
+  },
+  {
+   "word": "on",
+   "start": 148.904,
+   "end": 148.997
+  },
+  {
+   "word": "neuroticism",
+   "start": 149.011,
+   "end": 149.782
+  },
+  {
+   "word": "That",
+   "start": 150.171,
+   "end": 150.37
+  },
+  {
+   "word": "doesn't",
+   "start": 150.383,
+   "end": 150.623
+  },
+  {
+   "word": "mean",
+   "start": 150.636,
+   "end": 150.822
+  },
+  {
+   "word": "they're",
+   "start": 150.836,
+   "end": 150.982
+  },
+  {
+   "word": "unstable",
+   "start": 150.995,
+   "end": 151.527
+  },
+  {
+   "word": "It",
+   "start": 151.913,
+   "end": 152.099
+  },
+  {
+   "word": "means",
+   "start": 152.112,
+   "end": 152.338
+  },
+  {
+   "word": "they",
+   "start": 152.352,
+   "end": 152.471
+  },
+  {
+   "word": "tend",
+   "start": 152.485,
+   "end": 152.777
+  },
+  {
+   "word": "to",
+   "start": 152.79,
+   "end": 152.844
+  },
+  {
+   "word": "feel",
+   "start": 152.857,
+   "end": 153.083
+  },
+  {
+   "word": "emotions",
+   "start": 153.096,
+   "end": 153.602
+  },
+  {
+   "word": "like",
+   "start": 153.615,
+   "end": 153.761
+  },
+  {
+   "word": "stress",
+   "start": 153.774,
+   "end": 154.426
+  },
+  {
+   "word": "worry",
+   "start": 154.692,
+   "end": 155.118
+  },
+  {
+   "word": "and",
+   "start": 155.357,
+   "end": 155.477
+  },
+  {
+   "word": "sadness",
+   "start": 155.49,
+   "end": 156.008
+  },
+  {
+   "word": "a",
+   "start": 156.022,
+   "end": 156.088
+  },
+  {
+   "word": "little",
+   "start": 156.102,
+   "end": 156.407
+  },
+  {
+   "word": "more",
+   "start": 156.421,
+   "end": 156.633
+  },
+  {
+   "word": "intensely",
+   "start": 156.647,
+   "end": 157.272
+  },
+  {
+   "word": "And",
+   "start": 158.316,
+   "end": 158.502
+  },
+  {
+   "word": "here's",
+   "start": 158.515,
+   "end": 158.728
+  },
+  {
+   "word": "the",
+   "start": 158.742,
+   "end": 158.861
+  },
+  {
+   "word": "interesting",
+   "start": 158.875,
+   "end": 159.353
+  },
+  {
+   "word": "part",
+   "start": 159.367,
+   "end": 159.726
+  },
+  {
+   "word": "The",
+   "start": 160.114,
+   "end": 160.314
+  },
+  {
+   "word": "differences",
+   "start": 160.327,
+   "end": 160.793
+  },
+  {
+   "word": "match",
+   "start": 160.806,
+   "end": 161.112
+  },
+  {
+   "word": "the",
+   "start": 161.125,
+   "end": 161.205
+  },
+  {
+   "word": "animals",
+   "start": 161.218,
+   "end": 161.697
+  },
+  {
+   "word": "themselves",
+   "start": 161.71,
+   "end": 162.269
+  },
+  {
+   "word": "surprisingly",
+   "start": 162.282,
+   "end": 162.96
+  },
+  {
+   "word": "well",
+   "start": 162.973,
+   "end": 163.306
+  },
+  {
+   "word": "Dogs",
+   "start": 164.362,
+   "end": 164.827
+  },
+  {
+   "word": "are",
+   "start": 164.841,
+   "end": 164.934
+  },
+  {
+   "word": "social",
+   "start": 164.947,
+   "end": 165.373
+  },
+  {
+   "word": "pack",
+   "start": 165.386,
+   "end": 165.692
+  },
+  {
+   "word": "animals",
+   "start": 165.705,
+   "end": 166.264
+  },
+  {
+   "word": "They",
+   "start": 166.652,
+   "end": 166.852
+  },
+  {
+   "word": "love",
+   "start": 166.865,
+   "end": 167.118
+  },
+  {
+   "word": "company",
+   "start": 167.131,
+   "end": 167.583
+  },
+  {
+   "word": "routines",
+   "start": 167.929,
+   "end": 168.541
+  },
+  {
+   "word": "and",
+   "start": 168.754,
+   "end": 168.86
+  },
+  {
+   "word": "doing",
+   "start": 168.873,
+   "end": 169.139
+  },
+  {
+   "word": "things",
+   "start": 169.152,
+   "end": 169.432
+  },
+  {
+   "word": "together",
+   "start": 169.445,
+   "end": 169.924
+  },
+  {
+   "word": "It",
+   "start": 170.309,
+   "end": 170.495
+  },
+  {
+   "word": "makes",
+   "start": 170.509,
+   "end": 170.708
+  },
+  {
+   "word": "sense",
+   "start": 170.722,
+   "end": 170.974
+  },
+  {
+   "word": "that",
+   "start": 170.988,
+   "end": 171.134
+  },
+  {
+   "word": "outgoing",
+   "start": 171.147,
+   "end": 171.732
+  },
+  {
+   "word": "cooperative",
+   "start": 171.905,
+   "end": 172.557
+  },
+  {
+   "word": "people",
+   "start": 172.57,
+   "end": 172.982
+  },
+  {
+   "word": "would",
+   "start": 172.996,
+   "end": 173.128
+  },
+  {
+   "word": "enjoy",
+   "start": 173.142,
+   "end": 173.501
+  },
+  {
+   "word": "a",
+   "start": 173.514,
+   "end": 173.581
+  },
+  {
+   "word": "companion",
+   "start": 173.594,
+   "end": 174.192
+  },
+  {
+   "word": "like",
+   "start": 174.206,
+   "end": 174.365
+  },
+  {
+   "word": "that",
+   "start": 174.379,
+   "end": 174.671
+  },
+  {
+   "word": "Cats",
+   "start": 175.712,
+   "end": 176.044
+  },
+  {
+   "word": "are",
+   "start": 176.058,
+   "end": 176.151
+  },
+  {
+   "word": "more",
+   "start": 176.164,
+   "end": 176.364
+  },
+  {
+   "word": "independent",
+   "start": 176.377,
+   "end": 177.015
+  },
+  {
+   "word": "and",
+   "start": 177.042,
+   "end": 177.122
+  },
+  {
+   "word": "sensitive",
+   "start": 177.135,
+   "end": 177.72
+  },
+  {
+   "word": "They",
+   "start": 178.109,
+   "end": 178.308
+  },
+  {
+   "word": "notice",
+   "start": 178.322,
+   "end": 178.681
+  },
+  {
+   "word": "small",
+   "start": 178.694,
+   "end": 178.986
+  },
+  {
+   "word": "changes",
+   "start": 179.0,
+   "end": 179.611
+  },
+  {
+   "word": "and",
+   "start": 179.824,
+   "end": 179.931
+  },
+  {
+   "word": "they",
+   "start": 179.944,
+   "end": 180.037
+  },
+  {
+   "word": "don't",
+   "start": 180.05,
+   "end": 180.29
+  },
+  {
+   "word": "follow",
+   "start": 180.303,
+   "end": 180.689
+  },
+  {
+   "word": "orders",
+   "start": 180.702,
+   "end": 181.181
+  },
+  {
+   "word": "That",
+   "start": 181.566,
+   "end": 181.779
+  },
+  {
+   "word": "might",
+   "start": 181.792,
+   "end": 182.005
+  },
+  {
+   "word": "appeal",
+   "start": 182.018,
+   "end": 182.324
+  },
+  {
+   "word": "to",
+   "start": 182.338,
+   "end": 182.417
+  },
+  {
+   "word": "people",
+   "start": 182.431,
+   "end": 182.816
+  },
+  {
+   "word": "who",
+   "start": 182.83,
+   "end": 182.923
+  },
+  {
+   "word": "are",
+   "start": 182.936,
+   "end": 183.056
+  },
+  {
+   "word": "curious",
+   "start": 183.069,
+   "end": 183.72
+  },
+  {
+   "word": "sensitive",
+   "start": 183.947,
+   "end": 184.505
+  },
+  {
+   "word": "and",
+   "start": 184.665,
+   "end": 184.771
+  },
+  {
+   "word": "comfortable",
+   "start": 184.784,
+   "end": 185.369
+  },
+  {
+   "word": "with",
+   "start": 185.383,
+   "end": 185.516
+  },
+  {
+   "word": "a",
+   "start": 185.529,
+   "end": 185.582
+  },
+  {
+   "word": "quieter",
+   "start": 185.596,
+   "end": 186.061
+  },
+  {
+   "word": "kind",
+   "start": 186.074,
+   "end": 186.367
+  },
+  {
+   "word": "of",
+   "start": 186.38,
+   "end": 186.447
+  },
+  {
+   "word": "company",
+   "start": 186.46,
+   "end": 186.899
+  },
+  {
+   "word": "One",
+   "start": 187.95,
+   "end": 188.176
+  },
+  {
+   "word": "important",
+   "start": 188.189,
+   "end": 188.615
+  },
+  {
+   "word": "detail",
+   "start": 188.628,
+   "end": 189.16
+  },
+  {
+   "word": "these",
+   "start": 189.386,
+   "end": 189.572
+  },
+  {
+   "word": "differences",
+   "start": 189.586,
+   "end": 190.078
+  },
+  {
+   "word": "were",
+   "start": 190.091,
+   "end": 190.29
+  },
+  {
+   "word": "real",
+   "start": 190.304,
+   "end": 190.649
+  },
+  {
+   "word": "but",
+   "start": 190.995,
+   "end": 191.141
+  },
+  {
+   "word": "small",
+   "start": 191.155,
+   "end": 191.554
+  },
+  {
+   "word": "Many",
+   "start": 191.943,
+   "end": 192.275
+  },
+  {
+   "word": "cat",
+   "start": 192.288,
+   "end": 192.528
+  },
+  {
+   "word": "people",
+   "start": 192.541,
+   "end": 192.873
+  },
+  {
+   "word": "are",
+   "start": 192.887,
+   "end": 192.993
+  },
+  {
+   "word": "outgoing",
+   "start": 193.006,
+   "end": 193.538
+  },
+  {
+   "word": "and",
+   "start": 193.671,
+   "end": 193.751
+  },
+  {
+   "word": "many",
+   "start": 193.764,
+   "end": 194.07
+  },
+  {
+   "word": "dog",
+   "start": 194.084,
+   "end": 194.349
+  },
+  {
+   "word": "people",
+   "start": 194.363,
+   "end": 194.669
+  },
+  {
+   "word": "are",
+   "start": 194.682,
+   "end": 194.802
+  },
+  {
+   "word": "anxious",
+   "start": 194.815,
+   "end": 195.4
+  },
+  {
+   "word": "Your",
+   "start": 195.786,
+   "end": 196.025
+  },
+  {
+   "word": "pet",
+   "start": 196.038,
+   "end": 196.264
+  },
+  {
+   "word": "is",
+   "start": 196.278,
+   "end": 196.384
+  },
+  {
+   "word": "a",
+   "start": 196.397,
+   "end": 196.437
+  },
+  {
+   "word": "hint",
+   "start": 196.451,
+   "end": 196.783
+  },
+  {
+   "word": "about",
+   "start": 196.796,
+   "end": 197.022
+  },
+  {
+   "word": "your",
+   "start": 197.036,
+   "end": 197.155
+  },
+  {
+   "word": "personality",
+   "start": 197.169,
+   "end": 197.993
+  },
+  {
+   "word": "not",
+   "start": 198.405,
+   "end": 198.538
+  },
+  {
+   "word": "a",
+   "start": 198.552,
+   "end": 198.605
+  },
+  {
+   "word": "diagnosis",
+   "start": 198.618,
+   "end": 199.562
+  },
+  {
+   "word": "And",
+   "start": 200.62,
+   "end": 200.846
+  },
+  {
+   "word": "people",
+   "start": 200.859,
+   "end": 201.232
+  },
+  {
+   "word": "who",
+   "start": 201.245,
+   "end": 201.338
+  },
+  {
+   "word": "said",
+   "start": 201.351,
+   "end": 201.591
+  },
+  {
+   "word": "they",
+   "start": 201.604,
+   "end": 201.71
+  },
+  {
+   "word": "loved",
+   "start": 201.724,
+   "end": 202.083
+  },
+  {
+   "word": "both",
+   "start": 202.109,
+   "end": 202.389
+  },
+  {
+   "word": "animals",
+   "start": 202.402,
+   "end": 202.867
+  },
+  {
+   "word": "usually",
+   "start": 202.881,
+   "end": 203.333
+  },
+  {
+   "word": "landed",
+   "start": 203.346,
+   "end": 203.772
+  },
+  {
+   "word": "somewhere",
+   "start": 203.785,
+   "end": 204.157
+  },
+  {
+   "word": "in",
+   "start": 204.171,
+   "end": 204.25
+  },
+  {
+   "word": "the",
+   "start": 204.264,
+   "end": 204.317
+  },
+  {
+   "word": "middle",
+   "start": 204.33,
+   "end": 204.649
+  },
+  {
+   "word": "a",
+   "start": 205.035,
+   "end": 205.061
+  },
+  {
+   "word": "little",
+   "start": 205.075,
+   "end": 205.367
+  },
+  {
+   "word": "bit",
+   "start": 205.381,
+   "end": 205.54
+  },
+  {
+   "word": "of",
+   "start": 205.554,
+   "end": 205.647
+  },
+  {
+   "word": "each",
+   "start": 205.673,
+   "end": 205.873
+  },
+  {
+   "word": "personality",
+   "start": 205.886,
+   "end": 206.684
+  },
+  {
+   "word": "Psychologists",
+   "start": 207.722,
+   "end": 208.613
+  },
+  {
+   "word": "have",
+   "start": 208.626,
+   "end": 208.759
+  },
+  {
+   "word": "a",
+   "start": 208.773,
+   "end": 208.839
+  },
+  {
+   "word": "simple",
+   "start": 208.852,
+   "end": 209.318
+  },
+  {
+   "word": "idea",
+   "start": 209.331,
+   "end": 209.81
+  },
+  {
+   "word": "that",
+   "start": 209.823,
+   "end": 209.983
+  },
+  {
+   "word": "may",
+   "start": 209.996,
+   "end": 210.249
+  },
+  {
+   "word": "explain",
+   "start": 210.262,
+   "end": 210.767
+  },
+  {
+   "word": "all",
+   "start": 210.781,
+   "end": 210.967
+  },
+  {
+   "word": "of",
+   "start": 210.98,
+   "end": 211.06
+  },
+  {
+   "word": "this",
+   "start": 211.073,
+   "end": 211.432
+  },
+  {
+   "word": "It's",
+   "start": 211.821,
+   "end": 212.06
+  },
+  {
+   "word": "called",
+   "start": 212.074,
+   "end": 212.379
+  },
+  {
+   "word": "similarity",
+   "start": 212.393,
+   "end": 213.031
+  },
+  {
+   "word": "attraction",
+   "start": 213.044,
+   "end": 213.656
+  },
+  {
+   "word": "We",
+   "start": 214.042,
+   "end": 214.241
+  },
+  {
+   "word": "tend",
+   "start": 214.254,
+   "end": 214.441
+  },
+  {
+   "word": "to",
+   "start": 214.454,
+   "end": 214.507
+  },
+  {
+   "word": "like",
+   "start": 214.52,
+   "end": 214.733
+  },
+  {
+   "word": "people",
+   "start": 214.746,
+   "end": 215.119
+  },
+  {
+   "word": "who",
+   "start": 215.132,
+   "end": 215.225
+  },
+  {
+   "word": "are",
+   "start": 215.239,
+   "end": 215.332
+  },
+  {
+   "word": "similar",
+   "start": 215.345,
+   "end": 215.81
+  },
+  {
+   "word": "to",
+   "start": 215.824,
+   "end": 215.957
+  },
+  {
+   "word": "us",
+   "start": 215.97,
+   "end": 216.342
+  },
+  {
+   "word": "and",
+   "start": 216.621,
+   "end": 216.781
+  },
+  {
+   "word": "we",
+   "start": 216.794,
+   "end": 216.914
+  },
+  {
+   "word": "choose",
+   "start": 216.927,
+   "end": 217.233
+  },
+  {
+   "word": "friends",
+   "start": 217.246,
+   "end": 217.619
+  },
+  {
+   "word": "and",
+   "start": 217.632,
+   "end": 217.739
+  },
+  {
+   "word": "partners",
+   "start": 217.752,
+   "end": 218.324
+  },
+  {
+   "word": "who",
+   "start": 218.337,
+   "end": 218.43
+  },
+  {
+   "word": "share",
+   "start": 218.443,
+   "end": 218.776
+  },
+  {
+   "word": "our",
+   "start": 218.789,
+   "end": 218.988
+  },
+  {
+   "word": "energy",
+   "start": 219.002,
+   "end": 219.48
+  },
+  {
+   "word": "and",
+   "start": 219.534,
+   "end": 219.667
+  },
+  {
+   "word": "our",
+   "start": 219.68,
+   "end": 219.8
+  },
+  {
+   "word": "values",
+   "start": 219.813,
+   "end": 220.411
+  },
+  {
+   "word": "It",
+   "start": 220.797,
+   "end": 220.983
+  },
+  {
+   "word": "seems",
+   "start": 220.996,
+   "end": 221.289
+  },
+  {
+   "word": "we",
+   "start": 221.302,
+   "end": 221.409
+  },
+  {
+   "word": "may",
+   "start": 221.422,
+   "end": 221.661
+  },
+  {
+   "word": "choose",
+   "start": 221.675,
+   "end": 221.967
+  },
+  {
+   "word": "our",
+   "start": 221.981,
+   "end": 222.167
+  },
+  {
+   "word": "animals",
+   "start": 222.18,
+   "end": 222.579
+  },
+  {
+   "word": "the",
+   "start": 222.592,
+   "end": 222.672
+  },
+  {
+   "word": "same",
+   "start": 222.685,
+   "end": 223.018
+  },
+  {
+   "word": "way",
+   "start": 223.031,
+   "end": 223.337
+  },
+  {
+   "word": "Part",
+   "start": 224.876,
+   "end": 225.195
+  },
+  {
+   "word": "two",
+   "start": 225.208,
+   "end": 225.501
+  },
+  {
+   "word": "introverts",
+   "start": 225.873,
+   "end": 226.591
+  },
+  {
+   "word": "rule",
+   "start": 226.871,
+   "end": 227.083
+  },
+  {
+   "word": "breakers",
+   "start": 227.097,
+   "end": 227.695
+  },
+  {
+   "word": "and",
+   "start": 227.841,
+   "end": 227.988
+  },
+  {
+   "word": "night",
+   "start": 228.001,
+   "end": 228.227
+  },
+  {
+   "word": "owls",
+   "start": 228.24,
+   "end": 228.613
+  },
+  {
+   "word": "In 2014",
+   "start": 229.65,
+   "end": 231.073
+  },
+  {
+   "word": "psychologist",
+   "start": 231.326,
+   "end": 232.11
+  },
+  {
+   "word": "Denise",
+   "start": 232.123,
+   "end": 232.482
+  },
+  {
+   "word": "Guastello",
+   "start": 232.496,
+   "end": 233.214
+  },
+  {
+   "word": "at",
+   "start": 233.227,
+   "end": 233.36
+  },
+  {
+   "word": "Carroll",
+   "start": 233.373,
+   "end": 233.746
+  },
+  {
+   "word": "University",
+   "start": 233.759,
+   "end": 234.517
+  },
+  {
+   "word": "in",
+   "start": 234.53,
+   "end": 234.637
+  },
+  {
+   "word": "Wisconsin",
+   "start": 234.65,
+   "end": 235.328
+  },
+  {
+   "word": "ran",
+   "start": 235.355,
+   "end": 235.541
+  },
+  {
+   "word": "a",
+   "start": 235.554,
+   "end": 235.607
+  },
+  {
+   "word": "similar",
+   "start": 235.621,
+   "end": 236.099
+  },
+  {
+   "word": "study",
+   "start": 236.113,
+   "end": 236.512
+  },
+  {
+   "word": "with",
+   "start": 236.552,
+   "end": 236.711
+  },
+  {
+   "word": "about",
+   "start": 236.724,
+   "end": 236.99
+  },
+  {
+   "word": "six",
+   "start": 237.004,
+   "end": 237.336
+  },
+  {
+   "word": "hundred",
+   "start": 237.349,
+   "end": 237.615
+  },
+  {
+   "word": "college",
+   "start": 237.629,
+   "end": 238.028
+  },
+  {
+   "word": "students",
+   "start": 238.041,
+   "end": 238.666
+  },
+  {
+   "word": "And",
+   "start": 239.055,
+   "end": 239.241
+  },
+  {
+   "word": "she",
+   "start": 239.254,
+   "end": 239.414
+  },
+  {
+   "word": "found",
+   "start": 239.427,
+   "end": 239.76
+  },
+  {
+   "word": "a",
+   "start": 239.773,
+   "end": 239.813
+  },
+  {
+   "word": "very",
+   "start": 239.826,
+   "end": 240.212
+  },
+  {
+   "word": "similar",
+   "start": 240.225,
+   "end": 240.717
+  },
+  {
+   "word": "pattern",
+   "start": 240.73,
+   "end": 241.196
+  },
+  {
+   "word": "Dog",
+   "start": 242.248,
+   "end": 242.62
+  },
+  {
+   "word": "lovers",
+   "start": 242.634,
+   "end": 242.979
+  },
+  {
+   "word": "were",
+   "start": 242.993,
+   "end": 243.112
+  },
+  {
+   "word": "more",
+   "start": 243.126,
+   "end": 243.365
+  },
+  {
+   "word": "lively",
+   "start": 243.378,
+   "end": 243.937
+  },
+  {
+   "word": "meaning",
+   "start": 244.416,
+   "end": 244.721
+  },
+  {
+   "word": "more",
+   "start": 244.735,
+   "end": 244.974
+  },
+  {
+   "word": "energetic",
+   "start": 244.987,
+   "end": 245.519
+  },
+  {
+   "word": "and",
+   "start": 245.599,
+   "end": 245.759
+  },
+  {
+   "word": "outgoing",
+   "start": 245.772,
+   "end": 246.291
+  },
+  {
+   "word": "Many",
+   "start": 246.679,
+   "end": 246.999
+  },
+  {
+   "word": "said",
+   "start": 247.012,
+   "end": 247.238
+  },
+  {
+   "word": "they",
+   "start": 247.251,
+   "end": 247.344
+  },
+  {
+   "word": "liked",
+   "start": 247.358,
+   "end": 247.65
+  },
+  {
+   "word": "dogs",
+   "start": 247.663,
+   "end": 248.102
+  },
+  {
+   "word": "because",
+   "start": 248.116,
+   "end": 248.448
+  },
+  {
+   "word": "dogs",
+   "start": 248.461,
+   "end": 248.9
+  },
+  {
+   "word": "are",
+   "start": 248.913,
+   "end": 249.006
+  },
+  {
+   "word": "great",
+   "start": 249.02,
+   "end": 249.326
+  },
+  {
+   "word": "company",
+   "start": 249.339,
+   "end": 249.831
+  },
+  {
+   "word": "someone",
+   "start": 250.15,
+   "end": 250.429
+  },
+  {
+   "word": "to",
+   "start": 250.443,
+   "end": 250.509
+  },
+  {
+   "word": "go",
+   "start": 250.522,
+   "end": 250.775
+  },
+  {
+   "word": "out",
+   "start": 250.788,
+   "end": 250.988
+  },
+  {
+   "word": "and",
+   "start": 251.001,
+   "end": 251.081
+  },
+  {
+   "word": "do",
+   "start": 251.094,
+   "end": 251.294
+  },
+  {
+   "word": "things",
+   "start": 251.307,
+   "end": 251.653
+  },
+  {
+   "word": "with",
+   "start": 251.666,
+   "end": 251.919
+  },
+  {
+   "word": "Cat",
+   "start": 252.974,
+   "end": 253.293
+  },
+  {
+   "word": "lovers",
+   "start": 253.306,
+   "end": 253.599
+  },
+  {
+   "word": "were",
+   "start": 253.612,
+   "end": 253.732
+  },
+  {
+   "word": "more",
+   "start": 253.745,
+   "end": 253.985
+  },
+  {
+   "word": "introverted",
+   "start": 253.998,
+   "end": 254.716
+  },
+  {
+   "word": "more",
+   "start": 254.902,
+   "end": 255.195
+  },
+  {
+   "word": "open",
+   "start": 255.208,
+   "end": 255.447
+  },
+  {
+   "word": "minded",
+   "start": 255.461,
+   "end": 255.9
+  },
+  {
+   "word": "and",
+   "start": 256.099,
+   "end": 256.205
+  },
+  {
+   "word": "more",
+   "start": 256.219,
+   "end": 256.405
+  },
+  {
+   "word": "sensitive",
+   "start": 256.418,
+   "end": 257.043
+  },
+  {
+   "word": "And",
+   "start": 257.432,
+   "end": 257.618
+  },
+  {
+   "word": "they",
+   "start": 257.631,
+   "end": 257.725
+  },
+  {
+   "word": "were",
+   "start": 257.738,
+   "end": 257.871
+  },
+  {
+   "word": "more",
+   "start": 257.884,
+   "end": 258.124
+  },
+  {
+   "word": "likely",
+   "start": 258.137,
+   "end": 258.522
+  },
+  {
+   "word": "to",
+   "start": 258.536,
+   "end": 258.602
+  },
+  {
+   "word": "be",
+   "start": 258.616,
+   "end": 258.748
+  },
+  {
+   "word": "non",
+   "start": 258.762,
+   "end": 259.041
+  },
+  {
+   "word": "conformists",
+   "start": 259.054,
+   "end": 259.852
+  },
+  {
+   "word": "They",
+   "start": 260.238,
+   "end": 260.424
+  },
+  {
+   "word": "were",
+   "start": 260.437,
+   "end": 260.57
+  },
+  {
+   "word": "less",
+   "start": 260.584,
+   "end": 260.863
+  },
+  {
+   "word": "interested",
+   "start": 260.876,
+   "end": 261.342
+  },
+  {
+   "word": "in",
+   "start": 261.355,
+   "end": 261.435
+  },
+  {
+   "word": "following",
+   "start": 261.448,
+   "end": 261.953
+  },
+  {
+   "word": "the",
+   "start": 261.967,
+   "end": 262.073
+  },
+  {
+   "word": "rules",
+   "start": 262.086,
+   "end": 262.618
+  },
+  {
+   "word": "and",
+   "start": 262.844,
+   "end": 262.964
+  },
+  {
+   "word": "more",
+   "start": 262.977,
+   "end": 263.19
+  },
+  {
+   "word": "likely",
+   "start": 263.203,
+   "end": 263.562
+  },
+  {
+   "word": "to",
+   "start": 263.576,
+   "end": 263.655
+  },
+  {
+   "word": "do",
+   "start": 263.669,
+   "end": 263.881
+  },
+  {
+   "word": "things",
+   "start": 263.895,
+   "end": 264.241
+  },
+  {
+   "word": "their",
+   "start": 264.254,
+   "end": 264.4
+  },
+  {
+   "word": "own",
+   "start": 264.413,
+   "end": 264.613
+  },
+  {
+   "word": "way",
+   "start": 264.626,
+   "end": 264.892
+  },
+  {
+   "word": "Sound",
+   "start": 265.932,
+   "end": 266.291
+  },
+  {
+   "word": "familiar",
+   "start": 266.304,
+   "end": 266.81
+  },
+  {
+   "word": "That's",
+   "start": 267.199,
+   "end": 267.478
+  },
+  {
+   "word": "basically",
+   "start": 267.491,
+   "end": 268.076
+  },
+  {
+   "word": "the",
+   "start": 268.089,
+   "end": 268.183
+  },
+  {
+   "word": "personality",
+   "start": 268.196,
+   "end": 268.994
+  },
+  {
+   "word": "of",
+   "start": 269.007,
+   "end": 269.087
+  },
+  {
+   "word": "a",
+   "start": 269.1,
+   "end": 269.167
+  },
+  {
+   "word": "cat",
+   "start": 269.18,
+   "end": 269.579
+  },
+  {
+   "word": "The",
+   "start": 270.634,
+   "end": 270.82
+  },
+  {
+   "word": "study",
+   "start": 270.833,
+   "end": 271.259
+  },
+  {
+   "word": "also",
+   "start": 271.272,
+   "end": 271.618
+  },
+  {
+   "word": "found",
+   "start": 271.631,
+   "end": 271.95
+  },
+  {
+   "word": "something",
+   "start": 271.964,
+   "end": 272.31
+  },
+  {
+   "word": "that",
+   "start": 272.323,
+   "end": 272.469
+  },
+  {
+   "word": "made",
+   "start": 272.482,
+   "end": 272.748
+  },
+  {
+   "word": "headlines",
+   "start": 272.762,
+   "end": 273.333
+  },
+  {
+   "word": "around",
+   "start": 273.347,
+   "end": 273.666
+  },
+  {
+   "word": "the",
+   "start": 273.679,
+   "end": 273.759
+  },
+  {
+   "word": "world",
+   "start": 273.772,
+   "end": 274.185
+  },
+  {
+   "word": "Cat",
+   "start": 274.573,
+   "end": 274.879
+  },
+  {
+   "word": "lovers",
+   "start": 274.893,
+   "end": 275.198
+  },
+  {
+   "word": "scored",
+   "start": 275.212,
+   "end": 275.544
+  },
+  {
+   "word": "higher",
+   "start": 275.557,
+   "end": 276.049
+  },
+  {
+   "word": "on",
+   "start": 276.063,
+   "end": 276.156
+  },
+  {
+   "word": "a",
+   "start": 276.169,
+   "end": 276.222
+  },
+  {
+   "word": "test",
+   "start": 276.236,
+   "end": 276.541
+  },
+  {
+   "word": "of",
+   "start": 276.555,
+   "end": 276.635
+  },
+  {
+   "word": "intelligence",
+   "start": 276.648,
+   "end": 277.459
+  },
+  {
+   "word": "Before",
+   "start": 278.504,
+   "end": 278.916
+  },
+  {
+   "word": "cat",
+   "start": 278.93,
+   "end": 279.182
+  },
+  {
+   "word": "people",
+   "start": 279.196,
+   "end": 279.541
+  },
+  {
+   "word": "start",
+   "start": 279.555,
+   "end": 279.794
+  },
+  {
+   "word": "celebrating",
+   "start": 279.807,
+   "end": 280.512
+  },
+  {
+   "word": "let's",
+   "start": 280.725,
+   "end": 280.884
+  },
+  {
+   "word": "be",
+   "start": 280.898,
+   "end": 281.057
+  },
+  {
+   "word": "careful",
+   "start": 281.071,
+   "end": 281.576
+  },
+  {
+   "word": "This",
+   "start": 281.965,
+   "end": 282.244
+  },
+  {
+   "word": "was",
+   "start": 282.257,
+   "end": 282.417
+  },
+  {
+   "word": "one",
+   "start": 282.43,
+   "end": 282.616
+  },
+  {
+   "word": "group",
+   "start": 282.63,
+   "end": 282.869
+  },
+  {
+   "word": "of",
+   "start": 282.882,
+   "end": 282.989
+  },
+  {
+   "word": "college",
+   "start": 283.002,
+   "end": 283.414
+  },
+  {
+   "word": "students",
+   "start": 283.427,
+   "end": 284.026
+  },
+  {
+   "word": "and",
+   "start": 284.172,
+   "end": 284.278
+  },
+  {
+   "word": "the",
+   "start": 284.292,
+   "end": 284.385
+  },
+  {
+   "word": "difference",
+   "start": 284.398,
+   "end": 284.81
+  },
+  {
+   "word": "was",
+   "start": 284.824,
+   "end": 284.97
+  },
+  {
+   "word": "modest",
+   "start": 284.983,
+   "end": 285.568
+  },
+  {
+   "word": "The",
+   "start": 285.954,
+   "end": 286.127
+  },
+  {
+   "word": "researchers",
+   "start": 286.14,
+   "end": 286.792
+  },
+  {
+   "word": "didn't",
+   "start": 286.805,
+   "end": 287.098
+  },
+  {
+   "word": "claim",
+   "start": 287.111,
+   "end": 287.51
+  },
+  {
+   "word": "that",
+   "start": 287.523,
+   "end": 287.709
+  },
+  {
+   "word": "owning",
+   "start": 287.763,
+   "end": 288.015
+  },
+  {
+   "word": "a",
+   "start": 288.028,
+   "end": 288.095
+  },
+  {
+   "word": "cat",
+   "start": 288.108,
+   "end": 288.481
+  },
+  {
+   "word": "makes",
+   "start": 288.494,
+   "end": 288.747
+  },
+  {
+   "word": "you",
+   "start": 288.76,
+   "end": 288.853
+  },
+  {
+   "word": "smarter",
+   "start": 288.866,
+   "end": 289.411
+  },
+  {
+   "word": "or",
+   "start": 289.837,
+   "end": 289.93
+  },
+  {
+   "word": "that",
+   "start": 289.943,
+   "end": 290.143
+  },
+  {
+   "word": "dog",
+   "start": 290.156,
+   "end": 290.475
+  },
+  {
+   "word": "people",
+   "start": 290.489,
+   "end": 290.834
+  },
+  {
+   "word": "are",
+   "start": 290.848,
+   "end": 290.954
+  },
+  {
+   "word": "less",
+   "start": 290.967,
+   "end": 291.22
+  },
+  {
+   "word": "intelligent",
+   "start": 291.233,
+   "end": 291.885
+  },
+  {
+   "word": "One",
+   "start": 292.926,
+   "end": 293.219
+  },
+  {
+   "word": "possible",
+   "start": 293.232,
+   "end": 293.817
+  },
+  {
+   "word": "explanation",
+   "start": 293.83,
+   "end": 294.562
+  },
+  {
+   "word": "is",
+   "start": 294.575,
+   "end": 294.695
+  },
+  {
+   "word": "lifestyle",
+   "start": 294.708,
+   "end": 295.399
+  },
+  {
+   "word": "A",
+   "start": 295.788,
+   "end": 295.988
+  },
+  {
+   "word": "cat",
+   "start": 296.001,
+   "end": 296.267
+  },
+  {
+   "word": "is",
+   "start": 296.28,
+   "end": 296.387
+  },
+  {
+   "word": "easier",
+   "start": 296.4,
+   "end": 296.786
+  },
+  {
+   "word": "to",
+   "start": 296.799,
+   "end": 296.879
+  },
+  {
+   "word": "care",
+   "start": 296.892,
+   "end": 297.184
+  },
+  {
+   "word": "for",
+   "start": 297.198,
+   "end": 297.384
+  },
+  {
+   "word": "if",
+   "start": 297.397,
+   "end": 297.517
+  },
+  {
+   "word": "you",
+   "start": 297.53,
+   "end": 297.61
+  },
+  {
+   "word": "spend",
+   "start": 297.623,
+   "end": 297.956
+  },
+  {
+   "word": "long",
+   "start": 297.969,
+   "end": 298.288
+  },
+  {
+   "word": "hours",
+   "start": 298.302,
+   "end": 298.541
+  },
+  {
+   "word": "studying",
+   "start": 298.554,
+   "end": 299.126
+  },
+  {
+   "word": "reading",
+   "start": 299.472,
+   "end": 299.911
+  },
+  {
+   "word": "or",
+   "start": 300.163,
+   "end": 300.27
+  },
+  {
+   "word": "working",
+   "start": 300.283,
+   "end": 300.642
+  },
+  {
+   "word": "at",
+   "start": 300.655,
+   "end": 300.722
+  },
+  {
+   "word": "home",
+   "start": 300.735,
+   "end": 301.054
+  },
+  {
+   "word": "A",
+   "start": 301.44,
+   "end": 301.626
+  },
+  {
+   "word": "dog",
+   "start": 301.639,
+   "end": 301.905
+  },
+  {
+   "word": "fits",
+   "start": 301.919,
+   "end": 302.224
+  },
+  {
+   "word": "better",
+   "start": 302.238,
+   "end": 302.544
+  },
+  {
+   "word": "if",
+   "start": 302.557,
+   "end": 302.676
+  },
+  {
+   "word": "you",
+   "start": 302.69,
+   "end": 302.809
+  },
+  {
+   "word": "love",
+   "start": 302.823,
+   "end": 303.062
+  },
+  {
+   "word": "being",
+   "start": 303.075,
+   "end": 303.355
+  },
+  {
+   "word": "outside",
+   "start": 303.368,
+   "end": 303.927
+  },
+  {
+   "word": "and",
+   "start": 303.94,
+   "end": 304.046
+  },
+  {
+   "word": "on",
+   "start": 304.06,
+   "end": 304.139
+  },
+  {
+   "word": "the",
+   "start": 304.153,
+   "end": 304.219
+  },
+  {
+   "word": "move",
+   "start": 304.232,
+   "end": 304.605
+  },
+  {
+   "word": "And",
+   "start": 305.644,
+   "end": 305.817
+  },
+  {
+   "word": "there's",
+   "start": 305.83,
+   "end": 305.99
+  },
+  {
+   "word": "another",
+   "start": 306.003,
+   "end": 306.362
+  },
+  {
+   "word": "pattern",
+   "start": 306.375,
+   "end": 306.774
+  },
+  {
+   "word": "people",
+   "start": 306.788,
+   "end": 307.173
+  },
+  {
+   "word": "often",
+   "start": 307.187,
+   "end": 307.532
+  },
+  {
+   "word": "report",
+   "start": 307.546,
+   "end": 307.971
+  },
+  {
+   "word": "Dog",
+   "start": 308.36,
+   "end": 308.692
+  },
+  {
+   "word": "people",
+   "start": 308.706,
+   "end": 309.025
+  },
+  {
+   "word": "tend",
+   "start": 309.038,
+   "end": 309.238
+  },
+  {
+   "word": "to",
+   "start": 309.251,
+   "end": 309.304
+  },
+  {
+   "word": "be",
+   "start": 309.317,
+   "end": 309.49
+  },
+  {
+   "word": "early",
+   "start": 309.504,
+   "end": 309.809
+  },
+  {
+   "word": "birds",
+   "start": 309.823,
+   "end": 310.328
+  },
+  {
+   "word": "out",
+   "start": 310.647,
+   "end": 310.754
+  },
+  {
+   "word": "the",
+   "start": 310.767,
+   "end": 310.86
+  },
+  {
+   "word": "door",
+   "start": 310.873,
+   "end": 311.126
+  },
+  {
+   "word": "for",
+   "start": 311.139,
+   "end": 311.312
+  },
+  {
+   "word": "a",
+   "start": 311.325,
+   "end": 311.352
+  },
+  {
+   "word": "morning",
+   "start": 311.365,
+   "end": 311.671
+  },
+  {
+   "word": "walk",
+   "start": 311.684,
+   "end": 312.07
+  },
+  {
+   "word": "Cat",
+   "start": 312.456,
+   "end": 312.722
+  },
+  {
+   "word": "people",
+   "start": 312.735,
+   "end": 313.054
+  },
+  {
+   "word": "are",
+   "start": 313.067,
+   "end": 313.16
+  },
+  {
+   "word": "more",
+   "start": 313.174,
+   "end": 313.493
+  },
+  {
+   "word": "often",
+   "start": 313.506,
+   "end": 313.839
+  },
+  {
+   "word": "night",
+   "start": 313.852,
+   "end": 314.118
+  },
+  {
+   "word": "owls",
+   "start": 314.131,
+   "end": 314.517
+  },
+  {
+   "word": "still",
+   "start": 314.756,
+   "end": 314.982
+  },
+  {
+   "word": "awake",
+   "start": 314.996,
+   "end": 315.262
+  },
+  {
+   "word": "long",
+   "start": 315.275,
+   "end": 315.621
+  },
+  {
+   "word": "after",
+   "start": 315.634,
+   "end": 315.873
+  },
+  {
+   "word": "midnight",
+   "start": 315.887,
+   "end": 316.365
+  },
+  {
+   "word": "with",
+   "start": 316.724,
+   "end": 316.844
+  },
+  {
+   "word": "a",
+   "start": 316.857,
+   "end": 316.91
+  },
+  {
+   "word": "cat",
+   "start": 316.924,
+   "end": 317.216
+  },
+  {
+   "word": "curled",
+   "start": 317.23,
+   "end": 317.575
+  },
+  {
+   "word": "up",
+   "start": 317.589,
+   "end": 317.682
+  },
+  {
+   "word": "nearby",
+   "start": 317.695,
+   "end": 318.147
+  },
+  {
+   "word": "This",
+   "start": 319.202,
+   "end": 319.468
+  },
+  {
+   "word": "one",
+   "start": 319.481,
+   "end": 319.667
+  },
+  {
+   "word": "comes",
+   "start": 319.681,
+   "end": 319.973
+  },
+  {
+   "word": "from",
+   "start": 319.987,
+   "end": 320.146
+  },
+  {
+   "word": "surveys",
+   "start": 320.159,
+   "end": 320.718
+  },
+  {
+   "word": "rather",
+   "start": 320.745,
+   "end": 321.077
+  },
+  {
+   "word": "than",
+   "start": 321.09,
+   "end": 321.25
+  },
+  {
+   "word": "careful",
+   "start": 321.263,
+   "end": 321.702
+  },
+  {
+   "word": "lab",
+   "start": 321.715,
+   "end": 321.928
+  },
+  {
+   "word": "studies",
+   "start": 321.941,
+   "end": 322.42
+  },
+  {
+   "word": "so",
+   "start": 322.699,
+   "end": 322.819
+  },
+  {
+   "word": "take",
+   "start": 322.832,
+   "end": 323.085
+  },
+  {
+   "word": "it",
+   "start": 323.098,
+   "end": 323.205
+  },
+  {
+   "word": "lightly",
+   "start": 323.218,
+   "end": 323.657
+  },
+  {
+   "word": "But",
+   "start": 324.046,
+   "end": 324.219
+  },
+  {
+   "word": "it",
+   "start": 324.232,
+   "end": 324.312
+  },
+  {
+   "word": "fits",
+   "start": 324.325,
+   "end": 324.564
+  },
+  {
+   "word": "the",
+   "start": 324.578,
+   "end": 324.657
+  },
+  {
+   "word": "animals",
+   "start": 324.671,
+   "end": 325.109
+  },
+  {
+   "word": "too",
+   "start": 325.123,
+   "end": 325.455
+  },
+  {
+   "word": "Dogs",
+   "start": 325.841,
+   "end": 326.24
+  },
+  {
+   "word": "wake",
+   "start": 326.253,
+   "end": 326.439
+  },
+  {
+   "word": "up",
+   "start": 326.453,
+   "end": 326.599
+  },
+  {
+   "word": "ready",
+   "start": 326.612,
+   "end": 326.852
+  },
+  {
+   "word": "for",
+   "start": 326.865,
+   "end": 327.024
+  },
+  {
+   "word": "a",
+   "start": 327.038,
+   "end": 327.117
+  },
+  {
+   "word": "walk",
+   "start": 327.131,
+   "end": 327.543
+  },
+  {
+   "word": "Cats",
+   "start": 327.929,
+   "end": 328.221
+  },
+  {
+   "word": "are",
+   "start": 328.234,
+   "end": 328.328
+  },
+  {
+   "word": "most",
+   "start": 328.341,
+   "end": 328.687
+  },
+  {
+   "word": "active",
+   "start": 328.7,
+   "end": 329.086
+  },
+  {
+   "word": "at",
+   "start": 329.099,
+   "end": 329.218
+  },
+  {
+   "word": "dawn",
+   "start": 329.232,
+   "end": 329.617
+  },
+  {
+   "word": "and",
+   "start": 329.644,
+   "end": 329.75
+  },
+  {
+   "word": "at",
+   "start": 329.764,
+   "end": 329.87
+  },
+  {
+   "word": "dusk",
+   "start": 329.883,
+   "end": 330.282
+  },
+  {
+   "word": "and",
+   "start": 330.601,
+   "end": 330.668
+  },
+  {
+   "word": "very",
+   "start": 330.681,
+   "end": 331.04
+  },
+  {
+   "word": "active",
+   "start": 331.054,
+   "end": 331.506
+  },
+  {
+   "word": "at",
+   "start": 331.519,
+   "end": 331.612
+  },
+  {
+   "word": "three",
+   "start": 331.625,
+   "end": 331.891
+  },
+  {
+   "word": "in",
+   "start": 331.905,
+   "end": 331.984
+  },
+  {
+   "word": "the",
+   "start": 331.998,
+   "end": 332.064
+  },
+  {
+   "word": "morning",
+   "start": 332.078,
+   "end": 332.423
+  },
+  {
+   "word": "Here's",
+   "start": 333.48,
+   "end": 333.773
+  },
+  {
+   "word": "one",
+   "start": 333.786,
+   "end": 333.945
+  },
+  {
+   "word": "more",
+   "start": 333.959,
+   "end": 334.105
+  },
+  {
+   "word": "twist",
+   "start": 334.118,
+   "end": 334.61
+  },
+  {
+   "word": "In",
+   "start": 334.999,
+   "end": 335.172
+  },
+  {
+   "word": "the",
+   "start": 335.185,
+   "end": 335.265
+  },
+  {
+   "word": "same",
+   "start": 335.278,
+   "end": 335.611
+  },
+  {
+   "word": "research",
+   "start": 335.624,
+   "end": 336.302
+  },
+  {
+   "word": "cat",
+   "start": 336.395,
+   "end": 336.701
+  },
+  {
+   "word": "lovers",
+   "start": 336.715,
+   "end": 337.007
+  },
+  {
+   "word": "described",
+   "start": 337.02,
+   "end": 337.552
+  },
+  {
+   "word": "themselves",
+   "start": 337.566,
+   "end": 338.111
+  },
+  {
+   "word": "as",
+   "start": 338.124,
+   "end": 338.257
+  },
+  {
+   "word": "more",
+   "start": 338.27,
+   "end": 338.563
+  },
+  {
+   "word": "sensitive",
+   "start": 338.576,
+   "end": 339.121
+  },
+  {
+   "word": "to",
+   "start": 339.135,
+   "end": 339.228
+  },
+  {
+   "word": "the",
+   "start": 339.241,
+   "end": 339.348
+  },
+  {
+   "word": "world",
+   "start": 339.361,
+   "end": 339.72
+  },
+  {
+   "word": "around",
+   "start": 339.733,
+   "end": 340.052
+  },
+  {
+   "word": "them",
+   "start": 340.066,
+   "end": 340.239
+  },
+  {
+   "word": "They",
+   "start": 340.624,
+   "end": 340.81
+  },
+  {
+   "word": "noticed",
+   "start": 340.824,
+   "end": 341.169
+  },
+  {
+   "word": "small",
+   "start": 341.183,
+   "end": 341.488
+  },
+  {
+   "word": "details",
+   "start": 341.502,
+   "end": 342.1
+  },
+  {
+   "word": "small",
+   "start": 342.34,
+   "end": 342.632
+  },
+  {
+   "word": "changes",
+   "start": 342.645,
+   "end": 343.27
+  },
+  {
+   "word": "and",
+   "start": 343.403,
+   "end": 343.523
+  },
+  {
+   "word": "small",
+   "start": 343.536,
+   "end": 343.842
+  },
+  {
+   "word": "moods",
+   "start": 343.856,
+   "end": 344.308
+  },
+  {
+   "word": "Exactly",
+   "start": 344.693,
+   "end": 345.278
+  },
+  {
+   "word": "the",
+   "start": 345.292,
+   "end": 345.385
+  },
+  {
+   "word": "kind",
+   "start": 345.398,
+   "end": 345.691
+  },
+  {
+   "word": "of",
+   "start": 345.704,
+   "end": 345.784
+  },
+  {
+   "word": "thing",
+   "start": 345.797,
+   "end": 345.983
+  },
+  {
+   "word": "a",
+   "start": 345.997,
+   "end": 346.063
+  },
+  {
+   "word": "cat",
+   "start": 346.076,
+   "end": 346.356
+  },
+  {
+   "word": "notices",
+   "start": 346.369,
+   "end": 346.821
+  },
+  {
+   "word": "too",
+   "start": 346.834,
+   "end": 347.153
+  },
+  {
+   "word": "Part",
+   "start": 348.714,
+   "end": 349.046
+  },
+  {
+   "word": "three",
+   "start": 349.06,
+   "end": 349.459
+  },
+  {
+   "word": "what",
+   "start": 349.871,
+   "end": 350.057
+  },
+  {
+   "word": "millions",
+   "start": 350.07,
+   "end": 350.562
+  },
+  {
+   "word": "of",
+   "start": 350.576,
+   "end": 350.655
+  },
+  {
+   "word": "posts",
+   "start": 350.669,
+   "end": 351.054
+  },
+  {
+   "word": "reveal",
+   "start": 351.068,
+   "end": 351.52
+  },
+  {
+   "word": "In 2016",
+   "start": 352.576,
+   "end": 354.052
+  },
+  {
+   "word": "researchers",
+   "start": 354.358,
+   "end": 354.983
+  },
+  {
+   "word": "at",
+   "start": 354.996,
+   "end": 355.089
+  },
+  {
+   "word": "Facebook",
+   "start": 355.103,
+   "end": 355.674
+  },
+  {
+   "word": "looked",
+   "start": 355.688,
+   "end": 355.887
+  },
+  {
+   "word": "at",
+   "start": 355.9,
+   "end": 355.994
+  },
+  {
+   "word": "about",
+   "start": 356.007,
+   "end": 356.286
+  },
+  {
+   "word": "one",
+   "start": 356.299,
+   "end": 356.446
+  },
+  {
+   "word": "hundred",
+   "start": 356.459,
+   "end": 356.845
+  },
+  {
+   "word": "and",
+   "start": 356.858,
+   "end": 356.938
+  },
+  {
+   "word": "sixty",
+   "start": 356.951,
+   "end": 357.43
+  },
+  {
+   "word": "thousand",
+   "start": 357.443,
+   "end": 357.908
+  },
+  {
+   "word": "people",
+   "start": 357.922,
+   "end": 358.294
+  },
+  {
+   "word": "in",
+   "start": 358.307,
+   "end": 358.374
+  },
+  {
+   "word": "the",
+   "start": 358.387,
+   "end": 358.454
+  },
+  {
+   "word": "United",
+   "start": 358.467,
+   "end": 358.892
+  },
+  {
+   "word": "States",
+   "start": 358.906,
+   "end": 359.305
+  },
+  {
+   "word": "who",
+   "start": 359.318,
+   "end": 359.411
+  },
+  {
+   "word": "shared",
+   "start": 359.424,
+   "end": 359.783
+  },
+  {
+   "word": "photos",
+   "start": 359.797,
+   "end": 360.196
+  },
+  {
+   "word": "of",
+   "start": 360.209,
+   "end": 360.289
+  },
+  {
+   "word": "their",
+   "start": 360.302,
+   "end": 360.448
+  },
+  {
+   "word": "cats",
+   "start": 360.462,
+   "end": 360.874
+  },
+  {
+   "word": "or",
+   "start": 360.9,
+   "end": 361.047
+  },
+  {
+   "word": "their",
+   "start": 361.06,
+   "end": 361.22
+  },
+  {
+   "word": "dogs",
+   "start": 361.233,
+   "end": 361.831
+  },
+  {
+   "word": "Then",
+   "start": 362.22,
+   "end": 362.486
+  },
+  {
+   "word": "they",
+   "start": 362.499,
+   "end": 362.606
+  },
+  {
+   "word": "compared",
+   "start": 362.619,
+   "end": 363.111
+  },
+  {
+   "word": "their",
+   "start": 363.124,
+   "end": 363.257
+  },
+  {
+   "word": "profiles",
+   "start": 363.271,
+   "end": 363.975
+  },
+  {
+   "word": "and",
+   "start": 363.989,
+   "end": 364.135
+  },
+  {
+   "word": "their",
+   "start": 364.148,
+   "end": 364.268
+  },
+  {
+   "word": "posts",
+   "start": 364.281,
+   "end": 364.853
+  },
+  {
+   "word": "The",
+   "start": 365.894,
+   "end": 366.08
+  },
+  {
+   "word": "first",
+   "start": 366.093,
+   "end": 366.439
+  },
+  {
+   "word": "finding",
+   "start": 366.453,
+   "end": 366.945
+  },
+  {
+   "word": "cat",
+   "start": 367.343,
+   "end": 367.623
+  },
+  {
+   "word": "people",
+   "start": 367.636,
+   "end": 367.995
+  },
+  {
+   "word": "were",
+   "start": 368.008,
+   "end": 368.128
+  },
+  {
+   "word": "more",
+   "start": 368.141,
+   "end": 368.381
+  },
+  {
+   "word": "likely",
+   "start": 368.394,
+   "end": 368.753
+  },
+  {
+   "word": "to",
+   "start": 368.766,
+   "end": 368.833
+  },
+  {
+   "word": "be",
+   "start": 368.846,
+   "end": 368.966
+  },
+  {
+   "word": "single",
+   "start": 368.979,
+   "end": 369.484
+  },
+  {
+   "word": "About",
+   "start": 369.873,
+   "end": 370.232
+  },
+  {
+   "word": "thirty",
+   "start": 370.246,
+   "end": 370.565
+  },
+  {
+   "word": "percent",
+   "start": 370.578,
+   "end": 370.977
+  },
+  {
+   "word": "of",
+   "start": 370.99,
+   "end": 371.083
+  },
+  {
+   "word": "cat",
+   "start": 371.097,
+   "end": 371.389
+  },
+  {
+   "word": "people",
+   "start": 371.403,
+   "end": 371.775
+  },
+  {
+   "word": "listed",
+   "start": 371.788,
+   "end": 372.121
+  },
+  {
+   "word": "themselves",
+   "start": 372.134,
+   "end": 372.653
+  },
+  {
+   "word": "as",
+   "start": 372.666,
+   "end": 372.772
+  },
+  {
+   "word": "single",
+   "start": 372.786,
+   "end": 373.291
+  },
+  {
+   "word": "compared",
+   "start": 373.61,
+   "end": 374.022
+  },
+  {
+   "word": "with",
+   "start": 374.036,
+   "end": 374.142
+  },
+  {
+   "word": "about",
+   "start": 374.155,
+   "end": 374.434
+  },
+  {
+   "word": "twenty",
+   "start": 374.448,
+   "end": 374.807
+  },
+  {
+   "word": "four",
+   "start": 374.82,
+   "end": 375.086
+  },
+  {
+   "word": "percent",
+   "start": 375.099,
+   "end": 375.458
+  },
+  {
+   "word": "of",
+   "start": 375.472,
+   "end": 375.551
+  },
+  {
+   "word": "dog",
+   "start": 375.565,
+   "end": 375.844
+  },
+  {
+   "word": "people",
+   "start": 375.857,
+   "end": 376.23
+  },
+  {
+   "word": "Dog",
+   "start": 377.268,
+   "end": 377.6
+  },
+  {
+   "word": "people",
+   "start": 377.614,
+   "end": 377.96
+  },
+  {
+   "word": "also",
+   "start": 377.973,
+   "end": 378.292
+  },
+  {
+   "word": "had",
+   "start": 378.305,
+   "end": 378.545
+  },
+  {
+   "word": "more",
+   "start": 378.558,
+   "end": 378.757
+  },
+  {
+   "word": "friends",
+   "start": 378.771,
+   "end": 379.09
+  },
+  {
+   "word": "online",
+   "start": 379.103,
+   "end": 379.622
+  },
+  {
+   "word": "On",
+   "start": 380.011,
+   "end": 380.29
+  },
+  {
+   "word": "average",
+   "start": 380.303,
+   "end": 380.782
+  },
+  {
+   "word": "about",
+   "start": 380.915,
+   "end": 381.167
+  },
+  {
+   "word": "twenty",
+   "start": 381.181,
+   "end": 381.487
+  },
+  {
+   "word": "six",
+   "start": 381.5,
+   "end": 381.806
+  },
+  {
+   "word": "more",
+   "start": 381.819,
+   "end": 382.019
+  },
+  {
+   "word": "friends",
+   "start": 382.032,
+   "end": 382.457
+  },
+  {
+   "word": "than",
+   "start": 382.471,
+   "end": 382.63
+  },
+  {
+   "word": "cat",
+   "start": 382.644,
+   "end": 382.936
+  },
+  {
+   "word": "people",
+   "start": 382.949,
+   "end": 383.335
+  },
+  {
+   "word": "But",
+   "start": 384.394,
+   "end": 384.607
+  },
+  {
+   "word": "cat",
+   "start": 384.62,
+   "end": 384.913
+  },
+  {
+   "word": "people's",
+   "start": 384.926,
+   "end": 385.338
+  },
+  {
+   "word": "friendships",
+   "start": 385.351,
+   "end": 385.87
+  },
+  {
+   "word": "had",
+   "start": 385.883,
+   "end": 386.043
+  },
+  {
+   "word": "their",
+   "start": 386.056,
+   "end": 386.203
+  },
+  {
+   "word": "own",
+   "start": 386.216,
+   "end": 386.389
+  },
+  {
+   "word": "pattern",
+   "start": 386.402,
+   "end": 386.867
+  },
+  {
+   "word": "Their",
+   "start": 387.256,
+   "end": 387.482
+  },
+  {
+   "word": "networks",
+   "start": 387.496,
+   "end": 387.974
+  },
+  {
+   "word": "were",
+   "start": 387.988,
+   "end": 388.094
+  },
+  {
+   "word": "more",
+   "start": 388.107,
+   "end": 388.426
+  },
+  {
+   "word": "likely",
+   "start": 388.44,
+   "end": 388.839
+  },
+  {
+   "word": "to",
+   "start": 388.852,
+   "end": 388.958
+  },
+  {
+   "word": "include",
+   "start": 388.972,
+   "end": 389.45
+  },
+  {
+   "word": "other",
+   "start": 389.49,
+   "end": 389.743
+  },
+  {
+   "word": "cat",
+   "start": 389.756,
+   "end": 390.022
+  },
+  {
+   "word": "people",
+   "start": 390.036,
+   "end": 390.434
+  },
+  {
+   "word": "Cat",
+   "start": 390.82,
+   "end": 391.099
+  },
+  {
+   "word": "people",
+   "start": 391.113,
+   "end": 391.432
+  },
+  {
+   "word": "found",
+   "start": 391.445,
+   "end": 391.738
+  },
+  {
+   "word": "each",
+   "start": 391.751,
+   "end": 391.884
+  },
+  {
+   "word": "other",
+   "start": 391.897,
+   "end": 392.203
+  },
+  {
+   "word": "The",
+   "start": 393.248,
+   "end": 393.421
+  },
+  {
+   "word": "emotions",
+   "start": 393.434,
+   "end": 393.966
+  },
+  {
+   "word": "people",
+   "start": 393.979,
+   "end": 394.338
+  },
+  {
+   "word": "shared",
+   "start": 394.352,
+   "end": 394.684
+  },
+  {
+   "word": "were",
+   "start": 394.697,
+   "end": 394.817
+  },
+  {
+   "word": "different",
+   "start": 394.83,
+   "end": 395.176
+  },
+  {
+   "word": "too",
+   "start": 395.19,
+   "end": 395.535
+  },
+  {
+   "word": "Cat",
+   "start": 395.924,
+   "end": 396.217
+  },
+  {
+   "word": "people",
+   "start": 396.23,
+   "end": 396.589
+  },
+  {
+   "word": "were",
+   "start": 396.602,
+   "end": 396.709
+  },
+  {
+   "word": "more",
+   "start": 396.722,
+   "end": 396.961
+  },
+  {
+   "word": "likely",
+   "start": 396.975,
+   "end": 397.334
+  },
+  {
+   "word": "to",
+   "start": 397.347,
+   "end": 397.413
+  },
+  {
+   "word": "post",
+   "start": 397.427,
+   "end": 397.799
+  },
+  {
+   "word": "that",
+   "start": 397.812,
+   "end": 397.932
+  },
+  {
+   "word": "they",
+   "start": 397.945,
+   "end": 398.038
+  },
+  {
+   "word": "felt",
+   "start": 398.052,
+   "end": 398.371
+  },
+  {
+   "word": "tired",
+   "start": 398.384,
+   "end": 398.876
+  },
+  {
+   "word": "amused",
+   "start": 399.169,
+   "end": 399.674
+  },
+  {
+   "word": "or",
+   "start": 399.887,
+   "end": 399.993
+  },
+  {
+   "word": "annoyed",
+   "start": 400.007,
+   "end": 400.485
+  },
+  {
+   "word": "Dog",
+   "start": 401.526,
+   "end": 401.858
+  },
+  {
+   "word": "people",
+   "start": 401.872,
+   "end": 402.204
+  },
+  {
+   "word": "were",
+   "start": 402.218,
+   "end": 402.324
+  },
+  {
+   "word": "more",
+   "start": 402.337,
+   "end": 402.55
+  },
+  {
+   "word": "likely",
+   "start": 402.563,
+   "end": 402.922
+  },
+  {
+   "word": "to",
+   "start": 402.936,
+   "end": 403.002
+  },
+  {
+   "word": "post",
+   "start": 403.015,
+   "end": 403.374
+  },
+  {
+   "word": "that",
+   "start": 403.388,
+   "end": 403.507
+  },
+  {
+   "word": "they",
+   "start": 403.521,
+   "end": 403.614
+  },
+  {
+   "word": "felt",
+   "start": 403.627,
+   "end": 403.906
+  },
+  {
+   "word": "excited",
+   "start": 403.92,
+   "end": 404.478
+  },
+  {
+   "word": "proud",
+   "start": 404.744,
+   "end": 405.263
+  },
+  {
+   "word": "or",
+   "start": 405.542,
+   "end": 405.635
+  },
+  {
+   "word": "blessed",
+   "start": 405.648,
+   "end": 406.114
+  },
+  {
+   "word": "More",
+   "start": 406.503,
+   "end": 406.795
+  },
+  {
+   "word": "big",
+   "start": 406.808,
+   "end": 407.194
+  },
+  {
+   "word": "outgoing",
+   "start": 407.606,
+   "end": 408.019
+  },
+  {
+   "word": "emotions",
+   "start": 408.032,
+   "end": 408.644
+  },
+  {
+   "word": "a",
+   "start": 408.896,
+   "end": 408.923
+  },
+  {
+   "word": "lot",
+   "start": 408.936,
+   "end": 409.269
+  },
+  {
+   "word": "like",
+   "start": 409.282,
+   "end": 409.441
+  },
+  {
+   "word": "a",
+   "start": 409.455,
+   "end": 409.521
+  },
+  {
+   "word": "dog",
+   "start": 409.535,
+   "end": 409.894
+  },
+  {
+   "word": "greeting",
+   "start": 409.907,
+   "end": 410.292
+  },
+  {
+   "word": "you",
+   "start": 410.306,
+   "end": 410.425
+  },
+  {
+   "word": "at",
+   "start": 410.439,
+   "end": 410.532
+  },
+  {
+   "word": "the",
+   "start": 410.545,
+   "end": 410.652
+  },
+  {
+   "word": "door",
+   "start": 410.665,
+   "end": 411.037
+  },
+  {
+   "word": "Even",
+   "start": 412.084,
+   "end": 412.363
+  },
+  {
+   "word": "their",
+   "start": 412.377,
+   "end": 412.523
+  },
+  {
+   "word": "favorite",
+   "start": 412.536,
+   "end": 412.948
+  },
+  {
+   "word": "books",
+   "start": 412.962,
+   "end": 413.228
+  },
+  {
+   "word": "were",
+   "start": 413.241,
+   "end": 413.347
+  },
+  {
+   "word": "different",
+   "start": 413.361,
+   "end": 413.813
+  },
+  {
+   "word": "Cat",
+   "start": 414.202,
+   "end": 414.481
+  },
+  {
+   "word": "people",
+   "start": 414.494,
+   "end": 414.84
+  },
+  {
+   "word": "were",
+   "start": 414.853,
+   "end": 414.973
+  },
+  {
+   "word": "more",
+   "start": 414.986,
+   "end": 415.252
+  },
+  {
+   "word": "likely",
+   "start": 415.265,
+   "end": 415.624
+  },
+  {
+   "word": "to",
+   "start": 415.638,
+   "end": 415.744
+  },
+  {
+   "word": "love",
+   "start": 415.757,
+   "end": 416.05
+  },
+  {
+   "word": "fantasy",
+   "start": 416.063,
+   "end": 416.728
+  },
+  {
+   "word": "science",
+   "start": 417.034,
+   "end": 417.406
+  },
+  {
+   "word": "fiction",
+   "start": 417.42,
+   "end": 417.885
+  },
+  {
+   "word": "and",
+   "start": 418.204,
+   "end": 418.284
+  },
+  {
+   "word": "horror",
+   "start": 418.297,
+   "end": 418.776
+  },
+  {
+   "word": "classics",
+   "start": 419.082,
+   "end": 419.64
+  },
+  {
+   "word": "like",
+   "start": 419.654,
+   "end": 419.827
+  },
+  {
+   "word": "Dracula",
+   "start": 419.84,
+   "end": 420.491
+  },
+  {
+   "word": "and",
+   "start": 420.505,
+   "end": 420.664
+  },
+  {
+   "word": "Alice",
+   "start": 420.678,
+   "end": 421.05
+  },
+  {
+   "word": "in",
+   "start": 421.063,
+   "end": 421.17
+  },
+  {
+   "word": "Wonderland",
+   "start": 421.183,
+   "end": 421.848
+  },
+  {
+   "word": "Dog",
+   "start": 422.233,
+   "end": 422.566
+  },
+  {
+   "word": "people",
+   "start": 422.579,
+   "end": 422.912
+  },
+  {
+   "word": "leaned",
+   "start": 422.925,
+   "end": 423.151
+  },
+  {
+   "word": "toward",
+   "start": 423.164,
+   "end": 423.444
+  },
+  {
+   "word": "love",
+   "start": 423.457,
+   "end": 423.736
+  },
+  {
+   "word": "stories",
+   "start": 423.749,
+   "end": 424.281
+  },
+  {
+   "word": "and",
+   "start": 424.295,
+   "end": 424.507
+  },
+  {
+   "word": "of",
+   "start": 424.827,
+   "end": 424.92
+  },
+  {
+   "word": "course",
+   "start": 424.933,
+   "end": 425.478
+  },
+  {
+   "word": "books",
+   "start": 425.624,
+   "end": 425.89
+  },
+  {
+   "word": "about",
+   "start": 425.904,
+   "end": 426.17
+  },
+  {
+   "word": "dogs",
+   "start": 426.183,
+   "end": 426.728
+  },
+  {
+   "word": "Of",
+   "start": 427.778,
+   "end": 427.991
+  },
+  {
+   "word": "course",
+   "start": 428.004,
+   "end": 428.549
+  },
+  {
+   "word": "this",
+   "start": 428.696,
+   "end": 428.855
+  },
+  {
+   "word": "wasn't",
+   "start": 428.868,
+   "end": 429.108
+  },
+  {
+   "word": "a",
+   "start": 429.121,
+   "end": 429.161
+  },
+  {
+   "word": "scientific",
+   "start": 429.174,
+   "end": 429.906
+  },
+  {
+   "word": "personality",
+   "start": 429.919,
+   "end": 430.584
+  },
+  {
+   "word": "test",
+   "start": 430.597,
+   "end": 430.996
+  },
+  {
+   "word": "It",
+   "start": 431.385,
+   "end": 431.558
+  },
+  {
+   "word": "was",
+   "start": 431.571,
+   "end": 431.691
+  },
+  {
+   "word": "a",
+   "start": 431.704,
+   "end": 431.757
+  },
+  {
+   "word": "snapshot",
+   "start": 431.771,
+   "end": 432.435
+  },
+  {
+   "word": "of",
+   "start": 432.449,
+   "end": 432.568
+  },
+  {
+   "word": "how",
+   "start": 432.582,
+   "end": 432.808
+  },
+  {
+   "word": "people",
+   "start": 432.821,
+   "end": 433.207
+  },
+  {
+   "word": "present",
+   "start": 433.22,
+   "end": 433.579
+  },
+  {
+   "word": "themselves",
+   "start": 433.592,
+   "end": 434.151
+  },
+  {
+   "word": "online",
+   "start": 434.164,
+   "end": 434.709
+  },
+  {
+   "word": "But",
+   "start": 435.095,
+   "end": 435.281
+  },
+  {
+   "word": "it",
+   "start": 435.295,
+   "end": 435.388
+  },
+  {
+   "word": "lined",
+   "start": 435.401,
+   "end": 435.64
+  },
+  {
+   "word": "up",
+   "start": 435.654,
+   "end": 435.773
+  },
+  {
+   "word": "remarkably",
+   "start": 435.787,
+   "end": 436.438
+  },
+  {
+   "word": "well",
+   "start": 436.451,
+   "end": 436.744
+  },
+  {
+   "word": "with",
+   "start": 436.757,
+   "end": 436.89
+  },
+  {
+   "word": "what",
+   "start": 436.904,
+   "end": 437.076
+  },
+  {
+   "word": "psychologists",
+   "start": 437.09,
+   "end": 437.927
+  },
+  {
+   "word": "had",
+   "start": 437.941,
+   "end": 438.087
+  },
+  {
+   "word": "already",
+   "start": 438.1,
+   "end": 438.473
+  },
+  {
+   "word": "found",
+   "start": 438.486,
+   "end": 439.005
+  },
+  {
+   "word": "Part",
+   "start": 440.54,
+   "end": 440.846
+  },
+  {
+   "word": "four",
+   "start": 440.859,
+   "end": 441.192
+  },
+  {
+   "word": "who's",
+   "start": 441.75,
+   "end": 441.896
+  },
+  {
+   "word": "in",
+   "start": 441.91,
+   "end": 442.003
+  },
+  {
+   "word": "charge",
+   "start": 442.016,
+   "end": 442.548
+  },
+  {
+   "word": "In 2015",
+   "start": 443.586,
+   "end": 445.009
+  },
+  {
+   "word": "Beatrice",
+   "start": 445.315,
+   "end": 445.793
+  },
+  {
+   "word": "Alba",
+   "start": 445.807,
+   "end": 446.272
+  },
+  {
+   "word": "and",
+   "start": 446.299,
+   "end": 446.432
+  },
+  {
+   "word": "Nick",
+   "start": 446.445,
+   "end": 446.644
+  },
+  {
+   "word": "Haslam",
+   "start": 446.658,
+   "end": 447.176
+  },
+  {
+   "word": "at",
+   "start": 447.243,
+   "end": 447.349
+  },
+  {
+   "word": "the",
+   "start": 447.363,
+   "end": 447.429
+  },
+  {
+   "word": "University",
+   "start": 447.442,
+   "end": 448.254
+  },
+  {
+   "word": "of",
+   "start": 448.267,
+   "end": 448.36
+  },
+  {
+   "word": "Melbourne",
+   "start": 448.373,
+   "end": 448.865
+  },
+  {
+   "word": "asked",
+   "start": 448.905,
+   "end": 449.198
+  },
+  {
+   "word": "a",
+   "start": 449.211,
+   "end": 449.251
+  },
+  {
+   "word": "different",
+   "start": 449.264,
+   "end": 449.543
+  },
+  {
+   "word": "question",
+   "start": 449.557,
+   "end": 450.062
+  },
+  {
+   "word": "Do",
+   "start": 450.451,
+   "end": 450.637
+  },
+  {
+   "word": "dog",
+   "start": 450.65,
+   "end": 450.916
+  },
+  {
+   "word": "people",
+   "start": 450.93,
+   "end": 451.368
+  },
+  {
+   "word": "and",
+   "start": 451.382,
+   "end": 451.501
+  },
+  {
+   "word": "cat",
+   "start": 451.515,
+   "end": 451.781
+  },
+  {
+   "word": "people",
+   "start": 451.794,
+   "end": 452.113
+  },
+  {
+   "word": "differ",
+   "start": 452.126,
+   "end": 452.419
+  },
+  {
+   "word": "in",
+   "start": 452.432,
+   "end": 452.552
+  },
+  {
+   "word": "how",
+   "start": 452.565,
+   "end": 452.725
+  },
+  {
+   "word": "much",
+   "start": 452.738,
+   "end": 452.964
+  },
+  {
+   "word": "they",
+   "start": 452.978,
+   "end": 453.071
+  },
+  {
+   "word": "like",
+   "start": 453.084,
+   "end": 453.297
+  },
+  {
+   "word": "being",
+   "start": 453.31,
+   "end": 453.563
+  },
+  {
+   "word": "in",
+   "start": 453.576,
+   "end": 453.669
+  },
+  {
+   "word": "control",
+   "start": 453.682,
+   "end": 454.214
+  },
+  {
+   "word": "They",
+   "start": 455.272,
+   "end": 455.471
+  },
+  {
+   "word": "found",
+   "start": 455.485,
+   "end": 455.791
+  },
+  {
+   "word": "that",
+   "start": 455.804,
+   "end": 455.91
+  },
+  {
+   "word": "dog",
+   "start": 455.924,
+   "end": 456.243
+  },
+  {
+   "word": "people",
+   "start": 456.256,
+   "end": 456.588
+  },
+  {
+   "word": "scored",
+   "start": 456.602,
+   "end": 456.934
+  },
+  {
+   "word": "higher",
+   "start": 456.948,
+   "end": 457.466
+  },
+  {
+   "word": "on",
+   "start": 457.479,
+   "end": 457.599
+  },
+  {
+   "word": "traits",
+   "start": 457.612,
+   "end": 458.051
+  },
+  {
+   "word": "linked",
+   "start": 458.065,
+   "end": 458.304
+  },
+  {
+   "word": "to",
+   "start": 458.317,
+   "end": 458.384
+  },
+  {
+   "word": "dominance",
+   "start": 458.397,
+   "end": 459.062
+  },
+  {
+   "word": "and",
+   "start": 459.075,
+   "end": 459.182
+  },
+  {
+   "word": "competitiveness",
+   "start": 459.195,
+   "end": 460.139
+  },
+  {
+   "word": "On",
+   "start": 460.528,
+   "end": 460.767
+  },
+  {
+   "word": "average",
+   "start": 460.781,
+   "end": 461.312
+  },
+  {
+   "word": "they",
+   "start": 461.432,
+   "end": 461.525
+  },
+  {
+   "word": "were",
+   "start": 461.539,
+   "end": 461.671
+  },
+  {
+   "word": "more",
+   "start": 461.685,
+   "end": 461.924
+  },
+  {
+   "word": "comfortable",
+   "start": 461.937,
+   "end": 462.536
+  },
+  {
+   "word": "leading",
+   "start": 462.549,
+   "end": 462.975
+  },
+  {
+   "word": "competing",
+   "start": 463.174,
+   "end": 463.839
+  },
+  {
+   "word": "and",
+   "start": 464.065,
+   "end": 464.132
+  },
+  {
+   "word": "being",
+   "start": 464.145,
+   "end": 464.411
+  },
+  {
+   "word": "in",
+   "start": 464.424,
+   "end": 464.517
+  },
+  {
+   "word": "charge",
+   "start": 464.531,
+   "end": 465.062
+  },
+  {
+   "word": "Now",
+   "start": 466.118,
+   "end": 466.411
+  },
+  {
+   "word": "think",
+   "start": 466.424,
+   "end": 466.65
+  },
+  {
+   "word": "about",
+   "start": 466.663,
+   "end": 466.876
+  },
+  {
+   "word": "the",
+   "start": 466.889,
+   "end": 466.969
+  },
+  {
+   "word": "relationship",
+   "start": 466.982,
+   "end": 467.661
+  },
+  {
+   "word": "with",
+   "start": 467.674,
+   "end": 467.807
+  },
+  {
+   "word": "each",
+   "start": 467.82,
+   "end": 467.993
+  },
+  {
+   "word": "animal",
+   "start": 468.006,
+   "end": 468.405
+  },
+  {
+   "word": "A",
+   "start": 468.794,
+   "end": 468.98
+  },
+  {
+   "word": "dog",
+   "start": 468.994,
+   "end": 469.273
+  },
+  {
+   "word": "looks",
+   "start": 469.286,
+   "end": 469.539
+  },
+  {
+   "word": "to",
+   "start": 469.552,
+   "end": 469.632
+  },
+  {
+   "word": "you",
+   "start": 469.645,
+   "end": 469.738
+  },
+  {
+   "word": "for",
+   "start": 469.752,
+   "end": 469.871
+  },
+  {
+   "word": "direction",
+   "start": 469.885,
+   "end": 470.43
+  },
+  {
+   "word": "You",
+   "start": 470.815,
+   "end": 471.028
+  },
+  {
+   "word": "say",
+   "start": 471.041,
+   "end": 471.254
+  },
+  {
+   "word": "sit",
+   "start": 471.267,
+   "end": 471.613
+  },
+  {
+   "word": "and",
+   "start": 471.906,
+   "end": 471.986
+  },
+  {
+   "word": "it",
+   "start": 471.999,
+   "end": 472.079
+  },
+  {
+   "word": "sits",
+   "start": 472.092,
+   "end": 472.624
+  },
+  {
+   "word": "You're",
+   "start": 473.01,
+   "end": 473.236
+  },
+  {
+   "word": "the",
+   "start": 473.249,
+   "end": 473.342
+  },
+  {
+   "word": "leader",
+   "start": 473.355,
+   "end": 473.754
+  },
+  {
+   "word": "and",
+   "start": 474.033,
+   "end": 474.1
+  },
+  {
+   "word": "the",
+   "start": 474.113,
+   "end": 474.206
+  },
+  {
+   "word": "dog",
+   "start": 474.22,
+   "end": 474.565
+  },
+  {
+   "word": "is",
+   "start": 474.579,
+   "end": 474.698
+  },
+  {
+   "word": "happy",
+   "start": 474.712,
+   "end": 475.017
+  },
+  {
+   "word": "to",
+   "start": 475.031,
+   "end": 475.097
+  },
+  {
+   "word": "follow",
+   "start": 475.111,
+   "end": 475.603
+  },
+  {
+   "word": "A",
+   "start": 476.652,
+   "end": 476.838
+  },
+  {
+   "word": "cat",
+   "start": 476.851,
+   "end": 477.117
+  },
+  {
+   "word": "is",
+   "start": 477.131,
+   "end": 477.237
+  },
+  {
+   "word": "different",
+   "start": 477.25,
+   "end": 477.716
+  },
+  {
+   "word": "You",
+   "start": 478.105,
+   "end": 478.278
+  },
+  {
+   "word": "don't",
+   "start": 478.291,
+   "end": 478.477
+  },
+  {
+   "word": "really",
+   "start": 478.49,
+   "end": 478.703
+  },
+  {
+   "word": "give",
+   "start": 478.716,
+   "end": 478.849
+  },
+  {
+   "word": "a",
+   "start": 478.863,
+   "end": 478.929
+  },
+  {
+   "word": "cat",
+   "start": 478.942,
+   "end": 479.208
+  },
+  {
+   "word": "orders",
+   "start": 479.222,
+   "end": 479.7
+  },
+  {
+   "word": "You",
+   "start": 480.086,
+   "end": 480.285
+  },
+  {
+   "word": "negotiate",
+   "start": 480.299,
+   "end": 480.977
+  },
+  {
+   "word": "The",
+   "start": 481.363,
+   "end": 481.536
+  },
+  {
+   "word": "cat",
+   "start": 481.549,
+   "end": 481.788
+  },
+  {
+   "word": "decides",
+   "start": 481.801,
+   "end": 482.293
+  },
+  {
+   "word": "when",
+   "start": 482.307,
+   "end": 482.413
+  },
+  {
+   "word": "it",
+   "start": 482.426,
+   "end": 482.506
+  },
+  {
+   "word": "wants",
+   "start": 482.52,
+   "end": 482.719
+  },
+  {
+   "word": "attention",
+   "start": 482.732,
+   "end": 483.224
+  },
+  {
+   "word": "where",
+   "start": 483.557,
+   "end": 483.69
+  },
+  {
+   "word": "it",
+   "start": 483.703,
+   "end": 483.796
+  },
+  {
+   "word": "sleeps",
+   "start": 483.809,
+   "end": 484.381
+  },
+  {
+   "word": "and",
+   "start": 484.674,
+   "end": 484.833
+  },
+  {
+   "word": "whether",
+   "start": 484.847,
+   "end": 485.099
+  },
+  {
+   "word": "that",
+   "start": 485.113,
+   "end": 485.232
+  },
+  {
+   "word": "command",
+   "start": 485.246,
+   "end": 485.658
+  },
+  {
+   "word": "was",
+   "start": 485.671,
+   "end": 485.778
+  },
+  {
+   "word": "worth",
+   "start": 485.791,
+   "end": 486.07
+  },
+  {
+   "word": "listening",
+   "start": 486.083,
+   "end": 486.536
+  },
+  {
+   "word": "to",
+   "start": 486.549,
+   "end": 486.748
+  },
+  {
+   "word": "History",
+   "start": 487.786,
+   "end": 488.212
+  },
+  {
+   "word": "helps",
+   "start": 488.225,
+   "end": 488.504
+  },
+  {
+   "word": "explain",
+   "start": 488.517,
+   "end": 488.97
+  },
+  {
+   "word": "this",
+   "start": 488.983,
+   "end": 489.355
+  },
+  {
+   "word": "For",
+   "start": 489.744,
+   "end": 489.997
+  },
+  {
+   "word": "thousands",
+   "start": 490.01,
+   "end": 490.489
+  },
+  {
+   "word": "of",
+   "start": 490.502,
+   "end": 490.582
+  },
+  {
+   "word": "years",
+   "start": 490.595,
+   "end": 491.007
+  },
+  {
+   "word": "humans",
+   "start": 491.287,
+   "end": 491.606
+  },
+  {
+   "word": "bred",
+   "start": 491.619,
+   "end": 491.911
+  },
+  {
+   "word": "dogs",
+   "start": 491.925,
+   "end": 492.271
+  },
+  {
+   "word": "to",
+   "start": 492.284,
+   "end": 492.39
+  },
+  {
+   "word": "work",
+   "start": 492.404,
+   "end": 492.669
+  },
+  {
+   "word": "with",
+   "start": 492.683,
+   "end": 492.842
+  },
+  {
+   "word": "us",
+   "start": 492.856,
+   "end": 493.215
+  },
+  {
+   "word": "herding",
+   "start": 493.481,
+   "end": 493.84
+  },
+  {
+   "word": "guarding",
+   "start": 494.185,
+   "end": 494.611
+  },
+  {
+   "word": "and",
+   "start": 494.943,
+   "end": 495.01
+  },
+  {
+   "word": "hunting",
+   "start": 495.023,
+   "end": 495.329
+  },
+  {
+   "word": "on",
+   "start": 495.342,
+   "end": 495.449
+  },
+  {
+   "word": "command",
+   "start": 495.462,
+   "end": 495.954
+  },
+  {
+   "word": "Cats",
+   "start": 496.34,
+   "end": 496.659
+  },
+  {
+   "word": "mostly",
+   "start": 496.672,
+   "end": 497.084
+  },
+  {
+   "word": "domesticated",
+   "start": 497.098,
+   "end": 497.856
+  },
+  {
+   "word": "themselves",
+   "start": 497.869,
+   "end": 498.534
+  },
+  {
+   "word": "They",
+   "start": 498.92,
+   "end": 499.106
+  },
+  {
+   "word": "moved",
+   "start": 499.119,
+   "end": 499.425
+  },
+  {
+   "word": "into",
+   "start": 499.438,
+   "end": 499.651
+  },
+  {
+   "word": "our",
+   "start": 499.664,
+   "end": 499.797
+  },
+  {
+   "word": "villages",
+   "start": 499.81,
+   "end": 500.249
+  },
+  {
+   "word": "to",
+   "start": 500.263,
+   "end": 500.356
+  },
+  {
+   "word": "hunt",
+   "start": 500.369,
+   "end": 500.648
+  },
+  {
+   "word": "mice",
+   "start": 500.662,
+   "end": 501.114
+  },
+  {
+   "word": "and",
+   "start": 501.34,
+   "end": 501.486
+  },
+  {
+   "word": "nobody",
+   "start": 501.499,
+   "end": 502.031
+  },
+  {
+   "word": "ever",
+   "start": 502.045,
+   "end": 502.271
+  },
+  {
+   "word": "asked",
+   "start": 502.284,
+   "end": 502.59
+  },
+  {
+   "word": "them",
+   "start": 502.603,
+   "end": 502.696
+  },
+  {
+   "word": "to",
+   "start": 502.709,
+   "end": 502.763
+  },
+  {
+   "word": "take",
+   "start": 502.776,
+   "end": 503.055
+  },
+  {
+   "word": "orders",
+   "start": 503.068,
+   "end": 503.521
+  },
+  {
+   "word": "So",
+   "start": 504.56,
+   "end": 504.826
+  },
+  {
+   "word": "it",
+   "start": 504.839,
+   "end": 504.932
+  },
+  {
+   "word": "makes",
+   "start": 504.946,
+   "end": 505.172
+  },
+  {
+   "word": "sense",
+   "start": 505.185,
+   "end": 505.438
+  },
+  {
+   "word": "that",
+   "start": 505.451,
+   "end": 505.597
+  },
+  {
+   "word": "people",
+   "start": 505.611,
+   "end": 505.996
+  },
+  {
+   "word": "who",
+   "start": 506.009,
+   "end": 506.116
+  },
+  {
+   "word": "enjoy",
+   "start": 506.129,
+   "end": 506.501
+  },
+  {
+   "word": "a",
+   "start": 506.515,
+   "end": 506.608
+  },
+  {
+   "word": "clear",
+   "start": 506.621,
+   "end": 506.914
+  },
+  {
+   "word": "chain",
+   "start": 506.927,
+   "end": 507.193
+  },
+  {
+   "word": "of",
+   "start": 507.206,
+   "end": 507.286
+  },
+  {
+   "word": "command",
+   "start": 507.299,
+   "end": 507.712
+  },
+  {
+   "word": "might",
+   "start": 507.725,
+   "end": 507.911
+  },
+  {
+   "word": "prefer",
+   "start": 507.924,
+   "end": 508.337
+  },
+  {
+   "word": "dogs",
+   "start": 508.35,
+   "end": 508.922
+  },
+  {
+   "word": "And",
+   "start": 509.311,
+   "end": 509.537
+  },
+  {
+   "word": "people",
+   "start": 509.55,
+   "end": 509.949
+  },
+  {
+   "word": "who",
+   "start": 509.962,
+   "end": 510.055
+  },
+  {
+   "word": "are",
+   "start": 510.069,
+   "end": 510.148
+  },
+  {
+   "word": "happy",
+   "start": 510.162,
+   "end": 510.481
+  },
+  {
+   "word": "to",
+   "start": 510.494,
+   "end": 510.547
+  },
+  {
+   "word": "share",
+   "start": 510.561,
+   "end": 510.866
+  },
+  {
+   "word": "control",
+   "start": 510.88,
+   "end": 511.372
+  },
+  {
+   "word": "or",
+   "start": 511.757,
+   "end": 511.811
+  },
+  {
+   "word": "who",
+   "start": 511.824,
+   "end": 511.93
+  },
+  {
+   "word": "don't",
+   "start": 511.944,
+   "end": 512.17
+  },
+  {
+   "word": "need",
+   "start": 512.183,
+   "end": 512.356
+  },
+  {
+   "word": "to",
+   "start": 512.369,
+   "end": 512.422
+  },
+  {
+   "word": "be",
+   "start": 512.436,
+   "end": 512.529
+  },
+  {
+   "word": "in",
+   "start": 512.542,
+   "end": 512.648
+  },
+  {
+   "word": "charge",
+   "start": 512.662,
+   "end": 513.06
+  },
+  {
+   "word": "at",
+   "start": 513.074,
+   "end": 513.167
+  },
+  {
+   "word": "all",
+   "start": 513.18,
+   "end": 513.459
+  },
+  {
+   "word": "might",
+   "start": 513.832,
+   "end": 514.005
+  },
+  {
+   "word": "feel",
+   "start": 514.018,
+   "end": 514.31
+  },
+  {
+   "word": "right",
+   "start": 514.324,
+   "end": 514.537
+  },
+  {
+   "word": "at",
+   "start": 514.55,
+   "end": 514.616
+  },
+  {
+   "word": "home",
+   "start": 514.63,
+   "end": 514.896
+  },
+  {
+   "word": "with",
+   "start": 514.909,
+   "end": 515.055
+  },
+  {
+   "word": "a",
+   "start": 515.069,
+   "end": 515.122
+  },
+  {
+   "word": "cat",
+   "start": 515.135,
+   "end": 515.507
+  },
+  {
+   "word": "Researchers",
+   "start": 516.558,
+   "end": 517.382
+  },
+  {
+   "word": "also",
+   "start": 517.409,
+   "end": 517.755
+  },
+  {
+   "word": "point",
+   "start": 517.768,
+   "end": 518.101
+  },
+  {
+   "word": "to",
+   "start": 518.114,
+   "end": 518.194
+  },
+  {
+   "word": "how",
+   "start": 518.207,
+   "end": 518.406
+  },
+  {
+   "word": "each",
+   "start": 518.42,
+   "end": 518.593
+  },
+  {
+   "word": "pet",
+   "start": 518.606,
+   "end": 518.819
+  },
+  {
+   "word": "shows",
+   "start": 518.832,
+   "end": 519.218
+  },
+  {
+   "word": "love",
+   "start": 519.231,
+   "end": 519.563
+  },
+  {
+   "word": "A",
+   "start": 519.952,
+   "end": 520.138
+  },
+  {
+   "word": "dog's",
+   "start": 520.152,
+   "end": 520.564
+  },
+  {
+   "word": "love",
+   "start": 520.577,
+   "end": 520.83
+  },
+  {
+   "word": "is",
+   "start": 520.843,
+   "end": 520.989
+  },
+  {
+   "word": "loud",
+   "start": 521.003,
+   "end": 521.495
+  },
+  {
+   "word": "and",
+   "start": 521.508,
+   "end": 521.614
+  },
+  {
+   "word": "constant",
+   "start": 521.628,
+   "end": 522.199
+  },
+  {
+   "word": "It",
+   "start": 522.585,
+   "end": 522.785
+  },
+  {
+   "word": "runs",
+   "start": 522.798,
+   "end": 523.024
+  },
+  {
+   "word": "to",
+   "start": 523.037,
+   "end": 523.117
+  },
+  {
+   "word": "the",
+   "start": 523.13,
+   "end": 523.263
+  },
+  {
+   "word": "door",
+   "start": 523.277,
+   "end": 523.582
+  },
+  {
+   "word": "every",
+   "start": 523.596,
+   "end": 523.822
+  },
+  {
+   "word": "single",
+   "start": 523.835,
+   "end": 524.207
+  },
+  {
+   "word": "time",
+   "start": 524.221,
+   "end": 524.487
+  },
+  {
+   "word": "you",
+   "start": 524.5,
+   "end": 524.593
+  },
+  {
+   "word": "come",
+   "start": 524.606,
+   "end": 524.726
+  },
+  {
+   "word": "home",
+   "start": 524.739,
+   "end": 525.072
+  },
+  {
+   "word": "A",
+   "start": 526.132,
+   "end": 526.331
+  },
+  {
+   "word": "cat's",
+   "start": 526.345,
+   "end": 526.664
+  },
+  {
+   "word": "love",
+   "start": 526.677,
+   "end": 526.943
+  },
+  {
+   "word": "is",
+   "start": 526.956,
+   "end": 527.063
+  },
+  {
+   "word": "quieter",
+   "start": 527.076,
+   "end": 527.608
+  },
+  {
+   "word": "and",
+   "start": 527.927,
+   "end": 527.994
+  },
+  {
+   "word": "it",
+   "start": 528.007,
+   "end": 528.1
+  },
+  {
+   "word": "has",
+   "start": 528.113,
+   "end": 528.326
+  },
+  {
+   "word": "to",
+   "start": 528.339,
+   "end": 528.419
+  },
+  {
+   "word": "be",
+   "start": 528.433,
+   "end": 528.592
+  },
+  {
+   "word": "earned",
+   "start": 528.605,
+   "end": 528.938
+  },
+  {
+   "word": "A",
+   "start": 529.327,
+   "end": 529.5
+  },
+  {
+   "word": "slow",
+   "start": 529.513,
+   "end": 529.859
+  },
+  {
+   "word": "blink",
+   "start": 529.872,
+   "end": 530.337
+  },
+  {
+   "word": "A",
+   "start": 530.723,
+   "end": 530.896
+  },
+  {
+   "word": "head",
+   "start": 530.909,
+   "end": 531.162
+  },
+  {
+   "word": "bump",
+   "start": 531.175,
+   "end": 531.508
+  },
+  {
+   "word": "Choosing",
+   "start": 531.893,
+   "end": 532.305
+  },
+  {
+   "word": "to",
+   "start": 532.319,
+   "end": 532.359
+  },
+  {
+   "word": "sit",
+   "start": 532.372,
+   "end": 532.678
+  },
+  {
+   "word": "next",
+   "start": 532.691,
+   "end": 532.944
+  },
+  {
+   "word": "to",
+   "start": 532.957,
+   "end": 533.037
+  },
+  {
+   "word": "you",
+   "start": 533.05,
+   "end": 533.236
+  },
+  {
+   "word": "but",
+   "start": 533.569,
+   "end": 533.728
+  },
+  {
+   "word": "not",
+   "start": 533.742,
+   "end": 533.941
+  },
+  {
+   "word": "on",
+   "start": 533.954,
+   "end": 534.127
+  },
+  {
+   "word": "you",
+   "start": 534.141,
+   "end": 534.353
+  },
+  {
+   "word": "For",
+   "start": 534.739,
+   "end": 534.978
+  },
+  {
+   "word": "some",
+   "start": 534.992,
+   "end": 535.231
+  },
+  {
+   "word": "people",
+   "start": 535.244,
+   "end": 535.643
+  },
+  {
+   "word": "that's",
+   "start": 535.843,
+   "end": 536.016
+  },
+  {
+   "word": "exactly",
+   "start": 536.029,
+   "end": 536.601
+  },
+  {
+   "word": "what",
+   "start": 536.614,
+   "end": 536.773
+  },
+  {
+   "word": "makes",
+   "start": 536.787,
+   "end": 537.026
+  },
+  {
+   "word": "it",
+   "start": 537.039,
+   "end": 537.133
+  },
+  {
+   "word": "feel",
+   "start": 537.146,
+   "end": 537.385
+  },
+  {
+   "word": "special",
+   "start": 537.399,
+   "end": 537.877
+  },
+  {
+   "word": "One",
+   "start": 538.922,
+   "end": 539.215
+  },
+  {
+   "word": "way",
+   "start": 539.228,
+   "end": 539.361
+  },
+  {
+   "word": "to",
+   "start": 539.374,
+   "end": 539.454
+  },
+  {
+   "word": "put",
+   "start": 539.467,
+   "end": 539.68
+  },
+  {
+   "word": "it",
+   "start": 539.693,
+   "end": 539.786
+  },
+  {
+   "word": "is",
+   "start": 539.8,
+   "end": 539.906
+  },
+  {
+   "word": "like",
+   "start": 539.919,
+   "end": 540.079
+  },
+  {
+   "word": "this",
+   "start": 540.092,
+   "end": 540.504
+  },
+  {
+   "word": "Dog",
+   "start": 540.893,
+   "end": 541.226
+  },
+  {
+   "word": "people",
+   "start": 541.239,
+   "end": 541.611
+  },
+  {
+   "word": "often",
+   "start": 541.625,
+   "end": 541.97
+  },
+  {
+   "word": "want",
+   "start": 541.984,
+   "end": 542.117
+  },
+  {
+   "word": "to",
+   "start": 542.13,
+   "end": 542.183
+  },
+  {
+   "word": "be",
+   "start": 542.196,
+   "end": 542.329
+  },
+  {
+   "word": "loved",
+   "start": 542.343,
+   "end": 542.755
+  },
+  {
+   "word": "Cat",
+   "start": 543.141,
+   "end": 543.393
+  },
+  {
+   "word": "people",
+   "start": 543.407,
+   "end": 543.779
+  },
+  {
+   "word": "often",
+   "start": 543.792,
+   "end": 544.125
+  },
+  {
+   "word": "want",
+   "start": 544.138,
+   "end": 544.271
+  },
+  {
+   "word": "to",
+   "start": 544.284,
+   "end": 544.324
+  },
+  {
+   "word": "be",
+   "start": 544.337,
+   "end": 544.444
+  },
+  {
+   "word": "chosen",
+   "start": 544.457,
+   "end": 544.936
+  },
+  {
+   "word": "Part",
+   "start": 546.476,
+   "end": 546.782
+  },
+  {
+   "word": "five",
+   "start": 546.795,
+   "end": 547.221
+  },
+  {
+   "word": "why",
+   "start": 547.58,
+   "end": 547.686
+  },
+  {
+   "word": "do",
+   "start": 547.699,
+   "end": 547.766
+  },
+  {
+   "word": "we",
+   "start": 547.779,
+   "end": 547.859
+  },
+  {
+   "word": "choose",
+   "start": 547.872,
+   "end": 548.165
+  },
+  {
+   "word": "one",
+   "start": 548.178,
+   "end": 548.457
+  },
+  {
+   "word": "or",
+   "start": 548.697,
+   "end": 548.763
+  },
+  {
+   "word": "the",
+   "start": 548.777,
+   "end": 548.883
+  },
+  {
+   "word": "other",
+   "start": 548.896,
+   "end": 549.282
+  },
+  {
+   "word": "So",
+   "start": 550.338,
+   "end": 550.617
+  },
+  {
+   "word": "where",
+   "start": 550.631,
+   "end": 550.79
+  },
+  {
+   "word": "does",
+   "start": 550.803,
+   "end": 550.936
+  },
+  {
+   "word": "this",
+   "start": 550.95,
+   "end": 551.096
+  },
+  {
+   "word": "preference",
+   "start": 551.109,
+   "end": 551.535
+  },
+  {
+   "word": "come",
+   "start": 551.548,
+   "end": 551.748
+  },
+  {
+   "word": "from",
+   "start": 551.761,
+   "end": 552.053
+  },
+  {
+   "word": "The",
+   "start": 552.442,
+   "end": 552.615
+  },
+  {
+   "word": "most",
+   "start": 552.628,
+   "end": 552.948
+  },
+  {
+   "word": "obvious",
+   "start": 552.974,
+   "end": 553.493
+  },
+  {
+   "word": "answer",
+   "start": 553.506,
+   "end": 553.839
+  },
+  {
+   "word": "is",
+   "start": 553.852,
+   "end": 553.958
+  },
+  {
+   "word": "childhood",
+   "start": 553.972,
+   "end": 554.597
+  },
+  {
+   "word": "Many",
+   "start": 554.982,
+   "end": 555.328
+  },
+  {
+   "word": "people",
+   "start": 555.341,
+   "end": 555.714
+  },
+  {
+   "word": "simply",
+   "start": 555.727,
+   "end": 556.126
+  },
+  {
+   "word": "grow",
+   "start": 556.139,
+   "end": 556.432
+  },
+  {
+   "word": "up",
+   "start": 556.445,
+   "end": 556.591
+  },
+  {
+   "word": "with",
+   "start": 556.605,
+   "end": 556.737
+  },
+  {
+   "word": "one",
+   "start": 556.751,
+   "end": 556.964
+  },
+  {
+   "word": "kind",
+   "start": 556.977,
+   "end": 557.243
+  },
+  {
+   "word": "of",
+   "start": 557.256,
+   "end": 557.349
+  },
+  {
+   "word": "animal",
+   "start": 557.362,
+   "end": 557.788
+  },
+  {
+   "word": "and",
+   "start": 558.067,
+   "end": 558.134
+  },
+  {
+   "word": "that",
+   "start": 558.16,
+   "end": 558.333
+  },
+  {
+   "word": "animal",
+   "start": 558.4,
+   "end": 558.759
+  },
+  {
+   "word": "starts",
+   "start": 558.772,
+   "end": 559.131
+  },
+  {
+   "word": "to",
+   "start": 559.144,
+   "end": 559.237
+  },
+  {
+   "word": "feel",
+   "start": 559.251,
+   "end": 559.53
+  },
+  {
+   "word": "like",
+   "start": 559.543,
+   "end": 559.703
+  },
+  {
+   "word": "home",
+   "start": 559.716,
+   "end": 560.022
+  },
+  {
+   "word": "Lifestyle",
+   "start": 561.064,
+   "end": 561.716
+  },
+  {
+   "word": "matters",
+   "start": 561.729,
+   "end": 562.101
+  },
+  {
+   "word": "too",
+   "start": 562.115,
+   "end": 562.434
+  },
+  {
+   "word": "A",
+   "start": 562.823,
+   "end": 563.009
+  },
+  {
+   "word": "dog",
+   "start": 563.022,
+   "end": 563.301
+  },
+  {
+   "word": "needs",
+   "start": 563.315,
+   "end": 563.554
+  },
+  {
+   "word": "walks",
+   "start": 563.567,
+   "end": 564.126
+  },
+  {
+   "word": "training",
+   "start": 564.285,
+   "end": 564.764
+  },
+  {
+   "word": "and",
+   "start": 564.831,
+   "end": 564.924
+  },
+  {
+   "word": "company",
+   "start": 564.937,
+   "end": 565.309
+  },
+  {
+   "word": "for",
+   "start": 565.323,
+   "end": 565.442
+  },
+  {
+   "word": "much",
+   "start": 565.456,
+   "end": 565.655
+  },
+  {
+   "word": "of",
+   "start": 565.668,
+   "end": 565.735
+  },
+  {
+   "word": "the",
+   "start": 565.748,
+   "end": 565.815
+  },
+  {
+   "word": "day",
+   "start": 565.828,
+   "end": 566.08
+  },
+  {
+   "word": "A",
+   "start": 566.466,
+   "end": 566.666
+  },
+  {
+   "word": "cat",
+   "start": 566.679,
+   "end": 566.985
+  },
+  {
+   "word": "is",
+   "start": 566.998,
+   "end": 567.104
+  },
+  {
+   "word": "easier",
+   "start": 567.118,
+   "end": 567.53
+  },
+  {
+   "word": "for",
+   "start": 567.543,
+   "end": 567.703
+  },
+  {
+   "word": "people",
+   "start": 567.716,
+   "end": 568.102
+  },
+  {
+   "word": "with",
+   "start": 568.115,
+   "end": 568.248
+  },
+  {
+   "word": "small",
+   "start": 568.261,
+   "end": 568.62
+  },
+  {
+   "word": "apartments",
+   "start": 568.634,
+   "end": 569.272
+  },
+  {
+   "word": "long",
+   "start": 569.578,
+   "end": 569.91
+  },
+  {
+   "word": "work",
+   "start": 569.924,
+   "end": 570.15
+  },
+  {
+   "word": "hours",
+   "start": 570.163,
+   "end": 570.642
+  },
+  {
+   "word": "or",
+   "start": 570.841,
+   "end": 570.961
+  },
+  {
+   "word": "busy",
+   "start": 570.974,
+   "end": 571.28
+  },
+  {
+   "word": "schedules",
+   "start": 571.293,
+   "end": 571.971
+  },
+  {
+   "word": "But",
+   "start": 573.014,
+   "end": 573.213
+  },
+  {
+   "word": "here's",
+   "start": 573.227,
+   "end": 573.44
+  },
+  {
+   "word": "the",
+   "start": 573.453,
+   "end": 573.546
+  },
+  {
+   "word": "surprising",
+   "start": 573.559,
+   "end": 574.144
+  },
+  {
+   "word": "part",
+   "start": 574.158,
+   "end": 574.53
+  },
+  {
+   "word": "In 2019",
+   "start": 574.919,
+   "end": 576.382
+  },
+  {
+   "word": "researchers",
+   "start": 576.701,
+   "end": 577.312
+  },
+  {
+   "word": "in",
+   "start": 577.326,
+   "end": 577.419
+  },
+  {
+   "word": "Sweden",
+   "start": 577.432,
+   "end": 578.03
+  },
+  {
+   "word": "and",
+   "start": 578.217,
+   "end": 578.323
+  },
+  {
+   "word": "the",
+   "start": 578.336,
+   "end": 578.403
+  },
+  {
+   "word": "United",
+   "start": 578.416,
+   "end": 578.895
+  },
+  {
+   "word": "Kingdom",
+   "start": 578.908,
+   "end": 579.28
+  },
+  {
+   "word": "studied",
+   "start": 579.294,
+   "end": 579.666
+  },
+  {
+   "word": "more",
+   "start": 579.679,
+   "end": 579.945
+  },
+  {
+   "word": "than",
+   "start": 579.959,
+   "end": 580.105
+  },
+  {
+   "word": "thirty",
+   "start": 580.118,
+   "end": 580.517
+  },
+  {
+   "word": "five",
+   "start": 580.531,
+   "end": 580.876
+  },
+  {
+   "word": "thousand",
+   "start": 580.89,
+   "end": 581.315
+  },
+  {
+   "word": "pairs",
+   "start": 581.328,
+   "end": 581.608
+  },
+  {
+   "word": "of",
+   "start": 581.621,
+   "end": 581.714
+  },
+  {
+   "word": "twins",
+   "start": 581.727,
+   "end": 582.272
+  },
+  {
+   "word": "Identical",
+   "start": 583.308,
+   "end": 583.893
+  },
+  {
+   "word": "twins",
+   "start": 583.906,
+   "end": 584.226
+  },
+  {
+   "word": "share",
+   "start": 584.239,
+   "end": 584.558
+  },
+  {
+   "word": "all",
+   "start": 584.585,
+   "end": 584.757
+  },
+  {
+   "word": "of",
+   "start": 584.771,
+   "end": 584.837
+  },
+  {
+   "word": "their",
+   "start": 584.851,
+   "end": 584.983
+  },
+  {
+   "word": "genes",
+   "start": 584.997,
+   "end": 585.582
+  },
+  {
+   "word": "Non",
+   "start": 585.971,
+   "end": 586.237
+  },
+  {
+   "word": "identical",
+   "start": 586.25,
+   "end": 586.782
+  },
+  {
+   "word": "twins",
+   "start": 586.795,
+   "end": 587.128
+  },
+  {
+   "word": "share",
+   "start": 587.141,
+   "end": 587.394
+  },
+  {
+   "word": "about",
+   "start": 587.407,
+   "end": 587.606
+  },
+  {
+   "word": "half",
+   "start": 587.62,
+   "end": 588.059
+  },
+  {
+   "word": "If",
+   "start": 588.444,
+   "end": 588.644
+  },
+  {
+   "word": "identical",
+   "start": 588.657,
+   "end": 589.162
+  },
+  {
+   "word": "twins",
+   "start": 589.176,
+   "end": 589.561
+  },
+  {
+   "word": "are",
+   "start": 589.575,
+   "end": 589.668
+  },
+  {
+   "word": "more",
+   "start": 589.681,
+   "end": 589.907
+  },
+  {
+   "word": "similar",
+   "start": 589.92,
+   "end": 590.372
+  },
+  {
+   "word": "in",
+   "start": 590.386,
+   "end": 590.479
+  },
+  {
+   "word": "their",
+   "start": 590.492,
+   "end": 590.625
+  },
+  {
+   "word": "choices",
+   "start": 590.638,
+   "end": 591.277
+  },
+  {
+   "word": "that",
+   "start": 591.45,
+   "end": 591.609
+  },
+  {
+   "word": "suggests",
+   "start": 591.622,
+   "end": 592.101
+  },
+  {
+   "word": "genes",
+   "start": 592.114,
+   "end": 592.447
+  },
+  {
+   "word": "play",
+   "start": 592.46,
+   "end": 592.686
+  },
+  {
+   "word": "a",
+   "start": 592.7,
+   "end": 592.739
+  },
+  {
+   "word": "role",
+   "start": 592.753,
+   "end": 593.125
+  },
+  {
+   "word": "And",
+   "start": 594.178,
+   "end": 594.364
+  },
+  {
+   "word": "that's",
+   "start": 594.377,
+   "end": 594.537
+  },
+  {
+   "word": "exactly",
+   "start": 594.55,
+   "end": 595.135
+  },
+  {
+   "word": "what",
+   "start": 595.149,
+   "end": 595.282
+  },
+  {
+   "word": "they",
+   "start": 595.295,
+   "end": 595.401
+  },
+  {
+   "word": "found",
+   "start": 595.415,
+   "end": 595.907
+  },
+  {
+   "word": "Identical",
+   "start": 596.296,
+   "end": 596.881
+  },
+  {
+   "word": "twins",
+   "start": 596.894,
+   "end": 597.28
+  },
+  {
+   "word": "were",
+   "start": 597.293,
+   "end": 597.426
+  },
+  {
+   "word": "much",
+   "start": 597.439,
+   "end": 597.772
+  },
+  {
+   "word": "more",
+   "start": 597.785,
+   "end": 598.011
+  },
+  {
+   "word": "likely",
+   "start": 598.024,
+   "end": 598.397
+  },
+  {
+   "word": "to",
+   "start": 598.41,
+   "end": 598.49
+  },
+  {
+   "word": "match",
+   "start": 598.503,
+   "end": 598.889
+  },
+  {
+   "word": "in",
+   "start": 598.902,
+   "end": 598.982
+  },
+  {
+   "word": "whether",
+   "start": 598.995,
+   "end": 599.261
+  },
+  {
+   "word": "they",
+   "start": 599.274,
+   "end": 599.434
+  },
+  {
+   "word": "owned",
+   "start": 599.447,
+   "end": 599.567
+  },
+  {
+   "word": "a",
+   "start": 599.58,
+   "end": 599.633
+  },
+  {
+   "word": "dog",
+   "start": 599.647,
+   "end": 600.059
+  },
+  {
+   "word": "The",
+   "start": 600.445,
+   "end": 600.644
+  },
+  {
+   "word": "researchers",
+   "start": 600.657,
+   "end": 601.402
+  },
+  {
+   "word": "estimated",
+   "start": 601.415,
+   "end": 601.96
+  },
+  {
+   "word": "that",
+   "start": 601.974,
+   "end": 602.093
+  },
+  {
+   "word": "genetics",
+   "start": 602.107,
+   "end": 602.639
+  },
+  {
+   "word": "explained",
+   "start": 602.652,
+   "end": 603.184
+  },
+  {
+   "word": "about",
+   "start": 603.197,
+   "end": 603.437
+  },
+  {
+   "word": "half",
+   "start": 603.45,
+   "end": 603.769
+  },
+  {
+   "word": "of",
+   "start": 603.782,
+   "end": 603.849
+  },
+  {
+   "word": "the",
+   "start": 603.862,
+   "end": 603.955
+  },
+  {
+   "word": "differences",
+   "start": 603.968,
+   "end": 604.5
+  },
+  {
+   "word": "in",
+   "start": 604.514,
+   "end": 604.647
+  },
+  {
+   "word": "dog",
+   "start": 604.66,
+   "end": 605.019
+  },
+  {
+   "word": "ownership",
+   "start": 605.032,
+   "end": 605.564
+  },
+  {
+   "word": "That",
+   "start": 606.608,
+   "end": 606.807
+  },
+  {
+   "word": "doesn't",
+   "start": 606.821,
+   "end": 607.06
+  },
+  {
+   "word": "mean",
+   "start": 607.073,
+   "end": 607.273
+  },
+  {
+   "word": "there's",
+   "start": 607.286,
+   "end": 607.486
+  },
+  {
+   "word": "a",
+   "start": 607.499,
+   "end": 607.565
+  },
+  {
+   "word": "dog",
+   "start": 607.579,
+   "end": 607.964
+  },
+  {
+   "word": "gene",
+   "start": 607.978,
+   "end": 608.337
+  },
+  {
+   "word": "It",
+   "start": 608.726,
+   "end": 608.898
+  },
+  {
+   "word": "probably",
+   "start": 608.912,
+   "end": 609.404
+  },
+  {
+   "word": "means",
+   "start": 609.417,
+   "end": 609.749
+  },
+  {
+   "word": "that",
+   "start": 609.763,
+   "end": 609.909
+  },
+  {
+   "word": "genes",
+   "start": 609.922,
+   "end": 610.255
+  },
+  {
+   "word": "shape",
+   "start": 610.268,
+   "end": 610.561
+  },
+  {
+   "word": "things",
+   "start": 610.574,
+   "end": 610.866
+  },
+  {
+   "word": "like",
+   "start": 610.88,
+   "end": 611.039
+  },
+  {
+   "word": "energy",
+   "start": 611.159,
+   "end": 611.585
+  },
+  {
+   "word": "sociability",
+   "start": 611.877,
+   "end": 612.635
+  },
+  {
+   "word": "and",
+   "start": 612.914,
+   "end": 613.034
+  },
+  {
+   "word": "sensitivity",
+   "start": 613.047,
+   "end": 613.845
+  },
+  {
+   "word": "and",
+   "start": 614.178,
+   "end": 614.284
+  },
+  {
+   "word": "those",
+   "start": 614.297,
+   "end": 614.497
+  },
+  {
+   "word": "traits",
+   "start": 614.51,
+   "end": 614.882
+  },
+  {
+   "word": "nudge",
+   "start": 614.896,
+   "end": 615.215
+  },
+  {
+   "word": "us",
+   "start": 615.228,
+   "end": 615.361
+  },
+  {
+   "word": "toward",
+   "start": 615.375,
+   "end": 615.667
+  },
+  {
+   "word": "one",
+   "start": 615.694,
+   "end": 615.893
+  },
+  {
+   "word": "kind",
+   "start": 615.906,
+   "end": 616.146
+  },
+  {
+   "word": "of",
+   "start": 616.159,
+   "end": 616.239
+  },
+  {
+   "word": "companion",
+   "start": 616.252,
+   "end": 616.864
+  },
+  {
+   "word": "And",
+   "start": 617.91,
+   "end": 618.109
+  },
+  {
+   "word": "of",
+   "start": 618.123,
+   "end": 618.216
+  },
+  {
+   "word": "course",
+   "start": 618.229,
+   "end": 618.761
+  },
+  {
+   "word": "many",
+   "start": 618.867,
+   "end": 619.187
+  },
+  {
+   "word": "people",
+   "start": 619.2,
+   "end": 619.532
+  },
+  {
+   "word": "are",
+   "start": 619.546,
+   "end": 619.652
+  },
+  {
+   "word": "both",
+   "start": 619.665,
+   "end": 620.144
+  },
+  {
+   "word": "In",
+   "start": 620.533,
+   "end": 620.719
+  },
+  {
+   "word": "Gosling's",
+   "start": 620.732,
+   "end": 621.278
+  },
+  {
+   "word": "study",
+   "start": 621.291,
+   "end": 621.703
+  },
+  {
+   "word": "about",
+   "start": 621.929,
+   "end": 622.169
+  },
+  {
+   "word": "fifteen",
+   "start": 622.182,
+   "end": 622.687
+  },
+  {
+   "word": "percent",
+   "start": 622.7,
+   "end": 623.073
+  },
+  {
+   "word": "of",
+   "start": 623.086,
+   "end": 623.166
+  },
+  {
+   "word": "people",
+   "start": 623.179,
+   "end": 623.551
+  },
+  {
+   "word": "said",
+   "start": 623.565,
+   "end": 623.817
+  },
+  {
+   "word": "they",
+   "start": 623.831,
+   "end": 623.95
+  },
+  {
+   "word": "loved",
+   "start": 623.964,
+   "end": 624.336
+  },
+  {
+   "word": "cats",
+   "start": 624.349,
+   "end": 624.762
+  },
+  {
+   "word": "and",
+   "start": 624.775,
+   "end": 624.881
+  },
+  {
+   "word": "dogs",
+   "start": 624.895,
+   "end": 625.307
+  },
+  {
+   "word": "equally",
+   "start": 625.32,
+   "end": 625.786
+  },
+  {
+   "word": "Part",
+   "start": 627.336,
+   "end": 627.655
+  },
+  {
+   "word": "six",
+   "start": 627.668,
+   "end": 628.174
+  },
+  {
+   "word": "your",
+   "start": 628.546,
+   "end": 628.652
+  },
+  {
+   "word": "pet",
+   "start": 628.666,
+   "end": 628.879
+  },
+  {
+   "word": "is",
+   "start": 628.905,
+   "end": 628.985
+  },
+  {
+   "word": "becoming",
+   "start": 628.998,
+   "end": 629.41
+  },
+  {
+   "word": "more",
+   "start": 629.424,
+   "end": 629.61
+  },
+  {
+   "word": "like",
+   "start": 629.623,
+   "end": 629.823
+  },
+  {
+   "word": "you",
+   "start": 629.836,
+   "end": 630.049
+  },
+  {
+   "word": "Here's",
+   "start": 631.102,
+   "end": 631.395
+  },
+  {
+   "word": "where",
+   "start": 631.408,
+   "end": 631.554
+  },
+  {
+   "word": "it",
+   "start": 631.567,
+   "end": 631.634
+  },
+  {
+   "word": "gets",
+   "start": 631.647,
+   "end": 631.847
+  },
+  {
+   "word": "a",
+   "start": 631.86,
+   "end": 631.913
+  },
+  {
+   "word": "little",
+   "start": 631.926,
+   "end": 632.192
+  },
+  {
+   "word": "strange",
+   "start": 632.206,
+   "end": 632.844
+  },
+  {
+   "word": "It's",
+   "start": 633.233,
+   "end": 633.472
+  },
+  {
+   "word": "not",
+   "start": 633.485,
+   "end": 633.685
+  },
+  {
+   "word": "just",
+   "start": 633.698,
+   "end": 633.884
+  },
+  {
+   "word": "that",
+   "start": 633.898,
+   "end": 633.991
+  },
+  {
+   "word": "we",
+   "start": 634.004,
+   "end": 634.097
+  },
+  {
+   "word": "choose",
+   "start": 634.11,
+   "end": 634.456
+  },
+  {
+   "word": "pets",
+   "start": 634.47,
+   "end": 634.722
+  },
+  {
+   "word": "that",
+   "start": 634.735,
+   "end": 634.882
+  },
+  {
+   "word": "match",
+   "start": 634.895,
+   "end": 635.228
+  },
+  {
+   "word": "us",
+   "start": 635.241,
+   "end": 635.547
+  },
+  {
+   "word": "Over",
+   "start": 635.932,
+   "end": 636.251
+  },
+  {
+   "word": "time",
+   "start": 636.265,
+   "end": 636.65
+  },
+  {
+   "word": "our",
+   "start": 636.956,
+   "end": 637.049
+  },
+  {
+   "word": "pets",
+   "start": 637.063,
+   "end": 637.302
+  },
+  {
+   "word": "may",
+   "start": 637.315,
+   "end": 637.462
+  },
+  {
+   "word": "start",
+   "start": 637.475,
+   "end": 637.807
+  },
+  {
+   "word": "to",
+   "start": 637.821,
+   "end": 637.9
+  },
+  {
+   "word": "reflect",
+   "start": 637.914,
+   "end": 638.366
+  },
+  {
+   "word": "us",
+   "start": 638.379,
+   "end": 638.698
+  },
+  {
+   "word": "In 2019",
+   "start": 639.74,
+   "end": 641.176
+  },
+  {
+   "word": "researchers",
+   "start": 641.509,
+   "end": 642.12
+  },
+  {
+   "word": "in",
+   "start": 642.134,
+   "end": 642.227
+  },
+  {
+   "word": "Sweden",
+   "start": 642.24,
+   "end": 642.759
+  },
+  {
+   "word": "measured",
+   "start": 642.772,
+   "end": 643.158
+  },
+  {
+   "word": "stress",
+   "start": 643.171,
+   "end": 643.543
+  },
+  {
+   "word": "hormones",
+   "start": 643.556,
+   "end": 644.035
+  },
+  {
+   "word": "in",
+   "start": 644.048,
+   "end": 644.115
+  },
+  {
+   "word": "the",
+   "start": 644.128,
+   "end": 644.181
+  },
+  {
+   "word": "hair",
+   "start": 644.195,
+   "end": 644.447
+  },
+  {
+   "word": "of",
+   "start": 644.461,
+   "end": 644.594
+  },
+  {
+   "word": "dogs",
+   "start": 644.607,
+   "end": 645.126
+  },
+  {
+   "word": "and",
+   "start": 645.152,
+   "end": 645.272
+  },
+  {
+   "word": "their",
+   "start": 645.285,
+   "end": 645.485
+  },
+  {
+   "word": "owners",
+   "start": 645.498,
+   "end": 645.884
+  },
+  {
+   "word": "over",
+   "start": 645.897,
+   "end": 646.083
+  },
+  {
+   "word": "several",
+   "start": 646.096,
+   "end": 646.482
+  },
+  {
+   "word": "months",
+   "start": 646.495,
+   "end": 646.987
+  },
+  {
+   "word": "The",
+   "start": 647.376,
+   "end": 647.589
+  },
+  {
+   "word": "stress",
+   "start": 647.602,
+   "end": 648.001
+  },
+  {
+   "word": "levels",
+   "start": 648.014,
+   "end": 648.36
+  },
+  {
+   "word": "of",
+   "start": 648.373,
+   "end": 648.493
+  },
+  {
+   "word": "dogs",
+   "start": 648.506,
+   "end": 648.985
+  },
+  {
+   "word": "and",
+   "start": 648.998,
+   "end": 649.131
+  },
+  {
+   "word": "owners",
+   "start": 649.145,
+   "end": 649.53
+  },
+  {
+   "word": "moved",
+   "start": 649.544,
+   "end": 649.903
+  },
+  {
+   "word": "together",
+   "start": 649.916,
+   "end": 650.408
+  },
+  {
+   "word": "When",
+   "start": 650.794,
+   "end": 650.993
+  },
+  {
+   "word": "the",
+   "start": 651.006,
+   "end": 651.126
+  },
+  {
+   "word": "owner",
+   "start": 651.139,
+   "end": 651.432
+  },
+  {
+   "word": "was",
+   "start": 651.445,
+   "end": 651.578
+  },
+  {
+   "word": "more",
+   "start": 651.592,
+   "end": 651.804
+  },
+  {
+   "word": "stressed",
+   "start": 651.818,
+   "end": 652.416
+  },
+  {
+   "word": "the",
+   "start": 652.549,
+   "end": 652.642
+  },
+  {
+   "word": "dog",
+   "start": 652.655,
+   "end": 652.961
+  },
+  {
+   "word": "was",
+   "start": 652.975,
+   "end": 653.134
+  },
+  {
+   "word": "too",
+   "start": 653.147,
+   "end": 653.467
+  },
+  {
+   "word": "And",
+   "start": 654.522,
+   "end": 654.708
+  },
+  {
+   "word": "the",
+   "start": 654.721,
+   "end": 654.801
+  },
+  {
+   "word": "direction",
+   "start": 654.815,
+   "end": 655.293
+  },
+  {
+   "word": "mattered",
+   "start": 655.307,
+   "end": 655.732
+  },
+  {
+   "word": "It",
+   "start": 656.121,
+   "end": 656.334
+  },
+  {
+   "word": "looked",
+   "start": 656.347,
+   "end": 656.546
+  },
+  {
+   "word": "like",
+   "start": 656.56,
+   "end": 656.693
+  },
+  {
+   "word": "the",
+   "start": 656.706,
+   "end": 656.839
+  },
+  {
+   "word": "owners",
+   "start": 656.866,
+   "end": 657.265
+  },
+  {
+   "word": "were",
+   "start": 657.278,
+   "end": 657.397
+  },
+  {
+   "word": "influencing",
+   "start": 657.411,
+   "end": 658.129
+  },
+  {
+   "word": "the",
+   "start": 658.142,
+   "end": 658.235
+  },
+  {
+   "word": "dogs",
+   "start": 658.249,
+   "end": 658.794
+  },
+  {
+   "word": "not",
+   "start": 658.953,
+   "end": 659.166
+  },
+  {
+   "word": "the",
+   "start": 659.179,
+   "end": 659.273
+  },
+  {
+   "word": "other",
+   "start": 659.286,
+   "end": 659.538
+  },
+  {
+   "word": "way",
+   "start": 659.552,
+   "end": 659.698
+  },
+  {
+   "word": "around",
+   "start": 659.711,
+   "end": 660.19
+  },
+  {
+   "word": "Dogs",
+   "start": 660.576,
+   "end": 660.988
+  },
+  {
+   "word": "seem",
+   "start": 661.001,
+   "end": 661.187
+  },
+  {
+   "word": "to",
+   "start": 661.201,
+   "end": 661.254
+  },
+  {
+   "word": "pick",
+   "start": 661.267,
+   "end": 661.48
+  },
+  {
+   "word": "up",
+   "start": 661.493,
+   "end": 661.613
+  },
+  {
+   "word": "on",
+   "start": 661.626,
+   "end": 661.746
+  },
+  {
+   "word": "our",
+   "start": 661.759,
+   "end": 661.852
+  },
+  {
+   "word": "moods",
+   "start": 661.866,
+   "end": 662.331
+  },
+  {
+   "word": "day",
+   "start": 662.504,
+   "end": 662.677
+  },
+  {
+   "word": "after",
+   "start": 662.69,
+   "end": 662.969
+  },
+  {
+   "word": "day",
+   "start": 662.983,
+   "end": 663.222
+  },
+  {
+   "word": "Cats",
+   "start": 664.264,
+   "end": 664.583
+  },
+  {
+   "word": "are",
+   "start": 664.596,
+   "end": 664.69
+  },
+  {
+   "word": "affected",
+   "start": 664.703,
+   "end": 665.155
+  },
+  {
+   "word": "too",
+   "start": 665.168,
+   "end": 665.514
+  },
+  {
+   "word": "In 2019",
+   "start": 665.903,
+   "end": 667.286
+  },
+  {
+   "word": "a",
+   "start": 667.618,
+   "end": 667.658
+  },
+  {
+   "word": "team",
+   "start": 667.671,
+   "end": 667.898
+  },
+  {
+   "word": "at",
+   "start": 667.911,
+   "end": 668.004
+  },
+  {
+   "word": "Nottingham",
+   "start": 668.017,
+   "end": 668.469
+  },
+  {
+   "word": "Trent",
+   "start": 668.483,
+   "end": 668.788
+  },
+  {
+   "word": "University",
+   "start": 668.802,
+   "end": 669.413
+  },
+  {
+   "word": "surveyed",
+   "start": 669.427,
+   "end": 669.905
+  },
+  {
+   "word": "more",
+   "start": 669.919,
+   "end": 670.211
+  },
+  {
+   "word": "than",
+   "start": 670.225,
+   "end": 670.384
+  },
+  {
+   "word": "three",
+   "start": 670.397,
+   "end": 670.73
+  },
+  {
+   "word": "thousand",
+   "start": 670.743,
+   "end": 671.195
+  },
+  {
+   "word": "cat",
+   "start": 671.209,
+   "end": 671.461
+  },
+  {
+   "word": "owners",
+   "start": 671.475,
+   "end": 671.834
+  },
+  {
+   "word": "about",
+   "start": 671.847,
+   "end": 672.086
+  },
+  {
+   "word": "their",
+   "start": 672.1,
+   "end": 672.286
+  },
+  {
+   "word": "own",
+   "start": 672.312,
+   "end": 672.485
+  },
+  {
+   "word": "personality",
+   "start": 672.499,
+   "end": 673.35
+  },
+  {
+   "word": "and",
+   "start": 673.509,
+   "end": 673.616
+  },
+  {
+   "word": "their",
+   "start": 673.629,
+   "end": 673.775
+  },
+  {
+   "word": "cat's",
+   "start": 673.788,
+   "end": 674.094
+  },
+  {
+   "word": "health",
+   "start": 674.108,
+   "end": 674.413
+  },
+  {
+   "word": "and",
+   "start": 674.427,
+   "end": 674.546
+  },
+  {
+   "word": "behavior",
+   "start": 674.56,
+   "end": 675.158
+  },
+  {
+   "word": "Owners",
+   "start": 676.214,
+   "end": 676.64
+  },
+  {
+   "word": "who",
+   "start": 676.653,
+   "end": 676.759
+  },
+  {
+   "word": "scored",
+   "start": 676.772,
+   "end": 677.132
+  },
+  {
+   "word": "higher",
+   "start": 677.145,
+   "end": 677.61
+  },
+  {
+   "word": "on",
+   "start": 677.624,
+   "end": 677.73
+  },
+  {
+   "word": "neuroticism",
+   "start": 677.743,
+   "end": 678.475
+  },
+  {
+   "word": "were",
+   "start": 678.541,
+   "end": 678.701
+  },
+  {
+   "word": "more",
+   "start": 678.714,
+   "end": 678.993
+  },
+  {
+   "word": "likely",
+   "start": 679.007,
+   "end": 679.379
+  },
+  {
+   "word": "to",
+   "start": 679.392,
+   "end": 679.472
+  },
+  {
+   "word": "have",
+   "start": 679.485,
+   "end": 679.765
+  },
+  {
+   "word": "cats",
+   "start": 679.778,
+   "end": 680.163
+  },
+  {
+   "word": "with",
+   "start": 680.177,
+   "end": 680.31
+  },
+  {
+   "word": "behavior",
+   "start": 680.323,
+   "end": 680.775
+  },
+  {
+   "word": "problems",
+   "start": 680.788,
+   "end": 681.387
+  },
+  {
+   "word": "more",
+   "start": 681.52,
+   "end": 681.799
+  },
+  {
+   "word": "anxious",
+   "start": 681.812,
+   "end": 682.371
+  },
+  {
+   "word": "or",
+   "start": 682.397,
+   "end": 682.557
+  },
+  {
+   "word": "aggressive",
+   "start": 682.57,
+   "end": 683.049
+  },
+  {
+   "word": "behavior",
+   "start": 683.062,
+   "end": 683.701
+  },
+  {
+   "word": "more",
+   "start": 684.007,
+   "end": 684.179
+  },
+  {
+   "word": "stress",
+   "start": 684.193,
+   "end": 684.565
+  },
+  {
+   "word": "related",
+   "start": 684.578,
+   "end": 685.03
+  },
+  {
+   "word": "illness",
+   "start": 685.044,
+   "end": 685.536
+  },
+  {
+   "word": "and",
+   "start": 685.802,
+   "end": 685.935
+  },
+  {
+   "word": "even",
+   "start": 685.961,
+   "end": 686.227
+  },
+  {
+   "word": "weight",
+   "start": 686.241,
+   "end": 686.453
+  },
+  {
+   "word": "problems",
+   "start": 686.467,
+   "end": 687.065
+  },
+  {
+   "word": "Owners",
+   "start": 688.116,
+   "end": 688.542
+  },
+  {
+   "word": "who",
+   "start": 688.555,
+   "end": 688.635
+  },
+  {
+   "word": "were",
+   "start": 688.648,
+   "end": 688.754
+  },
+  {
+   "word": "more",
+   "start": 688.768,
+   "end": 688.98
+  },
+  {
+   "word": "conscientious",
+   "start": 688.994,
+   "end": 689.858
+  },
+  {
+   "word": "and",
+   "start": 689.871,
+   "end": 690.057
+  },
+  {
+   "word": "agreeable",
+   "start": 690.071,
+   "end": 690.616
+  },
+  {
+   "word": "tended",
+   "start": 690.643,
+   "end": 690.948
+  },
+  {
+   "word": "to",
+   "start": 690.962,
+   "end": 691.028
+  },
+  {
+   "word": "have",
+   "start": 691.042,
+   "end": 691.254
+  },
+  {
+   "word": "calmer",
+   "start": 691.268,
+   "end": 691.706
+  },
+  {
+   "word": "happier",
+   "start": 692.092,
+   "end": 692.464
+  },
+  {
+   "word": "cats",
+   "start": 692.478,
+   "end": 692.996
+  },
+  {
+   "word": "The",
+   "start": 693.385,
+   "end": 693.571
+  },
+  {
+   "word": "researchers",
+   "start": 693.585,
+   "end": 694.276
+  },
+  {
+   "word": "compared",
+   "start": 694.289,
+   "end": 694.728
+  },
+  {
+   "word": "it",
+   "start": 694.742,
+   "end": 694.808
+  },
+  {
+   "word": "to",
+   "start": 694.821,
+   "end": 694.901
+  },
+  {
+   "word": "parenting",
+   "start": 694.914,
+   "end": 695.486
+  },
+  {
+   "word": "The",
+   "start": 695.872,
+   "end": 696.071
+  },
+  {
+   "word": "way",
+   "start": 696.085,
+   "end": 696.271
+  },
+  {
+   "word": "we",
+   "start": 696.284,
+   "end": 696.43
+  },
+  {
+   "word": "behave",
+   "start": 696.444,
+   "end": 696.829
+  },
+  {
+   "word": "shapes",
+   "start": 696.843,
+   "end": 697.175
+  },
+  {
+   "word": "the",
+   "start": 697.188,
+   "end": 697.295
+  },
+  {
+   "word": "animals",
+   "start": 697.308,
+   "end": 697.773
+  },
+  {
+   "word": "that",
+   "start": 697.787,
+   "end": 697.946
+  },
+  {
+   "word": "live",
+   "start": 697.96,
+   "end": 698.172
+  },
+  {
+   "word": "with",
+   "start": 698.186,
+   "end": 698.345
+  },
+  {
+   "word": "us",
+   "start": 698.359,
+   "end": 698.638
+  },
+  {
+   "word": "Other",
+   "start": 699.682,
+   "end": 700.014
+  },
+  {
+   "word": "research",
+   "start": 700.028,
+   "end": 700.44
+  },
+  {
+   "word": "suggests",
+   "start": 700.453,
+   "end": 700.959
+  },
+  {
+   "word": "that",
+   "start": 700.972,
+   "end": 701.131
+  },
+  {
+   "word": "dogs",
+   "start": 701.145,
+   "end": 701.584
+  },
+  {
+   "word": "can",
+   "start": 701.597,
+   "end": 701.73
+  },
+  {
+   "word": "even",
+   "start": 701.743,
+   "end": 701.969
+  },
+  {
+   "word": "develop",
+   "start": 701.983,
+   "end": 702.461
+  },
+  {
+   "word": "personalities",
+   "start": 702.475,
+   "end": 703.299
+  },
+  {
+   "word": "that",
+   "start": 703.312,
+   "end": 703.472
+  },
+  {
+   "word": "resemble",
+   "start": 703.485,
+   "end": 703.951
+  },
+  {
+   "word": "their",
+   "start": 703.964,
+   "end": 704.123
+  },
+  {
+   "word": "owners",
+   "start": 704.137,
+   "end": 704.602
+  },
+  {
+   "word": "Calm",
+   "start": 704.991,
+   "end": 705.337
+  },
+  {
+   "word": "owners",
+   "start": 705.35,
+   "end": 705.696
+  },
+  {
+   "word": "often",
+   "start": 705.709,
+   "end": 706.095
+  },
+  {
+   "word": "have",
+   "start": 706.108,
+   "end": 706.268
+  },
+  {
+   "word": "calmer",
+   "start": 706.281,
+   "end": 706.6
+  },
+  {
+   "word": "dogs",
+   "start": 706.613,
+   "end": 707.092
+  },
+  {
+   "word": "Energetic",
+   "start": 707.478,
+   "end": 708.05
+  },
+  {
+   "word": "owners",
+   "start": 708.063,
+   "end": 708.488
+  },
+  {
+   "word": "often",
+   "start": 708.502,
+   "end": 708.887
+  },
+  {
+   "word": "have",
+   "start": 708.901,
+   "end": 709.087
+  },
+  {
+   "word": "more",
+   "start": 709.1,
+   "end": 709.393
+  },
+  {
+   "word": "energetic",
+   "start": 709.406,
+   "end": 709.845
+  },
+  {
+   "word": "dogs",
+   "start": 709.858,
+   "end": 710.39
+  },
+  {
+   "word": "So",
+   "start": 711.44,
+   "end": 711.706
+  },
+  {
+   "word": "if",
+   "start": 711.719,
+   "end": 711.786
+  },
+  {
+   "word": "you've",
+   "start": 711.799,
+   "end": 711.932
+  },
+  {
+   "word": "ever",
+   "start": 711.945,
+   "end": 712.131
+  },
+  {
+   "word": "thought",
+   "start": 712.145,
+   "end": 712.371
+  },
+  {
+   "word": "your",
+   "start": 712.384,
+   "end": 712.477
+  },
+  {
+   "word": "pet",
+   "start": 712.491,
+   "end": 712.73
+  },
+  {
+   "word": "is",
+   "start": 712.743,
+   "end": 712.81
+  },
+  {
+   "word": "just",
+   "start": 712.823,
+   "end": 713.076
+  },
+  {
+   "word": "like",
+   "start": 713.089,
+   "end": 713.262
+  },
+  {
+   "word": "you",
+   "start": 713.275,
+   "end": 713.421
+  },
+  {
+   "word": "you",
+   "start": 713.794,
+   "end": 713.86
+  },
+  {
+   "word": "might",
+   "start": 713.873,
+   "end": 714.1
+  },
+  {
+   "word": "be",
+   "start": 714.113,
+   "end": 714.246
+  },
+  {
+   "word": "right",
+   "start": 714.259,
+   "end": 714.631
+  },
+  {
+   "word": "And",
+   "start": 715.02,
+   "end": 715.22
+  },
+  {
+   "word": "it",
+   "start": 715.233,
+   "end": 715.313
+  },
+  {
+   "word": "means",
+   "start": 715.326,
+   "end": 715.566
+  },
+  {
+   "word": "that",
+   "start": 715.579,
+   "end": 715.685
+  },
+  {
+   "word": "taking",
+   "start": 715.698,
+   "end": 716.071
+  },
+  {
+   "word": "care",
+   "start": 716.084,
+   "end": 716.337
+  },
+  {
+   "word": "of",
+   "start": 716.35,
+   "end": 716.43
+  },
+  {
+   "word": "your",
+   "start": 716.443,
+   "end": 716.603
+  },
+  {
+   "word": "own",
+   "start": 716.616,
+   "end": 716.776
+  },
+  {
+   "word": "stress",
+   "start": 716.789,
+   "end": 717.268
+  },
+  {
+   "word": "is",
+   "start": 717.321,
+   "end": 717.454
+  },
+  {
+   "word": "also",
+   "start": 717.467,
+   "end": 717.853
+  },
+  {
+   "word": "a",
+   "start": 717.866,
+   "end": 717.933
+  },
+  {
+   "word": "way",
+   "start": 717.946,
+   "end": 718.105
+  },
+  {
+   "word": "of",
+   "start": 718.119,
+   "end": 718.198
+  },
+  {
+   "word": "taking",
+   "start": 718.212,
+   "end": 718.558
+  },
+  {
+   "word": "care",
+   "start": 718.571,
+   "end": 718.823
+  },
+  {
+   "word": "of",
+   "start": 718.837,
+   "end": 718.917
+  },
+  {
+   "word": "them",
+   "start": 718.93,
+   "end": 719.116
+  },
+  {
+   "word": "Even",
+   "start": 720.174,
+   "end": 720.48
+  },
+  {
+   "word": "Sigmund",
+   "start": 720.493,
+   "end": 720.919
+  },
+  {
+   "word": "Freud",
+   "start": 720.932,
+   "end": 721.318
+  },
+  {
+   "word": "noticed",
+   "start": 721.331,
+   "end": 721.73
+  },
+  {
+   "word": "this",
+   "start": 721.743,
+   "end": 722.155
+  },
+  {
+   "word": "He",
+   "start": 722.544,
+   "end": 722.757
+  },
+  {
+   "word": "often",
+   "start": 722.77,
+   "end": 723.089
+  },
+  {
+   "word": "had",
+   "start": 723.103,
+   "end": 723.249
+  },
+  {
+   "word": "his",
+   "start": 723.262,
+   "end": 723.382
+  },
+  {
+   "word": "dog",
+   "start": 723.395,
+   "end": 723.847
+  },
+  {
+   "word": "a",
+   "start": 724.113,
+   "end": 724.127
+  },
+  {
+   "word": "chow",
+   "start": 724.14,
+   "end": 724.432
+  },
+  {
+   "word": "chow",
+   "start": 724.446,
+   "end": 724.659
+  },
+  {
+   "word": "named",
+   "start": 724.672,
+   "end": 724.978
+  },
+  {
+   "word": "Jofi",
+   "start": 724.991,
+   "end": 725.576
+  },
+  {
+   "word": "in",
+   "start": 725.709,
+   "end": 725.789
+  },
+  {
+   "word": "the",
+   "start": 725.802,
+   "end": 725.922
+  },
+  {
+   "word": "room",
+   "start": 725.935,
+   "end": 726.175
+  },
+  {
+   "word": "during",
+   "start": 726.188,
+   "end": 726.427
+  },
+  {
+   "word": "therapy",
+   "start": 726.44,
+   "end": 726.839
+  },
+  {
+   "word": "sessions",
+   "start": 726.853,
+   "end": 727.491
+  },
+  {
+   "word": "He",
+   "start": 727.877,
+   "end": 728.076
+  },
+  {
+   "word": "reportedly",
+   "start": 728.089,
+   "end": 728.648
+  },
+  {
+   "word": "believed",
+   "start": 728.661,
+   "end": 729.073
+  },
+  {
+   "word": "Jofi",
+   "start": 729.087,
+   "end": 729.552
+  },
+  {
+   "word": "could",
+   "start": 729.565,
+   "end": 729.765
+  },
+  {
+   "word": "sense",
+   "start": 729.778,
+   "end": 730.071
+  },
+  {
+   "word": "how",
+   "start": 730.084,
+   "end": 730.244
+  },
+  {
+   "word": "tense",
+   "start": 730.257,
+   "end": 730.696
+  },
+  {
+   "word": "or",
+   "start": 730.722,
+   "end": 730.869
+  },
+  {
+   "word": "calm",
+   "start": 730.882,
+   "end": 731.121
+  },
+  {
+   "word": "a",
+   "start": 731.135,
+   "end": 731.188
+  },
+  {
+   "word": "patient",
+   "start": 731.201,
+   "end": 731.627
+  },
+  {
+   "word": "was",
+   "start": 731.64,
+   "end": 731.972
+  },
+  {
+   "word": "And",
+   "start": 733.012,
+   "end": 733.185
+  },
+  {
+   "word": "the",
+   "start": 733.198,
+   "end": 733.278
+  },
+  {
+   "word": "good",
+   "start": 733.291,
+   "end": 733.451
+  },
+  {
+   "word": "effects",
+   "start": 733.464,
+   "end": 733.85
+  },
+  {
+   "word": "flow",
+   "start": 733.863,
+   "end": 734.076
+  },
+  {
+   "word": "both",
+   "start": 734.089,
+   "end": 734.355
+  },
+  {
+   "word": "ways",
+   "start": 734.368,
+   "end": 734.874
+  },
+  {
+   "word": "A",
+   "start": 735.263,
+   "end": 735.409
+  },
+  {
+   "word": "large",
+   "start": 735.422,
+   "end": 735.755
+  },
+  {
+   "word": "review",
+   "start": 735.768,
+   "end": 736.167
+  },
+  {
+   "word": "in 2019",
+   "start": 736.18,
+   "end": 737.523
+  },
+  {
+   "word": "found",
+   "start": 737.536,
+   "end": 737.882
+  },
+  {
+   "word": "that",
+   "start": 737.895,
+   "end": 738.042
+  },
+  {
+   "word": "dog",
+   "start": 738.055,
+   "end": 738.401
+  },
+  {
+   "word": "owners",
+   "start": 738.414,
+   "end": 738.747
+  },
+  {
+   "word": "had",
+   "start": 738.773,
+   "end": 738.906
+  },
+  {
+   "word": "about",
+   "start": 738.919,
+   "end": 739.132
+  },
+  {
+   "word": "a",
+   "start": 739.145,
+   "end": 739.199
+  },
+  {
+   "word": "twenty",
+   "start": 739.212,
+   "end": 739.544
+  },
+  {
+   "word": "four",
+   "start": 739.558,
+   "end": 739.824
+  },
+  {
+   "word": "percent",
+   "start": 739.837,
+   "end": 740.236
+  },
+  {
+   "word": "lower",
+   "start": 740.249,
+   "end": 740.582
+  },
+  {
+   "word": "risk",
+   "start": 740.595,
+   "end": 740.861
+  },
+  {
+   "word": "of",
+   "start": 740.874,
+   "end": 740.981
+  },
+  {
+   "word": "dying",
+   "start": 740.994,
+   "end": 741.366
+  },
+  {
+   "word": "from",
+   "start": 741.38,
+   "end": 741.579
+  },
+  {
+   "word": "any",
+   "start": 741.725,
+   "end": 741.938
+  },
+  {
+   "word": "cause",
+   "start": 741.951,
+   "end": 742.35
+  },
+  {
+   "word": "over",
+   "start": 742.364,
+   "end": 742.523
+  },
+  {
+   "word": "the",
+   "start": 742.536,
+   "end": 742.603
+  },
+  {
+   "word": "study",
+   "start": 742.616,
+   "end": 742.975
+  },
+  {
+   "word": "periods",
+   "start": 742.989,
+   "end": 743.6
+  },
+  {
+   "word": "likely",
+   "start": 743.88,
+   "end": 744.145
+  },
+  {
+   "word": "helped",
+   "start": 744.159,
+   "end": 744.425
+  },
+  {
+   "word": "by",
+   "start": 744.438,
+   "end": 744.624
+  },
+  {
+   "word": "all",
+   "start": 744.651,
+   "end": 744.85
+  },
+  {
+   "word": "those",
+   "start": 744.864,
+   "end": 745.076
+  },
+  {
+   "word": "walks",
+   "start": 745.09,
+   "end": 745.648
+  },
+  {
+   "word": "Cats",
+   "start": 746.69,
+   "end": 746.996
+  },
+  {
+   "word": "seem",
+   "start": 747.009,
+   "end": 747.195
+  },
+  {
+   "word": "to",
+   "start": 747.209,
+   "end": 747.248
+  },
+  {
+   "word": "help",
+   "start": 747.262,
+   "end": 747.475
+  },
+  {
+   "word": "the",
+   "start": 747.488,
+   "end": 747.568
+  },
+  {
+   "word": "heart",
+   "start": 747.581,
+   "end": 747.86
+  },
+  {
+   "word": "too",
+   "start": 747.873,
+   "end": 748.193
+  },
+  {
+   "word": "A",
+   "start": 748.581,
+   "end": 748.741
+  },
+  {
+   "word": "study",
+   "start": 748.754,
+   "end": 749.1
+  },
+  {
+   "word": "from",
+   "start": 749.113,
+   "end": 749.273
+  },
+  {
+   "word": "the",
+   "start": 749.286,
+   "end": 749.366
+  },
+  {
+   "word": "University",
+   "start": 749.379,
+   "end": 750.244
+  },
+  {
+   "word": "of",
+   "start": 750.257,
+   "end": 750.35
+  },
+  {
+   "word": "Minnesota",
+   "start": 750.363,
+   "end": 750.988
+  },
+  {
+   "word": "followed",
+   "start": 751.002,
+   "end": 751.494
+  },
+  {
+   "word": "more",
+   "start": 751.52,
+   "end": 751.813
+  },
+  {
+   "word": "than",
+   "start": 751.826,
+   "end": 751.986
+  },
+  {
+   "word": "four",
+   "start": 751.999,
+   "end": 752.358
+  },
+  {
+   "word": "thousand",
+   "start": 752.371,
+   "end": 752.784
+  },
+  {
+   "word": "adults",
+   "start": 752.797,
+   "end": 753.329
+  },
+  {
+   "word": "and",
+   "start": 753.648,
+   "end": 753.781
+  },
+  {
+   "word": "found",
+   "start": 753.794,
+   "end": 754.113
+  },
+  {
+   "word": "that",
+   "start": 754.127,
+   "end": 754.233
+  },
+  {
+   "word": "people",
+   "start": 754.246,
+   "end": 754.632
+  },
+  {
+   "word": "who",
+   "start": 754.645,
+   "end": 754.752
+  },
+  {
+   "word": "had",
+   "start": 754.765,
+   "end": 754.938
+  },
+  {
+   "word": "owned",
+   "start": 754.964,
+   "end": 755.124
+  },
+  {
+   "word": "a",
+   "start": 755.137,
+   "end": 755.177
+  },
+  {
+   "word": "cat",
+   "start": 755.191,
+   "end": 755.483
+  },
+  {
+   "word": "had",
+   "start": 755.496,
+   "end": 755.683
+  },
+  {
+   "word": "roughly",
+   "start": 755.696,
+   "end": 756.108
+  },
+  {
+   "word": "a",
+   "start": 756.121,
+   "end": 756.201
+  },
+  {
+   "word": "one",
+   "start": 756.214,
+   "end": 756.507
+  },
+  {
+   "word": "third",
+   "start": 756.52,
+   "end": 756.839
+  },
+  {
+   "word": "lower",
+   "start": 756.853,
+   "end": 757.198
+  },
+  {
+   "word": "risk",
+   "start": 757.212,
+   "end": 757.478
+  },
+  {
+   "word": "of",
+   "start": 757.491,
+   "end": 757.611
+  },
+  {
+   "word": "dying",
+   "start": 757.624,
+   "end": 757.943
+  },
+  {
+   "word": "from",
+   "start": 757.956,
+   "end": 758.116
+  },
+  {
+   "word": "a",
+   "start": 758.129,
+   "end": 758.169
+  },
+  {
+   "word": "heart",
+   "start": 758.183,
+   "end": 758.448
+  },
+  {
+   "word": "attack",
+   "start": 758.462,
+   "end": 758.861
+  },
+  {
+   "word": "Scientists",
+   "start": 759.912,
+   "end": 760.564
+  },
+  {
+   "word": "can't",
+   "start": 760.577,
+   "end": 760.896
+  },
+  {
+   "word": "prove",
+   "start": 760.909,
+   "end": 761.162
+  },
+  {
+   "word": "the",
+   "start": 761.175,
+   "end": 761.255
+  },
+  {
+   "word": "pets",
+   "start": 761.268,
+   "end": 761.534
+  },
+  {
+   "word": "caused",
+   "start": 761.548,
+   "end": 761.92
+  },
+  {
+   "word": "these",
+   "start": 761.933,
+   "end": 762.119
+  },
+  {
+   "word": "benefits",
+   "start": 762.133,
+   "end": 762.758
+  },
+  {
+   "word": "Healthier",
+   "start": 763.147,
+   "end": 763.732
+  },
+  {
+   "word": "calmer",
+   "start": 764.011,
+   "end": 764.383
+  },
+  {
+   "word": "people",
+   "start": 764.397,
+   "end": 764.702
+  },
+  {
+   "word": "may",
+   "start": 764.716,
+   "end": 764.955
+  },
+  {
+   "word": "also",
+   "start": 764.968,
+   "end": 765.274
+  },
+  {
+   "word": "be",
+   "start": 765.288,
+   "end": 765.407
+  },
+  {
+   "word": "more",
+   "start": 765.42,
+   "end": 765.66
+  },
+  {
+   "word": "likely",
+   "start": 765.673,
+   "end": 766.006
+  },
+  {
+   "word": "to",
+   "start": 766.019,
+   "end": 766.099
+  },
+  {
+   "word": "own",
+   "start": 766.112,
+   "end": 766.285
+  },
+  {
+   "word": "pets",
+   "start": 766.298,
+   "end": 766.79
+  },
+  {
+   "word": "But",
+   "start": 767.176,
+   "end": 767.362
+  },
+  {
+   "word": "the",
+   "start": 767.375,
+   "end": 767.468
+  },
+  {
+   "word": "connection",
+   "start": 767.482,
+   "end": 768.0
+  },
+  {
+   "word": "between",
+   "start": 768.014,
+   "end": 768.386
+  },
+  {
+   "word": "our",
+   "start": 768.399,
+   "end": 768.506
+  },
+  {
+   "word": "health",
+   "start": 768.519,
+   "end": 768.878
+  },
+  {
+   "word": "and",
+   "start": 768.891,
+   "end": 769.024
+  },
+  {
+   "word": "our",
+   "start": 769.038,
+   "end": 769.224
+  },
+  {
+   "word": "animals",
+   "start": 769.237,
+   "end": 769.716
+  },
+  {
+   "word": "is",
+   "start": 769.729,
+   "end": 769.862
+  },
+  {
+   "word": "clearly",
+   "start": 769.875,
+   "end": 770.367
+  },
+  {
+   "word": "real",
+   "start": 770.381,
+   "end": 770.793
+  },
+  {
+   "word": "Part",
+   "start": 772.338,
+   "end": 772.644
+  },
+  {
+   "word": "seven",
+   "start": 772.657,
+   "end": 773.029
+  },
+  {
+   "word": "the",
+   "start": 773.322,
+   "end": 773.389
+  },
+  {
+   "word": "stereotypes",
+   "start": 773.402,
+   "end": 774.346
+  },
+  {
+   "word": "Let's",
+   "start": 775.384,
+   "end": 775.677
+  },
+  {
+   "word": "talk",
+   "start": 775.69,
+   "end": 775.889
+  },
+  {
+   "word": "about",
+   "start": 775.903,
+   "end": 776.129
+  },
+  {
+   "word": "the",
+   "start": 776.142,
+   "end": 776.222
+  },
+  {
+   "word": "stereotypes",
+   "start": 776.235,
+   "end": 777.166
+  },
+  {
+   "word": "because",
+   "start": 777.286,
+   "end": 777.605
+  },
+  {
+   "word": "everybody",
+   "start": 777.618,
+   "end": 778.07
+  },
+  {
+   "word": "knows",
+   "start": 778.083,
+   "end": 778.376
+  },
+  {
+   "word": "them",
+   "start": 778.389,
+   "end": 778.602
+  },
+  {
+   "word": "The",
+   "start": 778.991,
+   "end": 779.177
+  },
+  {
+   "word": "crazy",
+   "start": 779.19,
+   "end": 779.642
+  },
+  {
+   "word": "cat",
+   "start": 779.656,
+   "end": 779.948
+  },
+  {
+   "word": "lady",
+   "start": 779.962,
+   "end": 780.321
+  },
+  {
+   "word": "The",
+   "start": 780.706,
+   "end": 780.892
+  },
+  {
+   "word": "loud",
+   "start": 780.906,
+   "end": 781.345
+  },
+  {
+   "word": "sporty",
+   "start": 781.664,
+   "end": 782.01
+  },
+  {
+   "word": "dog",
+   "start": 782.023,
+   "end": 782.249
+  },
+  {
+   "word": "guy",
+   "start": 782.262,
+   "end": 782.555
+  },
+  {
+   "word": "In 2020",
+   "start": 783.59,
+   "end": 784.454
+  },
+  {
+   "word": "researchers",
+   "start": 784.547,
+   "end": 785.186
+  },
+  {
+   "word": "at",
+   "start": 785.199,
+   "end": 785.319
+  },
+  {
+   "word": "Colorado",
+   "start": 785.332,
+   "end": 786.01
+  },
+  {
+   "word": "State",
+   "start": 786.023,
+   "end": 786.369
+  },
+  {
+   "word": "University",
+   "start": 786.383,
+   "end": 786.981
+  },
+  {
+   "word": "showed",
+   "start": 786.994,
+   "end": 787.353
+  },
+  {
+   "word": "women",
+   "start": 787.367,
+   "end": 787.686
+  },
+  {
+   "word": "dating",
+   "start": 787.739,
+   "end": 788.058
+  },
+  {
+   "word": "style",
+   "start": 788.071,
+   "end": 788.404
+  },
+  {
+   "word": "photos",
+   "start": 788.417,
+   "end": 788.776
+  },
+  {
+   "word": "of",
+   "start": 788.789,
+   "end": 788.869
+  },
+  {
+   "word": "men",
+   "start": 788.883,
+   "end": 789.228
+  },
+  {
+   "word": "The",
+   "start": 789.617,
+   "end": 789.817
+  },
+  {
+   "word": "same",
+   "start": 789.83,
+   "end": 790.136
+  },
+  {
+   "word": "men",
+   "start": 790.149,
+   "end": 790.335
+  },
+  {
+   "word": "were",
+   "start": 790.348,
+   "end": 790.468
+  },
+  {
+   "word": "shown",
+   "start": 790.481,
+   "end": 790.854
+  },
+  {
+   "word": "either",
+   "start": 790.907,
+   "end": 791.173
+  },
+  {
+   "word": "with",
+   "start": 791.186,
+   "end": 791.319
+  },
+  {
+   "word": "a",
+   "start": 791.333,
+   "end": 791.386
+  },
+  {
+   "word": "cat",
+   "start": 791.399,
+   "end": 791.825
+  },
+  {
+   "word": "or",
+   "start": 791.891,
+   "end": 792.011
+  },
+  {
+   "word": "without",
+   "start": 792.024,
+   "end": 792.41
+  },
+  {
+   "word": "one",
+   "start": 792.423,
+   "end": 792.636
+  },
+  {
+   "word": "Many",
+   "start": 793.692,
+   "end": 794.078
+  },
+  {
+   "word": "women",
+   "start": 794.091,
+   "end": 794.423
+  },
+  {
+   "word": "rated",
+   "start": 794.437,
+   "end": 794.716
+  },
+  {
+   "word": "the",
+   "start": 794.729,
+   "end": 794.796
+  },
+  {
+   "word": "men",
+   "start": 794.809,
+   "end": 795.062
+  },
+  {
+   "word": "holding",
+   "start": 795.075,
+   "end": 795.447
+  },
+  {
+   "word": "cats",
+   "start": 795.461,
+   "end": 795.793
+  },
+  {
+   "word": "as",
+   "start": 795.806,
+   "end": 795.926
+  },
+  {
+   "word": "less",
+   "start": 795.939,
+   "end": 796.165
+  },
+  {
+   "word": "masculine",
+   "start": 796.179,
+   "end": 796.817
+  },
+  {
+   "word": "more",
+   "start": 797.11,
+   "end": 797.256
+  },
+  {
+   "word": "neurotic",
+   "start": 797.269,
+   "end": 797.814
+  },
+  {
+   "word": "and",
+   "start": 798.147,
+   "end": 798.227
+  },
+  {
+   "word": "less",
+   "start": 798.24,
+   "end": 798.439
+  },
+  {
+   "word": "dateable",
+   "start": 798.453,
+   "end": 798.918
+  },
+  {
+   "word": "This",
+   "start": 799.307,
+   "end": 799.586
+  },
+  {
+   "word": "was",
+   "start": 799.599,
+   "end": 799.746
+  },
+  {
+   "word": "especially",
+   "start": 799.759,
+   "end": 800.371
+  },
+  {
+   "word": "true",
+   "start": 800.384,
+   "end": 800.65
+  },
+  {
+   "word": "for",
+   "start": 800.663,
+   "end": 800.849
+  },
+  {
+   "word": "women",
+   "start": 800.863,
+   "end": 801.155
+  },
+  {
+   "word": "who",
+   "start": 801.182,
+   "end": 801.315
+  },
+  {
+   "word": "described",
+   "start": 801.328,
+   "end": 801.86
+  },
+  {
+   "word": "themselves",
+   "start": 801.873,
+   "end": 802.458
+  },
+  {
+   "word": "as",
+   "start": 802.472,
+   "end": 802.605
+  },
+  {
+   "word": "dog",
+   "start": 802.618,
+   "end": 802.951
+  },
+  {
+   "word": "people",
+   "start": 802.964,
+   "end": 803.363
+  },
+  {
+   "word": "But",
+   "start": 804.418,
+   "end": 804.617
+  },
+  {
+   "word": "that",
+   "start": 804.631,
+   "end": 804.79
+  },
+  {
+   "word": "study",
+   "start": 804.804,
+   "end": 805.123
+  },
+  {
+   "word": "measured",
+   "start": 805.136,
+   "end": 805.508
+  },
+  {
+   "word": "a",
+   "start": 805.522,
+   "end": 805.562
+  },
+  {
+   "word": "stereotype",
+   "start": 805.575,
+   "end": 806.386
+  },
+  {
+   "word": "not",
+   "start": 806.665,
+   "end": 806.838
+  },
+  {
+   "word": "reality",
+   "start": 806.851,
+   "end": 807.41
+  },
+  {
+   "word": "And",
+   "start": 807.799,
+   "end": 807.985
+  },
+  {
+   "word": "the",
+   "start": 807.998,
+   "end": 808.078
+  },
+  {
+   "word": "stereotype",
+   "start": 808.091,
+   "end": 808.916
+  },
+  {
+   "word": "is",
+   "start": 808.942,
+   "end": 809.049
+  },
+  {
+   "word": "mostly",
+   "start": 809.062,
+   "end": 809.634
+  },
+  {
+   "word": "wrong",
+   "start": 809.647,
+   "end": 810.033
+  },
+  {
+   "word": "Cat",
+   "start": 810.419,
+   "end": 810.684
+  },
+  {
+   "word": "owners",
+   "start": 810.698,
+   "end": 811.097
+  },
+  {
+   "word": "are",
+   "start": 811.11,
+   "end": 811.23
+  },
+  {
+   "word": "not",
+   "start": 811.243,
+   "end": 811.536
+  },
+  {
+   "word": "lonely",
+   "start": 811.549,
+   "end": 811.974
+  },
+  {
+   "word": "or",
+   "start": 812.001,
+   "end": 812.121
+  },
+  {
+   "word": "strange",
+   "start": 812.134,
+   "end": 812.732
+  },
+  {
+   "word": "Most",
+   "start": 813.118,
+   "end": 813.477
+  },
+  {
+   "word": "cat",
+   "start": 813.49,
+   "end": 813.716
+  },
+  {
+   "word": "people",
+   "start": 813.73,
+   "end": 814.049
+  },
+  {
+   "word": "have",
+   "start": 814.062,
+   "end": 814.235
+  },
+  {
+   "word": "partners",
+   "start": 814.248,
+   "end": 814.94
+  },
+  {
+   "word": "families",
+   "start": 815.113,
+   "end": 815.778
+  },
+  {
+   "word": "and",
+   "start": 815.924,
+   "end": 816.03
+  },
+  {
+   "word": "full",
+   "start": 816.044,
+   "end": 816.323
+  },
+  {
+   "word": "social",
+   "start": 816.336,
+   "end": 816.748
+  },
+  {
+   "word": "lives",
+   "start": 816.762,
+   "end": 817.187
+  },
+  {
+   "word": "The",
+   "start": 818.24,
+   "end": 818.439
+  },
+  {
+   "word": "dog",
+   "start": 818.453,
+   "end": 818.732
+  },
+  {
+   "word": "stereotype",
+   "start": 818.745,
+   "end": 819.53
+  },
+  {
+   "word": "is",
+   "start": 819.57,
+   "end": 819.729
+  },
+  {
+   "word": "only",
+   "start": 819.756,
+   "end": 820.062
+  },
+  {
+   "word": "partly",
+   "start": 820.075,
+   "end": 820.514
+  },
+  {
+   "word": "true",
+   "start": 820.527,
+   "end": 820.926
+  },
+  {
+   "word": "as",
+   "start": 820.939,
+   "end": 821.059
+  },
+  {
+   "word": "well",
+   "start": 821.072,
+   "end": 821.405
+  },
+  {
+   "word": "Yes",
+   "start": 821.794,
+   "end": 822.352
+  },
+  {
+   "word": "dog",
+   "start": 822.538,
+   "end": 822.858
+  },
+  {
+   "word": "owners",
+   "start": 822.871,
+   "end": 823.23
+  },
+  {
+   "word": "tend",
+   "start": 823.243,
+   "end": 823.509
+  },
+  {
+   "word": "to",
+   "start": 823.522,
+   "end": 823.562
+  },
+  {
+   "word": "be",
+   "start": 823.576,
+   "end": 823.682
+  },
+  {
+   "word": "more",
+   "start": 823.695,
+   "end": 823.948
+  },
+  {
+   "word": "active",
+   "start": 823.961,
+   "end": 824.427
+  },
+  {
+   "word": "One",
+   "start": 824.812,
+   "end": 825.092
+  },
+  {
+   "word": "study",
+   "start": 825.105,
+   "end": 825.477
+  },
+  {
+   "word": "in",
+   "start": 825.491,
+   "end": 825.57
+  },
+  {
+   "word": "the",
+   "start": 825.584,
+   "end": 825.637
+  },
+  {
+   "word": "United",
+   "start": 825.65,
+   "end": 826.142
+  },
+  {
+   "word": "Kingdom",
+   "start": 826.155,
+   "end": 826.554
+  },
+  {
+   "word": "found",
+   "start": 826.568,
+   "end": 826.967
+  },
+  {
+   "word": "that",
+   "start": 826.98,
+   "end": 827.139
+  },
+  {
+   "word": "dog",
+   "start": 827.153,
+   "end": 827.498
+  },
+  {
+   "word": "owners",
+   "start": 827.512,
+   "end": 827.831
+  },
+  {
+   "word": "were",
+   "start": 827.844,
+   "end": 827.977
+  },
+  {
+   "word": "about",
+   "start": 827.991,
+   "end": 828.256
+  },
+  {
+   "word": "four",
+   "start": 828.27,
+   "end": 828.576
+  },
+  {
+   "word": "times",
+   "start": 828.589,
+   "end": 829.001
+  },
+  {
+   "word": "more",
+   "start": 829.014,
+   "end": 829.254
+  },
+  {
+   "word": "likely",
+   "start": 829.267,
+   "end": 829.666
+  },
+  {
+   "word": "to",
+   "start": 829.679,
+   "end": 829.759
+  },
+  {
+   "word": "get",
+   "start": 829.772,
+   "end": 829.945
+  },
+  {
+   "word": "the",
+   "start": 829.959,
+   "end": 830.065
+  },
+  {
+   "word": "recommended",
+   "start": 830.078,
+   "end": 830.663
+  },
+  {
+   "word": "amount",
+   "start": 830.677,
+   "end": 830.996
+  },
+  {
+   "word": "of",
+   "start": 831.009,
+   "end": 831.089
+  },
+  {
+   "word": "exercise",
+   "start": 831.102,
+   "end": 831.887
+  },
+  {
+   "word": "And",
+   "start": 832.926,
+   "end": 833.139
+  },
+  {
+   "word": "dogs",
+   "start": 833.152,
+   "end": 833.578
+  },
+  {
+   "word": "are",
+   "start": 833.591,
+   "end": 833.711
+  },
+  {
+   "word": "famous",
+   "start": 833.724,
+   "end": 834.163
+  },
+  {
+   "word": "social",
+   "start": 834.176,
+   "end": 834.522
+  },
+  {
+   "word": "magnets",
+   "start": 834.535,
+   "end": 835.147
+  },
+  {
+   "word": "When",
+   "start": 835.536,
+   "end": 835.748
+  },
+  {
+   "word": "you",
+   "start": 835.762,
+   "end": 835.841
+  },
+  {
+   "word": "walk",
+   "start": 835.855,
+   "end": 836.054
+  },
+  {
+   "word": "a",
+   "start": 836.067,
+   "end": 836.121
+  },
+  {
+   "word": "dog",
+   "start": 836.134,
+   "end": 836.559
+  },
+  {
+   "word": "strangers",
+   "start": 836.799,
+   "end": 837.317
+  },
+  {
+   "word": "stop",
+   "start": 837.331,
+   "end": 837.61
+  },
+  {
+   "word": "to",
+   "start": 837.623,
+   "end": 837.703
+  },
+  {
+   "word": "chat",
+   "start": 837.716,
+   "end": 837.982
+  },
+  {
+   "word": "with",
+   "start": 837.996,
+   "end": 838.115
+  },
+  {
+   "word": "you",
+   "start": 838.129,
+   "end": 838.208
+  },
+  {
+   "word": "much",
+   "start": 838.222,
+   "end": 838.514
+  },
+  {
+   "word": "more",
+   "start": 838.528,
+   "end": 838.74
+  },
+  {
+   "word": "often",
+   "start": 838.754,
+   "end": 839.153
+  },
+  {
+   "word": "In",
+   "start": 839.538,
+   "end": 839.711
+  },
+  {
+   "word": "a",
+   "start": 839.724,
+   "end": 839.791
+  },
+  {
+   "word": "way",
+   "start": 839.804,
+   "end": 840.083
+  },
+  {
+   "word": "a",
+   "start": 840.376,
+   "end": 840.416
+  },
+  {
+   "word": "dog",
+   "start": 840.429,
+   "end": 840.841
+  },
+  {
+   "word": "is",
+   "start": 840.855,
+   "end": 840.974
+  },
+  {
+   "word": "a",
+   "start": 840.988,
+   "end": 841.041
+  },
+  {
+   "word": "social",
+   "start": 841.054,
+   "end": 841.52
+  },
+  {
+   "word": "life",
+   "start": 841.533,
+   "end": 841.852
+  },
+  {
+   "word": "on",
+   "start": 841.865,
+   "end": 841.958
+  },
+  {
+   "word": "a",
+   "start": 841.972,
+   "end": 842.038
+  },
+  {
+   "word": "leash",
+   "start": 842.052,
+   "end": 842.53
+  },
+  {
+   "word": "But",
+   "start": 843.58,
+   "end": 843.779
+  },
+  {
+   "word": "that",
+   "start": 843.793,
+   "end": 843.939
+  },
+  {
+   "word": "doesn't",
+   "start": 843.952,
+   "end": 844.232
+  },
+  {
+   "word": "make",
+   "start": 844.245,
+   "end": 844.444
+  },
+  {
+   "word": "cat",
+   "start": 844.458,
+   "end": 844.724
+  },
+  {
+   "word": "people",
+   "start": 844.737,
+   "end": 845.083
+  },
+  {
+   "word": "antisocial",
+   "start": 845.096,
+   "end": 845.787
+  },
+  {
+   "word": "It",
+   "start": 846.176,
+   "end": 846.362
+  },
+  {
+   "word": "just",
+   "start": 846.376,
+   "end": 846.575
+  },
+  {
+   "word": "means",
+   "start": 846.588,
+   "end": 846.801
+  },
+  {
+   "word": "their",
+   "start": 846.815,
+   "end": 846.948
+  },
+  {
+   "word": "social",
+   "start": 846.961,
+   "end": 847.426
+  },
+  {
+   "word": "life",
+   "start": 847.44,
+   "end": 847.745
+  },
+  {
+   "word": "happens",
+   "start": 847.759,
+   "end": 848.144
+  },
+  {
+   "word": "differently",
+   "start": 848.158,
+   "end": 848.756
+  },
+  {
+   "word": "Fewer",
+   "start": 849.142,
+   "end": 849.501
+  },
+  {
+   "word": "big",
+   "start": 849.514,
+   "end": 849.7
+  },
+  {
+   "word": "crowds",
+   "start": 849.713,
+   "end": 850.232
+  },
+  {
+   "word": "more",
+   "start": 850.365,
+   "end": 850.591
+  },
+  {
+   "word": "deep",
+   "start": 850.604,
+   "end": 850.817
+  },
+  {
+   "word": "friendships",
+   "start": 850.831,
+   "end": 851.456
+  },
+  {
+   "word": "and",
+   "start": 851.721,
+   "end": 851.854
+  },
+  {
+   "word": "maybe",
+   "start": 851.868,
+   "end": 852.16
+  },
+  {
+   "word": "a",
+   "start": 852.174,
+   "end": 852.253
+  },
+  {
+   "word": "long",
+   "start": 852.267,
+   "end": 852.692
+  },
+  {
+   "word": "online",
+   "start": 852.706,
+   "end": 853.091
+  },
+  {
+   "word": "conversation",
+   "start": 853.104,
+   "end": 853.902
+  },
+  {
+   "word": "with",
+   "start": 853.916,
+   "end": 854.075
+  },
+  {
+   "word": "other",
+   "start": 854.088,
+   "end": 854.354
+  },
+  {
+   "word": "cat",
+   "start": 854.368,
+   "end": 854.634
+  },
+  {
+   "word": "people",
+   "start": 854.647,
+   "end": 855.006
+  },
+  {
+   "word": "at",
+   "start": 855.019,
+   "end": 855.112
+  },
+  {
+   "word": "two",
+   "start": 855.126,
+   "end": 855.378
+  },
+  {
+   "word": "in",
+   "start": 855.392,
+   "end": 855.471
+  },
+  {
+   "word": "the",
+   "start": 855.485,
+   "end": 855.538
+  },
+  {
+   "word": "morning",
+   "start": 855.551,
+   "end": 855.937
+  },
+  {
+   "word": "So",
+   "start": 856.994,
+   "end": 857.247
+  },
+  {
+   "word": "who's",
+   "start": 857.26,
+   "end": 857.473
+  },
+  {
+   "word": "happier",
+   "start": 857.486,
+   "end": 857.991
+  },
+  {
+   "word": "In 2018",
+   "start": 858.38,
+   "end": 859.803
+  },
+  {
+   "word": "the",
+   "start": 860.029,
+   "end": 860.122
+  },
+  {
+   "word": "General",
+   "start": 860.135,
+   "end": 860.521
+  },
+  {
+   "word": "Social",
+   "start": 860.534,
+   "end": 860.973
+  },
+  {
+   "word": "Survey",
+   "start": 860.987,
+   "end": 861.425
+  },
+  {
+   "word": "in",
+   "start": 861.439,
+   "end": 861.532
+  },
+  {
+   "word": "the",
+   "start": 861.545,
+   "end": 861.598
+  },
+  {
+   "word": "United",
+   "start": 861.612,
+   "end": 862.064
+  },
+  {
+   "word": "States",
+   "start": 862.077,
+   "end": 862.489
+  },
+  {
+   "word": "asked",
+   "start": 862.502,
+   "end": 862.822
+  },
+  {
+   "word": "pet",
+   "start": 862.835,
+   "end": 863.048
+  },
+  {
+   "word": "owners",
+   "start": 863.061,
+   "end": 863.42
+  },
+  {
+   "word": "how",
+   "start": 863.447,
+   "end": 863.58
+  },
+  {
+   "word": "happy",
+   "start": 863.593,
+   "end": 863.912
+  },
+  {
+   "word": "they",
+   "start": 863.925,
+   "end": 864.058
+  },
+  {
+   "word": "were",
+   "start": 864.072,
+   "end": 864.431
+  },
+  {
+   "word": "Dog",
+   "start": 864.816,
+   "end": 865.229
+  },
+  {
+   "word": "owners",
+   "start": 865.242,
+   "end": 865.574
+  },
+  {
+   "word": "were",
+   "start": 865.588,
+   "end": 865.707
+  },
+  {
+   "word": "about",
+   "start": 865.721,
+   "end": 865.987
+  },
+  {
+   "word": "twice",
+   "start": 866.0,
+   "end": 866.452
+  },
+  {
+   "word": "as",
+   "start": 866.465,
+   "end": 866.638
+  },
+  {
+   "word": "likely",
+   "start": 866.651,
+   "end": 867.077
+  },
+  {
+   "word": "as",
+   "start": 867.09,
+   "end": 867.237
+  },
+  {
+   "word": "cat",
+   "start": 867.25,
+   "end": 867.529
+  },
+  {
+   "word": "owners",
+   "start": 867.542,
+   "end": 867.955
+  },
+  {
+   "word": "to",
+   "start": 867.968,
+   "end": 868.061
+  },
+  {
+   "word": "say",
+   "start": 868.074,
+   "end": 868.354
+  },
+  {
+   "word": "they",
+   "start": 868.367,
+   "end": 868.5
+  },
+  {
+   "word": "were",
+   "start": 868.513,
+   "end": 868.686
+  },
+  {
+   "word": "very",
+   "start": 868.699,
+   "end": 869.005
+  },
+  {
+   "word": "happy",
+   "start": 869.018,
+   "end": 869.497
+  },
+  {
+   "word": "But",
+   "start": 870.552,
+   "end": 870.738
+  },
+  {
+   "word": "before",
+   "start": 870.751,
+   "end": 871.097
+  },
+  {
+   "word": "dog",
+   "start": 871.11,
+   "end": 871.39
+  },
+  {
+   "word": "people",
+   "start": 871.403,
+   "end": 871.749
+  },
+  {
+   "word": "start",
+   "start": 871.762,
+   "end": 872.041
+  },
+  {
+   "word": "celebrating",
+   "start": 872.055,
+   "end": 872.773
+  },
+  {
+   "word": "there's",
+   "start": 873.105,
+   "end": 873.278
+  },
+  {
+   "word": "a",
+   "start": 873.291,
+   "end": 873.358
+  },
+  {
+   "word": "catch",
+   "start": 873.371,
+   "end": 873.89
+  },
+  {
+   "word": "That",
+   "start": 874.279,
+   "end": 874.518
+  },
+  {
+   "word": "survey",
+   "start": 874.531,
+   "end": 874.97
+  },
+  {
+   "word": "couldn't",
+   "start": 874.983,
+   "end": 875.289
+  },
+  {
+   "word": "say",
+   "start": 875.303,
+   "end": 875.555
+  },
+  {
+   "word": "why",
+   "start": 875.568,
+   "end": 875.928
+  },
+  {
+   "word": "Dog",
+   "start": 876.313,
+   "end": 876.712
+  },
+  {
+   "word": "owners",
+   "start": 876.725,
+   "end": 877.058
+  },
+  {
+   "word": "were",
+   "start": 877.071,
+   "end": 877.204
+  },
+  {
+   "word": "also",
+   "start": 877.217,
+   "end": 877.55
+  },
+  {
+   "word": "more",
+   "start": 877.563,
+   "end": 877.816
+  },
+  {
+   "word": "likely",
+   "start": 877.829,
+   "end": 878.228
+  },
+  {
+   "word": "to",
+   "start": 878.241,
+   "end": 878.321
+  },
+  {
+   "word": "be",
+   "start": 878.334,
+   "end": 878.481
+  },
+  {
+   "word": "married",
+   "start": 878.494,
+   "end": 879.013
+  },
+  {
+   "word": "and",
+   "start": 879.039,
+   "end": 879.159
+  },
+  {
+   "word": "own",
+   "start": 879.172,
+   "end": 879.305
+  },
+  {
+   "word": "a",
+   "start": 879.318,
+   "end": 879.358
+  },
+  {
+   "word": "home",
+   "start": 879.372,
+   "end": 879.771
+  },
+  {
+   "word": "and",
+   "start": 880.143,
+   "end": 880.209
+  },
+  {
+   "word": "those",
+   "start": 880.223,
+   "end": 880.462
+  },
+  {
+   "word": "things",
+   "start": 880.475,
+   "end": 880.768
+  },
+  {
+   "word": "are",
+   "start": 880.781,
+   "end": 880.861
+  },
+  {
+   "word": "linked",
+   "start": 880.874,
+   "end": 881.114
+  },
+  {
+   "word": "to",
+   "start": 881.127,
+   "end": 881.18
+  },
+  {
+   "word": "happiness",
+   "start": 881.193,
+   "end": 881.739
+  },
+  {
+   "word": "too",
+   "start": 881.752,
+   "end": 882.071
+  },
+  {
+   "word": "A",
+   "start": 882.457,
+   "end": 882.656
+  },
+  {
+   "word": "dog",
+   "start": 882.67,
+   "end": 882.949
+  },
+  {
+   "word": "might",
+   "start": 882.975,
+   "end": 883.148
+  },
+  {
+   "word": "be",
+   "start": 883.162,
+   "end": 883.255
+  },
+  {
+   "word": "a",
+   "start": 883.268,
+   "end": 883.334
+  },
+  {
+   "word": "sign",
+   "start": 883.348,
+   "end": 883.707
+  },
+  {
+   "word": "of",
+   "start": 883.72,
+   "end": 883.787
+  },
+  {
+   "word": "a",
+   "start": 883.8,
+   "end": 883.84
+  },
+  {
+   "word": "happy",
+   "start": 883.853,
+   "end": 884.199
+  },
+  {
+   "word": "life",
+   "start": 884.212,
+   "end": 884.611
+  },
+  {
+   "word": "not",
+   "start": 884.89,
+   "end": 885.09
+  },
+  {
+   "word": "the",
+   "start": 885.103,
+   "end": 885.183
+  },
+  {
+   "word": "cause",
+   "start": 885.196,
+   "end": 885.489
+  },
+  {
+   "word": "of",
+   "start": 885.502,
+   "end": 885.595
+  },
+  {
+   "word": "it",
+   "start": 885.608,
+   "end": 885.741
+  },
+  {
+   "word": "So",
+   "start": 887.298,
+   "end": 887.697
+  },
+  {
+   "word": "what",
+   "start": 887.79,
+   "end": 887.896
+  },
+  {
+   "word": "does",
+   "start": 887.91,
+   "end": 888.016
+  },
+  {
+   "word": "it",
+   "start": 888.029,
+   "end": 888.122
+  },
+  {
+   "word": "all",
+   "start": 888.136,
+   "end": 888.282
+  },
+  {
+   "word": "mean",
+   "start": 888.295,
+   "end": 888.601
+  },
+  {
+   "word": "If",
+   "start": 889.72,
+   "end": 889.933
+  },
+  {
+   "word": "you're",
+   "start": 889.946,
+   "end": 890.052
+  },
+  {
+   "word": "a",
+   "start": 890.066,
+   "end": 890.132
+  },
+  {
+   "word": "dog",
+   "start": 890.146,
+   "end": 890.411
+  },
+  {
+   "word": "person",
+   "start": 890.425,
+   "end": 890.837
+  },
+  {
+   "word": "you",
+   "start": 890.97,
+   "end": 891.063
+  },
+  {
+   "word": "might",
+   "start": 891.076,
+   "end": 891.329
+  },
+  {
+   "word": "be",
+   "start": 891.342,
+   "end": 891.462
+  },
+  {
+   "word": "more",
+   "start": 891.475,
+   "end": 891.768
+  },
+  {
+   "word": "outgoing",
+   "start": 891.781,
+   "end": 892.353
+  },
+  {
+   "word": "more",
+   "start": 892.606,
+   "end": 892.752
+  },
+  {
+   "word": "cooperative",
+   "start": 892.765,
+   "end": 893.497
+  },
+  {
+   "word": "more",
+   "start": 893.616,
+   "end": 893.882
+  },
+  {
+   "word": "organized",
+   "start": 893.896,
+   "end": 894.56
+  },
+  {
+   "word": "and",
+   "start": 894.707,
+   "end": 894.826
+  },
+  {
+   "word": "more",
+   "start": 894.84,
+   "end": 895.066
+  },
+  {
+   "word": "comfortable",
+   "start": 895.079,
+   "end": 895.638
+  },
+  {
+   "word": "taking",
+   "start": 895.651,
+   "end": 895.997
+  },
+  {
+   "word": "the",
+   "start": 896.01,
+   "end": 896.103
+  },
+  {
+   "word": "lead",
+   "start": 896.116,
+   "end": 896.489
+  },
+  {
+   "word": "You",
+   "start": 896.877,
+   "end": 897.104
+  },
+  {
+   "word": "love",
+   "start": 897.117,
+   "end": 897.423
+  },
+  {
+   "word": "energy",
+   "start": 897.476,
+   "end": 897.875
+  },
+  {
+   "word": "loyalty",
+   "start": 898.181,
+   "end": 898.739
+  },
+  {
+   "word": "and",
+   "start": 899.005,
+   "end": 899.111
+  },
+  {
+   "word": "a",
+   "start": 899.125,
+   "end": 899.178
+  },
+  {
+   "word": "friend",
+   "start": 899.191,
+   "end": 899.55
+  },
+  {
+   "word": "who's",
+   "start": 899.564,
+   "end": 899.736
+  },
+  {
+   "word": "always",
+   "start": 899.75,
+   "end": 900.175
+  },
+  {
+   "word": "happy",
+   "start": 900.189,
+   "end": 900.494
+  },
+  {
+   "word": "to",
+   "start": 900.508,
+   "end": 900.574
+  },
+  {
+   "word": "see",
+   "start": 900.588,
+   "end": 900.814
+  },
+  {
+   "word": "you",
+   "start": 900.827,
+   "end": 901.053
+  },
+  {
+   "word": "If",
+   "start": 902.102,
+   "end": 902.315
+  },
+  {
+   "word": "you're",
+   "start": 902.328,
+   "end": 902.448
+  },
+  {
+   "word": "a",
+   "start": 902.461,
+   "end": 902.514
+  },
+  {
+   "word": "cat",
+   "start": 902.528,
+   "end": 902.767
+  },
+  {
+   "word": "person",
+   "start": 902.78,
+   "end": 903.206
+  },
+  {
+   "word": "you",
+   "start": 903.525,
+   "end": 903.591
+  },
+  {
+   "word": "might",
+   "start": 903.605,
+   "end": 903.831
+  },
+  {
+   "word": "be",
+   "start": 903.844,
+   "end": 903.964
+  },
+  {
+   "word": "more",
+   "start": 903.977,
+   "end": 904.216
+  },
+  {
+   "word": "curious",
+   "start": 904.23,
+   "end": 904.881
+  },
+  {
+   "word": "more",
+   "start": 904.988,
+   "end": 905.174
+  },
+  {
+   "word": "independent",
+   "start": 905.187,
+   "end": 905.812
+  },
+  {
+   "word": "more",
+   "start": 906.065,
+   "end": 906.277
+  },
+  {
+   "word": "sensitive",
+   "start": 906.291,
+   "end": 906.849
+  },
+  {
+   "word": "and",
+   "start": 907.168,
+   "end": 907.235
+  },
+  {
+   "word": "happy",
+   "start": 907.248,
+   "end": 907.581
+  },
+  {
+   "word": "to",
+   "start": 907.594,
+   "end": 907.661
+  },
+  {
+   "word": "do",
+   "start": 907.674,
+   "end": 907.887
+  },
+  {
+   "word": "things",
+   "start": 907.9,
+   "end": 908.192
+  },
+  {
+   "word": "your",
+   "start": 908.206,
+   "end": 908.339
+  },
+  {
+   "word": "own",
+   "start": 908.352,
+   "end": 908.551
+  },
+  {
+   "word": "way",
+   "start": 908.565,
+   "end": 908.831
+  },
+  {
+   "word": "You",
+   "start": 909.22,
+   "end": 909.432
+  },
+  {
+   "word": "love",
+   "start": 909.446,
+   "end": 909.592
+  },
+  {
+   "word": "a",
+   "start": 909.605,
+   "end": 909.658
+  },
+  {
+   "word": "relationship",
+   "start": 909.672,
+   "end": 910.39
+  },
+  {
+   "word": "built",
+   "start": 910.403,
+   "end": 910.616
+  },
+  {
+   "word": "on",
+   "start": 910.629,
+   "end": 910.762
+  },
+  {
+   "word": "trust",
+   "start": 910.775,
+   "end": 911.254
+  },
+  {
+   "word": "where",
+   "start": 911.52,
+   "end": 911.666
+  },
+  {
+   "word": "affection",
+   "start": 911.68,
+   "end": 912.158
+  },
+  {
+   "word": "has",
+   "start": 912.172,
+   "end": 912.384
+  },
+  {
+   "word": "to",
+   "start": 912.398,
+   "end": 912.478
+  },
+  {
+   "word": "be",
+   "start": 912.491,
+   "end": 912.65
+  },
+  {
+   "word": "earned",
+   "start": 912.664,
+   "end": 913.009
+  },
+  {
+   "word": "And",
+   "start": 914.052,
+   "end": 914.265
+  },
+  {
+   "word": "if",
+   "start": 914.278,
+   "end": 914.371
+  },
+  {
+   "word": "you",
+   "start": 914.384,
+   "end": 914.491
+  },
+  {
+   "word": "love",
+   "start": 914.504,
+   "end": 914.77
+  },
+  {
+   "word": "both",
+   "start": 914.783,
+   "end": 915.182
+  },
+  {
+   "word": "you",
+   "start": 915.408,
+   "end": 915.488
+  },
+  {
+   "word": "might",
+   "start": 915.501,
+   "end": 915.741
+  },
+  {
+   "word": "just",
+   "start": 915.754,
+   "end": 915.94
+  },
+  {
+   "word": "have",
+   "start": 915.954,
+   "end": 916.087
+  },
+  {
+   "word": "the",
+   "start": 916.1,
+   "end": 916.18
+  },
+  {
+   "word": "best",
+   "start": 916.193,
+   "end": 916.525
+  },
+  {
+   "word": "of",
+   "start": 916.539,
+   "end": 916.618
+  },
+  {
+   "word": "both",
+   "start": 916.632,
+   "end": 916.898
+  },
+  {
+   "word": "worlds",
+   "start": 916.911,
+   "end": 917.443
+  },
+  {
+   "word": "But",
+   "start": 918.49,
+   "end": 918.676
+  },
+  {
+   "word": "remember",
+   "start": 918.689,
+   "end": 919.195
+  },
+  {
+   "word": "every",
+   "start": 919.607,
+   "end": 919.793
+  },
+  {
+   "word": "one",
+   "start": 919.806,
+   "end": 919.966
+  },
+  {
+   "word": "of",
+   "start": 919.979,
+   "end": 920.059
+  },
+  {
+   "word": "these",
+   "start": 920.072,
+   "end": 920.245
+  },
+  {
+   "word": "differences",
+   "start": 920.259,
+   "end": 920.791
+  },
+  {
+   "word": "is",
+   "start": 920.804,
+   "end": 920.91
+  },
+  {
+   "word": "small",
+   "start": 920.923,
+   "end": 921.402
+  },
+  {
+   "word": "and",
+   "start": 921.695,
+   "end": 921.801
+  },
+  {
+   "word": "every",
+   "start": 921.828,
+   "end": 922.067
+  },
+  {
+   "word": "person",
+   "start": 922.08,
+   "end": 922.546
+  },
+  {
+   "word": "is",
+   "start": 922.559,
+   "end": 922.745
+  },
+  {
+   "word": "unique",
+   "start": 922.759,
+   "end": 923.291
+  },
+  {
+   "word": "A",
+   "start": 923.679,
+   "end": 923.866
+  },
+  {
+   "word": "single",
+   "start": 923.879,
+   "end": 924.225
+  },
+  {
+   "word": "question",
+   "start": 924.238,
+   "end": 924.663
+  },
+  {
+   "word": "at",
+   "start": 924.677,
+   "end": 924.756
+  },
+  {
+   "word": "a",
+   "start": 924.77,
+   "end": 924.823
+  },
+  {
+   "word": "party",
+   "start": 924.836,
+   "end": 925.195
+  },
+  {
+   "word": "can't",
+   "start": 925.209,
+   "end": 925.501
+  },
+  {
+   "word": "tell",
+   "start": 925.514,
+   "end": 925.727
+  },
+  {
+   "word": "you",
+   "start": 925.741,
+   "end": 925.86
+  },
+  {
+   "word": "who",
+   "start": 925.873,
+   "end": 925.98
+  },
+  {
+   "word": "someone",
+   "start": 925.993,
+   "end": 926.419
+  },
+  {
+   "word": "really",
+   "start": 926.432,
+   "end": 926.778
+  },
+  {
+   "word": "is",
+   "start": 926.791,
+   "end": 927.163
+  },
+  {
+   "word": "So",
+   "start": 928.208,
+   "end": 928.474
+  },
+  {
+   "word": "let's",
+   "start": 928.487,
+   "end": 928.687
+  },
+  {
+   "word": "try",
+   "start": 928.7,
+   "end": 928.899
+  },
+  {
+   "word": "a",
+   "start": 928.913,
+   "end": 928.966
+  },
+  {
+   "word": "quick",
+   "start": 928.979,
+   "end": 929.245
+  },
+  {
+   "word": "test",
+   "start": 929.259,
+   "end": 929.657
+  },
+  {
+   "word": "It's",
+   "start": 930.046,
+   "end": 930.259
+  },
+  {
+   "word": "a",
+   "start": 930.272,
+   "end": 930.339
+  },
+  {
+   "word": "free",
+   "start": 930.352,
+   "end": 930.631
+  },
+  {
+   "word": "Saturday",
+   "start": 930.645,
+   "end": 931.097
+  },
+  {
+   "word": "morning",
+   "start": 931.11,
+   "end": 931.482
+  },
+  {
+   "word": "Do",
+   "start": 931.868,
+   "end": 932.041
+  },
+  {
+   "word": "you",
+   "start": 932.054,
+   "end": 932.134
+  },
+  {
+   "word": "grab",
+   "start": 932.147,
+   "end": 932.4
+  },
+  {
+   "word": "your",
+   "start": 932.413,
+   "end": 932.506
+  },
+  {
+   "word": "shoes",
+   "start": 932.52,
+   "end": 932.919
+  },
+  {
+   "word": "and",
+   "start": 932.932,
+   "end": 933.012
+  },
+  {
+   "word": "head",
+   "start": 933.025,
+   "end": 933.224
+  },
+  {
+   "word": "outside",
+   "start": 933.238,
+   "end": 933.637
+  },
+  {
+   "word": "to",
+   "start": 933.65,
+   "end": 933.703
+  },
+  {
+   "word": "meet",
+   "start": 933.716,
+   "end": 933.876
+  },
+  {
+   "word": "friends",
+   "start": 933.889,
+   "end": 934.395
+  },
+  {
+   "word": "Or",
+   "start": 934.78,
+   "end": 934.953
+  },
+  {
+   "word": "do",
+   "start": 935.046,
+   "end": 935.126
+  },
+  {
+   "word": "you",
+   "start": 935.139,
+   "end": 935.219
+  },
+  {
+   "word": "make",
+   "start": 935.232,
+   "end": 935.419
+  },
+  {
+   "word": "a",
+   "start": 935.432,
+   "end": 935.498
+  },
+  {
+   "word": "coffee",
+   "start": 935.512,
+   "end": 936.11
+  },
+  {
+   "word": "open",
+   "start": 936.456,
+   "end": 936.695
+  },
+  {
+   "word": "a",
+   "start": 936.709,
+   "end": 936.762
+  },
+  {
+   "word": "book",
+   "start": 936.775,
+   "end": 937.094
+  },
+  {
+   "word": "and",
+   "start": 937.48,
+   "end": 937.56
+  },
+  {
+   "word": "enjoy",
+   "start": 937.573,
+   "end": 937.905
+  },
+  {
+   "word": "the",
+   "start": 937.919,
+   "end": 938.012
+  },
+  {
+   "word": "quiet",
+   "start": 938.025,
+   "end": 938.464
+  },
+  {
+   "word": "Do",
+   "start": 939.51,
+   "end": 939.67
+  },
+  {
+   "word": "you",
+   "start": 939.683,
+   "end": 939.776
+  },
+  {
+   "word": "like",
+   "start": 939.789,
+   "end": 939.962
+  },
+  {
+   "word": "a",
+   "start": 939.975,
+   "end": 940.029
+  },
+  {
+   "word": "friend",
+   "start": 940.042,
+   "end": 940.334
+  },
+  {
+   "word": "who's",
+   "start": 940.348,
+   "end": 940.481
+  },
+  {
+   "word": "excited",
+   "start": 940.494,
+   "end": 940.92
+  },
+  {
+   "word": "to",
+   "start": 940.933,
+   "end": 940.999
+  },
+  {
+   "word": "see",
+   "start": 941.013,
+   "end": 941.212
+  },
+  {
+   "word": "you",
+   "start": 941.225,
+   "end": 941.358
+  },
+  {
+   "word": "every",
+   "start": 941.372,
+   "end": 941.571
+  },
+  {
+   "word": "single",
+   "start": 941.584,
+   "end": 941.917
+  },
+  {
+   "word": "time",
+   "start": 941.93,
+   "end": 942.316
+  },
+  {
+   "word": "Or",
+   "start": 942.705,
+   "end": 942.891
+  },
+  {
+   "word": "a",
+   "start": 942.904,
+   "end": 942.971
+  },
+  {
+   "word": "friend",
+   "start": 942.984,
+   "end": 943.29
+  },
+  {
+   "word": "who",
+   "start": 943.303,
+   "end": 943.383
+  },
+  {
+   "word": "doesn't",
+   "start": 943.396,
+   "end": 943.689
+  },
+  {
+   "word": "need",
+   "start": 943.702,
+   "end": 943.888
+  },
+  {
+   "word": "much",
+   "start": 943.901,
+   "end": 944.34
+  },
+  {
+   "word": "but",
+   "start": 944.593,
+   "end": 944.739
+  },
+  {
+   "word": "chooses",
+   "start": 944.753,
+   "end": 945.125
+  },
+  {
+   "word": "you",
+   "start": 945.138,
+   "end": 945.271
+  },
+  {
+   "word": "anyway",
+   "start": 945.284,
+   "end": 945.737
+  },
+  {
+   "word": "Your",
+   "start": 946.122,
+   "end": 946.348
+  },
+  {
+   "word": "answer",
+   "start": 946.362,
+   "end": 946.628
+  },
+  {
+   "word": "might",
+   "start": 946.641,
+   "end": 946.893
+  },
+  {
+   "word": "match",
+   "start": 946.907,
+   "end": 947.213
+  },
+  {
+   "word": "your",
+   "start": 947.226,
+   "end": 947.359
+  },
+  {
+   "word": "pet",
+   "start": 947.372,
+   "end": 947.598
+  },
+  {
+   "word": "better",
+   "start": 947.612,
+   "end": 947.904
+  },
+  {
+   "word": "than",
+   "start": 947.917,
+   "end": 948.05
+  },
+  {
+   "word": "you",
+   "start": 948.064,
+   "end": 948.157
+  },
+  {
+   "word": "expect",
+   "start": 948.17,
+   "end": 948.755
+  },
+  {
+   "word": "What",
+   "start": 949.804,
+   "end": 950.017
+  },
+  {
+   "word": "it",
+   "start": 950.03,
+   "end": 950.097
+  },
+  {
+   "word": "can",
+   "start": 950.11,
+   "end": 950.229
+  },
+  {
+   "word": "tell",
+   "start": 950.243,
+   "end": 950.442
+  },
+  {
+   "word": "you",
+   "start": 950.456,
+   "end": 950.575
+  },
+  {
+   "word": "is",
+   "start": 950.589,
+   "end": 950.695
+  },
+  {
+   "word": "what",
+   "start": 950.708,
+   "end": 950.855
+  },
+  {
+   "word": "kind",
+   "start": 950.868,
+   "end": 951.107
+  },
+  {
+   "word": "of",
+   "start": 951.12,
+   "end": 951.187
+  },
+  {
+   "word": "love",
+   "start": 951.2,
+   "end": 951.493
+  },
+  {
+   "word": "makes",
+   "start": 951.506,
+   "end": 951.772
+  },
+  {
+   "word": "you",
+   "start": 951.785,
+   "end": 951.878
+  },
+  {
+   "word": "feel",
+   "start": 951.892,
+   "end": 952.171
+  },
+  {
+   "word": "at",
+   "start": 952.184,
+   "end": 952.251
+  },
+  {
+   "word": "home",
+   "start": 952.264,
+   "end": 952.61
+  },
+  {
+   "word": "The",
+   "start": 952.999,
+   "end": 953.185
+  },
+  {
+   "word": "loud",
+   "start": 953.198,
+   "end": 953.477
+  },
+  {
+   "word": "kind",
+   "start": 953.491,
+   "end": 953.836
+  },
+  {
+   "word": "that",
+   "start": 953.85,
+   "end": 954.009
+  },
+  {
+   "word": "runs",
+   "start": 954.023,
+   "end": 954.262
+  },
+  {
+   "word": "to",
+   "start": 954.275,
+   "end": 954.382
+  },
+  {
+   "word": "the",
+   "start": 954.395,
+   "end": 954.515
+  },
+  {
+   "word": "door",
+   "start": 954.528,
+   "end": 954.914
+  },
+  {
+   "word": "Or",
+   "start": 955.299,
+   "end": 955.472
+  },
+  {
+   "word": "the",
+   "start": 955.485,
+   "end": 955.565
+  },
+  {
+   "word": "quiet",
+   "start": 955.578,
+   "end": 955.964
+  },
+  {
+   "word": "kind",
+   "start": 955.977,
+   "end": 956.323
+  },
+  {
+   "word": "that",
+   "start": 956.336,
+   "end": 956.456
+  },
+  {
+   "word": "slowly",
+   "start": 956.469,
+   "end": 956.948
+  },
+  {
+   "word": "blinks",
+   "start": 956.961,
+   "end": 957.334
+  },
+  {
+   "word": "at",
+   "start": 957.347,
+   "end": 957.427
+  },
+  {
+   "word": "you",
+   "start": 957.44,
+   "end": 957.52
+  },
+  {
+   "word": "from",
+   "start": 957.533,
+   "end": 957.68
+  },
+  {
+   "word": "across",
+   "start": 957.693,
+   "end": 958.052
+  },
+  {
+   "word": "the",
+   "start": 958.065,
+   "end": 958.172
+  },
+  {
+   "word": "room",
+   "start": 958.185,
+   "end": 958.464
+  },
+  {
+   "word": "And",
+   "start": 959.522,
+   "end": 959.695
+  },
+  {
+   "word": "here's",
+   "start": 959.708,
+   "end": 959.921
+  },
+  {
+   "word": "the",
+   "start": 959.934,
+   "end": 960.027
+  },
+  {
+   "word": "best",
+   "start": 960.054,
+   "end": 960.386
+  },
+  {
+   "word": "news",
+   "start": 960.4,
+   "end": 960.639
+  },
+  {
+   "word": "of",
+   "start": 960.652,
+   "end": 960.745
+  },
+  {
+   "word": "all",
+   "start": 960.759,
+   "end": 961.025
+  },
+  {
+   "word": "Your",
+   "start": 961.413,
+   "end": 961.666
+  },
+  {
+   "word": "cat",
+   "start": 961.679,
+   "end": 962.025
+  },
+  {
+   "word": "or",
+   "start": 962.078,
+   "end": 962.185
+  },
+  {
+   "word": "your",
+   "start": 962.198,
+   "end": 962.318
+  },
+  {
+   "word": "dog",
+   "start": 962.331,
+   "end": 962.757
+  },
+  {
+   "word": "doesn't",
+   "start": 962.77,
+   "end": 963.076
+  },
+  {
+   "word": "care",
+   "start": 963.089,
+   "end": 963.342
+  },
+  {
+   "word": "about",
+   "start": 963.355,
+   "end": 963.621
+  },
+  {
+   "word": "any",
+   "start": 963.634,
+   "end": 963.847
+  },
+  {
+   "word": "of",
+   "start": 963.86,
+   "end": 963.927
+  },
+  {
+   "word": "these",
+   "start": 963.94,
+   "end": 964.14
+  },
+  {
+   "word": "labels",
+   "start": 964.153,
+   "end": 964.698
+  },
+  {
+   "word": "It",
+   "start": 965.084,
+   "end": 965.27
+  },
+  {
+   "word": "doesn't",
+   "start": 965.283,
+   "end": 965.562
+  },
+  {
+   "word": "care",
+   "start": 965.576,
+   "end": 965.815
+  },
+  {
+   "word": "how",
+   "start": 965.828,
+   "end": 966.041
+  },
+  {
+   "word": "outgoing",
+   "start": 966.054,
+   "end": 966.493
+  },
+  {
+   "word": "you",
+   "start": 966.507,
+   "end": 966.626
+  },
+  {
+   "word": "are",
+   "start": 966.64,
+   "end": 966.972
+  },
+  {
+   "word": "or",
+   "start": 967.211,
+   "end": 967.291
+  },
+  {
+   "word": "how",
+   "start": 967.304,
+   "end": 967.557
+  },
+  {
+   "word": "organized",
+   "start": 967.584,
+   "end": 968.209
+  },
+  {
+   "word": "your",
+   "start": 968.222,
+   "end": 968.328
+  },
+  {
+   "word": "house",
+   "start": 968.342,
+   "end": 968.661
+  },
+  {
+   "word": "is",
+   "start": 968.674,
+   "end": 968.953
+  },
+  {
+   "word": "It",
+   "start": 969.339,
+   "end": 969.552
+  },
+  {
+   "word": "only",
+   "start": 969.565,
+   "end": 969.778
+  },
+  {
+   "word": "cares",
+   "start": 969.791,
+   "end": 970.124
+  },
+  {
+   "word": "whether",
+   "start": 970.137,
+   "end": 970.39
+  },
+  {
+   "word": "you",
+   "start": 970.403,
+   "end": 970.496
+  },
+  {
+   "word": "show",
+   "start": 970.509,
+   "end": 970.828
+  },
+  {
+   "word": "up",
+   "start": 970.842,
+   "end": 971.028
+  },
+  {
+   "word": "day",
+   "start": 971.36,
+   "end": 971.52
+  },
+  {
+   "word": "after",
+   "start": 971.533,
+   "end": 971.799
+  },
+  {
+   "word": "day",
+   "start": 971.812,
+   "end": 972.052
+  },
+  {
+   "word": "So",
+   "start": 973.104,
+   "end": 973.343
+  },
+  {
+   "word": "the",
+   "start": 973.357,
+   "end": 973.45
+  },
+  {
+   "word": "next",
+   "start": 973.463,
+   "end": 973.702
+  },
+  {
+   "word": "time",
+   "start": 973.716,
+   "end": 973.942
+  },
+  {
+   "word": "someone",
+   "start": 973.955,
+   "end": 974.274
+  },
+  {
+   "word": "at",
+   "start": 974.287,
+   "end": 974.367
+  },
+  {
+   "word": "a",
+   "start": 974.381,
+   "end": 974.434
+  },
+  {
+   "word": "party",
+   "start": 974.447,
+   "end": 974.873
+  },
+  {
+   "word": "asks",
+   "start": 974.886,
+   "end": 975.338
+  },
+  {
+   "word": "if",
+   "start": 975.351,
+   "end": 975.458
+  },
+  {
+   "word": "you're",
+   "start": 975.471,
+   "end": 975.577
+  },
+  {
+   "word": "a",
+   "start": 975.591,
+   "end": 975.657
+  },
+  {
+   "word": "cat",
+   "start": 975.67,
+   "end": 975.963
+  },
+  {
+   "word": "person",
+   "start": 975.976,
+   "end": 976.468
+  },
+  {
+   "word": "or",
+   "start": 976.495,
+   "end": 976.601
+  },
+  {
+   "word": "a",
+   "start": 976.615,
+   "end": 976.681
+  },
+  {
+   "word": "dog",
+   "start": 976.694,
+   "end": 976.987
+  },
+  {
+   "word": "person",
+   "start": 977.0,
+   "end": 977.426
+  },
+  {
+   "word": "you'll",
+   "start": 977.732,
+   "end": 977.851
+  },
+  {
+   "word": "know",
+   "start": 977.865,
+   "end": 978.011
+  },
+  {
+   "word": "the",
+   "start": 978.024,
+   "end": 978.131
+  },
+  {
+   "word": "real",
+   "start": 978.144,
+   "end": 978.383
+  },
+  {
+   "word": "answer",
+   "start": 978.397,
+   "end": 978.849
+  },
+  {
+   "word": "It's",
+   "start": 979.237,
+   "end": 979.477
+  },
+  {
+   "word": "not",
+   "start": 979.49,
+   "end": 979.69
+  },
+  {
+   "word": "just",
+   "start": 979.703,
+   "end": 979.916
+  },
+  {
+   "word": "about",
+   "start": 979.929,
+   "end": 980.168
+  },
+  {
+   "word": "animals",
+   "start": 980.182,
+   "end": 980.807
+  },
+  {
+   "word": "It's",
+   "start": 981.192,
+   "end": 981.418
+  },
+  {
+   "word": "a",
+   "start": 981.432,
+   "end": 981.498
+  },
+  {
+   "word": "small",
+   "start": 981.511,
+   "end": 981.857
+  },
+  {
+   "word": "window",
+   "start": 981.87,
+   "end": 982.23
+  },
+  {
+   "word": "into",
+   "start": 982.243,
+   "end": 982.416
+  },
+  {
+   "word": "how",
+   "start": 982.429,
+   "end": 982.602
+  },
+  {
+   "word": "you",
+   "start": 982.615,
+   "end": 982.761
+  },
+  {
+   "word": "like",
+   "start": 982.775,
+   "end": 982.948
+  },
+  {
+   "word": "to",
+   "start": 982.961,
+   "end": 983.054
+  },
+  {
+   "word": "live",
+   "start": 983.067,
+   "end": 983.44
+  },
+  {
+   "word": "and",
+   "start": 983.772,
+   "end": 983.852
+  },
+  {
+   "word": "how",
+   "start": 983.865,
+   "end": 984.038
+  },
+  {
+   "word": "you",
+   "start": 984.051,
+   "end": 984.184
+  },
+  {
+   "word": "like",
+   "start": 984.198,
+   "end": 984.357
+  },
+  {
+   "word": "to",
+   "start": 984.37,
+   "end": 984.45
+  },
+  {
+   "word": "love",
+   "start": 984.464,
+   "end": 984.836
+  },
+  {
+   "word": "So",
+   "start": 985.894,
+   "end": 986.333
+  },
+  {
+   "word": "are",
+   "start": 986.652,
+   "end": 986.812
+  },
+  {
+   "word": "you",
+   "start": 986.825,
+   "end": 986.944
+  },
+  {
+   "word": "a",
+   "start": 986.958,
+   "end": 987.024
+  },
+  {
+   "word": "cat",
+   "start": 987.038,
+   "end": 987.29
+  },
+  {
+   "word": "person",
+   "start": 987.304,
+   "end": 987.729
+  },
+  {
+   "word": "a",
+   "start": 988.088,
+   "end": 988.128
+  },
+  {
+   "word": "dog",
+   "start": 988.141,
+   "end": 988.447
+  },
+  {
+   "word": "person",
+   "start": 988.46,
+   "end": 988.886
+  },
+  {
+   "word": "or",
+   "start": 989.192,
+   "end": 989.272
+  },
+  {
+   "word": "both",
+   "start": 989.285,
+   "end": 989.737
+  },
+  {
+   "word": "Tell",
+   "start": 990.126,
+   "end": 990.379
+  },
+  {
+   "word": "me",
+   "start": 990.392,
+   "end": 990.472
+  },
+  {
+   "word": "in",
+   "start": 990.485,
+   "end": 990.551
+  },
+  {
+   "word": "the",
+   "start": 990.565,
+   "end": 990.645
+  },
+  {
+   "word": "comments",
+   "start": 990.658,
+   "end": 991.256
+  },
+  {
+   "word": "and",
+   "start": 991.509,
+   "end": 991.629
+  },
+  {
+   "word": "subscribe",
+   "start": 991.642,
+   "end": 992.214
+  },
+  {
+   "word": "for",
+   "start": 992.227,
+   "end": 992.36
+  },
+  {
+   "word": "more",
+   "start": 992.373,
+   "end": 992.719
+  },
+  {
+   "word": "animal",
+   "start": 992.732,
+   "end": 993.038
+  },
+  {
+   "word": "psychology",
+   "start": 993.051,
+   "end": 993.809
+  }
+ ]
+}

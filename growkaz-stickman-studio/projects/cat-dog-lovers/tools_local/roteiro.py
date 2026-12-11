@@ -20,7 +20,7 @@ PARK = lambda **k: dict({'tpl': 'park'}, **k)
 TR = lambda rows, title=None: BP('traits', rows=rows, title=title)
 PHONE = lambda posts, title=None: BP('phone', posts=posts, title=title)
 W = lambda pose='walk', **k: dict({'tpl': 'wild', 'cat': {'pose': pose}}, **k)
-NIGHT = lambda **k: R(set='bedroom', human=Hm('catp', 'lie', 'smile'), cat={'mode': 'bedNext', 'pose': 'curl', 'expr': 'sleepy'}, **k)
+NIGHT = lambda **k: R(set='bedroom', human=Hm('catp', 'lie', 'smile'), cat={'mode': 'chest', 'pose': 'loaf', 'expr': 'sleepy'}, **k)
 
 # ---- 0: COLD OPEN ----
 t(0, "Two strangers meet at a party. Within five minutes, one of them asks the question that seems to say everything about a person: are you a cat person, or a dog person?",
@@ -116,7 +116,7 @@ t(2, "Here's one more twist. In the same research, cat lovers described themselv
 t(3, "Part three: what millions of posts reveal.",
   CH(3, 'WHAT YOUR POSTS REVEAL', 'office'))
 t(3, "In 2016, researchers at Facebook looked at about one hundred and sixty thousand people in the United States who shared photos of their cats or their dogs. Then they compared their profiles and their posts.",
-  PHONE([['MY CAT 🐱', 'cat', 'cats'], ['MY DOG 🐶', 'dog', 'dogs'], ['MY CAT AGAIN', 'cat', 'compared']], 'FACEBOOK, 2016'),
+  PHONE([['MY CAT', 'cat', 'cats'], ['MY DOG', 'dog', 'dogs'], ['MY CAT AGAIN', 'cat', 'compared']], 'FACEBOOK, 2016'),
   R(set='office', human=Hm('dogp', 'sit', 'smile', hold=False), cam='push'))
 t(3, "The first finding: cat people were more likely to be single. About thirty percent of cat people listed themselves as single, compared with about twenty four percent of dog people.",
   BARS([['DOG PEOPLE', 0.24, '24%'], ['CAT PEOPLE', 0.30, '30%']], w='single'),

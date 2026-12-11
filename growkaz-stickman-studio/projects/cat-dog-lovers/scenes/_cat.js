@@ -196,8 +196,8 @@ export function bigDogFace(g, cx, cy, r, o = {}) {
   g.save(); g.translate(side * r * 0.05, -r * 0.05); circle(g, 0, 0, r * 1.01, rimC); ears(rimC, r * 0.02); g.restore();
   ell(g, 0, r * 1.3, r * 1.3, r * 0.62, 0, ink);
   circle(g, 0, 0, r, ink);
-  ears(shade(ink, 0.16));
-  ell(g, 0, r * 0.38, r * 0.5, r * 0.36, 0, shade(ink, 0.12));   // muzzle
+  ears(shade(ink, 0.07));
+  ell(g, 0, r * 0.38, r * 0.5, r * 0.36, 0, shade(ink, 0.1));   // muzzle
   // collar + tag
   g.strokeStyle = o.collarColor || DOG_COLLAR; g.lineWidth = r * 0.08; g.beginPath(); g.arc(0, r * 0.2, r * 0.86, Math.PI * 0.27, Math.PI * 0.73); g.stroke(); circle(g, 0, r * 1.08, r * 0.08, '#f2c21a');
   // eyes

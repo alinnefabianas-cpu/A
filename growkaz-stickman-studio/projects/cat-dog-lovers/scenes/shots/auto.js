@@ -274,7 +274,7 @@ function bigface(g, t, info, P) {
   blurLayer(g, 14, (g) => SETS[P.set || 'living'](g, t, { z: 1.5, x: -120, y: -100 })); veil(g, '#0e0a14', 0.35);
   const r = V(300, 330) * (1 + 0.04 * t / info.dur), cx = E.W / 2 + (P.alt ? 220 : 0), cy = E.H * V(0.6, 0.55);
   const expr = P.expr || 'surprised';
-  bigFace(g, cx, cy, r, { outfit: OUTFITS[P.who] || YOU, expr, blink: blink(t, 3.1), look: [P.alt ? -0.4 : 0.2, -0.1], rimColor: M.rim, rimSide: -1, talk: 0 });
+  bigFace(g, cx, cy, r, { outfit: P.who === 'dogp' ? { ...DOGP, head: 'none' } : (OUTFITS[P.who] || YOU), expr, blink: blink(t, 3.1), look: [P.alt ? -0.4 : 0.2, -0.1], rimColor: M.rim, rimSide: -1, talk: 0 });
   if (P.catEars) { const k = ease.outBack(prog(t, 0.3, 0.7)); for (const sx of [-1, 1]) { g.save(); g.translate(cx + sx * r * 0.55, cy - r * 0.78); g.scale(k, k); poly(g, [[-r * 0.2, r * 0.12], [sx * r * 0.05, -r * 0.4], [r * 0.2, r * 0.12]], S().ink); g.restore(); } }
   if (P.paw) { const p = ease.out(prog(t, 0.5, 1.0)); const px = lerp(E.W + 200, cx + r * 0.15, p), py = lerp(-200, cy - r * 0.55, p); seg(g, [[px + 420, py - 420], [px, py]], 90, S().ink); circle(g, px, py, 70, S().ink); for (const dx of [-40, 0, 40]) circle(g, px + dx, py + 50, 22, '#f29ac0'); }
   if (P.stamp) { const t0 = wt(info, P.stampWord || 'property', info.dur * 0.6), k = ease.outBack(prog(t, t0, t0 + 0.3)); if (k > 0) { g.save(); g.translate(cx + r * 0.9, cy - r * 0.55); g.rotate(-0.2); g.scale(k, k); rr(g, -190, -70, 380, 140, 18); g.strokeStyle = S().ui.accent; g.lineWidth = 12; g.stroke(); text(g, P.stamp, 0, 4, { size: 104, color: S().ui.accent, glow: 18, glowColor: alpha(S().ui.accent, 0.6), spacing: 6 }); g.restore(); } }
@@ -555,8 +555,8 @@ function bp(g, t, info, P) {
         (P.posts || []).forEach(([s0, pet, w], i) => {
           const a = A(T(w, 0.4 + i * 0.9), 0.4), y = py - ph / 2 + 110 + i * 240 + (1 - a) * 40; if (a <= 0) return;
           g.save(); g.globalAlpha *= a; rr(g, px - pw / 2 + 30, y, pw - 60, 210, 24); g.fillStyle = alpha(pet === 'dog' ? DOGC : CATC, 0.16); g.fill(); g.strokeStyle = alpha(pet === 'dog' ? DOGC : CATC, 0.7); g.lineWidth = 3; g.stroke();
-          petIcon(g, pet, px - pw / 2 + 120, y + 180, 0.95, pet === 'dog' ? DOGC : CATC);
-          text(g, s0, px + 60, y + 80, { size: 34, color: cream, font: FONTS.ui, weight: 900, spacing: 1 });
+          petIcon(g, pet, px - pw / 2 + 95, y + 170, 0.7, pet === 'dog' ? DOGC : CATC);
+          text(g, s0, px + 70, y + 80, { size: 30, color: cream, font: FONTS.ui, weight: 900, spacing: 1 });
           heart(g, px + 30, y + 150, 13, '#ff8fb0'); text(g, String(120 + Math.floor((t - T(w, 0)) * 37 + i * 51) % 999), px + 100, y + 152, { size: 30, color: cream, font: FONTS.ui, weight: 900 });
           g.restore(); });
         if (P.title) label(g, P.title, E.W / 2, E.H * 0.06, A(0.1), acc);
@@ -758,10 +758,10 @@ const walkPose = (t) => breathe(posesAt(t, [[0, POSES.stand], [0.35, STRIDE], [0
 function lineDog(g, x, y, s, col, pose = 'sit') {
   g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = col; g.lineWidth = 4 / s * 1.2; g.lineCap = 'round'; g.lineJoin = 'round';
   const L = (pts) => { g.beginPath(); pts.forEach(([a, b], i) => i ? g.lineTo(a, b) : g.moveTo(a, b)); g.stroke(); };
-  if (pose === 'sit') { g.beginPath(); g.ellipse(0, -54, 26, 44, 0.32, 0, 7); g.stroke(); g.beginPath(); g.arc(24, -112, 22, 0, 7); g.stroke(); g.beginPath(); g.ellipse(46, -106, 18, 11, 0.08, 0, 7); g.stroke();
-    g.beginPath(); g.ellipse(12, -92, 9, 21, 0.35, 0, 7); g.stroke(); L([[18, -54], [24, 0]]); L([[-30, -10], [-62, -4], [-82, -14]]); }
-  else { g.beginPath(); g.ellipse(0, -62, 54, 23, 0, 0, 7); g.stroke(); g.beginPath(); g.arc(62, -98, 22, 0, 7); g.stroke(); g.beginPath(); g.ellipse(84, -92, 18, 11, 0.08, 0, 7); g.stroke();
-    g.beginPath(); g.ellipse(50, -78, 9, 21, 0.35, 0, 7); g.stroke(); for (const lx of [-38, -26, 28, 40]) L([[lx, -44], [lx, 0]]); L([[-52, -72], [-72, -100], [-66, -126]]); }
+  const headD = (hx, hy) => { g.beginPath(); g.arc(hx, hy, 20, 0, 7); g.stroke(); L([[hx + 12, hy - 4], [hx + 34, hy - 2], [hx + 36, hy + 10], [hx + 14, hy + 12]]); g.fillStyle = col; g.beginPath(); g.arc(hx + 35, hy - 1, 4, 0, 7); g.fill();
+    g.beginPath(); g.moveTo(hx - 8, hy - 16); g.quadraticCurveTo(hx - 26, hy - 2, hx - 18, hy + 20); g.quadraticCurveTo(hx - 6, hy + 10, hx - 2, hy - 14); g.stroke(); };
+  if (pose === 'sit') { g.beginPath(); g.ellipse(0, -54, 26, 44, 0.32, 0, 7); g.stroke(); headD(26, -112); L([[18, -54], [24, 0]]); L([[-26, -18], [-52, -36], [-50, -68]]); }
+  else { g.beginPath(); g.ellipse(0, -62, 54, 23, 0, 0, 7); g.stroke(); headD(64, -98); for (const lx of [-38, -26, 28, 40]) L([[lx, -44], [lx, 0]]); L([[-52, -72], [-72, -100], [-66, -126]]); }
   g.restore();
 }
 function lineMan(g, x, y, s, col) { g.save(); g.translate(x, y); g.scale(s, s); g.strokeStyle = col; g.lineWidth = 5 / s; g.lineCap = 'round'; g.beginPath(); g.arc(0, -150, 24, 0, 7); g.stroke(); g.beginPath(); g.moveTo(0, -126); g.lineTo(0, -60); g.moveTo(-34, -100); g.lineTo(0, -116); g.lineTo(34, -100); g.moveTo(-22, 0); g.lineTo(0, -60); g.lineTo(22, 0); g.stroke(); g.restore(); }
@@ -798,7 +798,7 @@ function duo(g, t, info, P) {
   text(g, 'CAT PERSON', E.W * 0.25, 110, { size: 54, color: CATC, font: FONTS.ui, weight: 900, spacing: 4, alpha: a * (focus === 'r' ? 0.4 : 1), glow: 16, glowColor: alpha(CATC, 0.6) });
   text(g, 'DOG PERSON', E.W * 0.75, 110, { size: 54, color: DOGC, font: FONTS.ui, weight: 900, spacing: 4, alpha: a * (focus === 'l' ? 0.4 : 1), glow: 16, glowColor: alpha(DOGC, 0.6) });
   if (focus === 'both') { const k = ease.outBack(prog(t, 0.4, 0.9)); text(g, '+', half, E.H * 0.5, { size: 140 * k, color: S().ui.gold, font: FONTS.ui, weight: 900, glow: 20, glowColor: 'rgba(255,200,120,.7)' }); }
-  else text(g, 'VS', half, E.H * 0.5, { size: 90, color: S().ui.cream, font: FONTS.ui, weight: 900, alpha: a * (focus === 'none' ? 0.5 : 1), glow: 20, glowColor: 'rgba(255,220,180,.6)' });
+  else { circle(g, half, E.H * 0.5, 70, alpha('#140c1c', 0.85 * a)); ring(g, half, E.H * 0.5, 70, 4, alpha(S().ui.gold, a)); } if (focus !== 'both') text(g, 'VS', half, E.H * 0.5, { size: 90, color: S().ui.cream, font: FONTS.ui, weight: 900, alpha: a * (focus === 'none' ? 0.5 : 1), glow: 20, glowColor: 'rgba(255,220,180,.6)' });
 }
 
 // party: a crowd in the living room; dog person holds court, cat person in a quiet corner
