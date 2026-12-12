@@ -1,0 +1,625 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.5,
+   "end": 0.716
+  },
+  {
+   "word": "cat",
+   "start": 0.728,
+   "end": 0.957
+  },
+  {
+   "word": "doesn't",
+   "start": 0.969,
+   "end": 1.233
+  },
+  {
+   "word": "drink",
+   "start": 1.245,
+   "end": 1.474
+  },
+  {
+   "word": "water",
+   "start": 1.486,
+   "end": 1.75
+  },
+  {
+   "word": "the",
+   "start": 1.762,
+   "end": 1.846
+  },
+  {
+   "word": "way",
+   "start": 1.858,
+   "end": 2.002
+  },
+  {
+   "word": "you",
+   "start": 2.014,
+   "end": 2.111
+  },
+  {
+   "word": "think",
+   "start": 2.123,
+   "end": 2.519
+  },
+  {
+   "word": "It",
+   "start": 2.866,
+   "end": 3.07
+  },
+  {
+   "word": "uses",
+   "start": 3.082,
+   "end": 3.383
+  },
+  {
+   "word": "physics",
+   "start": 3.395,
+   "end": 3.96
+  },
+  {
+   "word": "It",
+   "start": 5.462,
+   "end": 5.654
+  },
+  {
+   "word": "looks",
+   "start": 5.666,
+   "end": 5.847
+  },
+  {
+   "word": "like",
+   "start": 5.859,
+   "end": 5.967
+  },
+  {
+   "word": "the",
+   "start": 5.979,
+   "end": 6.039
+  },
+  {
+   "word": "tongue",
+   "start": 6.051,
+   "end": 6.243
+  },
+  {
+   "word": "scoops",
+   "start": 6.255,
+   "end": 6.556
+  },
+  {
+   "word": "up",
+   "start": 6.568,
+   "end": 6.688
+  },
+  {
+   "word": "water",
+   "start": 6.7,
+   "end": 6.964
+  },
+  {
+   "word": "like",
+   "start": 6.976,
+   "end": 7.145
+  },
+  {
+   "word": "a",
+   "start": 7.157,
+   "end": 7.193
+  },
+  {
+   "word": "spoon",
+   "start": 7.205,
+   "end": 7.637
+  },
+  {
+   "word": "It",
+   "start": 7.984,
+   "end": 8.164
+  },
+  {
+   "word": "doesn't",
+   "start": 8.176,
+   "end": 8.513
+  },
+  {
+   "word": "In 2010",
+   "start": 10.016,
+   "end": 11.086
+  },
+  {
+   "word": "scientists",
+   "start": 11.362,
+   "end": 11.915
+  },
+  {
+   "word": "at",
+   "start": 11.927,
+   "end": 12.071
+  },
+  {
+   "word": "MIT",
+   "start": 12.095,
+   "end": 12.612
+  },
+  {
+   "word": "filmed",
+   "start": 12.624,
+   "end": 12.973
+  },
+  {
+   "word": "cats",
+   "start": 12.985,
+   "end": 13.321
+  },
+  {
+   "word": "with",
+   "start": 13.333,
+   "end": 13.453
+  },
+  {
+   "word": "high",
+   "start": 13.466,
+   "end": 13.646
+  },
+  {
+   "word": "speed",
+   "start": 13.658,
+   "end": 13.97
+  },
+  {
+   "word": "cameras",
+   "start": 13.982,
+   "end": 14.523
+  },
+  {
+   "word": "The",
+   "start": 14.87,
+   "end": 15.05
+  },
+  {
+   "word": "tip",
+   "start": 15.062,
+   "end": 15.266
+  },
+  {
+   "word": "of",
+   "start": 15.279,
+   "end": 15.351
+  },
+  {
+   "word": "the",
+   "start": 15.363,
+   "end": 15.435
+  },
+  {
+   "word": "tongue",
+   "start": 15.447,
+   "end": 15.687
+  },
+  {
+   "word": "curls",
+   "start": 15.699,
+   "end": 16.06
+  },
+  {
+   "word": "backward",
+   "start": 16.072,
+   "end": 16.553
+  },
+  {
+   "word": "and",
+   "start": 16.805,
+   "end": 16.937
+  },
+  {
+   "word": "barely",
+   "start": 16.949,
+   "end": 17.286
+  },
+  {
+   "word": "touches",
+   "start": 17.298,
+   "end": 17.658
+  },
+  {
+   "word": "the",
+   "start": 17.67,
+   "end": 17.742
+  },
+  {
+   "word": "surface",
+   "start": 17.754,
+   "end": 18.319
+  },
+  {
+   "word": "Then",
+   "start": 19.326,
+   "end": 19.542
+  },
+  {
+   "word": "the",
+   "start": 19.554,
+   "end": 19.627
+  },
+  {
+   "word": "cat",
+   "start": 19.639,
+   "end": 19.891
+  },
+  {
+   "word": "pulls",
+   "start": 19.903,
+   "end": 20.119
+  },
+  {
+   "word": "it",
+   "start": 20.131,
+   "end": 20.215
+  },
+  {
+   "word": "up",
+   "start": 20.227,
+   "end": 20.384
+  },
+  {
+   "word": "so",
+   "start": 20.408,
+   "end": 20.624
+  },
+  {
+   "word": "fast",
+   "start": 20.636,
+   "end": 21.117
+  },
+  {
+   "word": "that",
+   "start": 21.129,
+   "end": 21.249
+  },
+  {
+   "word": "a",
+   "start": 21.261,
+   "end": 21.309
+  },
+  {
+   "word": "little",
+   "start": 21.321,
+   "end": 21.562
+  },
+  {
+   "word": "column",
+   "start": 21.574,
+   "end": 21.886
+  },
+  {
+   "word": "of",
+   "start": 21.898,
+   "end": 21.982
+  },
+  {
+   "word": "water",
+   "start": 21.994,
+   "end": 22.355
+  },
+  {
+   "word": "shoots",
+   "start": 22.367,
+   "end": 22.643
+  },
+  {
+   "word": "up",
+   "start": 22.655,
+   "end": 22.739
+  },
+  {
+   "word": "behind",
+   "start": 22.752,
+   "end": 23.136
+  },
+  {
+   "word": "it",
+   "start": 23.148,
+   "end": 23.28
+  },
+  {
+   "word": "And",
+   "start": 24.792,
+   "end": 24.996
+  },
+  {
+   "word": "right",
+   "start": 25.008,
+   "end": 25.213
+  },
+  {
+   "word": "before",
+   "start": 25.225,
+   "end": 25.561
+  },
+  {
+   "word": "gravity",
+   "start": 25.573,
+   "end": 25.958
+  },
+  {
+   "word": "pulls",
+   "start": 25.97,
+   "end": 26.21
+  },
+  {
+   "word": "it",
+   "start": 26.222,
+   "end": 26.306
+  },
+  {
+   "word": "back",
+   "start": 26.318,
+   "end": 26.547
+  },
+  {
+   "word": "down",
+   "start": 26.559,
+   "end": 26.907
+  },
+  {
+   "word": "snap",
+   "start": 27.244,
+   "end": 27.629
+  },
+  {
+   "word": "The",
+   "start": 27.975,
+   "end": 28.143
+  },
+  {
+   "word": "cat",
+   "start": 28.155,
+   "end": 28.384
+  },
+  {
+   "word": "closes",
+   "start": 28.396,
+   "end": 28.78
+  },
+  {
+   "word": "its",
+   "start": 28.793,
+   "end": 28.913
+  },
+  {
+   "word": "mouth",
+   "start": 28.925,
+   "end": 29.357
+  },
+  {
+   "word": "and",
+   "start": 29.381,
+   "end": 29.49
+  },
+  {
+   "word": "catches",
+   "start": 29.502,
+   "end": 29.934
+  },
+  {
+   "word": "it",
+   "start": 29.946,
+   "end": 30.091
+  },
+  {
+   "word": "Your",
+   "start": 31.602,
+   "end": 31.818
+  },
+  {
+   "word": "cat",
+   "start": 31.83,
+   "end": 32.071
+  },
+  {
+   "word": "does",
+   "start": 32.083,
+   "end": 32.227
+  },
+  {
+   "word": "this",
+   "start": 32.239,
+   "end": 32.395
+  },
+  {
+   "word": "about",
+   "start": 32.407,
+   "end": 32.648
+  },
+  {
+   "word": "four",
+   "start": 32.66,
+   "end": 32.96
+  },
+  {
+   "word": "times",
+   "start": 32.972,
+   "end": 33.333
+  },
+  {
+   "word": "every",
+   "start": 33.345,
+   "end": 33.537
+  },
+  {
+   "word": "second",
+   "start": 33.549,
+   "end": 34.006
+  },
+  {
+   "word": "Way",
+   "start": 34.353,
+   "end": 34.557
+  },
+  {
+   "word": "too",
+   "start": 34.569,
+   "end": 34.785
+  },
+  {
+   "word": "fast",
+   "start": 34.797,
+   "end": 35.134
+  },
+  {
+   "word": "for",
+   "start": 35.146,
+   "end": 35.23
+  },
+  {
+   "word": "your",
+   "start": 35.242,
+   "end": 35.362
+  },
+  {
+   "word": "eyes",
+   "start": 35.374,
+   "end": 35.53
+  },
+  {
+   "word": "to",
+   "start": 35.542,
+   "end": 35.627
+  },
+  {
+   "word": "see",
+   "start": 35.639,
+   "end": 35.987
+  },
+  {
+   "word": "And",
+   "start": 37.5,
+   "end": 37.68
+  },
+  {
+   "word": "the",
+   "start": 37.692,
+   "end": 37.752
+  },
+  {
+   "word": "whole",
+   "start": 37.764,
+   "end": 38.005
+  },
+  {
+   "word": "study",
+   "start": 38.017,
+   "end": 38.317
+  },
+  {
+   "word": "started",
+   "start": 38.329,
+   "end": 38.702
+  },
+  {
+   "word": "because",
+   "start": 38.726,
+   "end": 38.978
+  },
+  {
+   "word": "a",
+   "start": 38.99,
+   "end": 39.038
+  },
+  {
+   "word": "scientist",
+   "start": 39.051,
+   "end": 39.651
+  },
+  {
+   "word": "watched",
+   "start": 39.663,
+   "end": 39.94
+  },
+  {
+   "word": "his",
+   "start": 39.952,
+   "end": 40.108
+  },
+  {
+   "word": "own",
+   "start": 40.132,
+   "end": 40.361
+  },
+  {
+   "word": "cat",
+   "start": 40.373,
+   "end": 40.637
+  },
+  {
+   "word": "drinking",
+   "start": 40.649,
+   "end": 41.022
+  },
+  {
+   "word": "at",
+   "start": 41.034,
+   "end": 41.118
+  },
+  {
+   "word": "breakfast",
+   "start": 41.13,
+   "end": 41.671
+  },
+  {
+   "word": "Have",
+   "start": 43.182,
+   "end": 43.374
+  },
+  {
+   "word": "you",
+   "start": 43.386,
+   "end": 43.47
+  },
+  {
+   "word": "ever",
+   "start": 43.483,
+   "end": 43.615
+  },
+  {
+   "word": "watched",
+   "start": 43.627,
+   "end": 43.867
+  },
+  {
+   "word": "your",
+   "start": 43.879,
+   "end": 43.951
+  },
+  {
+   "word": "cat",
+   "start": 43.963,
+   "end": 44.168
+  },
+  {
+   "word": "drink",
+   "start": 44.18,
+   "end": 44.492
+  },
+  {
+   "word": "Tell",
+   "start": 44.839,
+   "end": 45.055
+  },
+  {
+   "word": "me",
+   "start": 45.067,
+   "end": 45.139
+  },
+  {
+   "word": "below",
+   "start": 45.151,
+   "end": 45.524
+  }
+ ]
+}

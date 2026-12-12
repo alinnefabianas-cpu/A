@@ -1,0 +1,472 @@
+{
+ "title": "How Your Cat Drinks Water",
+ "duration": 47.964,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.708,
+   "line": "Your cat doesn't drink water",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s002",
+   "start": 1.708,
+   "end": 5.312,
+   "line": "the way you think It uses physics",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.312,
+   "end": 6.418,
+   "line": "It looks like the tongue scoops",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 6.418,
+   "end": 9.866,
+   "line": "up water like a spoon It doesn't",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 9.866,
+   "end": 14.912,
+   "line": "In 2010 scientists at MIT filmed cats with high speed cameras The",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 14.912,
+   "end": 19.176,
+   "line": "tip of the tongue curls backward and barely touches the surface",
+   "scene": "bp  lapping",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "lapping",
+    "title": "SLOW MOTION"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 19.176,
+   "end": 21.111,
+   "line": "Then the cat pulls it up so fast",
+   "scene": "bp  lapping",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "lapping",
+    "title": "WATER COLUMN"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 21.111,
+   "end": 24.642,
+   "line": "that a little column of water shoots up behind it",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 24.642,
+   "end": 27.094,
+   "line": "And right before gravity pulls it back down",
+   "scene": "bp  lapping",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "lapping",
+    "title": "SNAP!",
+    "snap": true
+   }
+  },
+  {
+   "id": "s010",
+   "start": 27.094,
+   "end": 31.452,
+   "line": "snap The cat closes its mouth and catches it",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 31.452,
+   "end": 33.399,
+   "line": "Your cat does this about four times every",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "~4 LAPS PER SECOND",
+      "four"
+     ],
+     [
+      "TOO FAST TO SEE",
+      "fast"
+     ]
+    ],
+    "title": "REIS ET AL., 2010"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 33.399,
+   "end": 37.35,
+   "line": "second Way too fast for your eyes to see",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 37.35,
+   "end": 39.513,
+   "line": "And the whole study started because a scientist",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 39.513,
+   "end": 43.032,
+   "line": "watched his own cat drinking at breakfast",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 43.032,
+   "end": 47.964,
+   "line": "Have you ever watched your cat drink Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Watched YOUR cat drink?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.312,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 5.312,
+   "end": 9.866,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 9.866,
+   "end": 24.642,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 24.642,
+   "end": 31.452,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 31.452,
+   "end": 37.35,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 37.35,
+   "end": 43.032,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 43.032,
+   "end": 47.964,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
