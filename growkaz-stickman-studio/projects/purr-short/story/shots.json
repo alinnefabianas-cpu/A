@@ -1,0 +1,447 @@
+{
+ "title": "Your Cat Hides a Cry in Its Purr",
+ "duration": 49.068,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.496,
+   "line": "Your cat is hiding a secret sound inside its purr",
+   "scene": "cover",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "cover",
+    "kicker": "IT'S A TRICK",
+    "lines": [
+     "YOUR CAT",
+     "HIDES A CRY",
+     "IN ITS PURR"
+    ],
+    "hl": 1,
+    "catExpr": "smug"
+   },
+   "captions": false
+  },
+  {
+   "id": "s002",
+   "start": 4.496,
+   "end": 6.059,
+   "line": "Ever notice your cat purrs louder",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "stand",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.059,
+   "end": 10.154,
+   "line": "right before breakfast That's not a coincidence",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 10.154,
+   "end": 14.301,
+   "line": "In 2009 scientists at the University of Sussex recorded cats",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.301,
+   "end": 19.412,
+   "line": "purring in two situations relaxing and asking for food",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "RELAXED PURR",
+      "relaxing"
+     ],
+     [
+      "FOOD PURR",
+      "food"
+     ]
+    ],
+    "title": "MCCOMB ET AL., 2009"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 19.412,
+   "end": 25.194,
+   "line": "The food purr had something extra A high pitched cry buried right inside the low rumble",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 25.194,
+   "end": 26.204,
+   "line": "And that cry sits in",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 26.204,
+   "end": 29.7,
+   "line": "the same range as a human baby crying",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 29.7,
+   "end": 32.813,
+   "line": "When people heard the recordings they rated the food purrs as more",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "MORE URGENT",
+      "urgent"
+     ],
+     [
+      "HARDER TO IGNORE",
+      "ignore"
+     ]
+    ],
+    "title": "WHAT PEOPLE FELT"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 32.813,
+   "end": 37.902,
+   "line": "urgent and harder to ignore Even people who never owned a cat",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 37.902,
+   "end": 40.136,
+   "line": "So your cat isn't just being cute It's",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 40.136,
+   "end": 43.968,
+   "line": "using your own parenting instincts to get breakfast",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "fx": "hearts"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s013",
+   "start": 43.968,
+   "end": 49.068,
+   "line": "Does your cat do the breakfast purr Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Does YOUR cat do it?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.496,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 4.496,
+   "end": 10.154,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 10.154,
+   "end": 19.412,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 19.412,
+   "end": 29.7,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 29.7,
+   "end": 37.902,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 37.902,
+   "end": 43.968,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 43.968,
+   "end": 49.068,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
