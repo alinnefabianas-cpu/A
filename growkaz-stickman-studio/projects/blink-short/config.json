@@ -9,7 +9,7 @@
  "duration": 51.384,
  "captions": true,
  "bars": null,
- "fadeIn": 0.1,
+ "fadeIn": 0,
  "fadeOut": 0.8,
  "music": {
   "enabled": true,
