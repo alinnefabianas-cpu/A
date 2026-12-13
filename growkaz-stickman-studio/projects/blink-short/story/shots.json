@@ -1,0 +1,685 @@
+{
+ "title": "How to Say I Love You in Cat",
+ "duration": 52.884,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.016,
+   "line": "This is how you say I love you in cat",
+   "scene": "cover",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "cover",
+    "kicker": "TRY THIS TONIGHT",
+    "lines": [
+     "SAY",
+     "I LOVE YOU",
+     "IN CAT"
+    ],
+    "hl": 1
+   },
+   "captions": false
+  },
+  {
+   "id": "s002",
+   "start": 4.016,
+   "end": 5.194,
+   "line": "Your cat already says it",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.194,
+   "end": 8.282,
+   "line": "to you You just keep missing it",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 8.282,
+   "end": 9.905,
+   "line": "When a cat looks at you and slowly",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 9.905,
+   "end": 14.232,
+   "line": "closes its eyes that's not sleepiness It's trust",
+   "scene": "bp  blinkEyes",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "blinkEyes"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 14.232,
+   "end": 15.843,
+   "line": "In the wild closing your eyes",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s007",
+   "start": 15.843,
+   "end": 17.381,
+   "line": "in front of someone means",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s008",
+   "start": 17.381,
+   "end": 19.818,
+   "line": "I know you won't hurt me",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s009",
+   "start": 19.818,
+   "end": 23.819,
+   "line": "In 2020 scientists at the University of Sussex tested it When",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 23.819,
+   "end": 28.0,
+   "line": "owners slow blinked at their cats the cats slow blinked back",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "OWNER SLOW BLINKS",
+      "owners"
+     ],
+     [
+      "CAT BLINKS BACK",
+      "back"
+     ]
+    ],
+    "title": "HUMPHREY ET AL., 2020"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 28.0,
+   "end": 29.719,
+   "line": "And cats were more likely to walk",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s012",
+   "start": 29.719,
+   "end": 32.914,
+   "line": "up to a total stranger who blinked at them",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s013",
+   "start": 32.914,
+   "end": 35.725,
+   "line": "So here's how Relax your face Look",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "smile",
+    "who": "you"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 35.725,
+   "end": 38.309,
+   "line": "at your cat with soft eyes Slowly close them for",
+   "scene": "bp  blinkEyes",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "blinkEyes"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 38.309,
+   "end": 41.86,
+   "line": "a second or two then open them again",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 41.86,
+   "end": 42.389,
+   "line": "If your cat",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "curl",
+     "expr": "blink"
+    },
+    "cam": "push",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 42.389,
+   "end": 44.55,
+   "line": "blinks back congratulations",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "curl",
+     "expr": "blink"
+    },
+    "cam": "pushClose",
+    "fx": "hearts",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s018",
+   "start": 44.55,
+   "end": 46.99,
+   "line": "You're speaking cat",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "who": "you",
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "curl",
+     "expr": "blink"
+    },
+    "cam": "push",
+    "fx": "hearts",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s019",
+   "start": 46.99,
+   "end": 52.884,
+   "line": "Go try it right now then tell me did your cat blink back",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Did YOUR cat blink back?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.016,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 4.016,
+   "end": 8.282,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 8.282,
+   "end": 19.818,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 19.818,
+   "end": 32.914,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 32.914,
+   "end": 41.86,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 41.86,
+   "end": 46.99,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 46.99,
+   "end": 52.884,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
