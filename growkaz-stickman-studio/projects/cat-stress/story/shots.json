@@ -1,0 +1,5915 @@
+{
+ "title": "Signs Your Cat Is Secretly Stressed",
+ "duration": 964.164,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.96,
+   "line": "Your cat eats Your cat sleeps",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 2.96,
+   "end": 5.114,
+   "line": "Your cat sits by the window From",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.114,
+   "end": 8.844,
+   "line": "the outside everything looks completely normal",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 8.844,
+   "end": 11.786,
+   "line": "But cats are experts at hiding how they feel In",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 11.786,
+   "end": 14.206,
+   "line": "the wild a cat is both a hunter and",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s006",
+   "start": 14.206,
+   "end": 18.826,
+   "line": "a meal Showing weakness could get it noticed by something bigger",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 18.826,
+   "end": 23.64,
+   "line": "So when a cat is stressed scared or even in pain it usually doesn't make",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s008",
+   "start": 23.64,
+   "end": 30.08,
+   "line": "a big scene It sends small quiet signals And most of us miss them completely",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 30.08,
+   "end": 40.038,
+   "line": "Today we're looking at the secret signs that your cat is stressed what actually causes it and the simple things you can do to help All backed by science",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "IS YOUR CAT",
+     "SECRETLY STRESSED?"
+    ],
+    "sub": "THE SIGNS MOST PEOPLE MISS"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 40.038,
+   "end": 44.629,
+   "line": "One important note before we start Many of these signs can also mean your cat",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "SUDDEN CHANGE?",
+      "sudden"
+     ],
+     [
+      "SEE YOUR VET FIRST",
+      "vet"
+     ]
+    ],
+    "title": "IMPORTANT"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 44.629,
+   "end": 50.784,
+   "line": "is sick So if you notice a sudden change the first stop is always your vet",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 50.784,
+   "end": 54.886,
+   "line": "Sign number one your cat is hiding more than usual",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 1,
+    "str": "HIDING MORE THAN USUAL",
+    "set": "living",
+    "kicker": "SIGN #1"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 54.886,
+   "end": 58.732,
+   "line": "Every cat likes a good hiding spot Under the bed inside",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 58.732,
+   "end": 63.044,
+   "line": "a box on top of the wardrobe That part is normal",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "up"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 63.044,
+   "end": 65.8,
+   "line": "What matters is the change A cat that used",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s016",
+   "start": 65.8,
+   "end": 67.954,
+   "line": "to greet you at the door and now spends",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 67.954,
+   "end": 71.25,
+   "line": "the whole day under the bed is telling you something",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 71.25,
+   "end": 73.713,
+   "line": "Hiding is a cat's main way of coping",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s019",
+   "start": 73.713,
+   "end": 77.488,
+   "line": "And scientists have tested just how important it is",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s020",
+   "start": 77.488,
+   "end": 81.61,
+   "line": "In 2014 researchers in the Netherlands studied cats",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s021",
+   "start": 81.61,
+   "end": 84.606,
+   "line": "that had just arrived at an animal shelter A shelter",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s022",
+   "start": 84.606,
+   "end": 91.79,
+   "line": "is one of the most stressful places a cat can be New smells new sounds strangers everywhere",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "NEW SMELLS",
+      "smells"
+     ],
+     [
+      "NEW SOUNDS",
+      "sounds"
+     ],
+     [
+      "STRANGERS EVERYWHERE",
+      "strangers"
+     ]
+    ],
+    "title": "THE SHELTER"
+   }
+  },
+  {
+   "id": "s023",
+   "start": 91.79,
+   "end": 101.208,
+   "line": "To measure stress the researchers used something called the Cat Stress Score It goes from one fully relaxed to seven terrified A relaxed",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "SCORE 1: FULLY RELAXED",
+      0.15,
+      "STRETCHED OUT"
+     ],
+     [
+      "SCORE 7: TERRIFIED",
+      0.95,
+      "FLAT AND FROZEN"
+     ]
+    ],
+    "w": "score"
+   }
+  },
+  {
+   "id": "s024",
+   "start": 101.208,
+   "end": 103.894,
+   "line": "cat lies stretched out with soft eyes A",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s025",
+   "start": 103.894,
+   "end": 106.155,
+   "line": "terrified cat crouches as low as",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s026",
+   "start": 106.155,
+   "end": 110.772,
+   "line": "it can trembling with huge pupils and flat ears",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s027",
+   "start": 110.772,
+   "end": 115.735,
+   "line": "Half of the cats got a simple hiding box in their enclosure The other half didn't",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s028",
+   "start": 115.735,
+   "end": 118.528,
+   "line": "Then the scientists scored their stress every day",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s029",
+   "start": 118.528,
+   "end": 122.602,
+   "line": "using a scale based on body posture and behavior",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s030",
+   "start": 122.602,
+   "end": 126.887,
+   "line": "The cats with a box calmed down much faster In the first few days",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "NO HIDING BOX",
+      0.85,
+      "HIGH STRESS"
+     ],
+     [
+      "WITH A HIDING BOX",
+      0.4,
+      "CALMER, FASTER"
+     ]
+    ],
+    "w": "box"
+   }
+  },
+  {
+   "id": "s031",
+   "start": 126.887,
+   "end": 131.528,
+   "line": "their stress scores were clearly lower than the cats with nowhere to hide",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s032",
+   "start": 131.528,
+   "end": 134.935,
+   "line": "So hiding itself isn't the problem Hiding is the cure",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s033",
+   "start": 134.935,
+   "end": 139.182,
+   "line": "your cat is reaching for The question is what it's hiding from",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s034",
+   "start": 139.182,
+   "end": 144.797,
+   "line": "So here's what to do Never pull a hiding cat out by force That teaches it that even its safe",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "DON'T PULL IT OUT",
+      "force"
+     ],
+     [
+      "GIVE IT SAFE SPOTS",
+      "spots"
+     ],
+     [
+      "LET IT COME OUT",
+      "own"
+     ]
+    ],
+    "title": "WHAT TO DO"
+   }
+  },
+  {
+   "id": "s035",
+   "start": 144.797,
+   "end": 148.547,
+   "line": "place isn't safe Instead make sure it has good hiding",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s036",
+   "start": 148.547,
+   "end": 152.164,
+   "line": "spots and let it come out on its own terms",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s037",
+   "start": 152.164,
+   "end": 156.273,
+   "line": "And if the hiding starts suddenly lasts more than a day or two",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s038",
+   "start": 156.273,
+   "end": 161.83,
+   "line": "or comes with not eating call your vet Cats often hide when they're in pain",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s039",
+   "start": 161.83,
+   "end": 165.26,
+   "line": "Sign number two changes in grooming",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 2,
+    "str": "CHANGES IN GROOMING",
+    "set": "living",
+    "kicker": "SIGN #2"
+   }
+  },
+  {
+   "id": "s040",
+   "start": 165.26,
+   "end": 168.149,
+   "line": "Cats spend a huge part of their day grooming It",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s041",
+   "start": 168.149,
+   "end": 171.42,
+   "line": "keeps their fur clean but it also calms them down",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s042",
+   "start": 171.42,
+   "end": 178.338,
+   "line": "Licking releases feel good chemicals in the brain a bit like a person biting their nails or twirling their hair",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s043",
+   "start": 178.338,
+   "end": 182.49,
+   "line": "So when a cat is under stress it may start grooming way too much",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s044",
+   "start": 182.49,
+   "end": 188.296,
+   "line": "Licking the same spot again and again until the fur gets thin or even bald",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s045",
+   "start": 188.296,
+   "end": 191.833,
+   "line": "Vets call this psychogenic alopecia which is a fancy way",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 191.833,
+   "end": 194.576,
+   "line": "of saying hair loss that starts in the mind And",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s047",
+   "start": 194.576,
+   "end": 201.398,
+   "line": "it tends to show up after big changes like a move a new pet or a new person in the house",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s048",
+   "start": 201.398,
+   "end": 204.935,
+   "line": "You'll usually see it on the belly the inside of the legs",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "BELLY",
+      "belly"
+     ],
+     [
+      "INSIDE OF THE LEGS",
+      "legs"
+     ],
+     [
+      "THE SIDES",
+      "sides"
+     ]
+    ],
+    "title": "WHERE TO LOOK"
+   }
+  },
+  {
+   "id": "s049",
+   "start": 204.935,
+   "end": 210.612,
+   "line": "or the sides Many owners don't notice because cats often do it in private",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s050",
+   "start": 210.612,
+   "end": 213.288,
+   "line": "But here's a twist A study of cats with",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s051",
+   "start": 213.288,
+   "end": 216.373,
+   "line": "suspected stress licking found that most of them actually",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s052",
+   "start": 216.373,
+   "end": 223.906,
+   "line": "had a medical cause like allergies or skin problems So bald patches always need a vet check first",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "STRESS?",
+      "stress"
+     ],
+     [
+      "OFTEN: ALLERGIES OR SKIN",
+      "allergies"
+     ]
+    ],
+    "title": "THE TWIST"
+   }
+  },
+  {
+   "id": "s053",
+   "start": 223.906,
+   "end": 228.098,
+   "line": "And the opposite counts too A cat that suddenly stops grooming",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s054",
+   "start": 228.098,
+   "end": 235.136,
+   "line": "with greasy messy or matted fur may be stressed depressed or in pain",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s055",
+   "start": 235.136,
+   "end": 237.892,
+   "line": "So the rule for grooming is simple Too much",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "TOO MUCH",
+      "much"
+     ],
+     [
+      "TOO LITTLE",
+      "little"
+     ]
+    ],
+    "title": "GROOMING"
+   }
+  },
+  {
+   "id": "s056",
+   "start": 237.892,
+   "end": 242.09,
+   "line": "or too little both are worth paying attention to",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s057",
+   "start": 242.09,
+   "end": 246.0,
+   "line": "Sign number three problems with the litter box",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 3,
+    "str": "LITTER BOX PROBLEMS",
+    "set": "living",
+    "kicker": "SIGN #3"
+   }
+  },
+  {
+   "id": "s058",
+   "start": 246.0,
+   "end": 250.445,
+   "line": "This is the one that drives owners crazy Your cat suddenly starts peeing",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s059",
+   "start": 250.445,
+   "end": 256.15,
+   "line": "on the bed the rug or a pile of laundry And it feels like revenge",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "worried"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s060",
+   "start": 256.15,
+   "end": 260.435,
+   "line": "But cats don't do revenge A cat peeing outside the box is almost",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s061",
+   "start": 260.435,
+   "end": 266.084,
+   "line": "always a cat with a problem Either something hurts or something feels wrong",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "SOMETHING HURTS",
+      "hurts"
+     ],
+     [
+      "SOMETHING FEELS WRONG",
+      "wrong"
+     ]
+    ],
+    "title": "NOT REVENGE"
+   }
+  },
+  {
+   "id": "s062",
+   "start": 266.084,
+   "end": 270.289,
+   "line": "And the two are connected Stress is closely linked to a painful bladder",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s063",
+   "start": 270.289,
+   "end": 275.901,
+   "line": "condition in cats called feline idiopathic cystitis When the cat is stressed",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "STRESS",
+      "stressed"
+     ],
+     [
+      "BLADDER INFLAMED",
+      "inflamed"
+     ],
+     [
+      "PEEING HURTS",
+      "hurts"
+     ],
+     [
+      "AVOIDS THE BOX",
+      "avoiding"
+     ]
+    ],
+    "title": "THE STRESS LOOP"
+   }
+  },
+  {
+   "id": "s064",
+   "start": 275.901,
+   "end": 281.826,
+   "line": "the bladder gets inflamed peeing hurts and the cat starts avoiding the box",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s065",
+   "start": 281.826,
+   "end": 286.733,
+   "line": "In a 2011 study researchers at Ohio State University followed",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s066",
+   "start": 286.733,
+   "end": 290.38,
+   "line": "healthy cats and cats with this bladder condition When something",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s067",
+   "start": 290.38,
+   "end": 298.6,
+   "line": "unusual happened in their routine like a change in caretaker or feeding time both groups showed more sickness behaviors",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CHANGE IN CARETAKER",
+      "caretaker"
+     ],
+     [
+      "CHANGE IN FEEDING TIME",
+      "feeding"
+     ]
+    ],
+    "title": "UNUSUAL EVENTS"
+   }
+  },
+  {
+   "id": "s068",
+   "start": 298.6,
+   "end": 303.59,
+   "line": "Things like vomiting eating less and peeing or pooping outside the box",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "VOMITING",
+      "vomiting"
+     ],
+     [
+      "EATING LESS",
+      "eating"
+     ],
+     [
+      "OUTSIDE THE BOX",
+      "outside"
+     ]
+    ],
+    "title": "SICKNESS BEHAVIORS"
+   }
+  },
+  {
+   "id": "s069",
+   "start": 303.59,
+   "end": 308.006,
+   "line": "Even the healthy cats did it Just from a change in routine",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s070",
+   "start": 308.006,
+   "end": 310.762,
+   "line": "And there's another clue Spraying If",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s071",
+   "start": 310.762,
+   "end": 312.85,
+   "line": "your cat backs up to a wall lifts its",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s072",
+   "start": 312.85,
+   "end": 315.31,
+   "line": "tail and squirts a little urine that's",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s073",
+   "start": 315.31,
+   "end": 323.316,
+   "line": "marking It often means your cat feels its territory is under threat Sometimes from a new cat it saw through the window",
+   "scene": "bp  glands",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "glands",
+    "w": "chemical"
+   }
+  },
+  {
+   "id": "s074",
+   "start": 323.316,
+   "end": 328.146,
+   "line": "So what can you do Keep the box clean quiet and easy to reach",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CLEAN",
+      "clean"
+     ],
+     [
+      "QUIET",
+      "quiet"
+     ],
+     [
+      "ONE PER CAT, PLUS ONE",
+      "plus"
+     ]
+    ],
+    "title": "THE LITTER BOX"
+   }
+  },
+  {
+   "id": "s075",
+   "start": 328.146,
+   "end": 334.066,
+   "line": "A good rule is one litter box per cat plus one extra in different places",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s076",
+   "start": 334.066,
+   "end": 340.04,
+   "line": "And one emergency to know If your cat especially a male cat keeps going to the box and nothing",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "STRAINING, NOTHING OUT",
+      "nothing"
+     ],
+     [
+      "GO TO THE VET NOW",
+      "vet"
+     ]
+    ],
+    "title": "EMERGENCY"
+   }
+  },
+  {
+   "id": "s077",
+   "start": 340.04,
+   "end": 346.9,
+   "line": "comes out go to the vet right away A blocked bladder can be deadly within a day or two",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s078",
+   "start": 346.9,
+   "end": 350.522,
+   "line": "Sign number four the face and body",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 4,
+    "str": "THE FACE AND BODY",
+    "set": "living",
+    "kicker": "SIGN #4"
+   }
+  },
+  {
+   "id": "s079",
+   "start": 350.522,
+   "end": 353.039,
+   "line": "Your cat's body is talking all the time",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s080",
+   "start": 353.039,
+   "end": 355.776,
+   "line": "You just have to know what to look for",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s081",
+   "start": 355.776,
+   "end": 359.619,
+   "line": "A relaxed cat has soft eyes ears pointing forward and a loose",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "belly",
+     "expr": "sleepy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s082",
+   "start": 359.619,
+   "end": 364.15,
+   "line": "body It might lie stretched out or even show its belly",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s083",
+   "start": 364.15,
+   "end": 368.674,
+   "line": "A stressed cat looks different The body gets low and tight crouched with",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s084",
+   "start": 368.674,
+   "end": 374.132,
+   "line": "the paws tucked under The tail wraps close to the body or tucks underneath",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "LOW, TIGHT BODY",
+      "tight"
+     ],
+     [
+      "PAWS TUCKED UNDER",
+      "tucked"
+     ],
+     [
+      "TAIL WRAPPED CLOSE",
+      "wraps"
+     ]
+    ],
+    "title": "STRESSED POSTURE"
+   }
+  },
+  {
+   "id": "s085",
+   "start": 374.132,
+   "end": 380.691,
+   "line": "Here's a trick to tell a relaxed loaf from a tense one In a relaxed loaf the cat looks soft and round with eyes",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "RELAXED LOAF: SOFT, EYES HALF CLOSED",
+      "soft"
+     ],
+     [
+      "TENSE LOAF: TIGHT, EYES WIDE",
+      "tight"
+     ]
+    ],
+    "title": "LOAF CHECK"
+   }
+  },
+  {
+   "id": "s086",
+   "start": 380.691,
+   "end": 383.457,
+   "line": "half closed In a tense loaf the body",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s087",
+   "start": 383.457,
+   "end": 386.356,
+   "line": "is pulled tight the weight is shifted back",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s088",
+   "start": 386.356,
+   "end": 389.874,
+   "line": "and the eyes stay wide open ready to run",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s089",
+   "start": 389.874,
+   "end": 395.13,
+   "line": "The ears turn sideways or go flat like airplane wings The pupils get big",
+   "scene": "bp  biteSigns",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "biteSigns"
+   }
+  },
+  {
+   "id": "s090",
+   "start": 395.13,
+   "end": 400.912,
+   "line": "and round even in bright light And the whiskers pull back against the face",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s091",
+   "start": 400.912,
+   "end": 403.252,
+   "line": "Scientists have even turned the cat's face into",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s092",
+   "start": 403.252,
+   "end": 407.83,
+   "line": "a tool In 2019 researchers in Montreal created",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s093",
+   "start": 407.83,
+   "end": 413.294,
+   "line": "the Feline Grimace Scale to help vets spot pain just by looking at a cat's face",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s094",
+   "start": 413.294,
+   "end": 416.778,
+   "line": "It looks at five things the ears the eyes",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "EARS",
+      "ears"
+     ],
+     [
+      "EYES",
+      "eyes"
+     ],
+     [
+      "MUZZLE",
+      "muzzle"
+     ],
+     [
+      "WHISKERS",
+      "whiskers"
+     ],
+     [
+      "HEAD POSITION",
+      "head"
+     ]
+    ],
+    "title": "FELINE GRIMACE SCALE"
+   }
+  },
+  {
+   "id": "s095",
+   "start": 416.778,
+   "end": 420.9,
+   "line": "the muzzle the whiskers and how the cat holds its head",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s096",
+   "start": 420.9,
+   "end": 425.541,
+   "line": "A cat in pain squints a little flattens its ears tightens its muzzle",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s097",
+   "start": 425.541,
+   "end": 431.146,
+   "line": "and holds its head low It's subtle But once you've seen it you can't unsee it",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s098",
+   "start": 431.146,
+   "end": 435.67,
+   "line": "Another quiet sign is being always on alert A stressed cat can't fully",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "stare"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s099",
+   "start": 435.67,
+   "end": 441.968,
+   "line": "relax It sleeps lightly jumps at small sounds and keeps watching the door",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s100",
+   "start": 441.968,
+   "end": 446.0,
+   "line": "So take a few seconds every day to really look at your cat You know its",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s101",
+   "start": 446.0,
+   "end": 452.498,
+   "line": "normal face better than anyone That makes you the best person to notice when something changes",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "smile"
+   }
+  },
+  {
+   "id": "s102",
+   "start": 452.498,
+   "end": 457.608,
+   "line": "Sign number five changes in eating sleeping and attention",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 5,
+    "str": "EATING, SLEEP AND ATTENTION",
+    "set": "living",
+    "kicker": "SIGN #5"
+   }
+  },
+  {
+   "id": "s103",
+   "start": 457.608,
+   "end": 462.531,
+   "line": "Stress often shows up in your cat's daily routine Some stressed cats eat less",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "open"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s104",
+   "start": 462.531,
+   "end": 468.238,
+   "line": "or skip meals completely Others eat more than usual a bit like stress snacking",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "EATING LESS",
+      "less"
+     ],
+     [
+      "EATING MORE",
+      "more"
+     ]
+    ],
+    "title": "APPETITE"
+   }
+  },
+  {
+   "id": "s105",
+   "start": 468.238,
+   "end": 473.959,
+   "line": "Be careful with a cat that stops eating Unlike us cats can get a serious liver problem if they go",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "NOT EATING?",
+      "eating"
+     ],
+     [
+      "CALL YOUR VET",
+      "vet"
+     ]
+    ],
+    "title": "CAREFUL"
+   }
+  },
+  {
+   "id": "s106",
+   "start": 473.959,
+   "end": 480.26,
+   "line": "without food for just a few days So if your cat hasn't eaten for more than a day call your vet",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s107",
+   "start": 480.26,
+   "end": 486.101,
+   "line": "Sleep can change too Cats normally sleep somewhere between twelve and sixteen hours a day A",
+   "scene": "bp  energy",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "energy",
+    "w": "sleep"
+   }
+  },
+  {
+   "id": "s108",
+   "start": 486.101,
+   "end": 489.093,
+   "line": "stressed cat might sleep much more hidden away",
+   "scene": "room living  bedFoot",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "bedFoot",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s109",
+   "start": 489.093,
+   "end": 492.546,
+   "line": "or much less staying alert all the time",
+   "scene": "room living  bedFoot",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "bedFoot",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s110",
+   "start": 492.546,
+   "end": 498.241,
+   "line": "And then there's attention Some stressed cats pull away from you But others do the opposite They",
+   "scene": "bp  warning",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "warning"
+   }
+  },
+  {
+   "id": "s111",
+   "start": 498.241,
+   "end": 501.1,
+   "line": "become clingy following you from room to room",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "walk",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s112",
+   "start": 501.1,
+   "end": 504.952,
+   "line": "meowing for attention and getting upset when you leave",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "walk",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "wide"
+    },
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s113",
+   "start": 504.952,
+   "end": 509.809,
+   "line": "Clinginess can look sweet And sometimes it is But if it's new and sudden",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s114",
+   "start": 509.809,
+   "end": 514.358,
+   "line": "it can mean your cat feels unsafe and you are its safe place",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s115",
+   "start": 514.358,
+   "end": 521.436,
+   "line": "Weight can change as well Some indoor cats eat out of boredom or stress and slowly gain weight Others lose it without",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "WEIGHT GOING UP?",
+      "gain"
+     ],
+     [
+      "WEIGHT GOING DOWN?",
+      "lose"
+     ],
+     [
+      "WEIGH MONTHLY",
+      "Weighing"
+     ]
+    ],
+    "title": "WEIGHT"
+   }
+  },
+  {
+   "id": "s116",
+   "start": 521.436,
+   "end": 528.948,
+   "line": "anyone noticing because the fur hides it Weighing your cat every month or two is one of the easiest health checks there is",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s117",
+   "start": 528.948,
+   "end": 533.619,
+   "line": "Watch out for loud meowing at night too especially in older cats It can be",
+   "scene": "room bedroom  bedNext",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "bedNext",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s118",
+   "start": 533.619,
+   "end": 540.294,
+   "line": "a sign of stress but also of thyroid problems or age related changes in the brain",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s119",
+   "start": 540.294,
+   "end": 544.084,
+   "line": "Sign number six aggression and scratching",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 6,
+    "str": "AGGRESSION AND SCRATCHING",
+    "set": "living",
+    "kicker": "SIGN #6"
+   }
+  },
+  {
+   "id": "s120",
+   "start": 544.084,
+   "end": 548.023,
+   "line": "A stressed cat has a shorter fuse It might hiss more swat",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s121",
+   "start": 548.023,
+   "end": 551.906,
+   "line": "at other pets or bite during petting it used to enjoy",
+   "scene": "bp  petMeter",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "petMeter"
+   }
+  },
+  {
+   "id": "s122",
+   "start": 551.906,
+   "end": 554.353,
+   "line": "There's a special kind of aggression that confuses",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s123",
+   "start": 554.353,
+   "end": 558.504,
+   "line": "a lot of owners It's called redirected aggression",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s124",
+   "start": 558.504,
+   "end": 561.353,
+   "line": "Picture this Your cat sees a strange cat",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s125",
+   "start": 561.353,
+   "end": 564.239,
+   "line": "outside the window It gets furious but",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s126",
+   "start": 564.239,
+   "end": 569.566,
+   "line": "it can't reach the other cat Then you walk by and suddenly your cat attacks you",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "walk",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s127",
+   "start": 569.566,
+   "end": 574.875,
+   "line": "It isn't personal The stress has to go somewhere and you were just the closest target",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s128",
+   "start": 574.875,
+   "end": 580.508,
+   "line": "If this happens give your cat space and time to cool down It can take hours",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "IT'S NOT PERSONAL",
+      "personal"
+     ],
+     [
+      "GIVE IT SPACE",
+      "space"
+     ],
+     [
+      "IT CAN TAKE HOURS",
+      "hours"
+     ]
+    ],
+    "title": "REDIRECTED AGGRESSION"
+   }
+  },
+  {
+   "id": "s129",
+   "start": 580.508,
+   "end": 584.793,
+   "line": "Scratching can change too Cats scratch to keep their claws healthy",
+   "scene": "bp  glands",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "glands",
+    "w": "scent"
+   }
+  },
+  {
+   "id": "s130",
+   "start": 584.793,
+   "end": 589.146,
+   "line": "but also to leave their scent They have scent glands in their paws",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "stand",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s131",
+   "start": 589.146,
+   "end": 592.816,
+   "line": "So a cat that suddenly scratches near doors and windows is often",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s132",
+   "start": 592.816,
+   "end": 597.52,
+   "line": "marking its territory because it feels something out there is a threat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s133",
+   "start": 597.52,
+   "end": 601.938,
+   "line": "Never punish a stressed cat for any of this Yelling or spraying water doesn't",
+   "scene": "bp  catLogic",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "catLogic"
+   }
+  },
+  {
+   "id": "s134",
+   "start": 601.938,
+   "end": 608.002,
+   "line": "teach it what's wrong It just adds one more scary thing to its life You",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s135",
+   "start": 608.002,
+   "end": 612.824,
+   "line": "So what actually stresses cats out The answer might surprise you",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 7,
+    "str": "WHAT STRESSES CATS OUT",
+    "set": "living",
+    "kicker": "THE CAUSES"
+   }
+  },
+  {
+   "id": "s136",
+   "start": 612.824,
+   "end": 616.856,
+   "line": "Cats are creatures of habit They like to know what happens when",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s137",
+   "start": 616.856,
+   "end": 621.75,
+   "line": "and where That's why the biggest stress triggers are usually changes",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s138",
+   "start": 621.75,
+   "end": 628.309,
+   "line": "Moving house A new baby A new pet Renovations Visitors staying over",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "MOVING HOUSE",
+      "Moving"
+     ],
+     [
+      "A NEW BABY OR PET",
+      "baby"
+     ],
+     [
+      "RENOVATIONS",
+      "Renovations"
+     ],
+     [
+      "VISITORS",
+      "Visitors"
+     ],
+     [
+      "NEW FURNITURE",
+      "furniture"
+     ],
+     [
+      "MOVING THE LITTER BOX",
+      "litter"
+     ]
+    ],
+    "title": "BIG CHANGES"
+   }
+  },
+  {
+   "id": "s139",
+   "start": 628.309,
+   "end": 632.86,
+   "line": "Even new furniture or moving the litter box to a different room",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s140",
+   "start": 632.86,
+   "end": 635.456,
+   "line": "Other cats are another big one Cats didn't",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s141",
+   "start": 635.456,
+   "end": 638.169,
+   "line": "evolve to live in groups with strangers Two",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s142",
+   "start": 638.169,
+   "end": 645.122,
+   "line": "cats in the same house might look fine but quietly compete for food beds and litter boxes",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s143",
+   "start": 645.122,
+   "end": 650.587,
+   "line": "Signs of this silent conflict include one cat blocking a doorway or hallway staring",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "BLOCKING DOORWAYS",
+      "doorway"
+     ],
+     [
+      "STARING",
+      "staring"
+     ],
+     [
+      "WAITING TO EAT",
+      "waits"
+     ]
+    ],
+    "title": "SILENT CONFLICT"
+   }
+  },
+  {
+   "id": "s144",
+   "start": 650.587,
+   "end": 656.496,
+   "line": "at the other cat or one cat that always waits until the other leaves before eating",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s145",
+   "start": 656.496,
+   "end": 660.395,
+   "line": "Boredom matters too An indoor cat has a hunter's brain with nothing",
+   "scene": "bp  energy",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "energy",
+    "w": "energy"
+   }
+  },
+  {
+   "id": "s146",
+   "start": 660.395,
+   "end": 664.798,
+   "line": "to hunt Without play all that energy has nowhere to go",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s147",
+   "start": 664.798,
+   "end": 667.168,
+   "line": "And then there's the vet visit itself For",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s148",
+   "start": 667.168,
+   "end": 670.014,
+   "line": "many cats the carrier the car ride",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s149",
+   "start": 670.014,
+   "end": 672.102,
+   "line": "and the clinic smells are the most stressful",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s150",
+   "start": 672.102,
+   "end": 679.388,
+   "line": "hour of the whole year A lot of cats run the moment the carrier comes out because it only ever means one thing",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s151",
+   "start": 679.388,
+   "end": 685.734,
+   "line": "The fix is simple Leave the carrier out all the time with a soft blanket inside and toss treats",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "LEAVE IT OUT",
+      "out"
+     ],
+     [
+      "SOFT BLANKET INSIDE",
+      "blanket"
+     ],
+     [
+      "TREATS NOW AND THEN",
+      "treats"
+     ]
+    ],
+    "title": "CARRIER TRAINING"
+   }
+  },
+  {
+   "id": "s152",
+   "start": 685.734,
+   "end": 687.45,
+   "line": "in now and then When it becomes",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s153",
+   "start": 687.45,
+   "end": 689.737,
+   "line": "a normal piece of furniture or even",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s154",
+   "start": 689.737,
+   "end": 693.33,
+   "line": "a nap spot vet days get much easier",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s155",
+   "start": 693.33,
+   "end": 699.942,
+   "line": "And here's one most people never think about You In 2019 a study from Nottingham Trent",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s156",
+   "start": 699.942,
+   "end": 703.001,
+   "line": "University surveyed more than three thousand cat owners",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s157",
+   "start": 703.001,
+   "end": 706.552,
+   "line": "about their personality and their cat's behavior",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s158",
+   "start": 706.552,
+   "end": 713.307,
+   "line": "Owners who scored higher on neuroticism which basically means more anxious and more easily stressed were more",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "CALMER OWNERS",
+      0.4,
+      "CALMER CATS"
+     ],
+     [
+      "MORE ANXIOUS OWNERS",
+      0.8,
+      "MORE ISSUES"
+     ]
+    ],
+    "w": "neuroticism"
+   }
+  },
+  {
+   "id": "s159",
+   "start": 713.307,
+   "end": 720.95,
+   "line": "likely to have cats with behavior problems more stress related illness and more anxious or aggressive cats",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s160",
+   "start": 720.95,
+   "end": 725.74,
+   "line": "That doesn't mean it's your fault A link isn't proof of cause But cats really do",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "A LINK, NOT PROOF",
+      "proof"
+     ],
+     [
+      "CALM HOME = CALMER CAT",
+      "calm"
+     ]
+    ],
+    "title": "GOOD NEWS"
+   }
+  },
+  {
+   "id": "s161",
+   "start": 725.74,
+   "end": 728.599,
+   "line": "live inside our routines and our moods A",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s162",
+   "start": 728.599,
+   "end": 733.424,
+   "line": "calm predictable home is easier for them to understand",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s163",
+   "start": 733.424,
+   "end": 736.073,
+   "line": "So how do you help a stressed cat Vets and cat",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 8,
+    "str": "HOW TO HELP",
+    "set": "living",
+    "kicker": "THE FIX"
+   }
+  },
+  {
+   "id": "s164",
+   "start": 736.073,
+   "end": 738.135,
+   "line": "experts actually agree on a simple",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s165",
+   "start": 738.135,
+   "end": 741.685,
+   "line": "plan In 2013 two big feline",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s166",
+   "start": 741.685,
+   "end": 747.582,
+   "line": "vet associations published guidelines built around five things every cat needs",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "1. A SAFE PLACE",
+      "safe"
+     ],
+     [
+      "2. SEPARATE RESOURCES",
+      "separate"
+     ],
+     [
+      "3. A CHANCE TO HUNT",
+      "hunt"
+     ],
+     [
+      "4. KIND, PREDICTABLE PEOPLE",
+      "people"
+     ],
+     [
+      "5. RESPECT FOR SMELL",
+      "smell"
+     ]
+    ],
+    "title": "THE 5 PILLARS"
+   }
+  },
+  {
+   "id": "s167",
+   "start": 747.582,
+   "end": 750.883,
+   "line": "One a safe place Every cat needs somewhere",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s168",
+   "start": 750.883,
+   "end": 752.745,
+   "line": "to hide and somewhere high up to watch",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s169",
+   "start": 752.745,
+   "end": 755.71,
+   "line": "from A box a covered bed a cleared",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s170",
+   "start": 755.71,
+   "end": 758.764,
+   "line": "shelf a cat tree near a window",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s171",
+   "start": 758.764,
+   "end": 762.358,
+   "line": "Height matters more than most people think Cats feel safer",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s172",
+   "start": 762.358,
+   "end": 764.592,
+   "line": "when they can look down on the room In a home",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s173",
+   "start": 764.592,
+   "end": 772.754,
+   "line": "with two cats an extra shelf or cat tree often gives the shy cat a place to escape and lowers the tension for both",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s174",
+   "start": 772.754,
+   "end": 782.903,
+   "line": "Two separate resources Food water litter boxes scratching posts and beds spread around the house Not all in one corner And",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "FOOD AND WATER",
+      "Food"
+     ],
+     [
+      "LITTER BOXES",
+      "litter"
+     ],
+     [
+      "SCRATCHING POSTS",
+      "scratching"
+     ],
+     [
+      "BEDS",
+      "beds"
+     ]
+    ],
+    "title": "SPREAD THEM OUT"
+   }
+  },
+  {
+   "id": "s175",
+   "start": 782.903,
+   "end": 785.869,
+   "line": "in a multi cat home enough for everyone so no",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s176",
+   "start": 785.869,
+   "end": 789.552,
+   "line": "cat has to walk past a rival to eat or pee",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s177",
+   "start": 789.552,
+   "end": 792.757,
+   "line": "Fun fact many cats prefer their water away from",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s178",
+   "start": 792.757,
+   "end": 797.326,
+   "line": "their food In the wild water near a kill could be dirty",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s179",
+   "start": 797.326,
+   "end": 799.643,
+   "line": "Three a chance to hunt Play",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s180",
+   "start": 799.643,
+   "end": 801.717,
+   "line": "with your cat every day ideally",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s181",
+   "start": 801.717,
+   "end": 803.819,
+   "line": "twice for about ten to fifteen",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s182",
+   "start": 803.819,
+   "end": 810.86,
+   "line": "minutes Use a wand toy and make it move like prey Let it hide run and escape",
+   "scene": "bp  preyCycle",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "preyCycle"
+   }
+  },
+  {
+   "id": "s183",
+   "start": 810.86,
+   "end": 815.637,
+   "line": "And always let your cat win at the end Let it catch the toy then give it a small meal",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "HUNT",
+      "Hunt"
+     ],
+     [
+      "CATCH",
+      "catch"
+     ],
+     [
+      "EAT",
+      "eat"
+     ],
+     [
+      "GROOM",
+      "groom"
+     ],
+     [
+      "SLEEP",
+      "sleep"
+     ]
+    ],
+    "title": "THE CYCLE"
+   }
+  },
+  {
+   "id": "s184",
+   "start": 815.637,
+   "end": 818.855,
+   "line": "or a treat Hunt catch eat",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s185",
+   "start": 818.855,
+   "end": 822.02,
+   "line": "groom sleep That's the natural cycle",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s186",
+   "start": 822.02,
+   "end": 824.778,
+   "line": "and it's deeply calming for a cat",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s187",
+   "start": 824.778,
+   "end": 827.973,
+   "line": "Four kind predictable people Keep",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s188",
+   "start": 827.973,
+   "end": 829.954,
+   "line": "meals play and bedtime",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s189",
+   "start": 829.954,
+   "end": 831.763,
+   "line": "at roughly the same times",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s190",
+   "start": 831.763,
+   "end": 836.032,
+   "line": "Let your cat choose when to be petted and stop when it walks away",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s191",
+   "start": 836.032,
+   "end": 841.673,
+   "line": "Five respect your cat's nose Cats feel safe when their home smells like them Strong",
+   "scene": "bp  glands",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "glands",
+    "w": "smell"
+   }
+  },
+  {
+   "id": "s192",
+   "start": 841.673,
+   "end": 848.246,
+   "line": "air fresheners scented cleaners and washing every bed at once can erase that safe smell overnight",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s193",
+   "start": 848.246,
+   "end": 854.127,
+   "line": "You may have seen plug in diffusers that copy the calming scent cats leave with their cheeks Some cats seem",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s194",
+   "start": 854.127,
+   "end": 861.18,
+   "line": "to like them but the science is mixed They can help a little but they're not a replacement for the five pillars",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CAN HELP A LITTLE",
+      "help"
+     ],
+     [
+      "NOT A MAGIC FIX",
+      "replacement"
+     ]
+    ],
+    "title": "DIFFUSERS"
+   }
+  },
+  {
+   "id": "s195",
+   "start": 861.18,
+   "end": 867.712,
+   "line": "So when you wash bedding do it in turns and leave one familiar blanket around When you bring in something new",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "WASH IN TURNS",
+      "turns"
+     ],
+     [
+      "KEEP ONE BLANKET",
+      "blanket"
+     ],
+     [
+      "CHEEK RUB, THEN WIPE",
+      "cheeks"
+     ]
+    ],
+    "title": "SMELL HACKS"
+   }
+  },
+  {
+   "id": "s196",
+   "start": 867.712,
+   "end": 870.372,
+   "line": "rub a soft cloth on your cat's cheeks then wipe",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s197",
+   "start": 870.372,
+   "end": 874.834,
+   "line": "it on the new object You're turning a stranger into family",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s198",
+   "start": 874.834,
+   "end": 877.6,
+   "line": "And when big changes are coming like a move",
+   "scene": "room bedroom  box",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s199",
+   "start": 877.6,
+   "end": 881.167,
+   "line": "or a new baby prepare slowly Introduce new things",
+   "scene": "room bedroom  box",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s200",
+   "start": 881.167,
+   "end": 887.552,
+   "line": "a little at a time keep the old routines and set up one quiet room that's only for your cat",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s201",
+   "start": 887.552,
+   "end": 892.874,
+   "line": "If the stress doesn't improve talk to your vet There are behavior specialists and in some",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s202",
+   "start": 892.874,
+   "end": 896.225,
+   "line": "cases calming medication can really help Asking for",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s203",
+   "start": 896.225,
+   "end": 900.626,
+   "line": "help isn't failing It's being a good cat parent",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s204",
+   "start": 900.626,
+   "end": 905.448,
+   "line": "So let's recap Six quiet signs your cat might be stressed",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s205",
+   "start": 905.448,
+   "end": 918.07,
+   "line": "Hiding more Grooming too much or too little Litter box problems A tense face and body Changes in eating sleep or attention And aggression or new scratching",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "HIDING MORE",
+      "Hiding"
+     ],
+     [
+      "GROOMING CHANGES",
+      "Grooming"
+     ],
+     [
+      "LITTER BOX PROBLEMS",
+      "Litter"
+     ],
+     [
+      "TENSE FACE AND BODY",
+      "tense"
+     ],
+     [
+      "EATING, SLEEP, ATTENTION",
+      "eating"
+     ],
+     [
+      "AGGRESSION OR SCRATCHING",
+      "aggression"
+     ]
+    ],
+    "title": "THE 6 SIGNS"
+   }
+  },
+  {
+   "id": "s206",
+   "start": 918.07,
+   "end": 924.509,
+   "line": "And here's a quick daily check you can do in under a minute Did your cat eat normally Did it use the litter box Did",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "ATE NORMALLY?",
+      "eat"
+     ],
+     [
+      "USED THE BOX?",
+      "box"
+     ],
+     [
+      "SAID HELLO?",
+      "hello"
+     ],
+     [
+      "SOFT FACE?",
+      "face"
+     ]
+    ],
+    "title": "DAILY CHECK"
+   }
+  },
+  {
+   "id": "s207",
+   "start": 924.509,
+   "end": 926.531,
+   "line": "it come say hello or at least",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s208",
+   "start": 926.531,
+   "end": 929.868,
+   "line": "look relaxed Does its face look soft If the answers",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s209",
+   "start": 929.868,
+   "end": 933.356,
+   "line": "suddenly change that's your cue to look closer",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "blink"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s210",
+   "start": 933.356,
+   "end": 939.662,
+   "line": "Remember the goal isn't a cat that's never stressed Every cat gets scared sometimes The goal is",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s211",
+   "start": 939.662,
+   "end": 942.282,
+   "line": "a cat that feels safe enough to recover with",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s212",
+   "start": 942.282,
+   "end": 946.89,
+   "line": "a hiding place a routine and a person who notices",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s213",
+   "start": 946.89,
+   "end": 949.656,
+   "line": "Your cat will probably never tell you out loud that",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s214",
+   "start": 949.656,
+   "end": 953.776,
+   "line": "it's stressed But now you know how to listen to everything else",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s215",
+   "start": 953.776,
+   "end": 964.164,
+   "line": "Has your cat ever shown one of these signs Tell me in the comments And if you want to understand your cat even better check out the next video",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Which sign have YOU noticed?"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 50.784,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 50.784,
+   "end": 161.83,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 161.83,
+   "end": 242.09,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 242.09,
+   "end": 346.9,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 346.9,
+   "end": 452.498,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 452.498,
+   "end": 540.294,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 540.294,
+   "end": 608.002,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 608.002,
+   "end": 733.424,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 733.424,
+   "end": 900.626,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 900.626,
+   "end": 964.164,
+   "mood": "triumph",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": []
+}
