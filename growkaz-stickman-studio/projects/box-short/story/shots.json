@@ -1,0 +1,458 @@
+{
+ "title": "Cats Sit in Fake Squares",
+ "duration": 47.412,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.592,
+   "line": "Your cat will sit inside a square that doesn't even exist",
+   "scene": "cover",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "cover",
+    "kicker": "SCIENCE SAYS",
+    "lines": [
+     "CATS SIT IN",
+     "FAKE",
+     "SQUARES"
+    ],
+    "hl": 1,
+    "catExpr": "happy"
+   },
+   "captions": false
+  },
+  {
+   "id": "s002",
+   "start": 4.592,
+   "end": 6.02,
+   "line": "You already know the rule",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.02,
+   "end": 7.643,
+   "line": "If it fits it sits",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.643,
+   "end": 12.434,
+   "line": "Boxes baskets even a sheet of paper on the floor",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 12.434,
+   "end": 16.388,
+   "line": "In 2021 scientists asked cat owners to tape two shapes on the floor",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s006",
+   "start": 16.388,
+   "end": 21.164,
+   "line": "at home One was a real square The other was an illusion",
+   "scene": "bp  kanizsa",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "kanizsa",
+    "show": "both"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 21.164,
+   "end": 28.094,
+   "line": "Just four corners shaped like little pac-men with nothing between them Your brain fills in the missing square",
+   "scene": "bp  kanizsa",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "kanizsa",
+    "show": "illusion"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 28.094,
+   "end": 33.608,
+   "line": "And so did the cats They sat in the fake square about as often as in the real one",
+   "scene": "bp  kanizsa",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "kanizsa",
+    "show": "sit"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 33.608,
+   "end": 34.964,
+   "line": "Why the obsession A",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s010",
+   "start": 34.964,
+   "end": 36.503,
+   "line": "box feels safe In",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s011",
+   "start": 36.503,
+   "end": 37.669,
+   "line": "a shelter study cats",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s012",
+   "start": 37.669,
+   "end": 42.122,
+   "line": "given a hiding box calmed down faster than cats without one",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "NO HIDING BOX",
+      0.55,
+      "MORE STRESS"
+     ],
+     [
+      "WITH A HIDING BOX",
+      0.25,
+      "CALMER, FASTER"
+     ]
+    ],
+    "w": "box"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 42.122,
+   "end": 47.412,
+   "line": "What's the weirdest thing your cat sat in Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Where does YOUR cat sit?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.592,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 4.592,
+   "end": 12.434,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 12.434,
+   "end": 21.164,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 21.164,
+   "end": 28.094,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 28.094,
+   "end": 33.608,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 33.608,
+   "end": 42.122,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 42.122,
+   "end": 47.412,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
