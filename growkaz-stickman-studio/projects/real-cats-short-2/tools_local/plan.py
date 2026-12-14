@@ -1,0 +1,22 @@
+# Short #2 with REAL cat clips, no cover (Mixkit Free License / CC0 / CC BY / public domain)
+SEGS = [
+ dict(n=6, title='THE LANDLORD', clip='mk1541.mp4', ss=0.5, dur=7.0, speed=1.0,
+      text="Six cats. One brain cell. Number six. The landlord. Rent is due.",
+      credit='Video: Mixkit (Free License)'),
+ dict(n=5, title='STEALTH MODE', clip='sneaky.mp4', ss=0.0, dur=7.0, speed=1.0,
+      text="Number five. Full stealth mode. Target acquired... it's a leaf.",
+      credit='"Sneaky Cat" by C. E. Price, public domain, via Internet Archive'),
+ dict(n=4, title='THE TALKER', clip='talk.mp4', ss=15.5, dur=7.5, speed=1.0, cvol=2,
+      text="Number four. Ask him one question. He has opinions.",
+      credit='"The Talkative Cat" by Matthew Paul Argall, CC BY 3.0, via Internet Archive'),
+ dict(n=3, title='KUNG FU KITTY', clip='mk1779.mp4', ss=0.0, dur=7.0, speed=1.0,
+      text="Number three. Kung fu master... versus a piece of string.",
+      credit='Video: Mixkit (Free License)'),
+ dict(n=2, title='HAT TRICK', clip='mk4103.mp4', ss=2.0, dur=6.0, speed=1.0,
+      text="Number two. You bought a hat. Now it's his bed.",
+      credit='Video: Mixkit (Free License)'),
+ dict(n=1, title='THE ZOOMIES', clip='dizzy.mp4', ss=0.0, dur=9.0, speed=1.0, cvol=-12,
+      text="And number one. The zoomies. Nobody knows why. Not even the cat.",
+      credit='"Dizzy Cat", CC0, via Internet Archive'),
+ dict(kind='end', text="Which one is your cat? Tell me below!", q='Which one is <span>YOUR</span> cat?'),
+]
