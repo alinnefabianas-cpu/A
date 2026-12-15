@@ -1,0 +1,5778 @@
+{
+ "title": "Why Does My Cat Bite Me",
+ "duration": 948.996,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.611,
+   "line": "You're on the couch Your cat climbs into your lap",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.611,
+   "end": 9.492,
+   "line": "purring eyes half closed You stroke its back Everything is perfect",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 9.492,
+   "end": 12.022,
+   "line": "And then out of nowhere chomp",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 12.022,
+   "end": 14.695,
+   "line": "Your cat bites your hand jumps down",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 14.695,
+   "end": 17.386,
+   "line": "and walks away like nothing happened",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "open"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 17.386,
+   "end": 21.272,
+   "line": "If this has happened to you you're not alone Biting is one of the most",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 21.272,
+   "end": 27.056,
+   "line": "common reasons people search for help with their cats And one of the most misunderstood",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 27.056,
+   "end": 32.006,
+   "line": "Here's the thing Your cat is almost never biting you out of the blue and almost never",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 32.006,
+   "end": 38.766,
+   "line": "out of hate A bite is a message A very short very sharp sentence in cat language",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "OUT OF THE BLUE",
+    "r": "A MESSAGE",
+    "w": "message"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 38.766,
+   "end": 50.284,
+   "line": "Today we're going to decode that message The different kinds of bites what each one means the warning signs that come before them and how to stop them using real feline psychology",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "WHY DOES MY",
+     "CAT BITE ME?"
+    ],
+    "sub": "WHAT YOUR CAT IS TRYING TO TELL YOU"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 50.284,
+   "end": 55.566,
+   "line": "One quick but serious note first Cat bites can get infected easily A cat's",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s012",
+   "start": 55.566,
+   "end": 60.482,
+   "line": "teeth are thin and sharp so they push bacteria deep under the skin",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "THIN, SHARP TEETH",
+      "thin"
+     ],
+     [
+      "BACTERIA GO DEEP",
+      "bacteria"
+     ]
+    ],
+    "title": "IMPORTANT"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 60.482,
+   "end": 65.828,
+   "line": "In a study from the Mayo Clinic about one in three people who came in with a cat bite on the hand",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "CAT BITES TO THE HAND",
+      0.3,
+      "ABOUT 1 IN 3 HOSPITALIZED"
+     ]
+    ],
+    "w": "hospital"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 65.828,
+   "end": 74.972,
+   "line": "ended up in the hospital So if a bite breaks the skin and the area gets red swollen or painful see a doctor",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "surprised",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 74.972,
+   "end": 79.698,
+   "line": "Let's start with the gentlest one Bite number one the love bite",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 1,
+    "str": "THE LOVE BITE",
+    "set": "living",
+    "kicker": "BITE #1"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 79.698,
+   "end": 83.408,
+   "line": "You're petting your cat and it turns around and gives you a soft little",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 83.408,
+   "end": 89.608,
+   "line": "nibble No pain no broken skin Sometimes it even licks you right after",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 89.608,
+   "end": 93.999,
+   "line": "This usually comes from grooming When cats that like each other groom each other",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "groom",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s019",
+   "start": 93.999,
+   "end": 99.134,
+   "line": "they don't just lick They also nibble especially around the head and neck",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s020",
+   "start": 99.134,
+   "end": 104.054,
+   "line": "Scientists call this allogrooming and it's one of the clearest signs of a social bond between",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "ALLOGROOMING",
+      "allogrooming"
+     ],
+     [
+      "SOCIAL BOND",
+      "bond"
+     ],
+     [
+      "YOU ARE FAMILY",
+      "family"
+     ]
+    ],
+    "title": "WHAT IT MEANS"
+   }
+  },
+  {
+   "id": "s021",
+   "start": 104.054,
+   "end": 106.863,
+   "line": "cats So when your cat nibbles you gently",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s022",
+   "start": 106.863,
+   "end": 110.1,
+   "line": "there's a good chance it's treating you like family",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s023",
+   "start": 110.1,
+   "end": 114.611,
+   "line": "But here's the catch A love bite can also be the first polite version of",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "LOVE BITE",
+    "r": "THAT'S ENOUGH",
+    "w": "enough"
+   }
+  },
+  {
+   "id": "s024",
+   "start": 114.611,
+   "end": 121.378,
+   "line": "a much less friendly message Sometimes it means I like you and also that's enough now",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s025",
+   "start": 121.378,
+   "end": 126.301,
+   "line": "The difference is in what comes next If the nibbles get harder faster",
+   "scene": "bp  biteSigns",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "biteSigns"
+   }
+  },
+  {
+   "id": "s026",
+   "start": 126.301,
+   "end": 131.212,
+   "line": "or come with a twitching tail your cat is moving into bite number two",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s027",
+   "start": 131.212,
+   "end": 135.578,
+   "line": "Bite number two is the famous one Petting induced aggression",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 2,
+    "str": "TOO MUCH PETTING",
+    "set": "living",
+    "kicker": "BITE #2"
+   }
+  },
+  {
+   "id": "s028",
+   "start": 135.578,
+   "end": 138.733,
+   "line": "This is the bite from the start of the video Your cat asked",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s029",
+   "start": 138.733,
+   "end": 143.352,
+   "line": "for attention it seemed to enjoy it and then it suddenly bit you",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s030",
+   "start": 143.352,
+   "end": 148.116,
+   "line": "It feels like a betrayal But from your cat's side it looks very different",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s031",
+   "start": 148.116,
+   "end": 152.974,
+   "line": "To understand it think of petting like a cup slowly filling with water",
+   "scene": "bp  petMeter",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "petMeter"
+   }
+  },
+  {
+   "id": "s032",
+   "start": 152.974,
+   "end": 159.001,
+   "line": "The first few strokes feel great But every stroke adds a little more stimulation Some cats have a big",
+   "scene": "bp  petMeter",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "petMeter"
+   }
+  },
+  {
+   "id": "s033",
+   "start": 159.001,
+   "end": 166.196,
+   "line": "cup Others have a tiny one And when the cup overflows the cat needs it to stop right now",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s034",
+   "start": 166.196,
+   "end": 169.883,
+   "line": "Scientists still debate exactly why this happens Some",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s035",
+   "start": 169.883,
+   "end": 173.619,
+   "line": "think repeated touch becomes uncomfortable or even irritating",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s036",
+   "start": 173.619,
+   "end": 179.994,
+   "line": "Others think it triggers a mild conflict the cat wants contact but also wants control",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "TOUCH BUILDS UP",
+      "touch"
+     ],
+     [
+      "CONFLICT: CONTACT VS CONTROL",
+      "conflict"
+     ]
+    ],
+    "title": "WHY IT HAPPENS"
+   }
+  },
+  {
+   "id": "s037",
+   "start": 179.994,
+   "end": 184.013,
+   "line": "Either way the bite isn't random Your cat almost always warned",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s038",
+   "start": 184.013,
+   "end": 189.472,
+   "line": "you first We just don't speak the language So here are the warning signs",
+   "scene": "bp  biteSigns",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "biteSigns"
+   }
+  },
+  {
+   "id": "s039",
+   "start": 189.472,
+   "end": 195.02,
+   "line": "The tail starts twitching or thumping against your leg The ears rotate sideways or flatten",
+   "scene": "bp  biteSigns",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "biteSigns"
+   }
+  },
+  {
+   "id": "s040",
+   "start": 195.02,
+   "end": 197.454,
+   "line": "back The skin on the back ripples",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s041",
+   "start": 197.454,
+   "end": 201.686,
+   "line": "or twitches And very often the purring stops",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s042",
+   "start": 201.686,
+   "end": 207.673,
+   "line": "Other signs are easy to miss Your cat freezes Its pupils get bigger Or it turns",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s043",
+   "start": 207.673,
+   "end": 213.228,
+   "line": "its head and stares at your hand That stare is the last warning before teeth",
+   "scene": "catface living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide",
+    "fx": "freeze"
+   }
+  },
+  {
+   "id": "s044",
+   "start": 213.228,
+   "end": 216.582,
+   "line": "Where you touch matters too In 2015",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s045",
+   "start": 216.582,
+   "end": 218.298,
+   "line": "researchers in the UK stroked",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 218.298,
+   "end": 222.874,
+   "line": "cats on different parts of the body and watched their reactions",
+   "scene": "bp  touchMap",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "touchMap"
+   }
+  },
+  {
+   "id": "s047",
+   "start": 222.874,
+   "end": 227.262,
+   "line": "The cats reacted best when they were touched around the face especially the cheeks",
+   "scene": "bp  touchMap",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "touchMap"
+   }
+  },
+  {
+   "id": "s048",
+   "start": 227.262,
+   "end": 232.352,
+   "line": "near the scent glands And they reacted worst near the base of the tail",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s049",
+   "start": 232.352,
+   "end": 235.228,
+   "line": "And the belly Many cats roll over to show it",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "belly",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s050",
+   "start": 235.228,
+   "end": 238.938,
+   "line": "as a sign of trust not as an invitation Reach in",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "PET MY BELLY",
+    "r": "I TRUST YOU",
+    "w": "trust"
+   }
+  },
+  {
+   "id": "s051",
+   "start": 238.938,
+   "end": 242.91,
+   "line": "and you've walked straight into a trap with four sets of claws",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "kneel",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s052",
+   "start": 242.91,
+   "end": 250.998,
+   "line": "Some cats simply have a lower tolerance than others Genetics early life and past experiences all play a part A cat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s053",
+   "start": 250.998,
+   "end": 258.34,
+   "line": "that wasn't handled gently as a kitten may never love long petting sessions and that's okay It can still love you",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "CAT A: LOVES LONG PETTING",
+      0.9,
+      "BIG CUP"
+     ],
+     [
+      "CAT B: A FEW STROKES",
+      0.25,
+      "SMALL CUP"
+     ]
+    ],
+    "w": "tolerance"
+   }
+  },
+  {
+   "id": "s054",
+   "start": 258.34,
+   "end": 263.982,
+   "line": "The fix is simple Pet for a few seconds then stop and wait If your cat pushes its",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "PET A FEW SECONDS",
+      "seconds"
+     ],
+     [
+      "STOP AND WAIT",
+      "wait"
+     ],
+     [
+      "HEAD PUSH = MORE",
+      "pushes"
+     ]
+    ],
+    "title": "THE 3 SECOND RULE"
+   }
+  },
+  {
+   "id": "s055",
+   "start": 263.982,
+   "end": 265.644,
+   "line": "head into your hand it wants",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s056",
+   "start": 265.644,
+   "end": 269.114,
+   "line": "more If it doesn't you're done Short",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s057",
+   "start": 269.114,
+   "end": 272.47,
+   "line": "frequent sessions beat one long one",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s058",
+   "start": 272.47,
+   "end": 277.892,
+   "line": "Bite number three the ankle ambush Also known as play aggression",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 3,
+    "str": "THE ANKLE AMBUSH",
+    "set": "living",
+    "kicker": "BITE #3"
+   }
+  },
+  {
+   "id": "s059",
+   "start": 277.892,
+   "end": 281.562,
+   "line": "You walk down the hallway and suddenly your cat leaps out from behind",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "walk",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s060",
+   "start": 281.562,
+   "end": 286.338,
+   "line": "the door and attacks your feet Then it runs away at full speed",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s061",
+   "start": 286.338,
+   "end": 290.277,
+   "line": "This one has nothing to do with anger It's hunting Your cat is",
+   "scene": "bp  preyCycle",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "preyCycle"
+   }
+  },
+  {
+   "id": "s062",
+   "start": 290.277,
+   "end": 292.698,
+   "line": "a predator and its brain is built around one",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s063",
+   "start": 292.698,
+   "end": 297.712,
+   "line": "sequence Stalk pounce catch bring it home",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s064",
+   "start": 297.712,
+   "end": 304.417,
+   "line": "A wild cat repeats that sequence many times a day because it catches mice and mice are small An indoor",
+   "scene": "bp  energy",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "energy"
+   }
+  },
+  {
+   "id": "s065",
+   "start": 304.417,
+   "end": 307.489,
+   "line": "cat has all that energy and nothing to hunt So",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "walk",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "stare"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s066",
+   "start": 307.489,
+   "end": 311.39,
+   "line": "it hunts the only moving thing in the house You",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "walk",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "stare"
+    },
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s067",
+   "start": 311.39,
+   "end": 314.342,
+   "line": "This is most common in young cats and in cats",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s068",
+   "start": 314.342,
+   "end": 317.772,
+   "line": "that live alone without another cat to play with",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s069",
+   "start": 317.772,
+   "end": 319.94,
+   "line": "Kittens learn how hard is too hard by",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s070",
+   "start": 319.94,
+   "end": 322.709,
+   "line": "playing with their brothers and sisters Bite too",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "kittensPlay",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s071",
+   "start": 322.709,
+   "end": 328.666,
+   "line": "hard and the other kitten squeals and stops playing That's how they learn a soft mouth",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "BITE TOO HARD",
+      "hard"
+     ],
+     [
+      "PLAY STOPS",
+      "stops"
+     ],
+     [
+      "LEARN A SOFT MOUTH",
+      "soft"
+     ]
+    ],
+    "title": "KITTEN SCHOOL"
+   }
+  },
+  {
+   "id": "s072",
+   "start": 328.666,
+   "end": 333.948,
+   "line": "A kitten taken from its litter too early or raised alone can miss that lesson And",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s073",
+   "start": 333.948,
+   "end": 339.416,
+   "line": "if people played with it using their hands it learned something else hands are toys",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "CUTE GAME",
+    "r": "HANDS ARE TOYS",
+    "w": "toys"
+   }
+  },
+  {
+   "id": "s074",
+   "start": 339.416,
+   "end": 341.517,
+   "line": "That kitten grows up into an adult cat",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s075",
+   "start": 341.517,
+   "end": 345.462,
+   "line": "with adult teeth And the game isn't cute anymore",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s076",
+   "start": 345.462,
+   "end": 350.572,
+   "line": "So the most important rule is this Never use your hands or feet as toys Not",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "NO HANDS",
+      "hands"
+     ],
+     [
+      "NO FEET",
+      "feet"
+     ],
+     [
+      "USE A WAND TOY",
+      "wand"
+     ]
+    ],
+    "title": "THE RULE"
+   }
+  },
+  {
+   "id": "s077",
+   "start": 350.572,
+   "end": 353.191,
+   "line": "even once Use a wand toy so there's",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s078",
+   "start": 353.191,
+   "end": 356.644,
+   "line": "always distance between the teeth and your skin",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s079",
+   "start": 356.644,
+   "end": 359.636,
+   "line": "That's also why many experts recommend keeping kittens",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s080",
+   "start": 359.636,
+   "end": 362.149,
+   "line": "with their mother and littermates until at least eight",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s081",
+   "start": 362.149,
+   "end": 368.522,
+   "line": "weeks of age and ideally longer Those weeks are when a lot of cat manners are learned",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "STAY WITH MOM",
+      "mother"
+     ],
+     [
+      "AT LEAST 8 WEEKS",
+      "eight"
+     ],
+     [
+      "CAT MANNERS",
+      "manners"
+     ]
+    ],
+    "title": "EARLY LIFE"
+   }
+  },
+  {
+   "id": "s082",
+   "start": 368.522,
+   "end": 370.942,
+   "line": "Play with your cat every day ideally",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s083",
+   "start": 370.942,
+   "end": 375.094,
+   "line": "in two or three short sessions Let it stalk chase",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "jump",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s084",
+   "start": 375.094,
+   "end": 381.072,
+   "line": "and pounce And let it actually catch the toy at the end so the hunt feels complete",
+   "scene": "bp  preyCycle",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "preyCycle"
+   }
+  },
+  {
+   "id": "s085",
+   "start": 381.072,
+   "end": 388.748,
+   "line": "Then give a small meal or a treat Hunt catch eat groom sleep That's the natural rhythm of a cat's",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "HUNT",
+      "Hunt"
+     ],
+     [
+      "CATCH",
+      "catch"
+     ],
+     [
+      "EAT",
+      "eat"
+     ],
+     [
+      "GROOM",
+      "groom"
+     ],
+     [
+      "SLEEP",
+      "sleep"
+     ]
+    ],
+    "title": "THE CAT RHYTHM"
+   }
+  },
+  {
+   "id": "s086",
+   "start": 388.748,
+   "end": 390.876,
+   "line": "day and a cat that has done all of that",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s087",
+   "start": 390.876,
+   "end": 394.798,
+   "line": "is far less likely to ambush your ankles at midnight",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s088",
+   "start": 394.798,
+   "end": 400.041,
+   "line": "And if an ambush happens anyway don't jerk your foot away or run That makes you look even more like",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "DON'T RUN",
+      "run"
+     ],
+     [
+      "FREEZE",
+      "Freeze"
+     ],
+     [
+      "TOSS A TOY",
+      "toss"
+     ]
+    ],
+    "title": "DURING AN AMBUSH"
+   }
+  },
+  {
+   "id": "s089",
+   "start": 400.041,
+   "end": 407.464,
+   "line": "prey Freeze stay boring and then toss a toy away from you to give the hunter a better target",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s090",
+   "start": 407.464,
+   "end": 411.926,
+   "line": "Bite number four is the most serious one The fear bite",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 4,
+    "str": "THE FEAR BITE",
+    "set": "living",
+    "kicker": "BITE #4"
+   }
+  },
+  {
+   "id": "s091",
+   "start": 411.926,
+   "end": 414.187,
+   "line": "A scared cat would always rather run than",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s092",
+   "start": 414.187,
+   "end": 417.674,
+   "line": "fight Fighting is risky even for the winner",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s093",
+   "start": 417.674,
+   "end": 422.436,
+   "line": "So a cat only bites out of fear when it feels it has no other choice",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s094",
+   "start": 422.436,
+   "end": 427.027,
+   "line": "That usually means it feels trapped Picked up when it didn't want to be Pulled out",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "PICKED UP",
+      "Picked"
+     ],
+     [
+      "PULLED OUT",
+      "Pulled"
+     ],
+     [
+      "HELD DOWN",
+      "Held"
+     ],
+     [
+      "CORNERED",
+      "cornered"
+     ]
+    ],
+    "title": "FEELING TRAPPED"
+   }
+  },
+  {
+   "id": "s095",
+   "start": 427.027,
+   "end": 432.37,
+   "line": "from under the bed Held down at the vet Or cornered by a curious child",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "kneel",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s096",
+   "start": 432.37,
+   "end": 438.69,
+   "line": "A frightened cat looks very different from a playful one The body crouches low The ears go flat against",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CROUCHED LOW",
+      "crouches"
+     ],
+     [
+      "EARS FLAT",
+      "flat"
+     ],
+     [
+      "HUGE PUPILS",
+      "pupils"
+     ],
+     [
+      "HISSING",
+      "hissing"
+     ]
+    ],
+    "title": "FEAR"
+   }
+  },
+  {
+   "id": "s097",
+   "start": 438.69,
+   "end": 442.387,
+   "line": "the head The pupils become huge The tail tucks in",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s098",
+   "start": 442.387,
+   "end": 446.168,
+   "line": "or puffs up And you might hear hissing or growling",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s099",
+   "start": 446.168,
+   "end": 449.935,
+   "line": "A hiss is not an attack It's a request Please back",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "ATTACK",
+    "r": "PLEASE BACK OFF",
+    "w": "request"
+   }
+  },
+  {
+   "id": "s100",
+   "start": 449.935,
+   "end": 454.038,
+   "line": "off And the best thing you can do is exactly that",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s101",
+   "start": 454.038,
+   "end": 458.948,
+   "line": "Never corner a scared cat Always leave it a way out Get down low",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "LEAVE A WAY OUT",
+      "out"
+     ],
+     [
+      "LOOK AWAY",
+      "look"
+     ],
+     [
+      "LET IT COME TO YOU",
+      "come"
+     ]
+    ],
+    "title": "HOW TO HELP"
+   }
+  },
+  {
+   "id": "s102",
+   "start": 458.948,
+   "end": 464.332,
+   "line": "look away move slowly and let the cat come to you not the other way around",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "open"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s103",
+   "start": 464.332,
+   "end": 467.606,
+   "line": "The vet is one of the most common places for fear bites",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s104",
+   "start": 467.606,
+   "end": 470.426,
+   "line": "You can make it easier by leaving the carrier out at home",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s105",
+   "start": 470.426,
+   "end": 478.97,
+   "line": "all the time with a soft blanket and the occasional treat inside Then the carrier stops meaning something scary is about to happen",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "LEAVE THE CARRIER OUT",
+      "carrier"
+     ],
+     [
+      "SOFT BLANKET",
+      "blanket"
+     ],
+     [
+      "TREATS INSIDE",
+      "treat"
+     ]
+    ],
+    "title": "CARRIER TRAINING"
+   }
+  },
+  {
+   "id": "s106",
+   "start": 478.97,
+   "end": 485.383,
+   "line": "And there's a twist If a cat learns that hissing doesn't work because people keep reaching in anyway it may",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s107",
+   "start": 485.383,
+   "end": 492.932,
+   "line": "stop warning and go straight to biting So respecting the hiss actually makes your cat safer to be around",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s108",
+   "start": 492.932,
+   "end": 497.634,
+   "line": "Bite number five is the strangest one Redirected aggression",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 5,
+    "str": "THE WRONG TARGET",
+    "set": "living",
+    "kicker": "BITE #5"
+   }
+  },
+  {
+   "id": "s109",
+   "start": 497.634,
+   "end": 499.871,
+   "line": "Picture this Your cat is sitting",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s110",
+   "start": 499.871,
+   "end": 502.89,
+   "line": "at the window Outside a strange cat walks",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s111",
+   "start": 502.89,
+   "end": 508.408,
+   "line": "across the yard Your cat's tail puffs up Its whole body goes stiff",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s112",
+   "start": 508.408,
+   "end": 512.826,
+   "line": "It can't reach the intruder But all that adrenaline has to go somewhere",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "sill",
+     "pose": "swat",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s113",
+   "start": 512.826,
+   "end": 517.91,
+   "line": "You walk past touch its back and it turns around and attacks you",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s114",
+   "start": 517.91,
+   "end": 520.254,
+   "line": "Your cat isn't angry at you You were just",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "ANGRY AT YOU",
+    "r": "WRONG TARGET",
+    "w": "target"
+   }
+  },
+  {
+   "id": "s115",
+   "start": 520.254,
+   "end": 524.7,
+   "line": "the nearest target That's why it's called redirected aggression",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s116",
+   "start": 524.7,
+   "end": 528.929,
+   "line": "Triggers can be other cats outside a loud noise a strange smell",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CATS OUTSIDE",
+      "outside"
+     ],
+     [
+      "LOUD NOISES",
+      "noise"
+     ],
+     [
+      "STRANGE SMELLS",
+      "smell"
+     ],
+     [
+      "CAT FIGHTS",
+      "fight"
+     ]
+    ],
+    "title": "TRIGGERS"
+   }
+  },
+  {
+   "id": "s117",
+   "start": 528.929,
+   "end": 533.434,
+   "line": "on your clothes or even a fight with another cat in the house",
+   "scene": "room living  sill",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sill",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s118",
+   "start": 533.434,
+   "end": 536.961,
+   "line": "And here's what surprises people A cat can stay worked up for",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "CALM AGAIN IN MINUTES",
+      0.3,
+      "SOMETIMES"
+     ],
+     [
+      "STILL TENSE FOR HOURS",
+      0.85,
+      "ALSO POSSIBLE"
+     ]
+    ],
+    "w": "hours"
+   }
+  },
+  {
+   "id": "s119",
+   "start": 536.961,
+   "end": 541.808,
+   "line": "a long time after the trigger is gone Sometimes for hours",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s120",
+   "start": 541.808,
+   "end": 547.795,
+   "line": "So if your cat looks puffed up and stiff don't touch it don't pick it up and don't try to comfort it",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "DON'T TOUCH",
+      "touch"
+     ],
+     [
+      "QUIET ROOM",
+      "quiet"
+     ],
+     [
+      "COVER THE WINDOW",
+      "window"
+     ]
+    ],
+    "title": "WHAT TO DO"
+   }
+  },
+  {
+   "id": "s121",
+   "start": 547.795,
+   "end": 550.694,
+   "line": "Give it a quiet room and time If the trigger is",
+   "scene": "room bedroom  box",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s122",
+   "start": 550.694,
+   "end": 555.41,
+   "line": "a cat outside cover the bottom of the window for a while",
+   "scene": "room bedroom  box",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s123",
+   "start": 555.41,
+   "end": 560.328,
+   "line": "Bite number six is the one you should never ignore The pain bite",
+   "scene": "chapter lab",
+   "set": "lab",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 6,
+    "str": "THE PAIN BITE",
+    "set": "lab",
+    "kicker": "BITE #6"
+   }
+  },
+  {
+   "id": "s124",
+   "start": 560.328,
+   "end": 562.163,
+   "line": "If a cat that has always loved being",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s125",
+   "start": 562.163,
+   "end": 565.235,
+   "line": "touched suddenly starts biting especially when you touch",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s126",
+   "start": 565.235,
+   "end": 569.326,
+   "line": "one particular spot pain is suspect number one",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s127",
+   "start": 569.326,
+   "end": 573.425,
+   "line": "Cats are masters at hiding pain In the wild looking weak makes",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s128",
+   "start": 573.425,
+   "end": 577.76,
+   "line": "you a target So instead of limping or crying a cat in pain often",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s129",
+   "start": 577.76,
+   "end": 583.484,
+   "line": "just becomes grumpy It hides it avoids being picked up and it bites",
+   "scene": "room living  box",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "box",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s130",
+   "start": 583.484,
+   "end": 589.511,
+   "line": "One of the biggest hidden causes is arthritis In one study about ninety percent of cats over twelve",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "CATS OVER 12 WITH JOINT DISEASE ON X-RAY",
+      0.9,
+      "ABOUT 90%"
+     ]
+    ],
+    "w": "ninety"
+   }
+  },
+  {
+   "id": "s131",
+   "start": 589.511,
+   "end": 591.852,
+   "line": "years old had signs of joint disease on",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s132",
+   "start": 591.852,
+   "end": 595.938,
+   "line": "their x rays Most of their owners had no idea",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s133",
+   "start": 595.938,
+   "end": 600.103,
+   "line": "Picture a cat with sore hips You stroke its lower back right over",
+   "scene": "bp  touchMap",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "touchMap"
+   }
+  },
+  {
+   "id": "s134",
+   "start": 600.103,
+   "end": 606.208,
+   "line": "the painful joints and it bites It isn't being mean It's saying that hurts",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "MEAN",
+    "r": "THAT HURTS",
+    "w": "hurts"
+   }
+  },
+  {
+   "id": "s135",
+   "start": 606.208,
+   "end": 611.607,
+   "line": "Dental disease ear infections skin problems and stomach pain can all do the same",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "TEETH",
+      "Dental"
+     ],
+     [
+      "EARS",
+      "ear"
+     ],
+     [
+      "SKIN",
+      "skin"
+     ],
+     [
+      "STOMACH",
+      "stomach"
+     ]
+    ],
+    "title": "HIDDEN PAIN"
+   }
+  },
+  {
+   "id": "s136",
+   "start": 611.607,
+   "end": 617.558,
+   "line": "thing That's why any sudden change in biting deserves a vet visit before anything else",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s137",
+   "start": 617.558,
+   "end": 622.987,
+   "line": "Here's a clue that it's pain The bite comes quickly from the same spot every time with no",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "SAME SPOT",
+      "spot"
+     ],
+     [
+      "NO BUILD UP",
+      "build"
+     ],
+     [
+      "CHANGED OVERNIGHT",
+      "overnight"
+     ]
+    ],
+    "title": "PAIN CLUES"
+   }
+  },
+  {
+   "id": "s138",
+   "start": 622.987,
+   "end": 631.88,
+   "line": "build up and no playful energy Behavior that changes overnight is usually a medical problem not a personality problem",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s139",
+   "start": 631.88,
+   "end": 636.27,
+   "line": "Bite number seven is the clever one The bite that works",
+   "scene": "chapter bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 7,
+    "str": "THE BITE THAT WORKS",
+    "set": "bedroom",
+    "kicker": "BITE #7"
+   }
+  },
+  {
+   "id": "s140",
+   "start": 636.27,
+   "end": 637.696,
+   "line": "It's five in the morning",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "fx": "meow",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s141",
+   "start": 637.696,
+   "end": 640.568,
+   "line": "You're asleep Your cat wants breakfast",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "fx": "meow",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s142",
+   "start": 640.568,
+   "end": 643.201,
+   "line": "It meows Nothing It walks",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "fx": "meow",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s143",
+   "start": 643.201,
+   "end": 648.868,
+   "line": "on your face Nothing Then it nibbles your toes and you jump out of bed",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "shocked"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "swat",
+     "expr": "happy"
+    },
+    "fx": "bite",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s144",
+   "start": 648.868,
+   "end": 653.685,
+   "line": "Congratulations You just taught your cat that biting gets breakfast Cats",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "YOU IGNORE THE MEOW",
+      "meows"
+     ],
+     [
+      "CAT BITES",
+      "biting"
+     ],
+     [
+      "YOU GET UP",
+      "gets"
+     ],
+     [
+      "BREAKFAST",
+      "breakfast"
+     ]
+    ],
+    "title": "THE LOOP"
+   }
+  },
+  {
+   "id": "s145",
+   "start": 653.685,
+   "end": 659.882,
+   "line": "are excellent learners If something works they'll do it again and again and again",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s146",
+   "start": 659.882,
+   "end": 665.683,
+   "line": "This is called learned behavior and the solution is to make sure the bite stops working That's the hard",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "DON'T GET UP",
+      "getting"
+     ],
+     [
+      "DON'T TALK",
+      "talking"
+     ],
+     [
+      "DON'T FEED AFTER",
+      "feeding"
+     ]
+    ],
+    "title": "BREAK THE LOOP"
+   }
+  },
+  {
+   "id": "s147",
+   "start": 665.683,
+   "end": 673.224,
+   "line": "part because it means not reacting at all No getting up no talking no feeding right after a bite",
+   "scene": "bigface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "bedroom",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s148",
+   "start": 673.224,
+   "end": 678.998,
+   "line": "At the same time give your cat what it actually needs in a better way An automatic feeder for early",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "AUTOMATIC FEEDER",
+      "automatic"
+     ],
+     [
+      "PLAY BEFORE BED",
+      "bedtime"
+     ],
+     [
+      "REWARD CALM",
+      "calm"
+     ]
+    ],
+    "title": "GIVE IT A BETTER WAY"
+   }
+  },
+  {
+   "id": "s149",
+   "start": 678.998,
+   "end": 682.283,
+   "line": "breakfasts Play and a meal before bedtime",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "floor",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s150",
+   "start": 682.283,
+   "end": 683.573,
+   "line": "And lots of attention when",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "floor",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s151",
+   "start": 683.573,
+   "end": 686.518,
+   "line": "your cat is calm not when it bites",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "cat": {
+     "mode": "floor",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s152",
+   "start": 686.518,
+   "end": 690.697,
+   "line": "Expect it to get a little worse before it gets better When an old trick stops",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "FIRST FEW DAYS",
+      0.85,
+      "TRIES HARDER"
+     ],
+     [
+      "AFTER A COUPLE OF WEEKS",
+      0.2,
+      "GIVES UP THE BITE"
+     ]
+    ],
+    "w": "consistent"
+   }
+  },
+  {
+   "id": "s153",
+   "start": 690.697,
+   "end": 697.912,
+   "line": "working cats often try harder for a few days Stay consistent and the bite disappears",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s154",
+   "start": 697.912,
+   "end": 704.414,
+   "line": "Now let's talk about what not to do Because some of the most common reactions make biting worse",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 8,
+    "str": "WHAT NOT TO DO",
+    "set": "living",
+    "kicker": "WARNING"
+   }
+  },
+  {
+   "id": "s155",
+   "start": 704.414,
+   "end": 710.547,
+   "line": "Never hit flick or yell at your cat Never spray it with water It feels logical",
+   "scene": "bp  punish",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "punish"
+   }
+  },
+  {
+   "id": "s156",
+   "start": 710.547,
+   "end": 715.908,
+   "line": "but your cat doesn't connect the punishment with the bite It connects the punishment with you",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s157",
+   "start": 715.908,
+   "end": 718.807,
+   "line": "And a cat that's afraid of you is a cat that's more likely",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "PUNISHMENT",
+    "r": "MORE FEAR, MORE BITES",
+    "w": "fear"
+   }
+  },
+  {
+   "id": "s158",
+   "start": 718.807,
+   "end": 721.416,
+   "line": "to bite you not less You'd be turning",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s159",
+   "start": 721.416,
+   "end": 724.786,
+   "line": "a communication problem into a fear problem",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s160",
+   "start": 724.786,
+   "end": 731.132,
+   "line": "Don't yank your hand away when you're bitten either To a predator something that suddenly pulls away is something",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "DON'T YANK",
+      "yank"
+     ],
+     [
+      "GO STILL",
+      "still"
+     ],
+     [
+      "IT LETS GO",
+      "go"
+     ]
+    ],
+    "title": "IF YOU GET BITTEN"
+   }
+  },
+  {
+   "id": "s161",
+   "start": 731.132,
+   "end": 735.029,
+   "line": "to chase and hold on to If you can go still",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s162",
+   "start": 735.029,
+   "end": 738.152,
+   "line": "The cat will usually let go on its own",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "surprised"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "sit",
+     "expr": "stare"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s163",
+   "start": 738.152,
+   "end": 744.099,
+   "line": "Don't force cuddles Don't wake a sleeping cat by touching it And don't let children pick up or chase",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "NO FORCED CUDDLES",
+      "cuddles"
+     ],
+     [
+      "DON'T WAKE IT",
+      "wake"
+     ],
+     [
+      "TEACH KIDS GENTLY",
+      "children"
+     ]
+    ],
+    "title": "ALSO AVOID"
+   }
+  },
+  {
+   "id": "s164",
+   "start": 744.099,
+   "end": 746.998,
+   "line": "a cat that hasn't agreed to it Most bites to kids",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s165",
+   "start": 746.998,
+   "end": 750.342,
+   "line": "happen when the cat wanted to leave and couldn't",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s166",
+   "start": 750.342,
+   "end": 755.252,
+   "line": "And don't assume your cat is just mean Labels like mean spiteful or evil",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s167",
+   "start": 755.252,
+   "end": 760.632,
+   "line": "make us stop asking the real question What is my cat trying to tell me",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s168",
+   "start": 760.632,
+   "end": 769.486,
+   "line": "So how do you raise a cat that almost never bites It comes down to one idea that cat behaviorists keep coming back to Choice",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 9,
+    "str": "HOW TO BUILD TRUST",
+    "set": "living",
+    "kicker": "THE SOLUTION"
+   }
+  },
+  {
+   "id": "s169",
+   "start": 769.486,
+   "end": 773.249,
+   "line": "In 2021 researchers at Nottingham Trent University",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s170",
+   "start": 773.249,
+   "end": 774.486,
+   "line": "tested a simple set",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s171",
+   "start": 774.486,
+   "end": 779.468,
+   "line": "of guidelines for interacting with cats They called it the CAT approach",
+   "scene": "bp  catRule",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "catRule"
+   }
+  },
+  {
+   "id": "s172",
+   "start": 779.468,
+   "end": 784.458,
+   "line": "C is for choice and control Let the cat decide if it wants to interact Offer",
+   "scene": "bp  catRule",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "catRule"
+   }
+  },
+  {
+   "id": "s173",
+   "start": 784.458,
+   "end": 789.402,
+   "line": "your hand and let the cat come to you If it walks away that's an answer",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s174",
+   "start": 789.402,
+   "end": 793.541,
+   "line": "A is for attention Watch the body language we've talked about The",
+   "scene": "bp  catRule",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "catRule"
+   }
+  },
+  {
+   "id": "s175",
+   "start": 793.541,
+   "end": 799.672,
+   "line": "tail the ears the skin the purr If anything changes stop",
+   "scene": "bp  biteSigns",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "biteSigns"
+   }
+  },
+  {
+   "id": "s176",
+   "start": 799.672,
+   "end": 805.061,
+   "line": "T is for touch Stick to the places most cats like the cheeks the chin",
+   "scene": "bp  catRule",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "catRule"
+   }
+  },
+  {
+   "id": "s177",
+   "start": 805.061,
+   "end": 810.854,
+   "line": "and the base of the ears Be careful with the belly the tail and the lower back",
+   "scene": "bp  touchMap",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "touchMap"
+   }
+  },
+  {
+   "id": "s178",
+   "start": 810.854,
+   "end": 815.974,
+   "line": "When people followed these guidelines cats showed more friendly behavior and fewer signs",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "NORMAL PETTING",
+      0.7,
+      "MORE DISCOMFORT"
+     ],
+     [
+      "CAT GUIDELINES",
+      0.35,
+      "FRIENDLIER CATS"
+     ]
+    ],
+    "w": "guidelines"
+   }
+  },
+  {
+   "id": "s179",
+   "start": 815.974,
+   "end": 818.889,
+   "line": "of discomfort and aggression Even people who thought",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s180",
+   "start": 818.889,
+   "end": 822.204,
+   "line": "they already knew cats got better results",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s181",
+   "start": 822.204,
+   "end": 828.337,
+   "line": "There's one more tool that works surprisingly well The slow blink Look at your cat close your eyes",
+   "scene": "bp  blinkEyes",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "blinkEyes"
+   }
+  },
+  {
+   "id": "s182",
+   "start": 828.337,
+   "end": 835.258,
+   "line": "slowly and open them again Cats often blink back It's a way of saying I'm not a threat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s183",
+   "start": 835.258,
+   "end": 840.993,
+   "line": "And give your cat a life that meets its needs Daily hunting play High places to watch from",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "DAILY PLAY",
+      "play"
+     ],
+     [
+      "HIGH PLACES",
+      "High"
+     ],
+     [
+      "HIDING SPOTS",
+      "Hiding"
+     ],
+     [
+      "ROUTINE",
+      "routines"
+     ]
+    ],
+    "title": "A SAFE CAT"
+   }
+  },
+  {
+   "id": "s184",
+   "start": 840.993,
+   "end": 844.49,
+   "line": "Hiding spots Predictable routines A cat",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s185",
+   "start": 844.49,
+   "end": 846.259,
+   "line": "that feels safe and satisfied",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s186",
+   "start": 846.259,
+   "end": 848.984,
+   "line": "has very little reason to bite",
+   "scene": "room living  shelf",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "shelf",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "up",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s187",
+   "start": 848.984,
+   "end": 851.55,
+   "line": "If you're working with a cat that bites a lot",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s188",
+   "start": 851.55,
+   "end": 855.064,
+   "line": "start small Sit near it without touching Offer one",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "smile"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "open"
+    },
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s189",
+   "start": 855.064,
+   "end": 860.57,
+   "line": "finger at nose height and let it sniff If it rubs its cheek on you give one or two strokes",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "SIT NEARBY",
+      "Sit"
+     ],
+     [
+      "ONE FINGER TO SNIFF",
+      "finger"
+     ],
+     [
+      "ONE OR TWO STROKES",
+      "strokes"
+     ],
+     [
+      "STOP BEFORE TOO MUCH",
+      "much"
+     ]
+    ],
+    "title": "START SMALL"
+   }
+  },
+  {
+   "id": "s190",
+   "start": 860.57,
+   "end": 864.08,
+   "line": "on the cheek then stop Slowly you build a history",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s191",
+   "start": 864.08,
+   "end": 867.726,
+   "line": "of touch that always ends before it's too much",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s192",
+   "start": 867.726,
+   "end": 873.471,
+   "line": "If the biting is frequent severe or getting worse talk to your vet first and then to",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s193",
+   "start": 873.471,
+   "end": 881.808,
+   "line": "a qualified cat behaviorist There's no shame in it Some bites have causes you just can't see from the outside",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s194",
+   "start": 881.808,
+   "end": 886.99,
+   "line": "So let's put it all together Seven bites seven messages",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s195",
+   "start": 886.99,
+   "end": 905.444,
+   "line": "The love bite says you're family The petting bite says that's enough The ankle ambush says I need to hunt The fear bite says let me go The redirected bite says you were in the way The pain bite says that hurts And the bite that works says you taught me this",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "LOVE: YOU ARE FAMILY",
+      "family"
+     ],
+     [
+      "PETTING: THAT'S ENOUGH",
+      "enough"
+     ],
+     [
+      "AMBUSH: I NEED TO HUNT",
+      "hunt"
+     ],
+     [
+      "FEAR: LET ME GO",
+      "go"
+     ],
+     [
+      "REDIRECTED: WRONG TARGET",
+      "way"
+     ],
+     [
+      "PAIN: THAT HURTS",
+      "hurts"
+     ],
+     [
+      "LEARNED: YOU TAUGHT ME",
+      "taught"
+     ]
+    ],
+    "title": "THE 7 BITES"
+   }
+  },
+  {
+   "id": "s196",
+   "start": 905.444,
+   "end": 910.604,
+   "line": "And if you do get bitten wash the wound right away with soap and warm water and keep an eye",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "SOAP AND WATER",
+      "soap"
+     ],
+     [
+      "WATCH IT",
+      "eye"
+     ],
+     [
+      "WORSE? SEE A DOCTOR",
+      "doctor"
+     ]
+    ],
+    "title": "AFTER A BITE"
+   }
+  },
+  {
+   "id": "s197",
+   "start": 910.604,
+   "end": 918.162,
+   "line": "on it Redness swelling heat or pain that gets worse over the next day means it's time to see a doctor",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s198",
+   "start": 918.162,
+   "end": 922.394,
+   "line": "Your cat isn't trying to hurt you In almost every case it tried to tell",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s199",
+   "start": 922.394,
+   "end": 928.192,
+   "line": "you something more gently first The bite is what happens when the quieter message gets missed",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s200",
+   "start": 928.192,
+   "end": 932.926,
+   "line": "So next time your cat's tail starts to twitch or its ears turn sideways you'll know",
+   "scene": "bp  biteSigns",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "biteSigns"
+   }
+  },
+  {
+   "id": "s201",
+   "start": 932.926,
+   "end": 935.748,
+   "line": "what to do Stop listen and give",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s202",
+   "start": 935.748,
+   "end": 938.942,
+   "line": "it a choice Your hands will thank you",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s203",
+   "start": 938.942,
+   "end": 948.996,
+   "line": "What kind of bite does your cat give you Tell me in the comments And if you want to understand your cat even better check out the next video",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "Which bite does YOUR cat give?"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 74.972,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 74.972,
+   "end": 131.212,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 131.212,
+   "end": 272.47,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 272.47,
+   "end": 407.464,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 407.464,
+   "end": 492.932,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 492.932,
+   "end": 555.41,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 555.41,
+   "end": 631.88,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 631.88,
+   "end": 697.912,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 697.912,
+   "end": 760.632,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 760.632,
+   "end": 881.808,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 881.808,
+   "end": 948.996,
+   "mood": "triumph",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": []
+}
