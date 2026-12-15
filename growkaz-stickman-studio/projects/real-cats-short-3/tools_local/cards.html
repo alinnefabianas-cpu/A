@@ -1,0 +1,26 @@
+<!doctype html><html><head><style>
+@font-face{font-family:Anton;src:url(../build/Anton.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Anton;background:transparent}
+.pill{position:absolute;left:50%;top:170px;transform:translateX(-50%) rotate(-2deg);display:flex;align-items:center;gap:22px;background:#e8173f;color:#fff;padding:18px 44px;border-radius:26px;box-shadow:0 14px 0 rgba(0,0,0,.35);white-space:nowrap}
+.num{background:#ffd43b;color:#2a0d24;border-radius:50%;width:96px;height:96px;display:flex;align-items:center;justify-content:center;font-size:62px}
+.tt{font-size:78px;letter-spacing:1px}
+.cover{position:absolute;inset:0;background:radial-gradient(circle at 50% 62%,#ff7eb6 0%,#e0408f 38%,#7a1550 100%)}
+.rays{position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.10) 0 8deg,rgba(255,255,255,0) 8deg 20deg)}
+.kick{position:absolute;left:50%;top:150px;transform:translateX(-50%);background:#ffd43b;color:#2a0d24;font-size:54px;padding:8px 36px;border-radius:40px;letter-spacing:4px}
+.hl{position:absolute;left:0;right:0;top:270px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hl div{font-size:150px;line-height:1.05;color:#fff;-webkit-text-stroke:0;text-shadow:0 8px 0 #2a0d24,0 0 30px rgba(0,0,0,.25)}
+.hl .r{background:#e8173f;padding:0 34px;border-radius:24px;transform:rotate(-3deg);box-shadow:0 12px 0 rgba(0,0,0,.35)}
+.hl .y{color:#ffd43b}
+.frame{position:absolute;left:90px;right:90px;top:880px;height:900px;border-radius:44px;overflow:hidden;border:14px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(2deg);background-size:cover;background-position:center}
+.end{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,#5a1d4a,#1e0a1c)}
+.q{position:absolute;left:60px;right:60px;top:560px;text-align:center;color:#fff;font-size:120px;line-height:1.1;text-shadow:0 8px 0 rgba(0,0,0,.4)}
+.q span{color:#ffd43b}
+.sub{position:absolute;left:50%;top:1120px;transform:translateX(-50%);background:#ff0033;color:#fff;font-size:70px;padding:20px 60px;border-radius:60px;letter-spacing:2px}
+.credit{position:absolute;left:0;right:0;bottom:60px;text-align:center;color:rgba(255,255,255,.75);font-family:sans-serif;font-size:26px}
+</style></head><body><div id="root"></div>
+<script>
+const q=JSON.parse(decodeURIComponent(location.hash.slice(1)));const R=document.getElementById('root');
+if(q.kind==='pill')R.innerHTML=`<div class="pill"><div class="num">${q.n}</div><div class="tt">${q.t}</div></div>`+(q.credit?`<div class="credit">${q.credit}</div>`:'');
+if(q.kind==='cover')R.innerHTML=`<div class="cover"><div class="rays"></div></div><div class="frame" style="background-image:url(${q.img})"></div><div class="kick">${q.kicker}</div><div class="hl">${q.lines.map((l,i)=>`<div class="${i==q.hl?'r':''} ${i==q.lines.length-1?'y':''}">${l}</div>`).join('')}</div>`;
+if(q.kind==='end')R.innerHTML=`<div class="end"></div><div class="q">${q.q}</div><div class="sub">SUBSCRIBE</div>`;
+</script></body></html>
