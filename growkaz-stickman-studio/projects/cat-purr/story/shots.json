@@ -1,0 +1,4935 @@
+{
+ "title": "Why Do Cats Purr",
+ "duration": 913.524,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.874,
+   "line": "Your cat curls up on your lap closes its eyes and starts to rumble",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.874,
+   "end": 10.764,
+   "line": "That soft steady motor sound It's one of the most relaxing sounds in the world",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 10.764,
+   "end": 12.828,
+   "line": "And we all know what it means A",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 12.828,
+   "end": 16.354,
+   "line": "purring cat is a happy cat Right",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy"
+   }
+  },
+  {
+   "id": "s005",
+   "start": 16.354,
+   "end": 20.413,
+   "line": "Well here's the strange part Cats also purr at the vet on",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s006",
+   "start": 20.413,
+   "end": 25.413,
+   "line": "the cold metal table while they're being poked with needles They purr when they're injured",
+   "scene": "catface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "lab",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s007",
+   "start": 25.413,
+   "end": 30.248,
+   "line": "They purr when they give birth Some even purr in their final moments",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s008",
+   "start": 30.248,
+   "end": 34.467,
+   "line": "So if a purr isn't always happiness then what is it How do cats even",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s009",
+   "start": 34.467,
+   "end": 39.75,
+   "line": "make that sound And why do they do it even when things are going badly",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "ALWAYS HAPPY?",
+    "r": "IT'S COMPLICATED",
+    "w": "badly"
+   }
+  },
+  {
+   "id": "s010",
+   "start": 39.75,
+   "end": 54.004,
+   "line": "Today we're going to take the purr apart How it works the first purr of a kitten's life the hidden message inside the purr that cats use to get food the stress purr the healing theory and what your cat's purr can do for you",
+   "scene": "title",
+   "set": null,
+   "bars": "scope",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "WHY DO",
+     "CATS PURR?"
+    ],
+    "sub": "THE SECRET MEANING BEHIND THE PURR"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 54.004,
+   "end": 57.382,
+   "line": "And by the end you'll be able to tell the difference between a purr",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "LIFE IS GOOD",
+    "r": "PLEASE HELP ME",
+    "w": "help",
+    "lk": "ONE PURR SAYS",
+    "rk": "ANOTHER SAYS",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s012",
+   "start": 57.382,
+   "end": 63.022,
+   "line": "that says life is good and a purr that says please help me",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "purr",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s013",
+   "start": 63.022,
+   "end": 70.7,
+   "line": "Let's start with the most basic question How does a cat purr For a long time even scientists weren't sure",
+   "scene": "chapter lab",
+   "set": "lab",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 1,
+    "str": "HOW A PURR WORKS",
+    "set": "lab",
+    "kicker": "PART 1"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 70.7,
+   "end": 77.392,
+   "line": "When a cat meows it pushes air past its vocal folds the same way we talk But a purr is different",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 77.392,
+   "end": 84.498,
+   "line": "It happens both when the cat breathes in and when it breathes out That's why it sounds continuous like an engine",
+   "scene": "bp  purrWave",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrWave"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 84.498,
+   "end": 90.233,
+   "line": "The classic explanation goes like this The muscles of the larynx the voice box twitch very",
+   "scene": "bp  purrWave",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrWave"
+   }
+  },
+  {
+   "id": "s017",
+   "start": 90.233,
+   "end": 93.052,
+   "line": "fast opening and closing the gap between",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s018",
+   "start": 93.052,
+   "end": 97.072,
+   "line": "the vocal folds about twenty five times every second",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s019",
+   "start": 97.072,
+   "end": 102.235,
+   "line": "Each time that gap snaps open or shut the air inside vibrates Twenty five",
+   "scene": "bp  purrWave",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrWave"
+   }
+  },
+  {
+   "id": "s020",
+   "start": 102.235,
+   "end": 107.798,
+   "line": "tiny bursts per second blur together into one smooth rumble That's the purr",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s021",
+   "start": 107.798,
+   "end": 111.787,
+   "line": "Scientists thought those twitches were controlled by a kind of rhythm generator in",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s022",
+   "start": 111.787,
+   "end": 116.916,
+   "line": "the brain like a metronome that switches on when the cat is in a purring mood",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "BRAIN SENDS A RHYTHM",
+      "rhythm"
+     ],
+     [
+      "LARYNX MUSCLES TWITCH",
+      "twitches"
+     ],
+     [
+      "AIR VIBRATES",
+      "purring"
+     ]
+    ],
+    "title": "THE CLASSIC THEORY"
+   }
+  },
+  {
+   "id": "s023",
+   "start": 116.916,
+   "end": 123.94,
+   "line": "But in 2023 a team of researchers in Vienna found something surprising They studied the voice boxes of cats",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "surprised",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s024",
+   "start": 123.94,
+   "end": 126.826,
+   "line": "and found that they could make purr-like low sounds with nothing",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s025",
+   "start": 126.826,
+   "end": 130.906,
+   "line": "but air flowing through them No brain signal needed",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s026",
+   "start": 130.906,
+   "end": 136.548,
+   "line": "The secret seems to be special pads of tissue inside a cat's vocal folds They make the folds",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "SPECIAL PADS",
+      "pads"
+     ],
+     [
+      "HEAVIER VOCAL FOLDS",
+      "heavier"
+     ],
+     [
+      "VERY LOW SOUND",
+      "deep"
+     ]
+    ],
+    "title": "2023 DISCOVERY"
+   }
+  },
+  {
+   "id": "s027",
+   "start": 136.548,
+   "end": 143.096,
+   "line": "heavier so they can vibrate very slowly That's how a small animal can make such a deep sound",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s028",
+   "start": 143.096,
+   "end": 148.325,
+   "line": "So the real answer might be a mix of both The brain and the muscles start the purr and",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "BRAIN + MUSCLES",
+    "r": "VOICE BOX SHAPE",
+    "w": "shape",
+    "lk": "STARTS THE PURR",
+    "rk": "KEEPS IT GOING",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s029",
+   "start": 148.325,
+   "end": 151.264,
+   "line": "the unusual shape of the voice box helps keep that low",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s030",
+   "start": 151.264,
+   "end": 155.79,
+   "line": "rumble going Science is still working out the details",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s031",
+   "start": 155.79,
+   "end": 161.485,
+   "line": "And here's a fun fact Purrs can be surprisingly loud The record holder a British",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "NORMAL CONVERSATION",
+      0.6,
+      "ABOUT 60 DB"
+     ],
+     [
+      "MERLIN'S PURR",
+      0.67,
+      "ABOUT 67 DB"
+     ]
+    ],
+    "w": "louder"
+   }
+  },
+  {
+   "id": "s032",
+   "start": 161.485,
+   "end": 168.7,
+   "line": "cat named Merlin purred at around sixty seven decibels That's louder than a normal conversation",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s033",
+   "start": 168.7,
+   "end": 173.065,
+   "line": "Other cats purr so quietly you can only feel it If you're not sure rest",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s034",
+   "start": 173.065,
+   "end": 178.798,
+   "line": "your hand gently on your cat's throat or chest That little buzz is the purr",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s035",
+   "start": 178.798,
+   "end": 184.676,
+   "line": "To understand why cats purr we have to go back to the very beginning of a cat's life",
+   "scene": "chapter kittens",
+   "set": "kittens",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 2,
+    "str": "THE FIRST PURR",
+    "set": "kittens",
+    "kicker": "PART 2"
+   }
+  },
+  {
+   "id": "s036",
+   "start": 184.676,
+   "end": 189.028,
+   "line": "Kittens are born blind and deaf They can't see their mother and they can't",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s037",
+   "start": 189.028,
+   "end": 193.818,
+   "line": "hear her call But they can feel And that's where the purr comes in",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "BLIND",
+      "blind"
+     ],
+     [
+      "DEAF",
+      "deaf"
+     ],
+     [
+      "BUT THEY CAN FEEL",
+      "feel"
+     ]
+    ],
+    "title": "NEWBORN KITTENS"
+   }
+  },
+  {
+   "id": "s038",
+   "start": 193.818,
+   "end": 199.127,
+   "line": "A mother cat purrs while she nurses The vibration travels through her body and the kittens",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "knead",
+    "cam": "pushClose"
+   }
+  },
+  {
+   "id": "s039",
+   "start": 199.127,
+   "end": 205.672,
+   "line": "can feel it It's like a beacon that says I'm here Food is here You're safe",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "I'M HERE",
+      "here"
+     ],
+     [
+      "FOOD IS HERE",
+      "Food"
+     ],
+     [
+      "YOU'RE SAFE",
+      "safe"
+     ]
+    ],
+    "title": "MOM'S PURR"
+   }
+  },
+  {
+   "id": "s040",
+   "start": 205.672,
+   "end": 211.087,
+   "line": "And within just a few days of birth the kittens start purring too They purr while they nurse",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s041",
+   "start": 211.087,
+   "end": 216.83,
+   "line": "which tells their mother that everything is fine Milk is flowing and no one is in trouble",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s042",
+   "start": 216.83,
+   "end": 221.82,
+   "line": "There's a clever detail here A kitten can purr and suckle at the same time because",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "knead",
+    "cam": "pushClose"
+   }
+  },
+  {
+   "id": "s043",
+   "start": 221.82,
+   "end": 227.796,
+   "line": "the purr doesn't need its mouth It can say I'm okay without ever letting go",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "NEEDS THE MOUTH",
+    "r": "MOUTH STAYS FREE",
+    "w": "mouth",
+    "lk": "MEOW",
+    "rk": "PURR",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s044",
+   "start": 227.796,
+   "end": 233.464,
+   "line": "So the very first purr in a cat's life isn't really about happiness It's about connection",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s045",
+   "start": 233.464,
+   "end": 239.818,
+   "line": "It's a quiet signal between a mother and her kittens that says we're together and we're okay",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s046",
+   "start": 239.818,
+   "end": 245.061,
+   "line": "Keep that idea in mind because it explains almost everything else about purring A",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CLOSENESS",
+      "closeness"
+     ],
+     [
+      "COMFORT",
+      "comfort"
+     ],
+     [
+      "SAFETY",
+      "safety"
+     ],
+     [
+      "A REQUEST",
+      "request"
+     ]
+    ],
+    "title": "WHAT A PURR SAYS"
+   }
+  },
+  {
+   "id": "s047",
+   "start": 245.061,
+   "end": 247.96,
+   "line": "purr is a signal of closeness comfort",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s048",
+   "start": 247.96,
+   "end": 252.34,
+   "line": "and safety and sometimes a request for them",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s049",
+   "start": 252.34,
+   "end": 257.138,
+   "line": "Now let's talk about the purr everyone knows The happy purr",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 3,
+    "str": "THE HAPPY PURR",
+    "set": "living",
+    "kicker": "PART 3"
+   }
+  },
+  {
+   "id": "s050",
+   "start": 257.138,
+   "end": 261.889,
+   "line": "Your cat is on your lap Its body is soft and loose Its eyes are half",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s051",
+   "start": 261.889,
+   "end": 267.672,
+   "line": "closed Maybe it's kneading you with its paws And it's purring like a little motor",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s052",
+   "start": 267.672,
+   "end": 272.223,
+   "line": "This is the purr of a kitten with its mother all grown up Adult cats keep",
+   "scene": "bp  neoteny",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "neoteny"
+   }
+  },
+  {
+   "id": "s053",
+   "start": 272.223,
+   "end": 279.07,
+   "line": "many kitten behaviors when they live with people Kneading purring and climbing onto someone warm",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "mode": "knead",
+    "cam": "pushClose"
+   }
+  },
+  {
+   "id": "s054",
+   "start": 279.07,
+   "end": 284.432,
+   "line": "Scientists call this neoteny In a way when your cat purrs and kneads on your lap",
+   "scene": "bp  neoteny",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "neoteny"
+   }
+  },
+  {
+   "id": "s055",
+   "start": 284.432,
+   "end": 290.252,
+   "line": "it's treating you a little like its mother Warm safe and a source of food",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s056",
+   "start": 290.252,
+   "end": 294.644,
+   "line": "Cats also purr with each other Cats that are bonded often purr while they groom each",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "groom",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s057",
+   "start": 294.644,
+   "end": 300.234,
+   "line": "other or while they nap in a pile It's the sound of a relaxed social group",
+   "scene": "room living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cats": "pile",
+    "fx": "zzz",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s058",
+   "start": 300.234,
+   "end": 304.639,
+   "line": "And many cats purr when they greet you You come home your cat trots over",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "rub",
+     "expr": "happy"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s059",
+   "start": 304.639,
+   "end": 310.84,
+   "line": "with its tail straight up rubs against your legs and starts purring That's a friendly hello",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "TAIL UP",
+      "tail"
+     ],
+     [
+      "RUBBING",
+      "rubs"
+     ],
+     [
+      "PURRING",
+      "purring"
+     ]
+    ],
+    "title": "A HAPPY HELLO"
+   }
+  },
+  {
+   "id": "s060",
+   "start": 310.84,
+   "end": 315.497,
+   "line": "How do you know a purr is a happy one Look at the whole cat A happy purr comes",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "RELAXED BODY",
+      "relaxed"
+     ],
+     [
+      "SLOW BLINKS",
+      "blinks"
+     ],
+     [
+      "NATURAL EARS",
+      "ears"
+     ],
+     [
+      "KNEADING",
+      "kneading"
+     ]
+    ],
+    "title": "HAPPY PURR SIGNS"
+   }
+  },
+  {
+   "id": "s061",
+   "start": 315.497,
+   "end": 323.438,
+   "line": "with a relaxed body soft eyes or slow blinks ears in a natural position and often kneading or rubbing",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s062",
+   "start": 323.438,
+   "end": 326.207,
+   "line": "If you see all of that you can relax too",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s063",
+   "start": 326.207,
+   "end": 330.536,
+   "line": "That purr really does mean life is good right now",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s064",
+   "start": 330.536,
+   "end": 336.222,
+   "line": "But some purrs have a hidden agenda And this next one is the cleverest purr of all",
+   "scene": "chapter bedroom",
+   "set": "bedroom",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 4,
+    "str": "THE FEED ME PURR",
+    "set": "bedroom",
+    "kicker": "PART 4"
+   }
+  },
+  {
+   "id": "s065",
+   "start": 336.222,
+   "end": 338.828,
+   "line": "Have you ever noticed that your cat's purr sounds different when",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "wide"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s066",
+   "start": 338.828,
+   "end": 345.1,
+   "line": "it wants breakfast More urgent A little harder to ignore You're not imagining it",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s067",
+   "start": 345.1,
+   "end": 348.318,
+   "line": "In 2009 researchers at the University",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s068",
+   "start": 348.318,
+   "end": 351.792,
+   "line": "of Sussex recorded cats purring in two situations",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s069",
+   "start": 351.792,
+   "end": 356.018,
+   "line": "When they were relaxed and when they were asking their owners for food",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "RELAXED PURR",
+      "relaxed"
+     ],
+     [
+      "FOOD PURR",
+      "food"
+     ]
+    ],
+    "title": "2009 STUDY"
+   }
+  },
+  {
+   "id": "s070",
+   "start": 356.018,
+   "end": 360.034,
+   "line": "Then they played the recordings to people including people who had never owned",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "RELAXED PURR",
+      0.35,
+      "CALM"
+     ],
+     [
+      "FOOD PURR",
+      0.75,
+      "MORE URGENT"
+     ]
+    ],
+    "w": "urgent"
+   }
+  },
+  {
+   "id": "s071",
+   "start": 360.034,
+   "end": 365.664,
+   "line": "a cat And most of them said the food purrs sounded more urgent and less pleasant",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s072",
+   "start": 365.664,
+   "end": 371.146,
+   "line": "When the scientists looked closer at the sound they found the trick Hidden inside the low purr",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s073",
+   "start": 371.146,
+   "end": 377.11,
+   "line": "the cats were adding a high pitched cry Something like a quiet meow tucked into the rumble",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s074",
+   "start": 377.11,
+   "end": 381.342,
+   "line": "And that cry was in the same pitch range as a human baby's cry A",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s075",
+   "start": 381.342,
+   "end": 387.452,
+   "line": "sound our brains are built to notice and respond to It's almost impossible to ignore",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s076",
+   "start": 387.452,
+   "end": 392.429,
+   "line": "Here's the genius part A loud meow at five in the morning might get your cat kicked out of",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "KICKED OUT",
+    "r": "BREAKFAST",
+    "w": "bed",
+    "lk": "LOUD MEOW",
+    "rk": "CRY PURR",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s077",
+   "start": 392.429,
+   "end": 395.554,
+   "line": "the bedroom But a purr with a crying sound mixed in",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "stand",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "happy"
+    },
+    "cam": "left",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s078",
+   "start": 395.554,
+   "end": 399.21,
+   "line": "That feels gentle and it still gets you out of bed",
+   "scene": "room bedroom  floor",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "stand",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "walk",
+     "expr": "happy"
+    },
+    "cam": "right",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s079",
+   "start": 399.21,
+   "end": 404.662,
+   "line": "The researchers also noticed that this soliciting purr seemed to be more common in cats that lived",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "ONE PERSON",
+      "one"
+     ],
+     [
+      "RESPONDS EVERY TIME",
+      "respond"
+     ],
+     [
+      "CAT LEARNS IT WORKS",
+      "works"
+     ]
+    ],
+    "title": "WHY IT GROWS"
+   }
+  },
+  {
+   "id": "s080",
+   "start": 404.662,
+   "end": 411.496,
+   "line": "with just one person Probably because that person learned to respond to it and the cat learned that it works",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s081",
+   "start": 411.496,
+   "end": 417.005,
+   "line": "So if your cat has a special breakfast purr congratulations You've been trained And",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s082",
+   "start": 417.005,
+   "end": 422.746,
+   "line": "your cat has developed a sound that is designed very precisely for you",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "stand",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "floor",
+     "pose": "sit",
+     "expr": "happy"
+    },
+    "fx": "purr",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s083",
+   "start": 422.746,
+   "end": 430.136,
+   "line": "Now we get to the purr that confuses people the most The purr of a cat that's scared sick or hurting",
+   "scene": "chapter lab",
+   "set": "lab",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 5,
+    "str": "THE STRESS PURR",
+    "set": "lab",
+    "kicker": "PART 5"
+   }
+  },
+  {
+   "id": "s084",
+   "start": 430.136,
+   "end": 434.208,
+   "line": "Vets see it all the time A cat comes in after an accident or with",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "wide"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s085",
+   "start": 434.208,
+   "end": 440.406,
+   "line": "a painful illness It's hiding at the back of the carrier and it's purring loudly the whole time",
+   "scene": "catface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "lab",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s086",
+   "start": 440.406,
+   "end": 445.635,
+   "line": "Cats also purr while giving birth which is hard and painful work And many owners",
+   "scene": "kittens",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "kittens",
+    "cam": "push"
+   }
+  },
+  {
+   "id": "s087",
+   "start": 445.635,
+   "end": 449.956,
+   "line": "who have been with a cat at the very end of its life remember that it purred",
+   "scene": "catface bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "bedroom",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "id": "s088",
+   "start": 449.956,
+   "end": 454.348,
+   "line": "So why would a cat purr when it feels terrible The most popular idea is",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "PURR = HAPPY?",
+    "r": "PURR = SELF SOOTHING",
+    "w": "soothing"
+   }
+  },
+  {
+   "id": "s089",
+   "start": 454.348,
+   "end": 459.53,
+   "line": "that the purr works as self soothing A way for the cat to calm itself down",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s090",
+   "start": 459.53,
+   "end": 464.57,
+   "line": "Think about how a person might hum to themselves when they're nervous or rock back and forth",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "confused"
+   }
+  },
+  {
+   "id": "s091",
+   "start": 464.57,
+   "end": 471.72,
+   "line": "when they're upset The purr might be the cat's version of that A familiar comforting rhythm from kittenhood",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s092",
+   "start": 471.72,
+   "end": 479.143,
+   "line": "It might also be a social signal the same one from the nest Remember a kitten's purr says I'm here please take",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "I'M NOT A THREAT",
+      "threat"
+     ],
+     [
+      "PLEASE BE GENTLE",
+      "gentle"
+     ]
+    ],
+    "title": "A STRESSED PURR MAY SAY"
+   }
+  },
+  {
+   "id": "s093",
+   "start": 479.143,
+   "end": 482.002,
+   "line": "care of me A sick cat purring at the vet might",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s094",
+   "start": 482.002,
+   "end": 487.27,
+   "line": "be saying something very similar I'm not a threat Please be gentle",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s095",
+   "start": 487.27,
+   "end": 492.074,
+   "line": "This is why you can't judge a purr by itself A purr only tells you that the cat is in",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s096",
+   "start": 492.074,
+   "end": 498.404,
+   "line": "a state where purring makes sense To know what kind of state you have to look at the rest of the cat",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "THE PURR",
+    "r": "THE WHOLE CAT",
+    "w": "rest",
+    "lk": "NOT JUST",
+    "rk": "LOOK AT",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s097",
+   "start": 498.404,
+   "end": 503.101,
+   "line": "A stress purr often comes with a tense hunched body Ears turned sideways",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "HUNCHED BODY",
+      "hunched"
+     ],
+     [
+      "EARS BACK",
+      "Ears"
+     ],
+     [
+      "WIDE PUPILS",
+      "pupils"
+     ],
+     [
+      "FAST BREATHING",
+      "breathing"
+     ],
+     [
+      "HIDING",
+      "Hiding"
+     ],
+     [
+      "NOT EATING",
+      "eat"
+     ]
+    ],
+    "title": "STRESS PURR SIGNS"
+   }
+  },
+  {
+   "id": "s098",
+   "start": 503.101,
+   "end": 509.658,
+   "line": "or back Wide pupils Fast breathing Hiding Or a cat that won't eat",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "wide"
+   }
+  },
+  {
+   "id": "s099",
+   "start": 509.658,
+   "end": 516.094,
+   "line": "If your cat is purring but also hiding not eating or acting very differently from normal don't let the purr",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s100",
+   "start": 516.094,
+   "end": 519.581,
+   "line": "fool you Call your vet Cats are experts at hiding",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "stare"
+    },
+    "fx": "purr",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s101",
+   "start": 519.581,
+   "end": 523.98,
+   "line": "pain and the purr can be part of that disguise",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "stare"
+    },
+    "fx": "purr",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s102",
+   "start": 523.98,
+   "end": 531.106,
+   "line": "And now for the most fascinating theory about purring The idea that a cat's purr might actually help it heal",
+   "scene": "chapter lab",
+   "set": "lab",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 6,
+    "str": "THE HEALING PURR",
+    "set": "lab",
+    "kicker": "PART 6"
+   }
+  },
+  {
+   "id": "s103",
+   "start": 531.106,
+   "end": 535.604,
+   "line": "There's an old saying among vets If you put a cat and a bunch of broken bones",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s104",
+   "start": 535.604,
+   "end": 542.264,
+   "line": "in a room the bones will heal It's a joke of course But it points at something real",
+   "scene": "catface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "lab",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s105",
+   "start": 542.264,
+   "end": 548.062,
+   "line": "Cats seem to recover from broken bones unusually well and they suffer from fewer bone and muscle problems",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "BROKEN BONES",
+    "r": "HEAL WELL",
+    "w": "recover",
+    "lk": "EVEN AFTER",
+    "rk": "CATS OFTEN",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s106",
+   "start": 548.062,
+   "end": 554.766,
+   "line": "from rest than many other animals Researchers started wondering if the purr had something to do with it",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "thinking",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s107",
+   "start": 554.766,
+   "end": 560.554,
+   "line": "Here's the connection Most cats purr at a low frequency roughly between twenty five and one",
+   "scene": "bp  purrWave",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrWave"
+   }
+  },
+  {
+   "id": "s108",
+   "start": 560.554,
+   "end": 566.956,
+   "line": "hundred and fifty vibrations per second Many purrs sit at the very bottom of that range",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "LOWEST PURRS",
+      0.2,
+      "25 HZ"
+     ],
+     [
+      "HIGHEST PURRS",
+      0.95,
+      "150 HZ"
+     ]
+    ],
+    "w": "range"
+   }
+  },
+  {
+   "id": "s109",
+   "start": 566.956,
+   "end": 570.945,
+   "line": "And in human medicine low frequency vibrations in that range have been",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "STRONGER BONES",
+      "bones"
+     ],
+     [
+      "WOUND HEALING",
+      "wounds"
+     ],
+     [
+      "MUSCLE RECOVERY",
+      "muscles"
+     ]
+    ],
+    "title": "LOW FREQUENCY VIBRATION"
+   }
+  },
+  {
+   "id": "s110",
+   "start": 570.945,
+   "end": 576.338,
+   "line": "studied for helping bones grow stronger and helping wounds and muscles recover",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s111",
+   "start": 576.338,
+   "end": 581.009,
+   "line": "So the theory goes like this Cats spend a huge part of the day resting",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s112",
+   "start": 581.009,
+   "end": 585.65,
+   "line": "Up to sixteen hours And for an animal that rests that much the purr could",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "TIME SPENT RESTING",
+      0.66,
+      "UP TO 16 HOURS A DAY"
+     ]
+    ],
+    "w": "sixteen"
+   }
+  },
+  {
+   "id": "s113",
+   "start": 585.65,
+   "end": 592.032,
+   "line": "act like a built in low energy vibration therapy keeping bones and muscles in shape",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s114",
+   "start": 592.032,
+   "end": 595.599,
+   "line": "It would also explain why cats purr when they're injured The purr",
+   "scene": "room lab  floor",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cat": {
+     "mode": "floor",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s115",
+   "start": 595.599,
+   "end": 599.95,
+   "line": "wouldn't just be a feeling It could be part of the repair kit",
+   "scene": "catface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "lab",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s116",
+   "start": 599.95,
+   "end": 606.695,
+   "line": "But let's be honest about the science This is a hypothesis It's a fascinating and reasonable one but",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "PROVEN FACT",
+    "r": "INTERESTING HYPOTHESIS",
+    "w": "hypothesis"
+   }
+  },
+  {
+   "id": "s117",
+   "start": 606.695,
+   "end": 613.028,
+   "line": "no one has proven that a cat's purr heals its own bones It still needs to be tested properly",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "thinking",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s118",
+   "start": 613.028,
+   "end": 617.925,
+   "line": "So please don't skip the vet because your cat is purring If your cat is hurt the purr",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s119",
+   "start": 617.925,
+   "end": 624.278,
+   "line": "is not a treatment It might just be your cat being tough and quietly asking for help",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "stare"
+   }
+  },
+  {
+   "id": "s120",
+   "start": 624.278,
+   "end": 630.492,
+   "line": "Here's a question you might not have thought about Do all cats purr What about lions and tigers",
+   "scene": "chapter wild",
+   "set": "wild",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 7,
+    "str": "DO BIG CATS PURR?",
+    "set": "wild",
+    "kicker": "PART 7"
+   }
+  },
+  {
+   "id": "s121",
+   "start": 630.492,
+   "end": 634.511,
+   "line": "The cat family is roughly split into two groups The big roaring",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "cam": "right"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s122",
+   "start": 634.511,
+   "end": 641.986,
+   "line": "cats like lions tigers leopards and jaguars And everyone else including your cat",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "ROARING CATS",
+    "r": "PURRING CATS",
+    "w": "else",
+    "lk": "GROUP 1",
+    "rk": "GROUP 2",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s123",
+   "start": 641.986,
+   "end": 644.552,
+   "line": "The big roaring cats have a voice box built for",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s124",
+   "start": 644.552,
+   "end": 647.295,
+   "line": "power It lets them produce a deep roar that",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "push",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s125",
+   "start": 647.295,
+   "end": 654.68,
+   "line": "can be heard from kilometers away But they can't purr the way your cat does continuously breathing in and out",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "LION",
+      "lions"
+     ],
+     [
+      "TIGER",
+      "tigers"
+     ],
+     [
+      "LEOPARD",
+      "leopards"
+     ],
+     [
+      "JAGUAR",
+      "jaguars"
+     ]
+    ],
+    "title": "THE ROARING CATS"
+   }
+  },
+  {
+   "id": "s126",
+   "start": 654.68,
+   "end": 658.111,
+   "line": "Some of them make a purr-like sound when they breathe out especially",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "walk"
+    },
+    "cam": "left"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s127",
+   "start": 658.111,
+   "end": 663.126,
+   "line": "when they're relaxed with each other But it's not the true nonstop purr",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s128",
+   "start": 663.126,
+   "end": 668.435,
+   "line": "Meanwhile many smaller wild cats purr just like house cats Cheetahs purr",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CHEETAH",
+      "Cheetahs"
+     ],
+     [
+      "PUMA",
+      "Pumas"
+     ],
+     [
+      "LYNX",
+      "Lynxes"
+     ],
+     [
+      "OCELOT",
+      "ocelots"
+     ]
+    ],
+    "title": "THE PURRING CATS"
+   }
+  },
+  {
+   "id": "s129",
+   "start": 668.435,
+   "end": 670.775,
+   "line": "Pumas also called mountain lions",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s130",
+   "start": 670.775,
+   "end": 675.052,
+   "line": "or cougars purr Lynxes and ocelots purr",
+   "scene": "wild",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "wild",
+    "cat": {
+     "pose": "crouch"
+    },
+    "cam": "pushClose",
+    "alt": true,
+    "cut": 1
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s131",
+   "start": 675.052,
+   "end": 679.55,
+   "line": "So the trade off is roughly this You can roar or you can purr",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "ROAR",
+    "r": "PURR",
+    "w": "purr",
+    "lk": "BIG CATS",
+    "rk": "YOUR CAT",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s132",
+   "start": 679.55,
+   "end": 684.146,
+   "line": "Very few cats get to do both And your cat got the purr",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "purr",
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s133",
+   "start": 684.146,
+   "end": 687.204,
+   "line": "Which if you think about it is the better deal for living on",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s134",
+   "start": 687.204,
+   "end": 689.827,
+   "line": "a sofa A cat that roared every time",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s135",
+   "start": 689.827,
+   "end": 693.644,
+   "line": "it wanted breakfast would not be very popular",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s136",
+   "start": 693.644,
+   "end": 699.282,
+   "line": "So far we've talked about what a purr does for the cat But what does it do for you",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 8,
+    "str": "WHAT THE PURR DOES FOR YOU",
+    "set": "living",
+    "kicker": "PART 8"
+   }
+  },
+  {
+   "id": "s137",
+   "start": 699.282,
+   "end": 701.622,
+   "line": "If you've ever fallen asleep with a purring cat",
+   "scene": "room bedroom  lap",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s138",
+   "start": 701.622,
+   "end": 704.697,
+   "line": "on your chest you already know part of the answer The",
+   "scene": "room bedroom  lap",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "bedroom",
+    "human": {
+     "pose": "sitBack",
+     "expr": "sleepy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "sleepy"
+    },
+    "fx": "zzz",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s139",
+   "start": 704.697,
+   "end": 712.6,
+   "line": "purr is calming It's slow steady and predictable a lot like the white noise people use to fall asleep",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "sleepy",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s140",
+   "start": 712.6,
+   "end": 714.502,
+   "line": "And there's some interesting research about",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s141",
+   "start": 714.502,
+   "end": 717.63,
+   "line": "cat owners In 2009 a study from",
+   "scene": "room lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "lab",
+    "doc": true,
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s142",
+   "start": 717.63,
+   "end": 723.086,
+   "line": "the University of Minnesota followed thousands of adults for about ten years",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "thinking",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s143",
+   "start": 723.086,
+   "end": 726.025,
+   "line": "It found that people who had owned a cat had a lower risk",
+   "scene": "data",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "kind": "bars",
+    "rows": [
+     [
+      "NEVER OWNED A CAT",
+      0.75,
+      "HIGHER RISK"
+     ],
+     [
+      "OWNED A CAT",
+      0.5,
+      "ABOUT A THIRD LOWER"
+     ]
+    ],
+    "w": "third"
+   }
+  },
+  {
+   "id": "s144",
+   "start": 726.025,
+   "end": 731.388,
+   "line": "of dying from a heart attack than people who never had Roughly a third lower",
+   "scene": "bigface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "living",
+    "expr": "surprised"
+   }
+  },
+  {
+   "id": "s145",
+   "start": 731.388,
+   "end": 737.309,
+   "line": "Now that doesn't prove that cats or purrs protect your heart People who own cats might be different in other",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "PROVEN CAUSE",
+    "r": "INTERESTING LINK",
+    "w": "story"
+   }
+  },
+  {
+   "id": "s146",
+   "start": 737.309,
+   "end": 740.979,
+   "line": "ways But many researchers think the calming effect of living",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s147",
+   "start": 740.979,
+   "end": 743.89,
+   "line": "with a cat could be part of the story",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s148",
+   "start": 743.89,
+   "end": 747.108,
+   "line": "Petting a calm purring animal can help many people",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s149",
+   "start": 747.108,
+   "end": 750.156,
+   "line": "slow down and relax The purr gives you something",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s150",
+   "start": 750.156,
+   "end": 756.704,
+   "line": "gentle to focus on and it's also a reward Your cat is telling you that you're doing something right",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "happy",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s151",
+   "start": 756.704,
+   "end": 761.627,
+   "line": "In a way the purr works in both directions It calms the cat and it calms",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "CALMER",
+    "r": "CALMER",
+    "w": "you",
+    "lk": "THE CAT",
+    "rk": "YOU",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s152",
+   "start": 761.627,
+   "end": 765.47,
+   "line": "you Two animals from very different species helping",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "pushClose",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s153",
+   "start": 765.47,
+   "end": 769.13,
+   "line": "each other relax with one simple sound",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "hearts",
+    "cam": "left",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s154",
+   "start": 769.13,
+   "end": 774.696,
+   "line": "So how do you use all of this at home Here's how to read your cat's purr like a behaviorist",
+   "scene": "chapter living",
+   "set": "living",
+   "bars": "scope",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "chapter",
+    "n": 9,
+    "str": "HOW TO READ THE PURR",
+    "set": "living",
+    "kicker": "THE GUIDE"
+   }
+  },
+  {
+   "id": "s155",
+   "start": 774.696,
+   "end": 780.351,
+   "line": "Rule number one Look at the context Where is your cat and what just happened Purring",
+   "scene": "bp  versus",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "versus",
+    "l": "LAP AFTER DINNER",
+    "r": "UNDER THE BED",
+    "w": "bed",
+    "lk": "PROBABLY HAPPY",
+    "rk": "LOOK CLOSER",
+    "nocross": true
+   }
+  },
+  {
+   "id": "s156",
+   "start": 780.351,
+   "end": 785.998,
+   "line": "on your lap after dinner is very different from purring under the bed after a car ride",
+   "scene": "room living  floor",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "floor",
+     "pose": "crouch",
+     "expr": "wide"
+    },
+    "cam": "push"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s157",
+   "start": 785.998,
+   "end": 791.772,
+   "line": "Rule number two Look at the body Soft and loose is good Tense and hunched",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "BODY",
+      "body"
+     ],
+     [
+      "EYES",
+      "eyes"
+     ],
+     [
+      "EARS",
+      "ears"
+     ],
+     [
+      "TAIL",
+      "tail"
+     ]
+    ],
+    "title": "READ THE WHOLE CAT"
+   }
+  },
+  {
+   "id": "s158",
+   "start": 791.772,
+   "end": 798.02,
+   "line": "is a warning Check the eyes the ears and the tail the same way you'd read a face",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s159",
+   "start": 798.02,
+   "end": 804.473,
+   "line": "Rule number three Listen to the sound A slow even rumble usually means relaxed",
+   "scene": "bp  purrcry",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "purrcry"
+   }
+  },
+  {
+   "id": "s160",
+   "start": 804.473,
+   "end": 810.354,
+   "line": "A purr with a whiny meowing edge usually means your cat wants something probably food",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s161",
+   "start": 810.354,
+   "end": 816.581,
+   "line": "Rule number four Notice changes If your cat suddenly purrs a lot more or a lot less than",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "PURRS MUCH MORE OR LESS",
+      "suddenly"
+     ],
+     [
+      "STOPS EATING",
+      "eating"
+     ],
+     [
+      "HIDES",
+      "hides"
+     ],
+     [
+      "SEEMS SORE",
+      "sore"
+     ]
+    ],
+    "title": "SEE THE VET IF"
+   }
+  },
+  {
+   "id": "s162",
+   "start": 816.581,
+   "end": 824.224,
+   "line": "usual and especially if it also stops eating hides or seems sore that's a reason to see your vet",
+   "scene": "bigface lab",
+   "set": "lab",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigface",
+    "set": "lab",
+    "expr": "smile",
+    "who": "doc"
+   }
+  },
+  {
+   "id": "s163",
+   "start": 824.224,
+   "end": 831.342,
+   "line": "And if you want more happy purrs give your cat what a mother cat gave her kittens Warmth safety food",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "WARMTH",
+      "Warmth"
+     ],
+     [
+      "SAFETY",
+      "safety"
+     ],
+     [
+      "ROUTINE",
+      "routine"
+     ],
+     [
+      "GENTLE TOUCH",
+      "petting"
+     ]
+    ],
+    "title": "MORE HAPPY PURRS"
+   }
+  },
+  {
+   "id": "s164",
+   "start": 831.342,
+   "end": 833.576,
+   "line": "and gentle touch A cozy spot",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s165",
+   "start": 833.576,
+   "end": 836.834,
+   "line": "in the sun A predictable routine Short",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s166",
+   "start": 836.834,
+   "end": 839.51,
+   "line": "calm petting on the cheeks and chin",
+   "scene": "room living  sun",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "cat": {
+     "mode": "sun",
+     "pose": "curl",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push",
+    "alt": false,
+    "cut": 2
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s167",
+   "start": 839.51,
+   "end": 843.995,
+   "line": "Try a slow blink too Look at your cat close your eyes slowly",
+   "scene": "bp  blinkEyes",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "blinkEyes"
+   }
+  },
+  {
+   "id": "s168",
+   "start": 843.995,
+   "end": 849.876,
+   "line": "and open them again Many cats blink back and the purring often starts right after",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s169",
+   "start": 849.876,
+   "end": 855.278,
+   "line": "And one last thing Some cats just don't purr much or they purr so quietly you can't hear",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open"
+   }
+  },
+  {
+   "id": "s170",
+   "start": 855.278,
+   "end": 861.534,
+   "line": "it That doesn't mean they don't love you Every cat has its own way of showing comfort",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s171",
+   "start": 861.534,
+   "end": 865.564,
+   "line": "So let's put it all together Why do cats purr",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "open",
+    "fx": "purr"
+   }
+  },
+  {
+   "id": "s172",
+   "start": 865.564,
+   "end": 881.594,
+   "line": "It starts in the nest as a signal between mother and kittens It becomes the happy purr of a relaxed cat on your lap It turns into a clever cry for breakfast It helps a scared or hurting cat calm itself And it might even help a resting body stay strong",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "THE NEST PURR",
+      "nest"
+     ],
+     [
+      "THE HAPPY PURR",
+      "happy"
+     ],
+     [
+      "THE FEED ME PURR",
+      "breakfast"
+     ],
+     [
+      "THE STRESS PURR",
+      "scared"
+     ],
+     [
+      "THE HEALING PURR",
+      "strong"
+     ]
+    ],
+    "title": "THE 5 PURRS"
+   }
+  },
+  {
+   "id": "s173",
+   "start": 881.594,
+   "end": 886.172,
+   "line": "But underneath all of them is one idea A purr means I need closeness",
+   "scene": "catface living",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "catface",
+    "set": "living",
+    "expr": "blink"
+   }
+  },
+  {
+   "id": "s174",
+   "start": 886.172,
+   "end": 888.938,
+   "line": "and comfort Sometimes the cat already has",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "push",
+    "alt": false,
+    "cut": 0
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s175",
+   "start": 888.938,
+   "end": 892.56,
+   "line": "it And sometimes it's asking for it",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "blink"
+    },
+    "fx": "purr",
+    "cam": "pushClose",
+    "alt": true
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s176",
+   "start": 892.56,
+   "end": 897.709,
+   "line": "So the next time your cat purrs don't just enjoy the sound Look at the whole cat",
+   "scene": "bp  cards",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "diagram": "cards",
+    "items": [
+     [
+      "CONTEXT",
+      "Look"
+     ],
+     [
+      "BODY",
+      "whole"
+     ],
+     [
+      "SOUND",
+      "hearing"
+     ]
+    ],
+    "title": "READ THE PURR"
+   }
+  },
+  {
+   "id": "s177",
+   "start": 897.709,
+   "end": 903.214,
+   "line": "and ask yourself which purr you're hearing Your cat has been telling you how it feels all along",
+   "scene": "room living  lap",
+   "set": "living",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "room",
+    "set": "living",
+    "human": {
+     "pose": "sitBack",
+     "expr": "happy"
+    },
+    "cat": {
+     "mode": "lap",
+     "pose": "loaf",
+     "expr": "happy"
+    },
+    "fx": "hearts",
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s178",
+   "start": 903.214,
+   "end": 913.524,
+   "line": "Does your cat have a special breakfast purr Tell me in the comments And if you want to understand your cat even better check out the next video",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "What does YOUR cat purr for?"
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 63.022,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 63.022,
+   "end": 178.798,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 178.798,
+   "end": 330.536,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 330.536,
+   "end": 422.746,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 422.746,
+   "end": 523.98,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 523.98,
+   "end": 624.278,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 624.278,
+   "end": 693.644,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 693.644,
+   "end": 769.13,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 769.13,
+   "end": 861.534,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 861.534,
+   "end": 913.524,
+   "mood": "triumph",
+   "intensity": 0.45
+  }
+ ],
+ "sfx": []
+}
