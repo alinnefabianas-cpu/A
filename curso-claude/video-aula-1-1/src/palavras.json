@@ -1,0 +1,2617 @@
+{
+ "00": {
+  "texto": "Isso aqui levou dez segundos. Uma lista bagunçada virou um plano organizado, com prioridade e tudo. Sem fórmula, sem programação. Só pedindo do jeito certo.",
+  "palavras": [
+   {
+    "t": "Isso",
+    "ini": 0.097,
+    "fim": 0.357
+   },
+   {
+    "t": "aqui",
+    "ini": 0.368,
+    "fim": 0.592
+   },
+   {
+    "t": "levou",
+    "ini": 0.604,
+    "fim": 0.899
+   },
+   {
+    "t": "dez",
+    "ini": 0.911,
+    "fim": 1.182
+   },
+   {
+    "t": "segundos",
+    "ini": 1.194,
+    "fim": 1.784
+   },
+   {
+    "t": "Uma",
+    "ini": 2.594,
+    "fim": 2.83
+   },
+   {
+    "t": "lista",
+    "ini": 2.842,
+    "fim": 3.172
+   },
+   {
+    "t": "bagunçada",
+    "ini": 3.184,
+    "fim": 3.797
+   },
+   {
+    "t": "virou",
+    "ini": 3.809,
+    "fim": 3.998
+   },
+   {
+    "t": "um",
+    "ini": 4.009,
+    "fim": 4.127
+   },
+   {
+    "t": "plano",
+    "ini": 4.139,
+    "fim": 4.387
+   },
+   {
+    "t": "organizado",
+    "ini": 4.399,
+    "fim": 5.035
+   },
+   {
+    "t": "com",
+    "ini": 5.271,
+    "fim": 5.448
+   },
+   {
+    "t": "prioridade",
+    "ini": 5.46,
+    "fim": 6.061
+   },
+   {
+    "t": "e",
+    "ini": 6.073,
+    "fim": 6.132
+   },
+   {
+    "t": "tudo",
+    "ini": 6.144,
+    "fim": 6.45
+   },
+   {
+    "t": "Sem",
+    "ini": 7.264,
+    "fim": 7.535
+   },
+   {
+    "t": "fórmula",
+    "ini": 7.547,
+    "fim": 8.054
+   },
+   {
+    "t": "sem",
+    "ini": 8.302,
+    "fim": 8.538
+   },
+   {
+    "t": "programação",
+    "ini": 8.55,
+    "fim": 9.233
+   },
+   {
+    "t": "Só",
+    "ini": 10.047,
+    "fim": 10.318
+   },
+   {
+    "t": "pedindo",
+    "ini": 10.33,
+    "fim": 10.778
+   },
+   {
+    "t": "do",
+    "ini": 10.79,
+    "fim": 10.896
+   },
+   {
+    "t": "jeito",
+    "ini": 10.908,
+    "fim": 11.25
+   },
+   {
+    "t": "certo",
+    "ini": 11.262,
+    "fim": 11.698
+   }
+  ]
+ },
+ "01": {
+  "texto": "Neste curso, eu vou te mostrar, do zero, como usar o Claude para escrever, resumir, estudar e organizar a sua vida. Mesmo que você nunca tenha usado inteligência artificial.",
+  "palavras": [
+   {
+    "t": "Neste",
+    "ini": 0.097,
+    "fim": 0.486
+   },
+   {
+    "t": "curso",
+    "ini": 0.498,
+    "fim": 0.911
+   },
+   {
+    "t": "eu",
+    "ini": 1.088,
+    "fim": 1.217
+   },
+   {
+    "t": "vou",
+    "ini": 1.229,
+    "fim": 1.406
+   },
+   {
+    "t": "te",
+    "ini": 1.418,
+    "fim": 1.5
+   },
+   {
+    "t": "mostrar",
+    "ini": 1.512,
+    "fim": 1.972
+   },
+   {
+    "t": "do",
+    "ini": 2.184,
+    "fim": 2.397
+   },
+   {
+    "t": "zero",
+    "ini": 2.409,
+    "fim": 2.739
+   },
+   {
+    "t": "como",
+    "ini": 3.01,
+    "fim": 3.222
+   },
+   {
+    "t": "usar",
+    "ini": 3.234,
+    "fim": 3.517
+   },
+   {
+    "t": "o",
+    "ini": 3.529,
+    "fim": 3.588
+   },
+   {
+    "t": "Claude",
+    "ini": 3.6,
+    "fim": 3.93
+   },
+   {
+    "t": "para",
+    "ini": 3.942,
+    "fim": 4.071
+   },
+   {
+    "t": "escrever",
+    "ini": 4.083,
+    "fim": 4.614
+   },
+   {
+    "t": "resumir",
+    "ini": 4.861,
+    "fim": 5.357
+   },
+   {
+    "t": "estudar",
+    "ini": 5.581,
+    "fim": 6.041
+   },
+   {
+    "t": "e",
+    "ini": 6.052,
+    "fim": 6.088
+   },
+   {
+    "t": "organizar",
+    "ini": 6.1,
+    "fim": 6.618
+   },
+   {
+    "t": "a",
+    "ini": 6.63,
+    "fim": 6.666
+   },
+   {
+    "t": "sua",
+    "ini": 6.677,
+    "fim": 6.96
+   },
+   {
+    "t": "vida",
+    "ini": 6.972,
+    "fim": 7.302
+   },
+   {
+    "t": "Mesmo",
+    "ini": 8.113,
+    "fim": 8.514
+   },
+   {
+    "t": "que",
+    "ini": 8.526,
+    "fim": 8.608
+   },
+   {
+    "t": "você",
+    "ini": 8.62,
+    "fim": 8.868
+   },
+   {
+    "t": "nunca",
+    "ini": 8.88,
+    "fim": 9.21
+   },
+   {
+    "t": "tenha",
+    "ini": 9.222,
+    "fim": 9.399
+   },
+   {
+    "t": "usado",
+    "ini": 9.41,
+    "fim": 9.741
+   },
+   {
+    "t": "inteligência",
+    "ini": 9.752,
+    "fim": 10.342
+   },
+   {
+    "t": "artificial",
+    "ini": 10.354,
+    "fim": 11.002
+   }
+  ]
+ },
+ "02": {
+  "texto": "Primeiro: o que é o Claude? O Claude é um assistente de inteligência artificial, criado pela Anthropic, uma empresa americana de IA.",
+  "palavras": [
+   {
+    "t": "Primeiro",
+    "ini": 0.097,
+    "fim": 0.604
+   },
+   {
+    "t": "o",
+    "ini": 0.934,
+    "fim": 1.017
+   },
+   {
+    "t": "que",
+    "ini": 1.029,
+    "fim": 1.217
+   },
+   {
+    "t": "é",
+    "ini": 1.229,
+    "fim": 1.335
+   },
+   {
+    "t": "o",
+    "ini": 1.347,
+    "fim": 1.418
+   },
+   {
+    "t": "Claude",
+    "ini": 1.43,
+    "fim": 1.842
+   },
+   {
+    "t": "O",
+    "ini": 2.653,
+    "fim": 2.783
+   },
+   {
+    "t": "Claude",
+    "ini": 2.795,
+    "fim": 3.149
+   },
+   {
+    "t": "é",
+    "ini": 3.16,
+    "fim": 3.172
+   },
+   {
+    "t": "um",
+    "ini": 3.184,
+    "fim": 3.266
+   },
+   {
+    "t": "assistente",
+    "ini": 3.278,
+    "fim": 3.821
+   },
+   {
+    "t": "de",
+    "ini": 3.833,
+    "fim": 3.903
+   },
+   {
+    "t": "inteligência",
+    "ini": 3.915,
+    "fim": 4.493
+   },
+   {
+    "t": "artificial",
+    "ini": 4.505,
+    "fim": 5.094
+   },
+   {
+    "t": "criado",
+    "ini": 5.33,
+    "fim": 5.778
+   },
+   {
+    "t": "pela",
+    "ini": 5.79,
+    "fim": 5.967
+   },
+   {
+    "t": "Anthropic",
+    "ini": 5.979,
+    "fim": 6.462
+   },
+   {
+    "t": "uma",
+    "ini": 6.734,
+    "fim": 6.875
+   },
+   {
+    "t": "empresa",
+    "ini": 6.887,
+    "fim": 7.288
+   },
+   {
+    "t": "americana",
+    "ini": 7.3,
+    "fim": 7.83
+   },
+   {
+    "t": "de",
+    "ini": 7.842,
+    "fim": 7.936
+   },
+   {
+    "t": "IA",
+    "ini": 7.948,
+    "fim": 9.175
+   }
+  ]
+ },
+ "03": {
+  "texto": "Você conversa com ele escrevendo, como se fosse uma mensagem. E ele responde em segundos.",
+  "palavras": [
+   {
+    "t": "Você",
+    "ini": 0.097,
+    "fim": 0.368
+   },
+   {
+    "t": "conversa",
+    "ini": 0.38,
+    "fim": 0.934
+   },
+   {
+    "t": "com",
+    "ini": 0.946,
+    "fim": 1.123
+   },
+   {
+    "t": "ele",
+    "ini": 1.135,
+    "fim": 1.253
+   },
+   {
+    "t": "escrevendo",
+    "ini": 1.265,
+    "fim": 1.866
+   },
+   {
+    "t": "como",
+    "ini": 2.125,
+    "fim": 2.349
+   },
+   {
+    "t": "se",
+    "ini": 2.361,
+    "fim": 2.491
+   },
+   {
+    "t": "fosse",
+    "ini": 2.503,
+    "fim": 2.833
+   },
+   {
+    "t": "uma",
+    "ini": 2.845,
+    "fim": 2.963
+   },
+   {
+    "t": "mensagem",
+    "ini": 2.975,
+    "fim": 3.576
+   },
+   {
+    "t": "E",
+    "ini": 4.387,
+    "fim": 4.493
+   },
+   {
+    "t": "ele",
+    "ini": 4.505,
+    "fim": 4.67
+   },
+   {
+    "t": "responde",
+    "ini": 4.682,
+    "fim": 5.189
+   },
+   {
+    "t": "em",
+    "ini": 5.2,
+    "fim": 5.248
+   },
+   {
+    "t": "segundos",
+    "ini": 5.259,
+    "fim": 5.92
+   }
+  ]
+ },
+ "04": {
+  "texto": "Pense nele como um assistente muito rápido, que leu muita coisa sobre quase todos os assuntos, e está disponível vinte e quatro horas por dia.",
+  "palavras": [
+   {
+    "t": "Pense",
+    "ini": 0.097,
+    "fim": 0.439
+   },
+   {
+    "t": "nele",
+    "ini": 0.451,
+    "fim": 0.734
+   },
+   {
+    "t": "como",
+    "ini": 0.746,
+    "fim": 0.934
+   },
+   {
+    "t": "um",
+    "ini": 0.946,
+    "fim": 1.041
+   },
+   {
+    "t": "assistente",
+    "ini": 1.052,
+    "fim": 1.559
+   },
+   {
+    "t": "muito",
+    "ini": 1.571,
+    "fim": 1.925
+   },
+   {
+    "t": "rápido",
+    "ini": 1.937,
+    "fim": 2.35
+   },
+   {
+    "t": "que",
+    "ini": 2.597,
+    "fim": 2.727
+   },
+   {
+    "t": "leu",
+    "ini": 2.739,
+    "fim": 2.88
+   },
+   {
+    "t": "muita",
+    "ini": 2.892,
+    "fim": 3.258
+   },
+   {
+    "t": "coisa",
+    "ini": 3.269,
+    "fim": 3.576
+   },
+   {
+    "t": "sobre",
+    "ini": 3.588,
+    "fim": 3.847
+   },
+   {
+    "t": "quase",
+    "ini": 3.859,
+    "fim": 4.213
+   },
+   {
+    "t": "todos",
+    "ini": 4.225,
+    "fim": 4.519
+   },
+   {
+    "t": "os",
+    "ini": 4.531,
+    "fim": 4.614
+   },
+   {
+    "t": "assuntos",
+    "ini": 4.625,
+    "fim": 5.18
+   },
+   {
+    "t": "e",
+    "ini": 5.486,
+    "fim": 5.522
+   },
+   {
+    "t": "está",
+    "ini": 5.534,
+    "fim": 5.746
+   },
+   {
+    "t": "disponível",
+    "ini": 5.758,
+    "fim": 6.347
+   },
+   {
+    "t": "vinte",
+    "ini": 6.359,
+    "fim": 6.571
+   },
+   {
+    "t": "e",
+    "ini": 6.583,
+    "fim": 6.595
+   },
+   {
+    "t": "quatro",
+    "ini": 6.607,
+    "fim": 6.901
+   },
+   {
+    "t": "horas",
+    "ini": 6.913,
+    "fim": 7.196
+   },
+   {
+    "t": "por",
+    "ini": 7.208,
+    "fim": 7.385
+   },
+   {
+    "t": "dia",
+    "ini": 7.397,
+    "fim": 7.715
+   }
+  ]
+ },
+ "05": {
+  "texto": "Você pode pedir para ele escrever um e-mail, explicar um assunto difícil, resumir um PDF de cinquenta páginas, dar ideias, revisar um texto, ou montar um planejamento.",
+  "palavras": [
+   {
+    "t": "Você",
+    "ini": 0.097,
+    "fim": 0.392
+   },
+   {
+    "t": "pode",
+    "ini": 0.404,
+    "fim": 0.675
+   },
+   {
+    "t": "pedir",
+    "ini": 0.687,
+    "fim": 0.946
+   },
+   {
+    "t": "para",
+    "ini": 0.958,
+    "fim": 1.182
+   },
+   {
+    "t": "ele",
+    "ini": 1.194,
+    "fim": 1.347
+   },
+   {
+    "t": "escrever",
+    "ini": 1.359,
+    "fim": 1.76
+   },
+   {
+    "t": "um",
+    "ini": 1.772,
+    "fim": 1.854
+   },
+   {
+    "t": "e-mail",
+    "ini": 1.866,
+    "fim": 2.22
+   },
+   {
+    "t": "explicar",
+    "ini": 2.456,
+    "fim": 2.88
+   },
+   {
+    "t": "um",
+    "ini": 2.892,
+    "fim": 2.986
+   },
+   {
+    "t": "assunto",
+    "ini": 2.998,
+    "fim": 3.34
+   },
+   {
+    "t": "difícil",
+    "ini": 3.352,
+    "fim": 3.871
+   },
+   {
+    "t": "resumir",
+    "ini": 4.13,
+    "fim": 4.555
+   },
+   {
+    "t": "um",
+    "ini": 4.566,
+    "fim": 4.649
+   },
+   {
+    "t": "PDF",
+    "ini": 4.661,
+    "fim": 5.203
+   },
+   {
+    "t": "de",
+    "ini": 5.215,
+    "fim": 5.309
+   },
+   {
+    "t": "cinquenta",
+    "ini": 5.321,
+    "fim": 5.816
+   },
+   {
+    "t": "páginas",
+    "ini": 5.828,
+    "fim": 6.335
+   },
+   {
+    "t": "dar",
+    "ini": 6.524,
+    "fim": 6.677
+   },
+   {
+    "t": "ideias",
+    "ini": 6.689,
+    "fim": 7.184
+   },
+   {
+    "t": "revisar",
+    "ini": 7.397,
+    "fim": 7.833
+   },
+   {
+    "t": "um",
+    "ini": 7.845,
+    "fim": 7.963
+   },
+   {
+    "t": "texto",
+    "ini": 7.975,
+    "fim": 8.364
+   },
+   {
+    "t": "ou",
+    "ini": 8.6,
+    "fim": 8.706
+   },
+   {
+    "t": "montar",
+    "ini": 8.717,
+    "fim": 9.13
+   },
+   {
+    "t": "um",
+    "ini": 9.142,
+    "fim": 9.213
+   },
+   {
+    "t": "planejamento",
+    "ini": 9.225,
+    "fim": 9.932
+   }
+  ]
+ },
+ "06": {
+  "texto": "E se você já usou o ChatGPT, a ideia é parecida. Muita gente prefere o Claude para escrever textos naturais, analisar documentos longos, e seguir instruções com cuidado.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.097,
+    "fim": 0.203
+   },
+   {
+    "t": "se",
+    "ini": 0.215,
+    "fim": 0.321
+   },
+   {
+    "t": "você",
+    "ini": 0.333,
+    "fim": 0.592
+   },
+   {
+    "t": "já",
+    "ini": 0.604,
+    "fim": 0.746
+   },
+   {
+    "t": "usou",
+    "ini": 0.758,
+    "fim": 1.029
+   },
+   {
+    "t": "o",
+    "ini": 1.041,
+    "fim": 1.076
+   },
+   {
+    "t": "ChatGPT",
+    "ini": 1.088,
+    "fim": 2.055
+   },
+   {
+    "t": "a",
+    "ini": 2.279,
+    "fim": 2.361
+   },
+   {
+    "t": "ideia",
+    "ini": 2.373,
+    "fim": 2.703
+   },
+   {
+    "t": "é",
+    "ini": 2.715,
+    "fim": 2.75
+   },
+   {
+    "t": "parecida",
+    "ini": 2.762,
+    "fim": 3.399
+   },
+   {
+    "t": "Muita",
+    "ini": 4.21,
+    "fim": 4.552
+   },
+   {
+    "t": "gente",
+    "ini": 4.564,
+    "fim": 4.858
+   },
+   {
+    "t": "prefere",
+    "ini": 4.87,
+    "fim": 5.2
+   },
+   {
+    "t": "o",
+    "ini": 5.212,
+    "fim": 5.248
+   },
+   {
+    "t": "Claude",
+    "ini": 5.259,
+    "fim": 5.578
+   },
+   {
+    "t": "para",
+    "ini": 5.59,
+    "fim": 5.708
+   },
+   {
+    "t": "escrever",
+    "ini": 5.719,
+    "fim": 6.215
+   },
+   {
+    "t": "textos",
+    "ini": 6.226,
+    "fim": 6.616
+   },
+   {
+    "t": "naturais",
+    "ini": 6.627,
+    "fim": 7.205
+   },
+   {
+    "t": "analisar",
+    "ini": 7.465,
+    "fim": 8.007
+   },
+   {
+    "t": "documentos",
+    "ini": 8.019,
+    "fim": 8.608
+   },
+   {
+    "t": "longos",
+    "ini": 8.62,
+    "fim": 9.057
+   },
+   {
+    "t": "e",
+    "ini": 9.304,
+    "fim": 9.351
+   },
+   {
+    "t": "seguir",
+    "ini": 9.363,
+    "fim": 9.634
+   },
+   {
+    "t": "instruções",
+    "ini": 9.646,
+    "fim": 10.189
+   },
+   {
+    "t": "com",
+    "ini": 10.2,
+    "fim": 10.342
+   },
+   {
+    "t": "cuidado",
+    "ini": 10.354,
+    "fim": 10.861
+   }
+  ]
+ },
+ "07": {
+  "texto": "Mas o que importa neste curso não é a comparação. É você aprender a pedir bem. E isso serve para qualquer IA.",
+  "palavras": [
+   {
+    "t": "Mas",
+    "ini": 0.097,
+    "fim": 0.298
+   },
+   {
+    "t": "o",
+    "ini": 0.309,
+    "fim": 0.427
+   },
+   {
+    "t": "que",
+    "ini": 0.439,
+    "fim": 0.522
+   },
+   {
+    "t": "importa",
+    "ini": 0.533,
+    "fim": 0.993
+   },
+   {
+    "t": "neste",
+    "ini": 1.005,
+    "fim": 1.276
+   },
+   {
+    "t": "curso",
+    "ini": 1.288,
+    "fim": 1.677
+   },
+   {
+    "t": "não",
+    "ini": 1.689,
+    "fim": 1.949
+   },
+   {
+    "t": "é",
+    "ini": 1.96,
+    "fim": 2.078
+   },
+   {
+    "t": "a",
+    "ini": 2.09,
+    "fim": 2.125
+   },
+   {
+    "t": "comparação",
+    "ini": 2.137,
+    "fim": 2.809
+   },
+   {
+    "t": "É",
+    "ini": 3.62,
+    "fim": 3.738
+   },
+   {
+    "t": "você",
+    "ini": 3.75,
+    "fim": 4.009
+   },
+   {
+    "t": "aprender",
+    "ini": 4.021,
+    "fim": 4.481
+   },
+   {
+    "t": "a",
+    "ini": 4.493,
+    "fim": 4.552
+   },
+   {
+    "t": "pedir",
+    "ini": 4.564,
+    "fim": 4.87
+   },
+   {
+    "t": "bem",
+    "ini": 4.882,
+    "fim": 5.141
+   },
+   {
+    "t": "E",
+    "ini": 5.955,
+    "fim": 6.097
+   },
+   {
+    "t": "isso",
+    "ini": 6.109,
+    "fim": 6.333
+   },
+   {
+    "t": "serve",
+    "ini": 6.344,
+    "fim": 6.733
+   },
+   {
+    "t": "para",
+    "ini": 6.745,
+    "fim": 6.922
+   },
+   {
+    "t": "qualquer",
+    "ini": 6.934,
+    "fim": 7.323
+   },
+   {
+    "t": "IA",
+    "ini": 7.335,
+    "fim": 8.632
+   }
+  ]
+ },
+ "08": {
+  "texto": "Olha alguns exemplos do dia a dia. Uma mensagem para o chefe, que normalmente a gente fica dez minutos pensando em como escrever. Pronta, educada, e no tom certo.",
+  "palavras": [
+   {
+    "t": "Olha",
+    "ini": 0.097,
+    "fim": 0.321
+   },
+   {
+    "t": "alguns",
+    "ini": 0.333,
+    "fim": 0.569
+   },
+   {
+    "t": "exemplos",
+    "ini": 0.581,
+    "fim": 1.135
+   },
+   {
+    "t": "do",
+    "ini": 1.147,
+    "fim": 1.276
+   },
+   {
+    "t": "dia",
+    "ini": 1.288,
+    "fim": 1.536
+   },
+   {
+    "t": "a",
+    "ini": 1.548,
+    "fim": 1.571
+   },
+   {
+    "t": "dia",
+    "ini": 1.583,
+    "fim": 1.925
+   },
+   {
+    "t": "Uma",
+    "ini": 2.736,
+    "fim": 2.924
+   },
+   {
+    "t": "mensagem",
+    "ini": 2.936,
+    "fim": 3.526
+   },
+   {
+    "t": "para",
+    "ini": 3.538,
+    "fim": 3.679
+   },
+   {
+    "t": "o",
+    "ini": 3.691,
+    "fim": 3.703
+   },
+   {
+    "t": "chefe",
+    "ini": 3.715,
+    "fim": 4.186
+   },
+   {
+    "t": "que",
+    "ini": 4.351,
+    "fim": 4.458
+   },
+   {
+    "t": "normalmente",
+    "ini": 4.469,
+    "fim": 5.083
+   },
+   {
+    "t": "a",
+    "ini": 5.094,
+    "fim": 5.118
+   },
+   {
+    "t": "gente",
+    "ini": 5.13,
+    "fim": 5.401
+   },
+   {
+    "t": "fica",
+    "ini": 5.413,
+    "fim": 5.66
+   },
+   {
+    "t": "dez",
+    "ini": 5.672,
+    "fim": 5.932
+   },
+   {
+    "t": "minutos",
+    "ini": 5.943,
+    "fim": 6.38
+   },
+   {
+    "t": "pensando",
+    "ini": 6.391,
+    "fim": 6.875
+   },
+   {
+    "t": "em",
+    "ini": 6.887,
+    "fim": 6.969
+   },
+   {
+    "t": "como",
+    "ini": 6.981,
+    "fim": 7.17
+   },
+   {
+    "t": "escrever",
+    "ini": 7.182,
+    "fim": 7.677
+   },
+   {
+    "t": "Pronta",
+    "ini": 8.491,
+    "fim": 8.915
+   },
+   {
+    "t": "educada",
+    "ini": 9.127,
+    "fim": 9.705
+   },
+   {
+    "t": "e",
+    "ini": 9.917,
+    "fim": 9.988
+   },
+   {
+    "t": "no",
+    "ini": 10.0,
+    "fim": 10.118
+   },
+   {
+    "t": "tom",
+    "ini": 10.13,
+    "fim": 10.307
+   },
+   {
+    "t": "certo",
+    "ini": 10.318,
+    "fim": 10.767
+   }
+  ]
+ },
+ "09": {
+  "texto": "Um assunto que todo mundo finge que entende, inflação, explicado de um jeito simples, com exemplo do supermercado.",
+  "palavras": [
+   {
+    "t": "Um",
+    "ini": 0.097,
+    "fim": 0.286
+   },
+   {
+    "t": "assunto",
+    "ini": 0.298,
+    "fim": 0.699
+   },
+   {
+    "t": "que",
+    "ini": 0.71,
+    "fim": 0.84
+   },
+   {
+    "t": "todo",
+    "ini": 0.852,
+    "fim": 1.123
+   },
+   {
+    "t": "mundo",
+    "ini": 1.135,
+    "fim": 1.406
+   },
+   {
+    "t": "finge",
+    "ini": 1.418,
+    "fim": 1.807
+   },
+   {
+    "t": "que",
+    "ini": 1.819,
+    "fim": 1.901
+   },
+   {
+    "t": "entende",
+    "ini": 1.913,
+    "fim": 2.42
+   },
+   {
+    "t": "inflação",
+    "ini": 2.621,
+    "fim": 3.222
+   },
+   {
+    "t": "explicado",
+    "ini": 3.505,
+    "fim": 4.059
+   },
+   {
+    "t": "de",
+    "ini": 4.071,
+    "fim": 4.166
+   },
+   {
+    "t": "um",
+    "ini": 4.177,
+    "fim": 4.272
+   },
+   {
+    "t": "jeito",
+    "ini": 4.284,
+    "fim": 4.59
+   },
+   {
+    "t": "simples",
+    "ini": 4.602,
+    "fim": 5.133
+   },
+   {
+    "t": "com",
+    "ini": 5.368,
+    "fim": 5.533
+   },
+   {
+    "t": "exemplo",
+    "ini": 5.545,
+    "fim": 5.958
+   },
+   {
+    "t": "do",
+    "ini": 5.97,
+    "fim": 6.064
+   },
+   {
+    "t": "supermercado",
+    "ini": 6.076,
+    "fim": 6.878
+   }
+  ]
+ },
+ "10": {
+  "texto": "E aquela pergunta de todo dia: o que eu faço para o jantar, com o que tem na geladeira?",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.097,
+    "fim": 0.203
+   },
+   {
+    "t": "aquela",
+    "ini": 0.215,
+    "fim": 0.545
+   },
+   {
+    "t": "pergunta",
+    "ini": 0.557,
+    "fim": 1.017
+   },
+   {
+    "t": "de",
+    "ini": 1.029,
+    "fim": 1.17
+   },
+   {
+    "t": "todo",
+    "ini": 1.182,
+    "fim": 1.453
+   },
+   {
+    "t": "dia",
+    "ini": 1.465,
+    "fim": 1.736
+   },
+   {
+    "t": "o",
+    "ini": 2.125,
+    "fim": 2.196
+   },
+   {
+    "t": "que",
+    "ini": 2.208,
+    "fim": 2.314
+   },
+   {
+    "t": "eu",
+    "ini": 2.326,
+    "fim": 2.432
+   },
+   {
+    "t": "faço",
+    "ini": 2.444,
+    "fim": 2.809
+   },
+   {
+    "t": "para",
+    "ini": 2.821,
+    "fim": 2.974
+   },
+   {
+    "t": "o",
+    "ini": 2.986,
+    "fim": 3.01
+   },
+   {
+    "t": "jantar",
+    "ini": 3.022,
+    "fim": 3.47
+   },
+   {
+    "t": "com",
+    "ini": 3.8,
+    "fim": 3.965
+   },
+   {
+    "t": "o",
+    "ini": 3.977,
+    "fim": 4.012
+   },
+   {
+    "t": "que",
+    "ini": 4.024,
+    "fim": 4.177
+   },
+   {
+    "t": "tem",
+    "ini": 4.189,
+    "fim": 4.331
+   },
+   {
+    "t": "na",
+    "ini": 4.342,
+    "fim": 4.437
+   },
+   {
+    "t": "geladeira",
+    "ini": 4.449,
+    "fim": 5.015
+   }
+  ]
+ },
+ "11": {
+  "texto": "Percebe que nenhum desses pedidos exigiu conhecimento técnico? Você só precisa saber explicar o que quer. E é exatamente isso que você vai treinar aqui.",
+  "palavras": [
+   {
+    "t": "Percebe",
+    "ini": 0.097,
+    "fim": 0.64
+   },
+   {
+    "t": "que",
+    "ini": 0.651,
+    "fim": 0.758
+   },
+   {
+    "t": "nenhum",
+    "ini": 0.769,
+    "fim": 1.076
+   },
+   {
+    "t": "desses",
+    "ini": 1.088,
+    "fim": 1.383
+   },
+   {
+    "t": "pedidos",
+    "ini": 1.394,
+    "fim": 1.725
+   },
+   {
+    "t": "exigiu",
+    "ini": 1.736,
+    "fim": 2.149
+   },
+   {
+    "t": "conhecimento",
+    "ini": 2.161,
+    "fim": 2.786
+   },
+   {
+    "t": "técnico",
+    "ini": 2.798,
+    "fim": 3.293
+   },
+   {
+    "t": "Você",
+    "ini": 4.104,
+    "fim": 4.434
+   },
+   {
+    "t": "só",
+    "ini": 4.446,
+    "fim": 4.587
+   },
+   {
+    "t": "precisa",
+    "ini": 4.599,
+    "fim": 5.024
+   },
+   {
+    "t": "saber",
+    "ini": 5.035,
+    "fim": 5.33
+   },
+   {
+    "t": "explicar",
+    "ini": 5.342,
+    "fim": 5.814
+   },
+   {
+    "t": "o",
+    "ini": 5.825,
+    "fim": 5.873
+   },
+   {
+    "t": "que",
+    "ini": 5.884,
+    "fim": 6.002
+   },
+   {
+    "t": "quer",
+    "ini": 6.014,
+    "fim": 6.25
+   },
+   {
+    "t": "E",
+    "ini": 7.064,
+    "fim": 7.17
+   },
+   {
+    "t": "é",
+    "ini": 7.182,
+    "fim": 7.276
+   },
+   {
+    "t": "exatamente",
+    "ini": 7.288,
+    "fim": 7.913
+   },
+   {
+    "t": "isso",
+    "ini": 7.925,
+    "fim": 8.231
+   },
+   {
+    "t": "que",
+    "ini": 8.243,
+    "fim": 8.325
+   },
+   {
+    "t": "você",
+    "ini": 8.337,
+    "fim": 8.585
+   },
+   {
+    "t": "vai",
+    "ini": 8.597,
+    "fim": 8.726
+   },
+   {
+    "t": "treinar",
+    "ini": 8.738,
+    "fim": 9.068
+   },
+   {
+    "t": "aqui",
+    "ini": 9.08,
+    "fim": 9.41
+   }
+  ]
+ },
+ "12": {
+  "texto": "Agora, a parte que quase nenhum curso conta: o Claude não é perfeito.",
+  "palavras": [
+   {
+    "t": "Agora",
+    "ini": 0.097,
+    "fim": 0.533
+   },
+   {
+    "t": "a",
+    "ini": 0.71,
+    "fim": 0.805
+   },
+   {
+    "t": "parte",
+    "ini": 0.817,
+    "fim": 1.147
+   },
+   {
+    "t": "que",
+    "ini": 1.159,
+    "fim": 1.265
+   },
+   {
+    "t": "quase",
+    "ini": 1.276,
+    "fim": 1.607
+   },
+   {
+    "t": "nenhum",
+    "ini": 1.618,
+    "fim": 1.96
+   },
+   {
+    "t": "curso",
+    "ini": 1.972,
+    "fim": 2.279
+   },
+   {
+    "t": "conta",
+    "ini": 2.291,
+    "fim": 2.644
+   },
+   {
+    "t": "o",
+    "ini": 2.927,
+    "fim": 3.034
+   },
+   {
+    "t": "Claude",
+    "ini": 3.045,
+    "fim": 3.387
+   },
+   {
+    "t": "não",
+    "ini": 3.399,
+    "fim": 3.564
+   },
+   {
+    "t": "é",
+    "ini": 3.576,
+    "fim": 3.647
+   },
+   {
+    "t": "perfeito",
+    "ini": 3.659,
+    "fim": 4.225
+   }
+  ]
+ },
+ "13": {
+  "texto": "Às vezes ele erra informações, e erra com toda a confiança do mundo. Por isso, dados importantes, como números, datas, leis e saúde, você sempre confere em uma fonte confiável.",
+  "palavras": [
+   {
+    "t": "Às",
+    "ini": 0.097,
+    "fim": 0.368
+   },
+   {
+    "t": "vezes",
+    "ini": 0.38,
+    "fim": 0.699
+   },
+   {
+    "t": "ele",
+    "ini": 0.71,
+    "fim": 0.946
+   },
+   {
+    "t": "erra",
+    "ini": 0.958,
+    "fim": 1.123
+   },
+   {
+    "t": "informações",
+    "ini": 1.135,
+    "fim": 1.89
+   },
+   {
+    "t": "e",
+    "ini": 2.149,
+    "fim": 2.196
+   },
+   {
+    "t": "erra",
+    "ini": 2.208,
+    "fim": 2.432
+   },
+   {
+    "t": "com",
+    "ini": 2.444,
+    "fim": 2.633
+   },
+   {
+    "t": "toda",
+    "ini": 2.644,
+    "fim": 2.904
+   },
+   {
+    "t": "a",
+    "ini": 2.916,
+    "fim": 2.951
+   },
+   {
+    "t": "confiança",
+    "ini": 2.963,
+    "fim": 3.541
+   },
+   {
+    "t": "do",
+    "ini": 3.552,
+    "fim": 3.623
+   },
+   {
+    "t": "mundo",
+    "ini": 3.635,
+    "fim": 3.965
+   },
+   {
+    "t": "Por",
+    "ini": 4.776,
+    "fim": 4.941
+   },
+   {
+    "t": "isso",
+    "ini": 4.953,
+    "fim": 5.248
+   },
+   {
+    "t": "dados",
+    "ini": 5.436,
+    "fim": 5.731
+   },
+   {
+    "t": "importantes",
+    "ini": 5.743,
+    "fim": 6.533
+   },
+   {
+    "t": "como",
+    "ini": 6.792,
+    "fim": 7.016
+   },
+   {
+    "t": "números",
+    "ini": 7.028,
+    "fim": 7.441
+   },
+   {
+    "t": "datas",
+    "ini": 7.665,
+    "fim": 8.125
+   },
+   {
+    "t": "leis",
+    "ini": 8.314,
+    "fim": 8.585
+   },
+   {
+    "t": "e",
+    "ini": 8.597,
+    "fim": 8.691
+   },
+   {
+    "t": "saúde",
+    "ini": 8.703,
+    "fim": 9.21
+   },
+   {
+    "t": "você",
+    "ini": 9.505,
+    "fim": 9.752
+   },
+   {
+    "t": "sempre",
+    "ini": 9.764,
+    "fim": 10.13
+   },
+   {
+    "t": "confere",
+    "ini": 10.142,
+    "fim": 10.578
+   },
+   {
+    "t": "em",
+    "ini": 10.59,
+    "fim": 10.672
+   },
+   {
+    "t": "uma",
+    "ini": 10.684,
+    "fim": 10.861
+   },
+   {
+    "t": "fonte",
+    "ini": 10.873,
+    "fim": 11.191
+   },
+   {
+    "t": "confiável",
+    "ini": 11.203,
+    "fim": 11.781
+   }
+  ]
+ },
+ "14": {
+  "texto": "Ele também não substitui um profissional. Ele pode te ajudar a entender um exame, ou a preparar perguntas para o seu advogado. Mas a decisão é sua, e do profissional.",
+  "palavras": [
+   {
+    "t": "Ele",
+    "ini": 0.097,
+    "fim": 0.321
+   },
+   {
+    "t": "também",
+    "ini": 0.333,
+    "fim": 0.71
+   },
+   {
+    "t": "não",
+    "ini": 0.722,
+    "fim": 0.899
+   },
+   {
+    "t": "substitui",
+    "ini": 0.911,
+    "fim": 1.512
+   },
+   {
+    "t": "um",
+    "ini": 1.524,
+    "fim": 1.595
+   },
+   {
+    "t": "profissional",
+    "ini": 1.607,
+    "fim": 2.243
+   },
+   {
+    "t": "Ele",
+    "ini": 3.054,
+    "fim": 3.278
+   },
+   {
+    "t": "pode",
+    "ini": 3.29,
+    "fim": 3.585
+   },
+   {
+    "t": "te",
+    "ini": 3.597,
+    "fim": 3.656
+   },
+   {
+    "t": "ajudar",
+    "ini": 3.667,
+    "fim": 3.986
+   },
+   {
+    "t": "a",
+    "ini": 3.998,
+    "fim": 4.033
+   },
+   {
+    "t": "entender",
+    "ini": 4.045,
+    "fim": 4.481
+   },
+   {
+    "t": "um",
+    "ini": 4.493,
+    "fim": 4.575
+   },
+   {
+    "t": "exame",
+    "ini": 4.587,
+    "fim": 4.965
+   },
+   {
+    "t": "ou",
+    "ini": 5.224,
+    "fim": 5.342
+   },
+   {
+    "t": "a",
+    "ini": 5.354,
+    "fim": 5.413
+   },
+   {
+    "t": "preparar",
+    "ini": 5.425,
+    "fim": 5.802
+   },
+   {
+    "t": "perguntas",
+    "ini": 5.814,
+    "fim": 6.344
+   },
+   {
+    "t": "para",
+    "ini": 6.356,
+    "fim": 6.486
+   },
+   {
+    "t": "o",
+    "ini": 6.498,
+    "fim": 6.521
+   },
+   {
+    "t": "seu",
+    "ini": 6.533,
+    "fim": 6.686
+   },
+   {
+    "t": "advogado",
+    "ini": 6.698,
+    "fim": 7.323
+   },
+   {
+    "t": "Mas",
+    "ini": 8.137,
+    "fim": 8.349
+   },
+   {
+    "t": "a",
+    "ini": 8.361,
+    "fim": 8.479
+   },
+   {
+    "t": "decisão",
+    "ini": 8.491,
+    "fim": 8.95
+   },
+   {
+    "t": "é",
+    "ini": 8.962,
+    "fim": 8.998
+   },
+   {
+    "t": "sua",
+    "ini": 9.009,
+    "fim": 9.41
+   },
+   {
+    "t": "e",
+    "ini": 9.729,
+    "fim": 9.811
+   },
+   {
+    "t": "do",
+    "ini": 9.823,
+    "fim": 9.953
+   },
+   {
+    "t": "profissional",
+    "ini": 9.965,
+    "fim": 10.601
+   }
+  ]
+ },
+ "15": {
+  "texto": "E ele não lê pensamento. Se você pede algo vago, recebe uma resposta genérica. Quanto mais contexto você dá, melhor fica a resposta. Guarde isso, porque é o segredo do curso inteiro.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.097,
+    "fim": 0.203
+   },
+   {
+    "t": "ele",
+    "ini": 0.215,
+    "fim": 0.357
+   },
+   {
+    "t": "não",
+    "ini": 0.368,
+    "fim": 0.569
+   },
+   {
+    "t": "lê",
+    "ini": 0.581,
+    "fim": 0.699
+   },
+   {
+    "t": "pensamento",
+    "ini": 0.71,
+    "fim": 1.43
+   },
+   {
+    "t": "Se",
+    "ini": 2.241,
+    "fim": 2.429
+   },
+   {
+    "t": "você",
+    "ini": 2.441,
+    "fim": 2.7
+   },
+   {
+    "t": "pede",
+    "ini": 2.712,
+    "fim": 2.948
+   },
+   {
+    "t": "algo",
+    "ini": 2.96,
+    "fim": 3.137
+   },
+   {
+    "t": "vago",
+    "ini": 3.149,
+    "fim": 3.491
+   },
+   {
+    "t": "recebe",
+    "ini": 3.75,
+    "fim": 4.116
+   },
+   {
+    "t": "uma",
+    "ini": 4.127,
+    "fim": 4.257
+   },
+   {
+    "t": "resposta",
+    "ini": 4.269,
+    "fim": 4.776
+   },
+   {
+    "t": "genérica",
+    "ini": 4.788,
+    "fim": 5.342
+   },
+   {
+    "t": "Quanto",
+    "ini": 6.156,
+    "fim": 6.462
+   },
+   {
+    "t": "mais",
+    "ini": 6.474,
+    "fim": 6.686
+   },
+   {
+    "t": "contexto",
+    "ini": 6.698,
+    "fim": 7.193
+   },
+   {
+    "t": "você",
+    "ini": 7.205,
+    "fim": 7.453
+   },
+   {
+    "t": "dá",
+    "ini": 7.465,
+    "fim": 7.677
+   },
+   {
+    "t": "melhor",
+    "ini": 7.936,
+    "fim": 8.302
+   },
+   {
+    "t": "fica",
+    "ini": 8.314,
+    "fim": 8.538
+   },
+   {
+    "t": "a",
+    "ini": 8.55,
+    "fim": 8.573
+   },
+   {
+    "t": "resposta",
+    "ini": 8.585,
+    "fim": 9.186
+   },
+   {
+    "t": "Guarde",
+    "ini": 10.0,
+    "fim": 10.448
+   },
+   {
+    "t": "isso",
+    "ini": 10.46,
+    "fim": 10.766
+   },
+   {
+    "t": "porque",
+    "ini": 11.002,
+    "fim": 11.285
+   },
+   {
+    "t": "é",
+    "ini": 11.297,
+    "fim": 11.368
+   },
+   {
+    "t": "o",
+    "ini": 11.38,
+    "fim": 11.439
+   },
+   {
+    "t": "segredo",
+    "ini": 11.45,
+    "fim": 11.934
+   },
+   {
+    "t": "do",
+    "ini": 11.946,
+    "fim": 12.052
+   },
+   {
+    "t": "curso",
+    "ini": 12.064,
+    "fim": 12.37
+   },
+   {
+    "t": "inteiro",
+    "ini": 12.382,
+    "fim": 12.795
+   }
+  ]
+ },
+ "16": {
+  "texto": "O curso é dividido em cinco módulos curtos. Primeiro, você cria a conta e faz as primeiras conversas. Depois, aprende a fórmula de um bom pedido. Aí, a gente aplica no dia a dia: textos, documentos e estudos. Em seguida, os recursos que quase ninguém usa, como Projetos e Artefatos. E fechamos com o Claude economizando o seu tempo no trabalho.",
+  "palavras": [
+   {
+    "t": "O",
+    "ini": 0.097,
+    "fim": 0.227
+   },
+   {
+    "t": "curso",
+    "ini": 0.239,
+    "fim": 0.569
+   },
+   {
+    "t": "é",
+    "ini": 0.581,
+    "fim": 0.64
+   },
+   {
+    "t": "dividido",
+    "ini": 0.651,
+    "fim": 1.123
+   },
+   {
+    "t": "em",
+    "ini": 1.135,
+    "fim": 1.229
+   },
+   {
+    "t": "cinco",
+    "ini": 1.241,
+    "fim": 1.595
+   },
+   {
+    "t": "módulos",
+    "ini": 1.607,
+    "fim": 2.078
+   },
+   {
+    "t": "curtos",
+    "ini": 2.09,
+    "fim": 2.644
+   },
+   {
+    "t": "Primeiro",
+    "ini": 3.455,
+    "fim": 3.868
+   },
+   {
+    "t": "você",
+    "ini": 4.151,
+    "fim": 4.446
+   },
+   {
+    "t": "cria",
+    "ini": 4.458,
+    "fim": 4.67
+   },
+   {
+    "t": "a",
+    "ini": 4.682,
+    "fim": 4.717
+   },
+   {
+    "t": "conta",
+    "ini": 4.729,
+    "fim": 5.012
+   },
+   {
+    "t": "e",
+    "ini": 5.024,
+    "fim": 5.047
+   },
+   {
+    "t": "faz",
+    "ini": 5.059,
+    "fim": 5.248
+   },
+   {
+    "t": "as",
+    "ini": 5.259,
+    "fim": 5.424
+   },
+   {
+    "t": "primeiras",
+    "ini": 5.436,
+    "fim": 5.814
+   },
+   {
+    "t": "conversas",
+    "ini": 5.825,
+    "fim": 6.533
+   },
+   {
+    "t": "Depois",
+    "ini": 7.347,
+    "fim": 7.925
+   },
+   {
+    "t": "aprende",
+    "ini": 8.137,
+    "fim": 8.502
+   },
+   {
+    "t": "a",
+    "ini": 8.514,
+    "fim": 8.573
+   },
+   {
+    "t": "fórmula",
+    "ini": 8.585,
+    "fim": 9.057
+   },
+   {
+    "t": "de",
+    "ini": 9.068,
+    "fim": 9.175
+   },
+   {
+    "t": "um",
+    "ini": 9.186,
+    "fim": 9.316
+   },
+   {
+    "t": "bom",
+    "ini": 9.328,
+    "fim": 9.575
+   },
+   {
+    "t": "pedido",
+    "ini": 9.587,
+    "fim": 10.012
+   },
+   {
+    "t": "Aí",
+    "ini": 10.825,
+    "fim": 11.179
+   },
+   {
+    "t": "a",
+    "ini": 11.333,
+    "fim": 11.415
+   },
+   {
+    "t": "gente",
+    "ini": 11.427,
+    "fim": 11.71
+   },
+   {
+    "t": "aplica",
+    "ini": 11.722,
+    "fim": 12.111
+   },
+   {
+    "t": "no",
+    "ini": 12.123,
+    "fim": 12.241
+   },
+   {
+    "t": "dia",
+    "ini": 12.252,
+    "fim": 12.453
+   },
+   {
+    "t": "a",
+    "ini": 12.465,
+    "fim": 12.5
+   },
+   {
+    "t": "dia",
+    "ini": 12.512,
+    "fim": 12.795
+   },
+   {
+    "t": "textos",
+    "ini": 13.007,
+    "fim": 13.502
+   },
+   {
+    "t": "documentos",
+    "ini": 13.691,
+    "fim": 14.257
+   },
+   {
+    "t": "e",
+    "ini": 14.269,
+    "fim": 14.351
+   },
+   {
+    "t": "estudos",
+    "ini": 14.363,
+    "fim": 14.953
+   },
+   {
+    "t": "Em",
+    "ini": 15.767,
+    "fim": 15.896
+   },
+   {
+    "t": "seguida",
+    "ini": 15.908,
+    "fim": 16.333
+   },
+   {
+    "t": "os",
+    "ini": 16.592,
+    "fim": 16.686
+   },
+   {
+    "t": "recursos",
+    "ini": 16.698,
+    "fim": 17.229
+   },
+   {
+    "t": "que",
+    "ini": 17.241,
+    "fim": 17.358
+   },
+   {
+    "t": "quase",
+    "ini": 17.37,
+    "fim": 17.7
+   },
+   {
+    "t": "ninguém",
+    "ini": 17.712,
+    "fim": 18.09
+   },
+   {
+    "t": "usa",
+    "ini": 18.101,
+    "fim": 18.325
+   },
+   {
+    "t": "como",
+    "ini": 18.585,
+    "fim": 18.833
+   },
+   {
+    "t": "Projetos",
+    "ini": 18.844,
+    "fim": 19.34
+   },
+   {
+    "t": "e",
+    "ini": 19.351,
+    "fim": 19.446
+   },
+   {
+    "t": "Artefatos",
+    "ini": 19.458,
+    "fim": 20.224
+   },
+   {
+    "t": "E",
+    "ini": 21.038,
+    "fim": 21.132
+   },
+   {
+    "t": "fechamos",
+    "ini": 21.144,
+    "fim": 21.651
+   },
+   {
+    "t": "com",
+    "ini": 21.663,
+    "fim": 21.816
+   },
+   {
+    "t": "o",
+    "ini": 21.828,
+    "fim": 21.875
+   },
+   {
+    "t": "Claude",
+    "ini": 21.887,
+    "fim": 22.158
+   },
+   {
+    "t": "economizando",
+    "ini": 22.17,
+    "fim": 22.771
+   },
+   {
+    "t": "o",
+    "ini": 22.783,
+    "fim": 22.807
+   },
+   {
+    "t": "seu",
+    "ini": 22.818,
+    "fim": 23.019
+   },
+   {
+    "t": "tempo",
+    "ini": 23.031,
+    "fim": 23.384
+   },
+   {
+    "t": "no",
+    "ini": 23.396,
+    "fim": 23.491
+   },
+   {
+    "t": "trabalho",
+    "ini": 23.502,
+    "fim": 23.962
+   }
+  ]
+ },
+ "17": {
+  "texto": "Cada aula tem uma tarefa prática. Não pule as tarefas: é fazendo que você aprende. A tarefa de hoje: anote três tarefas da sua semana que tomam tempo, e envolvem escrever, ler ou organizar.",
+  "palavras": [
+   {
+    "t": "Cada",
+    "ini": 0.097,
+    "fim": 0.345
+   },
+   {
+    "t": "aula",
+    "ini": 0.357,
+    "fim": 0.687
+   },
+   {
+    "t": "tem",
+    "ini": 0.699,
+    "fim": 0.84
+   },
+   {
+    "t": "uma",
+    "ini": 0.852,
+    "fim": 1.017
+   },
+   {
+    "t": "tarefa",
+    "ini": 1.029,
+    "fim": 1.394
+   },
+   {
+    "t": "prática",
+    "ini": 1.406,
+    "fim": 1.901
+   },
+   {
+    "t": "Não",
+    "ini": 2.712,
+    "fim": 3.007
+   },
+   {
+    "t": "pule",
+    "ini": 3.019,
+    "fim": 3.231
+   },
+   {
+    "t": "as",
+    "ini": 3.243,
+    "fim": 3.349
+   },
+   {
+    "t": "tarefas",
+    "ini": 3.361,
+    "fim": 3.903
+   },
+   {
+    "t": "é",
+    "ini": 4.151,
+    "fim": 4.21
+   },
+   {
+    "t": "fazendo",
+    "ini": 4.222,
+    "fim": 4.682
+   },
+   {
+    "t": "que",
+    "ini": 4.693,
+    "fim": 4.788
+   },
+   {
+    "t": "você",
+    "ini": 4.8,
+    "fim": 5.083
+   },
+   {
+    "t": "aprende",
+    "ini": 5.094,
+    "fim": 5.566
+   },
+   {
+    "t": "A",
+    "ini": 6.38,
+    "fim": 6.498
+   },
+   {
+    "t": "tarefa",
+    "ini": 6.509,
+    "fim": 6.934
+   },
+   {
+    "t": "de",
+    "ini": 6.946,
+    "fim": 7.087
+   },
+   {
+    "t": "hoje",
+    "ini": 7.099,
+    "fim": 7.394
+   },
+   {
+    "t": "anote",
+    "ini": 7.677,
+    "fim": 8.113
+   },
+   {
+    "t": "três",
+    "ini": 8.125,
+    "fim": 8.384
+   },
+   {
+    "t": "tarefas",
+    "ini": 8.396,
+    "fim": 8.821
+   },
+   {
+    "t": "da",
+    "ini": 8.833,
+    "fim": 8.927
+   },
+   {
+    "t": "sua",
+    "ini": 8.939,
+    "fim": 9.139
+   },
+   {
+    "t": "semana",
+    "ini": 9.151,
+    "fim": 9.611
+   },
+   {
+    "t": "que",
+    "ini": 9.623,
+    "fim": 9.752
+   },
+   {
+    "t": "tomam",
+    "ini": 9.764,
+    "fim": 10.071
+   },
+   {
+    "t": "tempo",
+    "ini": 10.083,
+    "fim": 10.46
+   },
+   {
+    "t": "e",
+    "ini": 10.767,
+    "fim": 10.837
+   },
+   {
+    "t": "envolvem",
+    "ini": 10.849,
+    "fim": 11.344
+   },
+   {
+    "t": "escrever",
+    "ini": 11.356,
+    "fim": 11.875
+   },
+   {
+    "t": "ler",
+    "ini": 12.099,
+    "fim": 12.347
+   },
+   {
+    "t": "ou",
+    "ini": 12.358,
+    "fim": 12.441
+   },
+   {
+    "t": "organizar",
+    "ini": 12.453,
+    "fim": 13.019
+   }
+  ]
+ },
+ "18": {
+  "texto": "Na próxima aula, a gente cria a sua conta, e eu te mostro cada parte da tela. Te vejo lá!",
+  "palavras": [
+   {
+    "t": "Na",
+    "ini": 0.097,
+    "fim": 0.286
+   },
+   {
+    "t": "próxima",
+    "ini": 0.298,
+    "fim": 0.71
+   },
+   {
+    "t": "aula",
+    "ini": 0.722,
+    "fim": 1.017
+   },
+   {
+    "t": "a",
+    "ini": 1.182,
+    "fim": 1.241
+   },
+   {
+    "t": "gente",
+    "ini": 1.253,
+    "fim": 1.571
+   },
+   {
+    "t": "cria",
+    "ini": 1.583,
+    "fim": 1.807
+   },
+   {
+    "t": "a",
+    "ini": 1.819,
+    "fim": 1.842
+   },
+   {
+    "t": "sua",
+    "ini": 1.854,
+    "fim": 2.067
+   },
+   {
+    "t": "conta",
+    "ini": 2.078,
+    "fim": 2.456
+   },
+   {
+    "t": "e",
+    "ini": 2.727,
+    "fim": 2.798
+   },
+   {
+    "t": "eu",
+    "ini": 2.809,
+    "fim": 2.916
+   },
+   {
+    "t": "te",
+    "ini": 2.927,
+    "fim": 3.034
+   },
+   {
+    "t": "mostro",
+    "ini": 3.045,
+    "fim": 3.47
+   },
+   {
+    "t": "cada",
+    "ini": 3.482,
+    "fim": 3.776
+   },
+   {
+    "t": "parte",
+    "ini": 3.788,
+    "fim": 4.13
+   },
+   {
+    "t": "da",
+    "ini": 4.142,
+    "fim": 4.248
+   },
+   {
+    "t": "tela",
+    "ini": 4.26,
+    "fim": 4.602
+   },
+   {
+    "t": "Te",
+    "ini": 5.413,
+    "fim": 5.601
+   },
+   {
+    "t": "vejo",
+    "ini": 5.613,
+    "fim": 6.002
+   },
+   {
+    "t": "lá",
+    "ini": 6.014,
+    "fim": 6.274
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+[
+ {"cena":"gancho","texto":"Isso aqui levou dez segundos. Uma lista bagunçada virou um plano organizado, com prioridade e tudo. Sem fórmula, sem programação. Só pedindo do jeito certo."},
+ {"cena":"titulo","texto":"Neste curso, eu vou te mostrar, do zero, como usar o Claude para escrever, resumir, estudar e organizar a sua vida. Mesmo que você nunca tenha usado inteligência artificial."},
+ {"cena":"oque","texto":"Primeiro: o que é o Claude? O Claude é um assistente de inteligência artificial, criado pela Anthropic, uma empresa americana de IA."},
+ {"cena":"conversa","texto":"Você conversa com ele escrevendo, como se fosse uma mensagem. E ele responde em segundos."},
+ {"cena":"assistente","texto":"Pense nele como um assistente muito rápido, que leu muita coisa sobre quase todos os assuntos, e está disponível vinte e quatro horas por dia."},
+ {"cena":"capacidades","texto":"Você pode pedir para ele escrever um e-mail, explicar um assunto difícil, resumir um PDF de cinquenta páginas, dar ideias, revisar um texto, ou montar um planejamento."},
+ {"cena":"comparacao","texto":"E se você já usou o ChatGPT, a ideia é parecida. Muita gente prefere o Claude para escrever textos naturais, analisar documentos longos, e seguir instruções com cuidado."},
+ {"cena":"pedirbem","texto":"Mas o que importa neste curso não é a comparação. É você aprender a pedir bem. E isso serve para qualquer IA."},
+ {"cena":"ex1","texto":"Olha alguns exemplos do dia a dia. Uma mensagem para o chefe, que normalmente a gente fica dez minutos pensando em como escrever. Pronta, educada, e no tom certo."},
+ {"cena":"ex2","texto":"Um assunto que todo mundo finge que entende, inflação, explicado de um jeito simples, com exemplo do supermercado."},
+ {"cena":"ex3","texto":"E aquela pergunta de todo dia: o que eu faço para o jantar, com o que tem na geladeira?"},
+ {"cena":"semtecnica","texto":"Percebe que nenhum desses pedidos exigiu conhecimento técnico? Você só precisa saber explicar o que quer. E é exatamente isso que você vai treinar aqui."},
+ {"cena":"limites","texto":"Agora, a parte que quase nenhum curso conta: o Claude não é perfeito."},
+ {"cena":"limite1","texto":"Às vezes ele erra informações, e erra com toda a confiança do mundo. Por isso, dados importantes, como números, datas, leis e saúde, você sempre confere em uma fonte confiável."},
+ {"cena":"limite2","texto":"Ele também não substitui um profissional. Ele pode te ajudar a entender um exame, ou a preparar perguntas para o seu advogado. Mas a decisão é sua, e do profissional."},
+ {"cena":"limite3","texto":"E ele não lê pensamento. Se você pede algo vago, recebe uma resposta genérica. Quanto mais contexto você dá, melhor fica a resposta. Guarde isso, porque é o segredo do curso inteiro."},
+ {"cena":"modulos","texto":"O curso é dividido em cinco módulos curtos. Primeiro, você cria a conta e faz as primeiras conversas. Depois, aprende a fórmula de um bom pedido. Aí, a gente aplica no dia a dia: textos, documentos e estudos. Em seguida, os recursos que quase ninguém usa, como Projetos e Artefatos. E fechamos com o Claude economizando o seu tempo no trabalho."},
+ {"cena":"tarefa","texto":"Cada aula tem uma tarefa prática. Não pule as tarefas: é fazendo que você aprende. A tarefa de hoje: anote três tarefas da sua semana que tomam tempo, e envolvem escrever, ler ou organizar."},
+ {"cena":"fim","texto":"Na próxima aula, a gente cria a sua conta, e eu te mostro cada parte da tela. Te vejo lá!"}
+]
