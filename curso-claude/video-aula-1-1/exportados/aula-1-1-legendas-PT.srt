@@ -1,0 +1,1135 @@
+1
+00:00:00,366 --> 00:00:02,218
+Isso aqui levou dez segundos.
+
+2
+00:00:02,963 --> 00:00:05,600
+Uma lista bagunçada virou um plano organizado,
+
+3
+00:00:05,745 --> 00:00:07,070
+com prioridade e tudo.
+
+4
+00:00:07,816 --> 00:00:08,737
+Sem fórmula,
+
+5
+00:00:08,894 --> 00:00:09,963
+sem programação.
+
+6
+00:00:10,708 --> 00:00:12,524
+Só pedindo do jeito certo.
+
+7
+00:00:14,132 --> 00:00:16,622
+Neste curso, eu vou te mostrar, do
+
+8
+00:00:16,534 --> 00:00:16,977
+zero,
+
+9
+00:00:17,159 --> 00:00:18,926
+como usar o Claude para escrever,
+
+10
+00:00:19,083 --> 00:00:21,720
+resumir, estudar e organizar a sua vida.
+
+11
+00:00:22,464 --> 00:00:24,881
+Mesmo que você nunca tenha usado inteligência
+
+12
+00:00:24,793 --> 00:00:25,567
+artificial.
+
+13
+00:00:27,166 --> 00:00:28,773
+Até o fim desta primeira aula,
+
+14
+00:00:28,980 --> 00:00:30,219
+você vai entender o que é o
+
+15
+00:00:30,132 --> 00:00:30,624
+Claude,
+
+16
+00:00:30,781 --> 00:00:32,340
+como ele funciona por dentro,
+
+17
+00:00:32,521 --> 00:00:33,847
+sem nenhuma complicação,
+
+18
+00:00:34,016 --> 00:00:35,023
+o que ele faz bem,
+
+19
+00:00:35,181 --> 00:00:36,004
+onde ele erra,
+
+20
+00:00:36,259 --> 00:00:38,418
+e como aproveitar este curso ao máximo.
+
+21
+00:00:39,999 --> 00:00:41,802
+E por que aprender isso agora?
+
+22
+00:00:42,547 --> 00:00:44,975
+Porque a inteligência artificial está entrando em
+
+23
+00:00:44,888 --> 00:00:45,294
+tudo:
+
+24
+00:00:45,451 --> 00:00:48,186
+no trabalho, nos estudos, nos negócios.
+
+25
+00:00:48,932 --> 00:00:51,287
+Quem aprende a usar bem economiza horas
+
+26
+00:00:51,199 --> 00:00:52,096
+toda semana.
+
+27
+00:00:52,841 --> 00:00:54,975
+E a boa notícia: isso ainda está
+
+28
+00:00:54,888 --> 00:00:55,600
+no começo.
+
+29
+00:00:56,346 --> 00:00:57,831
+Você não está atrasado.
+
+30
+00:00:59,432 --> 00:01:00,059
+Primeiro:
+
+31
+00:01:00,302 --> 00:01:01,346
+o que é o Claude?
+
+32
+00:01:02,090 --> 00:01:04,102
+O Claude é um assistente de inteligência
+
+33
+00:01:04,014 --> 00:01:06,149
+artificial, criado pela Anthropic,
+
+34
+00:01:06,331 --> 00:01:08,967
+uma empresa americana de IA.
+
+35
+00:01:10,566 --> 00:01:12,504
+Você conversa com ele escrevendo,
+
+36
+00:01:12,674 --> 00:01:14,281
+como se fosse uma mensagem.
+
+37
+00:01:15,026 --> 00:01:16,719
+E ele responde em segundos.
+
+38
+00:01:18,332 --> 00:01:19,608
+Mas, afinal,
+
+39
+00:01:19,790 --> 00:01:22,501
+como uma inteligência artificial dessas funciona?
+
+40
+00:01:23,245 --> 00:01:25,147
+Pense no teclado do seu celular.
+
+41
+00:01:25,892 --> 00:01:28,443
+Quando você digita bom, ele sugere dia.
+
+42
+00:01:29,189 --> 00:01:31,813
+Ele aprendeu que essas palavras costumam aparecer
+
+43
+00:01:31,726 --> 00:01:32,365
+juntas.
+
+44
+00:01:33,966 --> 00:01:35,561
+O Claude faz algo parecido,
+
+45
+00:01:35,755 --> 00:01:37,448
+só que numa escala gigantesca.
+
+46
+00:01:38,193 --> 00:01:40,389
+Ele foi treinado com uma quantidade enorme
+
+47
+00:01:40,301 --> 00:01:43,746
+de textos: livros, artigos, sites e códigos.
+
+48
+00:01:44,492 --> 00:01:44,886
+E,
+
+49
+00:01:45,043 --> 00:01:47,631
+com isso, aprendeu os padrões da linguagem.
+
+50
+00:01:48,377 --> 00:01:51,038
+Tão bem, que consegue escrever, explicar e
+
+51
+00:01:50,950 --> 00:01:53,232
+raciocinar sobre quase qualquer assunto.
+
+52
+00:01:54,832 --> 00:01:57,199
+Isso explica duas coisas importantes.
+
+53
+00:01:57,944 --> 00:02:00,213
+Primeiro: ele não está copiando a resposta
+
+54
+00:02:00,125 --> 00:02:01,071
+de algum site.
+
+55
+00:02:01,816 --> 00:02:04,343
+Ele está construindo a resposta, palavra por
+
+56
+00:02:04,255 --> 00:02:04,882
+palavra.
+
+57
+00:02:05,628 --> 00:02:07,664
+Por isso, cada resposta é única.
+
+58
+00:02:08,409 --> 00:02:08,706
+E,
+
+59
+00:02:08,900 --> 00:02:10,164
+se você pedir de novo,
+
+60
+00:02:10,321 --> 00:02:11,916
+ela sai um pouco diferente.
+
+61
+00:02:13,499 --> 00:02:14,200
+Segundo:
+
+62
+00:02:14,418 --> 00:02:16,516
+como ele aprende com padrões, e não
+
+63
+00:02:16,428 --> 00:02:18,722
+com uma lista de fatos conferidos, às
+
+64
+00:02:18,634 --> 00:02:20,609
+vezes ele monta uma frase que parece
+
+65
+00:02:20,521 --> 00:02:21,050
+certa,
+
+66
+00:02:21,207 --> 00:02:23,121
+mas não é. Guarde isso, porque a
+
+67
+00:02:23,033 --> 00:02:25,070
+gente volta nesse ponto daqui a pouco.
+
+68
+00:02:26,666 --> 00:02:28,053
+Outra coisa importante:
+
+69
+00:02:28,259 --> 00:02:29,854
+dentro de uma mesma conversa,
+
+70
+00:02:30,036 --> 00:02:31,472
+o Claude lembra de tudo o que
+
+71
+00:02:31,384 --> 00:02:32,011
+foi dito.
+
+72
+00:02:32,756 --> 00:02:34,669
+Então você pode pedir ajustes,
+
+73
+00:02:34,827 --> 00:02:35,245
+como:
+
+74
+00:02:35,501 --> 00:02:36,581
+deixa mais curto,
+
+75
+00:02:36,751 --> 00:02:38,285
+sem explicar tudo de novo.
+
+76
+00:02:39,030 --> 00:02:41,152
+E quando você abre uma conversa nova,
+
+77
+00:02:41,224 --> 00:02:42,378
+ela começa limpa.
+
+78
+00:02:43,123 --> 00:02:45,503
+Existem recursos para ele lembrar de você
+
+79
+00:02:45,415 --> 00:02:46,459
+entre conversas,
+
+80
+00:02:46,616 --> 00:02:48,162
+e a gente vê isso no Módulo
+
+81
+00:02:48,074 --> 00:02:48,603
+quatro.
+
+82
+00:02:50,199 --> 00:02:52,640
+Pense nele como um assistente muito rápido,
+
+83
+00:02:52,797 --> 00:02:54,895
+que leu muita coisa sobre quase todos
+
+84
+00:02:54,807 --> 00:02:55,581
+os assuntos,
+
+85
+00:02:55,799 --> 00:02:57,676
+e está disponível vinte e quatro horas
+
+86
+00:02:57,589 --> 00:02:58,216
+por dia.
+
+87
+00:02:59,832 --> 00:03:01,476
+E onde você usa o Claude?
+
+88
+00:03:02,221 --> 00:03:03,154
+Pelo navegador,
+
+89
+00:03:03,311 --> 00:03:04,563
+em qualquer computador.
+
+90
+00:03:05,309 --> 00:03:06,916
+Pelo aplicativo no celular,
+
+91
+00:03:07,110 --> 00:03:08,571
+no iPhone ou no Android.
+
+92
+00:03:09,316 --> 00:03:11,684
+E também pelo aplicativo para computador.
+
+93
+00:03:12,429 --> 00:03:13,914
+É a mesma conta em todos,
+
+94
+00:03:14,071 --> 00:03:16,218
+e as suas conversas aparecem em todos
+
+95
+00:03:16,130 --> 00:03:17,002
+os lugares.
+
+96
+00:03:18,599 --> 00:03:20,991
+Você também vai ouvir falar em modelos.
+
+97
+00:03:21,735 --> 00:03:23,612
+O Claude tem versões diferentes:
+
+98
+00:03:23,880 --> 00:03:24,985
+umas mais rápidas,
+
+99
+00:03:25,154 --> 00:03:28,208
+outras mais caprichadas, para tarefas complexas.
+
+100
+00:03:28,953 --> 00:03:31,259
+No começo, não se preocupe com isso.
+
+101
+00:03:32,005 --> 00:03:33,919
+A versão padrão já é ótima para
+
+102
+00:03:33,831 --> 00:03:35,291
+tudo o que a gente vai fazer.
+
+103
+00:03:36,899 --> 00:03:37,967
+E quanto custa?
+
+104
+00:03:38,712 --> 00:03:40,344
+Dá para começar de graça.
+
+105
+00:03:41,089 --> 00:03:43,665
+O plano gratuito é suficiente para acompanhar
+
+106
+00:03:43,577 --> 00:03:44,694
+este curso inteiro.
+
+107
+00:03:45,440 --> 00:03:47,586
+Os planos pagos aumentam o limite de
+
+108
+00:03:47,499 --> 00:03:49,437
+uso e liberam recursos extras.
+
+109
+00:03:50,182 --> 00:03:52,415
+Na próxima aula, eu te mostro isso
+
+110
+00:03:52,327 --> 00:03:53,027
+com calma.
+
+111
+00:03:54,632 --> 00:03:56,558
+Você pode pedir para ele escrever um
+
+112
+00:03:56,470 --> 00:03:58,654
+e-mail, explicar um assunto difícil,
+
+113
+00:03:58,823 --> 00:04:01,570
+resumir um PDF de cinquenta páginas, dar
+
+114
+00:04:01,482 --> 00:04:04,205
+ideias, revisar um texto, ou montar um
+
+115
+00:04:04,117 --> 00:04:04,953
+planejamento.
+
+116
+00:04:06,566 --> 00:04:08,700
+E se você já usou o ChatGPT,
+
+117
+00:04:08,833 --> 00:04:10,097
+a ideia é parecida.
+
+118
+00:04:10,842 --> 00:04:13,025
+Muita gente prefere o Claude para escrever
+
+119
+00:04:12,938 --> 00:04:14,055
+textos naturais,
+
+120
+00:04:14,224 --> 00:04:15,979
+analisar documentos longos,
+
+121
+00:04:16,136 --> 00:04:17,854
+e seguir instruções com cuidado.
+
+122
+00:04:19,466 --> 00:04:21,490
+Mas o que importa neste curso não
+
+123
+00:04:21,402 --> 00:04:22,385
+é a comparação.
+
+124
+00:04:23,129 --> 00:04:24,810
+É você aprender a pedir bem.
+
+125
+00:04:25,556 --> 00:04:28,438
+E isso serve para qualquer IA.
+
+126
+00:04:30,032 --> 00:04:32,031
+Olha alguns exemplos do dia a dia.
+
+127
+00:04:32,776 --> 00:04:35,315
+Uma mensagem para o chefe, que normalmente
+
+128
+00:04:35,227 --> 00:04:37,276
+a gente fica dez minutos pensando em
+
+129
+00:04:37,188 --> 00:04:38,011
+como escrever.
+
+130
+00:04:38,757 --> 00:04:41,222
+Pronta, educada, e no tom certo.
+
+131
+00:04:42,832 --> 00:04:45,236
+E olha a memória da conversa funcionando.
+
+132
+00:04:45,981 --> 00:04:47,000
+Eu peço só:
+
+133
+00:04:47,218 --> 00:04:49,683
+deixa mais curta, com duas frases.
+
+134
+00:04:50,429 --> 00:04:52,245
+E ele já sabe de qual mensagem
+
+135
+00:04:52,157 --> 00:04:53,152
+eu estou falando.
+
+136
+00:04:53,897 --> 00:04:55,554
+Não precisei repetir nada.
+
+137
+00:04:57,166 --> 00:04:59,141
+Um assunto que todo mundo finge que
+
+138
+00:04:59,053 --> 00:05:00,514
+entende, inflação,
+
+139
+00:05:00,708 --> 00:05:03,357
+explicado de um jeito simples, com exemplo
+
+140
+00:05:03,269 --> 00:05:04,313
+do supermercado.
+
+141
+00:05:05,899 --> 00:05:07,702
+E aquela pergunta de todo dia:
+
+142
+00:05:08,007 --> 00:05:09,504
+o que eu faço para o jantar,
+
+143
+00:05:09,747 --> 00:05:11,109
+com o que tem na geladeira?
+
+144
+00:05:12,732 --> 00:05:15,969
+Outro exemplo: aquele comunicado enorme do condomínio.
+
+145
+00:05:16,714 --> 00:05:18,150
+Eu colo o texto e peço um
+
+146
+00:05:18,062 --> 00:05:19,633
+resumo em três tópicos.
+
+147
+00:05:20,378 --> 00:05:20,956
+Pronto.
+
+148
+00:05:21,702 --> 00:05:23,468
+Em vez de ler tudo, eu sei
+
+149
+00:05:23,381 --> 00:05:25,147
+em dez segundos o que muda para
+
+150
+00:05:25,059 --> 00:05:25,405
+mim.
+
+151
+00:05:26,999 --> 00:05:28,288
+Precisa de ideias?
+
+152
+00:05:29,032 --> 00:05:31,191
+Eu peço cinco ideias de presente para
+
+153
+00:05:31,103 --> 00:05:31,718
+a minha mãe,
+
+154
+00:05:31,900 --> 00:05:33,569
+de até cento e cinquenta reais,
+
+155
+00:05:33,763 --> 00:05:35,664
+contando que ela gosta de plantas e
+
+156
+00:05:35,576 --> 00:05:36,289
+de cozinhar.
+
+157
+00:05:37,035 --> 00:05:39,328
+Repara que, quanto mais detalhe eu dou,
+
+158
+00:05:39,510 --> 00:05:41,265
+mais certeira fica a sugestão.
+
+159
+00:05:42,866 --> 00:05:45,098
+E um planejamento: eu peço um plano
+
+160
+00:05:45,011 --> 00:05:47,169
+de quatro semanas para aprender o básico
+
+161
+00:05:47,082 --> 00:05:47,721
+de Excel,
+
+162
+00:05:47,903 --> 00:05:49,780
+estudando trinta minutos por dia.
+
+163
+00:05:50,524 --> 00:05:51,372
+Em segundos,
+
+164
+00:05:51,554 --> 00:05:53,345
+eu tenho um roteiro semana a semana,
+
+165
+00:05:53,466 --> 00:05:55,257
+que eu posso ajustar como eu quiser.
+
+166
+00:05:56,866 --> 00:05:59,760
+Percebe que nenhum desses pedidos exigiu conhecimento
+
+167
+00:05:59,672 --> 00:06:00,287
+técnico?
+
+168
+00:06:01,032 --> 00:06:03,105
+Você só precisa saber explicar o que
+
+169
+00:06:03,017 --> 00:06:03,362
+quer.
+
+170
+00:06:04,108 --> 00:06:05,936
+E é exatamente isso que você vai
+
+171
+00:06:05,848 --> 00:06:06,646
+treinar aqui.
+
+172
+00:06:08,232 --> 00:06:08,810
+Agora,
+
+173
+00:06:09,041 --> 00:06:11,212
+deixa eu derrubar quatro mitos que travam
+
+174
+00:06:11,124 --> 00:06:13,479
+muita gente quando começa a usar inteligência
+
+175
+00:06:13,391 --> 00:06:14,141
+artificial.
+
+176
+00:06:15,766 --> 00:06:18,341
+Mito número um: preciso saber programar.
+
+177
+00:06:19,086 --> 00:06:20,056
+Não precisa.
+
+178
+00:06:20,802 --> 00:06:22,274
+Tudo o que você viu até aqui
+
+179
+00:06:22,187 --> 00:06:24,492
+foi escrito em português, do jeito que
+
+180
+00:06:24,405 --> 00:06:25,265
+a gente fala.
+
+181
+00:06:26,866 --> 00:06:30,079
+Mito número dois: IA é coisa de
+
+182
+00:06:29,991 --> 00:06:30,520
+jovem,
+
+183
+00:06:30,739 --> 00:06:32,652
+ou de quem entende de tecnologia.
+
+184
+00:06:33,397 --> 00:06:35,899
+Se você sabe mandar mensagem no WhatsApp,
+
+185
+00:06:36,118 --> 00:06:37,553
+você sabe usar o Claude.
+
+186
+00:06:39,166 --> 00:06:40,357
+Mito número três:
+
+187
+00:06:40,539 --> 00:06:43,347
+a IA vai fazer tudo sozinha.
+
+188
+00:06:44,091 --> 00:06:45,821
+Ela é uma ferramenta poderosa,
+
+189
+00:06:46,028 --> 00:06:47,807
+mas quem dá a direção é você.
+
+190
+00:06:48,552 --> 00:06:50,013
+Quanto melhor você explica,
+
+191
+00:06:50,182 --> 00:06:51,361
+melhor o resultado.
+
+192
+00:06:52,966 --> 00:06:54,230
+Mito número quatro:
+
+193
+00:06:54,400 --> 00:06:56,644
+usar IA é trapaça.
+
+194
+00:06:57,389 --> 00:06:59,192
+Usar o Claude para ganhar tempo é
+
+195
+00:06:59,105 --> 00:07:00,541
+como usar uma calculadora,
+
+196
+00:07:00,722 --> 00:07:02,256
+ou um corretor ortográfico.
+
+197
+00:07:03,002 --> 00:07:04,425
+O importante é revisar,
+
+198
+00:07:04,681 --> 00:07:06,925
+e assumir a responsabilidade pelo que você
+
+199
+00:07:06,838 --> 00:07:07,440
+entrega.
+
+200
+00:07:09,066 --> 00:07:11,433
+Agora, a parte que quase nenhum curso
+
+201
+00:07:11,345 --> 00:07:11,813
+conta:
+
+202
+00:07:12,007 --> 00:07:13,455
+o Claude não é perfeito.
+
+203
+00:07:15,032 --> 00:07:16,995
+Às vezes ele erra informações,
+
+204
+00:07:17,164 --> 00:07:18,796
+e erra com toda a confiança do
+
+205
+00:07:18,709 --> 00:07:19,152
+mundo.
+
+206
+00:07:19,896 --> 00:07:21,822
+Por isso, dados importantes,
+
+207
+00:07:21,992 --> 00:07:24,604
+como números, datas, leis e saúde,
+
+208
+00:07:24,810 --> 00:07:27,276
+você sempre confere em uma fonte confiável.
+
+209
+00:07:28,899 --> 00:07:31,229
+Ele também não substitui um profissional.
+
+210
+00:07:31,974 --> 00:07:33,655
+Ele pode te ajudar a entender um
+
+211
+00:07:33,567 --> 00:07:34,059
+exame,
+
+212
+00:07:34,229 --> 00:07:35,849
+ou a preparar perguntas para o seu
+
+213
+00:07:35,761 --> 00:07:36,510
+advogado.
+
+214
+00:07:37,256 --> 00:07:38,679
+Mas a decisão é sua,
+
+215
+00:07:38,910 --> 00:07:39,917
+e do profissional.
+
+216
+00:07:41,532 --> 00:07:43,017
+E ele não lê pensamento.
+
+217
+00:07:43,761 --> 00:07:45,160
+Se você pede algo vago,
+
+218
+00:07:45,330 --> 00:07:47,084
+recebe uma resposta genérica.
+
+219
+00:07:47,830 --> 00:07:49,511
+Quanto mais contexto você dá,
+
+220
+00:07:49,681 --> 00:07:51,080
+melhor fica a resposta.
+
+221
+00:07:51,825 --> 00:07:54,057
+Guarde isso, porque é o segredo do
+
+222
+00:07:53,970 --> 00:07:54,830
+curso inteiro.
+
+223
+00:07:56,432 --> 00:07:58,530
+E um último cuidado, que é sobre
+
+224
+00:07:58,442 --> 00:07:59,044
+você:
+
+225
+00:07:59,214 --> 00:08:00,135
+privacidade.
+
+226
+00:08:00,880 --> 00:08:03,394
+Não cole na conversa senhas, números de
+
+227
+00:08:03,306 --> 00:08:03,835
+cartão,
+
+228
+00:08:03,992 --> 00:08:05,955
+dados pessoais de outras pessoas,
+
+229
+00:08:06,137 --> 00:08:08,431
+ou informações sigilosas da sua empresa.
+
+230
+00:08:09,176 --> 00:08:11,421
+Na dúvida, troque nomes e números por
+
+231
+00:08:11,333 --> 00:08:12,879
+exemplos antes de enviar.
+
+232
+00:08:14,499 --> 00:08:16,658
+O curso é dividido em cinco módulos
+
+233
+00:08:16,570 --> 00:08:17,246
+curtos.
+
+234
+00:08:17,991 --> 00:08:18,520
+Primeiro,
+
+235
+00:08:18,714 --> 00:08:20,137
+você cria a conta e faz as
+
+236
+00:08:20,049 --> 00:08:21,289
+primeiras conversas.
+
+237
+00:08:22,035 --> 00:08:24,451
+Depois, aprende a fórmula de um bom
+
+238
+00:08:24,363 --> 00:08:24,904
+pedido.
+
+239
+00:08:25,650 --> 00:08:27,490
+Aí, a gente aplica no dia a
+
+240
+00:08:27,402 --> 00:08:30,039
+dia: textos, documentos e estudos.
+
+241
+00:08:30,785 --> 00:08:31,473
+Em seguida,
+
+242
+00:08:31,643 --> 00:08:33,544
+os recursos que quase ninguém usa,
+
+243
+00:08:33,714 --> 00:08:35,517
+como Projetos e Artefatos.
+
+244
+00:08:36,263 --> 00:08:38,201
+E fechamos com o Claude economizando o
+
+245
+00:08:38,113 --> 00:08:39,402
+seu tempo no trabalho.
+
+246
+00:08:40,999 --> 00:08:42,827
+Para aproveitar o curso de verdade,
+
+247
+00:08:43,009 --> 00:08:45,535
+siga um método simples, em três passos.
+
+248
+00:08:46,280 --> 00:08:47,801
+Assista à aula inteira.
+
+249
+00:08:48,547 --> 00:08:50,620
+Depois, abra o Claude e repita os
+
+250
+00:08:50,532 --> 00:08:51,343
+exemplos.
+
+251
+00:08:52,089 --> 00:08:53,181
+E, por fim,
+
+252
+00:08:53,363 --> 00:08:55,216
+faça a tarefa usando a sua própria
+
+253
+00:08:55,128 --> 00:08:55,571
+vida.
+
+254
+00:08:56,317 --> 00:08:58,623
+É na tarefa que o aprendizado acontece.
+
+255
+00:09:00,232 --> 00:09:01,447
+Vamos recapitular.
+
+256
+00:09:02,192 --> 00:09:04,253
+O Claude é um assistente de inteligência
+
+257
+00:09:04,165 --> 00:09:06,740
+artificial que aprendeu os padrões da linguagem.
+
+258
+00:09:07,486 --> 00:09:10,503
+Ele escreve, resume, explica e organiza.
+
+259
+00:09:11,248 --> 00:09:13,395
+Ele pode errar, então você confere o
+
+260
+00:09:13,307 --> 00:09:14,326
+que é importante.
+
+261
+00:09:15,072 --> 00:09:16,556
+E a chave de tudo é pedir
+
+262
+00:09:16,469 --> 00:09:16,851
+bem,
+
+263
+00:09:17,008 --> 00:09:17,868
+com contexto.
+
+264
+00:09:19,466 --> 00:09:21,515
+Uma dica de ouro antes da tarefa:
+
+265
+00:09:21,598 --> 00:09:23,537
+trate o Claude como um colega novo
+
+266
+00:09:23,449 --> 00:09:24,137
+de trabalho.
+
+267
+00:09:24,882 --> 00:09:25,962
+Muito inteligente,
+
+268
+00:09:26,119 --> 00:09:27,433
+mas que acabou de chegar,
+
+269
+00:09:27,615 --> 00:09:29,541
+e não conhece nada da sua vida.
+
+270
+00:09:30,286 --> 00:09:32,347
+Explique o que você explicaria para essa
+
+271
+00:09:32,259 --> 00:09:32,837
+pessoa,
+
+272
+00:09:33,093 --> 00:09:34,994
+e os resultados vão te surpreender.
+
+273
+00:09:36,599 --> 00:09:38,574
+Cada aula tem uma tarefa prática.
+
+274
+00:09:39,319 --> 00:09:40,656
+Não pule as tarefas:
+
+275
+00:09:40,814 --> 00:09:42,384
+é fazendo que você aprende.
+
+276
+00:09:43,130 --> 00:09:44,284
+A tarefa de hoje:
+
+277
+00:09:44,478 --> 00:09:46,735
+anote três tarefas da sua semana que
+
+278
+00:09:46,647 --> 00:09:47,470
+tomam tempo,
+
+279
+00:09:47,689 --> 00:09:50,129
+e envolvem escrever, ler ou organizar.
+
+280
+00:09:51,732 --> 00:09:53,646
+Na próxima aula, a gente cria a
+
+281
+00:09:53,558 --> 00:09:54,283
+sua conta,
+
+282
+00:09:54,465 --> 00:09:56,146
+e eu te mostro cada parte da
+
+283
+00:09:56,058 --> 00:09:56,513
+tela.
+
+284
+00:09:57,258 --> 00:09:58,253
+Te vejo lá!
