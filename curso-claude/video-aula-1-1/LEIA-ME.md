@@ -2,7 +2,7 @@
 
 Videoaula gerada por código (Remotion): narração em pt-BR, legendas sincronizadas palavra por palavra e motion graphics.
 
-- **Vídeo final:** `exportados/aula-1-1-o-que-e-o-claude.mp4` (1920×1080, 30 fps, ~3min40)
+- **Vídeo final:** `exportados/aula-1-1-o-que-e-o-claude.mp4` (1920×1080, 30 fps, ~10 min, ~156 MB). **Fica fora do Git** (passa do limite de 100 MB do GitHub): guarde no Drive ou na plataforma de venda.
 - **Roteiro falado:** `src/roteiro.json`, um trecho por cena. Mudou o texto? Rode a voz de novo: só os trechos alterados são refeitos.
 - **Cenas e animações:** `src/cenas.tsx`. Cada animação dispara na palavra em que é falada (`quando(i, 'palavra')`).
 - **Interface de chat:** `src/Chat.tsx`. É uma **interface ilustrativa, com visual próprio do curso**. Ela mostra o mesmo layout funcional do Claude (caixa de mensagem, botão de anexar, lista de conversas e nova conversa) sem copiar as cores, o logo ou o estilo dele.
