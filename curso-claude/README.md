@@ -8,8 +8,8 @@ Curso em vídeo para iniciantes sobre como usar o Claude no dia a dia. Feito par
 |------|---------|
 | Público | Iniciantes totais (nunca usaram IA ou só testaram o ChatGPT) |
 | Formato | Gravação de tela + narração + legendas |
-| Tamanho | 5 módulos · 15 aulas de 5 a 7 min (~95 min) |
-| Preço-alvo | R$ 47–97 |
+| Tamanho | 5 módulos · 15 aulas de 10 a 15 min (~3 h) |
+| Preço-alvo | R$ 97–197 |
 | Onde vender | A definir (opções: estrutura própria do "Do Corte ao Pix", Hotmart/Kiwify ou Shopify) |
 
 ## Arquivos
@@ -21,9 +21,9 @@ Curso em vídeo para iniciantes sobre como usar o Claude no dia a dia. Feito par
 
 | Aula | Status |
 |------|--------|
-| 1.1 O que é o Claude | ✅ rascunho pronto |
-| 1.2 Conta e tela | ✅ rascunho pronto |
-| 1.3 Primeira conversa | ✅ rascunho pronto |
+| 1.1 O que é o Claude | ✅ vídeo pronto (versão longa, ~10 min) |
+| 1.2 Conta e tela | ⚠️ rascunho curto (6 min): expandir para 10–15 min |
+| 1.3 Primeira conversa | ⚠️ rascunho curto (6 min): expandir para 10–15 min |
 | 2.1 – 5.3 | ⏳ a escrever |
 
 ## Fluxo de produção de cada aula

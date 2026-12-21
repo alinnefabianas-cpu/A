@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, interpolate, useCurrentFrame} from 'remotion';
 import {C, FONTE, MONO} from './tema';
-import {quando as q, INICIO_FALA} from './tempo';
+import {quando as q, INICIO_FALA, TRECHOS} from './tempo';
 import {Carimbo, Cartao, Centro, Check, clamp, Cronometro, Pilula, Riscado, Rotulo, TextoCinetico, useMola} from './componentes';
 import {Chat, camera, tempos} from './Chat';
 
@@ -520,7 +520,190 @@ const Fim: Cena = ({i}) => (
 	</Centro>
 );
 
+// ---------- Cenas genéricas, montadas a partir de "dados" no roteiro.json ----------
+const dadosDe = (i: number) => (TRECHOS[i] as any).dados ?? {};
+
+const Lista: Cena = ({i}) => {
+	const d = dadosDe(i);
+	const f = useCurrentFrame();
+	const proib = !!d.proibido;
+	const itens: [string, string, string][] = d.itens;
+	return (
+		<Centro gap={46}>
+			{d.rotulo && <Rotulo inicio={0} cor={d.alerta ? C.vermelho : C.verde}>{d.rotulo}</Rotulo>}
+			<TextoCinetico texto={d.titulo} inicio={2} tamanho={86} destaque={[]} style={{maxWidth: 1500}} />
+			<div style={{display: 'flex', flexDirection: d.linha ? 'row' : 'column', gap: d.linha ? 26 : 22, alignItems: d.linha ? 'center' : 'flex-start', flexWrap: 'wrap', justifyContent: 'center'}}>
+				{itens.map(([w, ic, t], k) => {
+					const t0 = q(i, w);
+					const m = useMola(t0, {damping: 13});
+					return (
+						<div key={k} style={{display: 'flex', alignItems: 'center', gap: 22, padding: d.linha ? '22px 36px' : '18px 34px 18px 22px', borderRadius: 24, background: C.painel, border: `2px solid ${proib ? C.vermelho + '88' : C.borda}`, fontFamily: FONTE, fontSize: d.linha ? 46 : 44, fontWeight: 700, color: C.texto, transform: `translateX(${(1 - m) * -80}px) scale(${0.85 + 0.15 * m})`, opacity: Math.min(1, m * 1.4), minWidth: d.linha ? undefined : 820}}>
+							<span style={{fontSize: 50, position: 'relative'}}>
+								{ic}
+								{proib && f > t0 + 8 && <span style={{position: 'absolute', left: -6, top: 26, width: 70, height: 7, background: C.vermelho, transform: 'rotate(-35deg)', borderRadius: 4}} />}
+							</span>
+							{t}
+						</div>
+					);
+				})}
+			</div>
+			{d.final && (
+				<Pilula inicio={q(i, d.final[0])} cor={C.ok} tamanho={40}>
+					{d.final[1]}
+				</Pilula>
+			)}
+		</Centro>
+	);
+};
+
+const Cartoes: Cena = ({i}) => {
+	const d = dadosDe(i);
+	const cores = [C.verde, C.violeta, C.ambar, C.vermelho];
+	return (
+		<Centro gap={56}>
+			<TextoCinetico texto={d.titulo} inicio={2} tamanho={92} destaque={[]} />
+			<div style={{display: 'flex', gap: 40}}>
+				{(d.itens as string[][]).map(([w, ic, t, sub], k) => (
+					<Cartao key={k} inicio={q(i, w)} icone={ic} titulo={t} sub={sub} cor={cores[k % 4]} largura={440} />
+				))}
+			</div>
+			{d.final && (
+				<Pilula inicio={q(i, d.final[0])} cor={C.verde} tamanho={40}>
+					{d.final[1]}
+				</Pilula>
+			)}
+		</Centro>
+	);
+};
+
+const Frase: Cena = ({i}) => {
+	const d = dadosDe(i);
+	return (
+		<Centro gap={50}>
+			{d.rotulo && <Rotulo inicio={0} cor={d.alerta ? C.vermelho : C.verde}>{d.rotulo}</Rotulo>}
+			<TextoCinetico texto={d.frase} inicio={q(i, d.palavra) - 4} tamanho={120} destaque={d.destaque ?? []} style={{maxWidth: 1600}} />
+			{d.pilula && (
+				<Pilula inicio={q(i, d.pilula[0])} cor={C.ambar} tamanho={40}>
+					{d.pilula[1]}
+				</Pilula>
+			)}
+			{d.pilulas && (
+				<div style={{display: 'flex', gap: 26}}>
+					{(d.pilulas as string[][]).map(([w, t], k) => (
+						<Pilula key={k} inicio={q(i, w)} cor={[C.ambar, C.violeta, C.ok][k % 3]} tamanho={40}>
+							{t}
+						</Pilula>
+					))}
+				</div>
+			)}
+			{d.carimbo && <Carimbo inicio={q(i, d.carimbo[0]) + 6} texto={d.carimbo[1]} cor={C.ok} rot={-5} />}
+		</Centro>
+	);
+};
+
+const Mito: Cena = ({i}) => {
+	const d = dadosDe(i);
+	const f = useCurrentFrame();
+	const tR = q(i, d.risca);
+	const tV = q(i, d.quando);
+	const m = useMola(tV - 4, {damping: 12});
+	return (
+		<Centro gap={50}>
+			<div style={{display: 'flex', alignItems: 'center', gap: 24}}>
+				<div style={{fontFamily: FONTE, fontWeight: 900, fontSize: 34, color: C.vermelho, letterSpacing: 6, opacity: interpolate(f, [0, 10], [0, 1], clamp)}}>MITO #{d.n}</div>
+			</div>
+			<div style={{fontFamily: FONTE, fontWeight: 800, fontSize: 104, color: C.texto, textAlign: 'center', opacity: interpolate(f, [2, 12], [0, 1], clamp), transform: `scale(${interpolate(f, [2, 14], [1.15, 1], clamp)})`}}>
+				<Riscado inicio={tR}>“{d.mito}”</Riscado>
+			</div>
+			<div style={{display: 'flex', alignItems: 'center', gap: 28, padding: '30px 50px', borderRadius: 30, background: `${C.ok}14`, border: `3px solid ${C.ok}`, transform: `scale(${m})`, opacity: m, boxShadow: `0 0 60px ${C.ok}44`}}>
+				<Check inicio={tV} tamanho={76} />
+				<div style={{fontFamily: FONTE, fontWeight: 800, fontSize: 60, color: C.texto}}>{d.verdade}</div>
+			</div>
+		</Centro>
+	);
+};
+
+const ChatGenerico: Cena = ({i}) => {
+	const d = dadosDe(i);
+	const props = {pedido: d.pedido, resposta: d.resposta, tDigita: 4, velDigita: 6, velResposta: 7, pensar: 12};
+	return (
+		<AbsoluteFill>
+			<Chat {...props} conversas={d.conversas} zoom={camera([[0, 0.92, 0, -40]])} />
+			{d.pilulas && (
+				<div style={{position: 'absolute', left: 110, top: 560, display: 'flex', flexDirection: 'column', gap: 18, alignItems: 'flex-start'}}>
+					{(d.pilulas as string[][]).map(([w, t], k) => (
+						<Pilula key={k} inicio={q(i, w)} cor={[C.ambar, C.verde, C.violeta][k % 3]} tamanho={30}>
+							{t}
+						</Pilula>
+					))}
+				</div>
+			)}
+		</AbsoluteFill>
+	);
+};
+
+const GENERICAS: Record<string, Cena> = {lista: Lista, cartoes: Cartoes, frase: Frase, mito: Mito, chat: ChatGenerico};
+const Generica: Cena = (p) => {
+	const C2 = GENERICAS[(TRECHOS[p.i] as any).tipo];
+	return <C2 {...p} />;
+};
+
+// ---------- Teclado do celular: autocompletar ----------
+const Teclado: Cena = ({i}) => {
+	const f = useCurrentFrame();
+	const tT = q(i, 'teclado');
+	const tB = q(i, 'bom');
+	const tD = q(i, 'dia');
+	const tA = q(i, 'aprendeu');
+	const cel = useMola(tT - 6, {damping: 15});
+	const digitado = f < tB ? '' : 'Bom'.slice(0, Math.floor((f - tB) / 3) + 1) + (f >= tD + 6 ? ' dia' : '');
+	const sug = ['dia', 'trabalho', 'noite'];
+	return (
+		<AbsoluteFill style={{flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 110, paddingBottom: 100}}>
+			<div style={{width: 520, height: 860, borderRadius: 70, background: '#0A0F1F', border: `10px solid ${C.borda}`, boxShadow: '0 40px 120px #000C', transform: `translateY(${(1 - cel) * 200}px) rotate(${(1 - cel) * -8}deg)`, opacity: cel, display: 'flex', flexDirection: 'column', overflow: 'hidden', fontFamily: FONTE}}>
+				<div style={{flex: 1, padding: '80px 34px 20px', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end'}}>
+					<div style={{alignSelf: 'flex-end', padding: '18px 26px', borderRadius: 28, background: C.violeta, color: 'white', fontSize: 38, minWidth: 60, minHeight: 46}}>
+						{digitado}
+						<span style={{display: 'inline-block', width: 3, height: 38, background: 'white', marginLeft: 3, verticalAlign: 'middle', opacity: Math.floor(f / 8) % 2 ? 1 : 0.2}} />
+					</div>
+				</div>
+				<div style={{display: 'flex', background: C.painel2, borderTop: `2px solid ${C.borda}`}}>
+					{sug.map((s, k) => {
+						const ativo = k === 0 && f >= tD && f < tD + 12;
+						const aparece = interpolate(f - tB - 6 - k * 3, [0, 6], [0, 1], clamp);
+						return (
+							<div key={s} style={{flex: 1, textAlign: 'center', padding: '26px 0', fontSize: 34, fontWeight: k === 0 ? 800 : 500, color: k === 0 ? C.verde : C.suave, background: ativo ? `${C.verde}33` : 'transparent', borderRight: k < 2 ? `2px solid ${C.borda}` : 'none', opacity: aparece, boxShadow: k === 0 && f >= tD - 4 && f < tD + 12 ? `inset 0 0 0 4px ${C.ambar}` : 'none'}}>
+								{s}
+							</div>
+						);
+					})}
+				</div>
+				<div style={{height: 300, background: C.painel, display: 'grid', gridTemplateColumns: 'repeat(10, 1fr)', gap: 8, padding: 16}}>
+					{'qwertyuiopasdfghjklçzxcvbnm,.'.split('').map((l, k) => (
+						<div key={k} style={{borderRadius: 10, background: C.painel2, color: C.suave, fontSize: 24, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{l}</div>
+					))}
+				</div>
+			</div>
+			<div style={{display: 'flex', flexDirection: 'column', gap: 34, width: 760}}>
+				<TextoCinetico texto="Como a IA funciona?" inicio={q(i, 'como') - 4} tamanho={84} destaque={['ia']} style={{justifyContent: 'flex-start'}} />
+				<div style={{display: 'flex', alignItems: 'center', gap: 20, fontFamily: FONTE, fontSize: 64, fontWeight: 800, color: C.texto, opacity: interpolate(f - tD, [0, 8], [0, 1], clamp)}}>
+					<span style={{padding: '10px 26px', borderRadius: 18, background: C.painel2}}>bom</span>
+					<span style={{color: C.suave}}>→</span>
+					<span style={{padding: '10px 26px', borderRadius: 18, background: `${C.verde}22`, color: C.verde, border: `3px solid ${C.verde}`}}>dia</span>
+				</div>
+				<div>
+					<Pilula inicio={tA} cor={C.violeta} tamanho={38}>
+						🧠 aprendeu quais palavras andam juntas
+					</Pilula>
+				</div>
+			</div>
+		</AbsoluteFill>
+	);
+};
+
 export const CENAS: Record<string, Cena> = {
+	generica: Generica,
+	teclado: Teclado,
 	gancho: Gancho,
 	titulo: Titulo,
 	oque: OQue,
@@ -542,5 +725,6 @@ export const CENAS: Record<string, Cena> = {
 	fim: Fim,
 };
 export const ALERTA = new Set(['limites', 'limite1', 'limite2', 'limite3']);
+export const ehAlerta = (i: number) => ALERTA.has(TRECHOS[i].cena) || !!(TRECHOS[i] as any).dados?.alerta;
 void Y;
 void INICIO_FALA;

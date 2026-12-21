@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {TRECHOS, INICIO_FALA, TOTAL} from './tempo';
-import {CENAS, ALERTA} from './cenas';
+import {CENAS, ehAlerta} from './cenas';
 import {Fundo, Transicao} from './componentes';
 import {Legenda} from './Legenda';
 import {C, FONTE} from './tema';
@@ -29,7 +29,7 @@ export const Aula: React.FC = () => {
 	const trilha = interpolate(f, [0, 30, TOTAL - 60, TOTAL], [0, 0.11, 0.11, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	return (
 		<AbsoluteFill style={{background: C.fundo}}>
-			<Fundo tom={atual && ALERTA.has(atual.cena) ? 'alerta' : 'normal'} />
+			<Fundo tom={atual && ehAlerta(atual.i) ? 'alerta' : 'normal'} />
 			<Audio src={staticFile('trilha.mp3')} volume={trilha} />
 			{seqs.map((t) => {
 				const Cena = CENAS[t.cena];

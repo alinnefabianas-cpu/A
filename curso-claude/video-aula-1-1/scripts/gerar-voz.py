@@ -10,7 +10,7 @@ import edge_tts
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ARGS = [a for a in sys.argv[1:] if not a.startswith('--')]
 VOZ = ARGS[0] if len(ARGS) > 0 else 'pt-BR-AntonioNeural'
-RATE = ARGS[1] if len(ARGS) > 1 else '+6%'
+RATE = ARGS[1] if len(ARGS) > 1 else '+2%'
 PROXY = os.environ.get('HTTPS_PROXY') or None
 trechos = json.load(open(os.path.join(RAIZ, 'src', 'roteiro.json'), encoding='utf-8'))
 

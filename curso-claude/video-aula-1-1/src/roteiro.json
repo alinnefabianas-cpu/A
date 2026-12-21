@@ -1,21 +1,632 @@
 [
- {"cena":"gancho","texto":"Isso aqui levou dez segundos. Uma lista bagunçada virou um plano organizado, com prioridade e tudo. Sem fórmula, sem programação. Só pedindo do jeito certo."},
- {"cena":"titulo","texto":"Neste curso, eu vou te mostrar, do zero, como usar o Claude para escrever, resumir, estudar e organizar a sua vida. Mesmo que você nunca tenha usado inteligência artificial."},
- {"cena":"oque","texto":"Primeiro: o que é o Claude? O Claude é um assistente de inteligência artificial, criado pela Anthropic, uma empresa americana de IA."},
- {"cena":"conversa","texto":"Você conversa com ele escrevendo, como se fosse uma mensagem. E ele responde em segundos."},
- {"cena":"assistente","texto":"Pense nele como um assistente muito rápido, que leu muita coisa sobre quase todos os assuntos, e está disponível vinte e quatro horas por dia."},
- {"cena":"capacidades","texto":"Você pode pedir para ele escrever um e-mail, explicar um assunto difícil, resumir um PDF de cinquenta páginas, dar ideias, revisar um texto, ou montar um planejamento."},
- {"cena":"comparacao","texto":"E se você já usou o ChatGPT, a ideia é parecida. Muita gente prefere o Claude para escrever textos naturais, analisar documentos longos, e seguir instruções com cuidado."},
- {"cena":"pedirbem","texto":"Mas o que importa neste curso não é a comparação. É você aprender a pedir bem. E isso serve para qualquer IA."},
- {"cena":"ex1","texto":"Olha alguns exemplos do dia a dia. Uma mensagem para o chefe, que normalmente a gente fica dez minutos pensando em como escrever. Pronta, educada, e no tom certo."},
- {"cena":"ex2","texto":"Um assunto que todo mundo finge que entende, inflação, explicado de um jeito simples, com exemplo do supermercado."},
- {"cena":"ex3","texto":"E aquela pergunta de todo dia: o que eu faço para o jantar, com o que tem na geladeira?"},
- {"cena":"semtecnica","texto":"Percebe que nenhum desses pedidos exigiu conhecimento técnico? Você só precisa saber explicar o que quer. E é exatamente isso que você vai treinar aqui."},
- {"cena":"limites","texto":"Agora, a parte que quase nenhum curso conta: o Claude não é perfeito."},
- {"cena":"limite1","texto":"Às vezes ele erra informações, e erra com toda a confiança do mundo. Por isso, dados importantes, como números, datas, leis e saúde, você sempre confere em uma fonte confiável."},
- {"cena":"limite2","texto":"Ele também não substitui um profissional. Ele pode te ajudar a entender um exame, ou a preparar perguntas para o seu advogado. Mas a decisão é sua, e do profissional."},
- {"cena":"limite3","texto":"E ele não lê pensamento. Se você pede algo vago, recebe uma resposta genérica. Quanto mais contexto você dá, melhor fica a resposta. Guarde isso, porque é o segredo do curso inteiro."},
- {"cena":"modulos","texto":"O curso é dividido em cinco módulos curtos. Primeiro, você cria a conta e faz as primeiras conversas. Depois, aprende a fórmula de um bom pedido. Aí, a gente aplica no dia a dia: textos, documentos e estudos. Em seguida, os recursos que quase ninguém usa, como Projetos e Artefatos. E fechamos com o Claude economizando o seu tempo no trabalho."},
- {"cena":"tarefa","texto":"Cada aula tem uma tarefa prática. Não pule as tarefas: é fazendo que você aprende. A tarefa de hoje: anote três tarefas da sua semana que tomam tempo, e envolvem escrever, ler ou organizar."},
- {"cena":"fim","texto":"Na próxima aula, a gente cria a sua conta, e eu te mostro cada parte da tela. Te vejo lá!"}
+ {
+  "cena": "gancho",
+  "texto": "Isso aqui levou dez segundos. Uma lista bagunçada virou um plano organizado, com prioridade e tudo. Sem fórmula, sem programação. Só pedindo do jeito certo."
+ },
+ {
+  "cena": "titulo",
+  "texto": "Neste curso, eu vou te mostrar, do zero, como usar o Claude para escrever, resumir, estudar e organizar a sua vida. Mesmo que você nunca tenha usado inteligência artificial."
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Até o fim desta primeira aula, você vai entender o que é o Claude, como ele funciona por dentro, sem nenhuma complicação, o que ele faz bem, onde ele erra, e como aproveitar este curso ao máximo.",
+  "dados": {
+   "rotulo": "Nesta aula",
+   "titulo": "O que você vai aprender hoje",
+   "itens": [
+    [
+     "claude",
+     "🤖",
+     "O que é o Claude"
+    ],
+    [
+     "funciona",
+     "⚙️",
+     "Como ele funciona por dentro"
+    ],
+    [
+     "bem",
+     "💪",
+     "O que ele faz bem"
+    ],
+    [
+     "erra",
+     "⚠️",
+     "Onde ele erra"
+    ],
+    [
+     "aproveitar",
+     "🎯",
+     "Como aproveitar o curso"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "E por que aprender isso agora? Porque a inteligência artificial está entrando em tudo: no trabalho, nos estudos, nos negócios. Quem aprende a usar bem economiza horas toda semana. E a boa notícia: isso ainda está no começo. Você não está atrasado.",
+  "dados": {
+   "titulo": "Por que aprender agora?",
+   "itens": [
+    [
+     "trabalho",
+     "💼",
+     "No trabalho"
+    ],
+    [
+     "estudos",
+     "📚",
+     "Nos estudos"
+    ],
+    [
+     "negocios",
+     "🏪",
+     "Nos negócios"
+    ]
+   ],
+   "final": [
+    "atrasado",
+    "✅ Você não está atrasado"
+   ]
+  }
+ },
+ {
+  "cena": "oque",
+  "texto": "Primeiro: o que é o Claude? O Claude é um assistente de inteligência artificial, criado pela Anthropic, uma empresa americana de IA."
+ },
+ {
+  "cena": "conversa",
+  "texto": "Você conversa com ele escrevendo, como se fosse uma mensagem. E ele responde em segundos."
+ },
+ {
+  "cena": "teclado",
+  "texto": "Mas, afinal, como uma inteligência artificial dessas funciona? Pense no teclado do seu celular. Quando você digita bom, ele sugere dia. Ele aprendeu que essas palavras costumam aparecer juntas."
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "O Claude faz algo parecido, só que numa escala gigantesca. Ele foi treinado com uma quantidade enorme de textos: livros, artigos, sites e códigos. E, com isso, aprendeu os padrões da linguagem. Tão bem, que consegue escrever, explicar e raciocinar sobre quase qualquer assunto.",
+  "dados": {
+   "titulo": "O mesmo princípio, em escala gigante",
+   "itens": [
+    [
+     "livros",
+     "📚",
+     "Livros"
+    ],
+    [
+     "artigos",
+     "📰",
+     "Artigos"
+    ],
+    [
+     "sites",
+     "🌐",
+     "Sites"
+    ],
+    [
+     "codigos",
+     "💻",
+     "Códigos"
+    ]
+   ],
+   "final": [
+    "padroes",
+    "🧠 Aprendeu os padrões da linguagem"
+   ],
+   "linha": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Isso explica duas coisas importantes. Primeiro: ele não está copiando a resposta de algum site. Ele está construindo a resposta, palavra por palavra. Por isso, cada resposta é única. E, se você pedir de novo, ela sai um pouco diferente.",
+  "dados": {
+   "rotulo": "Consequência 1",
+   "titulo": "Ele constrói a resposta",
+   "itens": [
+    [
+     "copiando",
+     "🚫",
+     "Não copia de um site"
+    ],
+    [
+     "construindo",
+     "🧱",
+     "Monta palavra por palavra"
+    ],
+    [
+     "unica",
+     "✨",
+     "Cada resposta é única"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Segundo: como ele aprende com padrões, e não com uma lista de fatos conferidos, às vezes ele monta uma frase que parece certa, mas não é. Guarde isso, porque a gente volta nesse ponto daqui a pouco.",
+  "dados": {
+   "rotulo": "Consequência 2",
+   "frase": "Parece certo ≠ está certo",
+   "palavra": "parece",
+   "destaque": [
+    "certo"
+   ],
+   "pilula": [
+    "guarde",
+    "📌 A gente volta nisso daqui a pouco"
+   ],
+   "alerta": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Outra coisa importante: dentro de uma mesma conversa, o Claude lembra de tudo o que foi dito. Então você pode pedir ajustes, como: deixa mais curto, sem explicar tudo de novo. E quando você abre uma conversa nova, ela começa limpa. Existem recursos para ele lembrar de você entre conversas, e a gente vê isso no Módulo quatro.",
+  "dados": {
+   "titulo": "Ele lembra da conversa",
+   "itens": [
+    [
+     "lembra",
+     "💬",
+     "Mesma conversa: lembra de tudo"
+    ],
+    [
+     "ajustes",
+     "✏️",
+     "Peça ajustes sem repetir"
+    ],
+    [
+     "nova",
+     "🆕",
+     "Conversa nova: começa limpa"
+    ]
+   ],
+   "final": [
+    "recursos",
+    "🧩 Memória e Projetos: Módulo 4"
+   ]
+  }
+ },
+ {
+  "cena": "assistente",
+  "texto": "Pense nele como um assistente muito rápido, que leu muita coisa sobre quase todos os assuntos, e está disponível vinte e quatro horas por dia."
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "E onde você usa o Claude? Pelo navegador, em qualquer computador. Pelo aplicativo no celular, no iPhone ou no Android. E também pelo aplicativo para computador. É a mesma conta em todos, e as suas conversas aparecem em todos os lugares.",
+  "dados": {
+   "titulo": "Onde usar",
+   "itens": [
+    [
+     "navegador",
+     "🌐",
+     "Navegador",
+     "em qualquer computador"
+    ],
+    [
+     "celular",
+     "📱",
+     "Celular",
+     "iPhone e Android"
+    ],
+    [
+     "aplicativo",
+     "🖥️",
+     "App para computador",
+     "Windows e Mac"
+    ]
+   ],
+   "final": [
+    "mesma",
+    "🔄 Mesma conta, mesmas conversas"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Você também vai ouvir falar em modelos. O Claude tem versões diferentes: umas mais rápidas, outras mais caprichadas, para tarefas complexas. No começo, não se preocupe com isso. A versão padrão já é ótima para tudo o que a gente vai fazer.",
+  "dados": {
+   "rotulo": "Modelos",
+   "frase": "Versões diferentes do Claude",
+   "palavra": "versoes",
+   "destaque": [
+    "versões"
+   ],
+   "pilulas": [
+    [
+     "rapidas",
+     "⚡ Mais rápidas"
+    ],
+    [
+     "caprichadas",
+     "🎯 Mais caprichadas"
+    ],
+    [
+     "padrao",
+     "✅ Comece pela padrão"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "E quanto custa? Dá para começar de graça. O plano gratuito é suficiente para acompanhar este curso inteiro. Os planos pagos aumentam o limite de uso e liberam recursos extras. Na próxima aula, eu te mostro isso com calma.",
+  "dados": {
+   "titulo": "Quanto custa?",
+   "itens": [
+    [
+     "gratuito",
+     "🆓",
+     "Plano gratuito",
+     "dá para fazer o curso inteiro"
+    ],
+    [
+     "pagos",
+     "⭐",
+     "Planos pagos",
+     "mais uso e recursos extras"
+    ]
+   ],
+   "final": [
+    "proxima",
+    "👉 Detalhes na próxima aula"
+   ]
+  }
+ },
+ {
+  "cena": "capacidades",
+  "texto": "Você pode pedir para ele escrever um e-mail, explicar um assunto difícil, resumir um PDF de cinquenta páginas, dar ideias, revisar um texto, ou montar um planejamento."
+ },
+ {
+  "cena": "comparacao",
+  "texto": "E se você já usou o ChatGPT, a ideia é parecida. Muita gente prefere o Claude para escrever textos naturais, analisar documentos longos, e seguir instruções com cuidado."
+ },
+ {
+  "cena": "pedirbem",
+  "texto": "Mas o que importa neste curso não é a comparação. É você aprender a pedir bem. E isso serve para qualquer IA."
+ },
+ {
+  "cena": "ex1",
+  "texto": "Olha alguns exemplos do dia a dia. Uma mensagem para o chefe, que normalmente a gente fica dez minutos pensando em como escrever. Pronta, educada, e no tom certo."
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "E olha a memória da conversa funcionando. Eu peço só: deixa mais curta, com duas frases. E ele já sabe de qual mensagem eu estou falando. Não precisei repetir nada.",
+  "dados": {
+   "pedido": "Deixa mais curta, com 2 frases.",
+   "resposta": "Oi, Ricardo! Posso sair às 15h nesta sexta por causa de uma consulta médica?\n\nDeixo tudo adiantado e fico disponível no celular. Obrigado!",
+   "conversas": [
+    "Mensagem para o chefe",
+    "Plano de estudos de inglês",
+    "Ideias de presente"
+   ],
+   "pilulas": [
+    [
+     "memoria",
+     "🧠 Ele lembra da conversa"
+    ],
+    [
+     "repetir",
+     "✅ Sem repetir nada"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "ex2",
+  "texto": "Um assunto que todo mundo finge que entende, inflação, explicado de um jeito simples, com exemplo do supermercado."
+ },
+ {
+  "cena": "ex3",
+  "texto": "E aquela pergunta de todo dia: o que eu faço para o jantar, com o que tem na geladeira?"
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "Outro exemplo: aquele comunicado enorme do condomínio. Eu colo o texto e peço um resumo em três tópicos. Pronto. Em vez de ler tudo, eu sei em dez segundos o que muda para mim.",
+  "dados": {
+   "pedido": "Resuma em 3 tópicos o que eu preciso saber deste comunicado do condomínio: [texto de 2 páginas colado aqui]",
+   "resposta": "## O que muda para você\n1. **Obra na garagem** de 6 a 17/01: use as vagas do subsolo 2.\n2. **Taxa extra de R$ 85** em fevereiro, para a reforma do telhado.\n3. **Assembleia** dia 28/01, às 19h, no salão de festas.",
+   "conversas": [
+    "Resumo do condomínio",
+    "Jantar rápido",
+    "Inflação explicada"
+   ],
+   "pilulas": [
+    [
+     "resumo",
+     "📄 2 páginas → 3 tópicos"
+    ],
+    [
+     "segundos",
+     "⏱️ 10 segundos"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "Precisa de ideias? Eu peço cinco ideias de presente para a minha mãe, de até cento e cinquenta reais, contando que ela gosta de plantas e de cozinhar. Repara que, quanto mais detalhe eu dou, mais certeira fica a sugestão.",
+  "dados": {
+   "pedido": "Me dê 5 ideias de presente para minha mãe, até R$ 150. Ela gosta de plantas e de cozinhar.",
+   "resposta": "1. **Kit de temperos frescos** para cultivar na janela\n2. **Vaso autoirrigável** com uma orquídea\n3. **Livro de receitas** com ervas da horta\n4. **Avental e luvas de jardinagem** personalizados\n5. **Oficina de culinária** de um dia para vocês duas",
+   "conversas": [
+    "Presente para a mãe",
+    "Resumo do condomínio",
+    "Jantar rápido"
+   ],
+   "pilulas": [
+    [
+     "cento",
+     "💰 Até R$ 150"
+    ],
+    [
+     "plantas",
+     "🌿 Plantas"
+    ],
+    [
+     "cozinhar",
+     "🍳 Cozinhar"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "E um planejamento: eu peço um plano de quatro semanas para aprender o básico de Excel, estudando trinta minutos por dia. Em segundos, eu tenho um roteiro semana a semana, que eu posso ajustar como eu quiser.",
+  "dados": {
+   "pedido": "Monte um plano de 4 semanas para eu aprender o básico de Excel, estudando 30 minutos por dia.",
+   "resposta": "## Semana 1 · Primeiros passos\nCélulas, linhas, colunas e formatação básica.\n## Semana 2 · Fórmulas essenciais\nSOMA, MÉDIA, MÍNIMO e MÁXIMO.\n## Semana 3 · Organizar dados\nFiltros, classificação e tabelas.\n## Semana 4 · Projeto final\nMonte a planilha do seu orçamento do mês.",
+   "conversas": [
+    "Plano de Excel",
+    "Presente para a mãe",
+    "Resumo do condomínio"
+   ],
+   "pilulas": [
+    [
+     "quatro",
+     "📅 4 semanas"
+    ],
+    [
+     "trinta",
+     "⏱️ 30 min por dia"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "semtecnica",
+  "texto": "Percebe que nenhum desses pedidos exigiu conhecimento técnico? Você só precisa saber explicar o que quer. E é exatamente isso que você vai treinar aqui."
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Agora, deixa eu derrubar quatro mitos que travam muita gente quando começa a usar inteligência artificial.",
+  "dados": {
+   "frase": "4 mitos sobre IA",
+   "palavra": "derrubar",
+   "destaque": [
+    "mitos"
+   ],
+   "carimbo": [
+    "mitos",
+    "Derrubados"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "mito",
+  "texto": "Mito número um: preciso saber programar. Não precisa. Tudo o que você viu até aqui foi escrito em português, do jeito que a gente fala.",
+  "dados": {
+   "n": 1,
+   "mito": "Preciso saber programar",
+   "risca": "precisa",
+   "verdade": "Tudo em português, do jeito que você fala",
+   "quando": "portugues"
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "mito",
+  "texto": "Mito número dois: IA é coisa de jovem, ou de quem entende de tecnologia. Se você sabe mandar mensagem no WhatsApp, você sabe usar o Claude.",
+  "dados": {
+   "n": 2,
+   "mito": "IA é coisa de jovem",
+   "risca": "se",
+   "verdade": "Sabe mandar mensagem? Sabe usar o Claude",
+   "quando": "sabe"
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "mito",
+  "texto": "Mito número três: a IA vai fazer tudo sozinha. Ela é uma ferramenta poderosa, mas quem dá a direção é você. Quanto melhor você explica, melhor o resultado.",
+  "dados": {
+   "n": 3,
+   "mito": "A IA faz tudo sozinha",
+   "risca": "ferramenta",
+   "verdade": "Quem dá a direção é você",
+   "quando": "direcao"
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "mito",
+  "texto": "Mito número quatro: usar IA é trapaça. Usar o Claude para ganhar tempo é como usar uma calculadora, ou um corretor ortográfico. O importante é revisar, e assumir a responsabilidade pelo que você entrega.",
+  "dados": {
+   "n": 4,
+   "mito": "Usar IA é trapaça",
+   "risca": "calculadora",
+   "verdade": "Revise e assuma o que você entrega",
+   "quando": "revisar"
+  }
+ },
+ {
+  "cena": "limites",
+  "texto": "Agora, a parte que quase nenhum curso conta: o Claude não é perfeito."
+ },
+ {
+  "cena": "limite1",
+  "texto": "Às vezes ele erra informações, e erra com toda a confiança do mundo. Por isso, dados importantes, como números, datas, leis e saúde, você sempre confere em uma fonte confiável."
+ },
+ {
+  "cena": "limite2",
+  "texto": "Ele também não substitui um profissional. Ele pode te ajudar a entender um exame, ou a preparar perguntas para o seu advogado. Mas a decisão é sua, e do profissional."
+ },
+ {
+  "cena": "limite3",
+  "texto": "E ele não lê pensamento. Se você pede algo vago, recebe uma resposta genérica. Quanto mais contexto você dá, melhor fica a resposta. Guarde isso, porque é o segredo do curso inteiro."
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "E um último cuidado, que é sobre você: privacidade. Não cole na conversa senhas, números de cartão, dados pessoais de outras pessoas, ou informações sigilosas da sua empresa. Na dúvida, troque nomes e números por exemplos antes de enviar.",
+  "dados": {
+   "rotulo": "Cuidado 4",
+   "titulo": "Proteja a sua privacidade",
+   "itens": [
+    [
+     "senhas",
+     "🔑",
+     "Senhas"
+    ],
+    [
+     "cartao",
+     "💳",
+     "Números de cartão"
+    ],
+    [
+     "dados",
+     "👤",
+     "Dados de outras pessoas"
+    ],
+    [
+     "sigilosas",
+     "🏢",
+     "Segredos da empresa"
+    ]
+   ],
+   "final": [
+    "troque",
+    "✅ Na dúvida, troque por exemplos"
+   ],
+   "proibido": true,
+   "alerta": true
+  }
+ },
+ {
+  "cena": "modulos",
+  "texto": "O curso é dividido em cinco módulos curtos. Primeiro, você cria a conta e faz as primeiras conversas. Depois, aprende a fórmula de um bom pedido. Aí, a gente aplica no dia a dia: textos, documentos e estudos. Em seguida, os recursos que quase ninguém usa, como Projetos e Artefatos. E fechamos com o Claude economizando o seu tempo no trabalho."
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "Para aproveitar o curso de verdade, siga um método simples, em três passos. Assista à aula inteira. Depois, abra o Claude e repita os exemplos. E, por fim, faça a tarefa usando a sua própria vida. É na tarefa que o aprendizado acontece.",
+  "dados": {
+   "titulo": "Método em 3 passos",
+   "itens": [
+    [
+     "assista",
+     "▶️",
+     "1. Assista",
+     "a aula inteira"
+    ],
+    [
+     "repita",
+     "🔁",
+     "2. Repita",
+     "os exemplos no Claude"
+    ],
+    [
+     "tarefa",
+     "🎯",
+     "3. Aplique",
+     "na sua própria vida"
+    ]
+   ],
+   "final": [
+    "aprendizado",
+    "💡 É na tarefa que o aprendizado acontece"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Vamos recapitular. O Claude é um assistente de inteligência artificial que aprendeu os padrões da linguagem. Ele escreve, resume, explica e organiza. Ele pode errar, então você confere o que é importante. E a chave de tudo é pedir bem, com contexto.",
+  "dados": {
+   "rotulo": "Recapitulando",
+   "titulo": "O que você aprendeu",
+   "itens": [
+    [
+     "padroes",
+     "🧠",
+     "Aprendeu padrões da linguagem"
+    ],
+    [
+     "escreve",
+     "✍️",
+     "Escreve, resume, explica, organiza"
+    ],
+    [
+     "errar",
+     "⚠️",
+     "Pode errar: confira o importante"
+    ],
+    [
+     "contexto",
+     "🔑",
+     "A chave: pedir bem, com contexto"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Uma dica de ouro antes da tarefa: trate o Claude como um colega novo de trabalho. Muito inteligente, mas que acabou de chegar, e não conhece nada da sua vida. Explique o que você explicaria para essa pessoa, e os resultados vão te surpreender.",
+  "dados": {
+   "rotulo": "Dica de ouro",
+   "frase": "Trate o Claude como um colega novo",
+   "palavra": "trate",
+   "destaque": [
+    "colega",
+    "novo"
+   ],
+   "pilulas": [
+    [
+     "inteligente",
+     "🧠 Muito inteligente"
+    ],
+    [
+     "conhece",
+     "🤷 Não conhece sua vida"
+    ],
+    [
+     "explique",
+     "💬 Explique tudo"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "tarefa",
+  "texto": "Cada aula tem uma tarefa prática. Não pule as tarefas: é fazendo que você aprende. A tarefa de hoje: anote três tarefas da sua semana que tomam tempo, e envolvem escrever, ler ou organizar."
+ },
+ {
+  "cena": "fim",
+  "texto": "Na próxima aula, a gente cria a sua conta, e eu te mostro cada parte da tela. Te vejo lá!"
+ }
 ]

@@ -25,6 +25,10 @@ const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u
 
 /** Frame (relativo à cena) em que a palavra começa a ser falada. */
 export const quando = (i: number, palavra: string, ocorrencia = 0): number => {
+	if (palavra.includes('#')) {
+		const [w, n] = palavra.split('#');
+		return quando(i, w, Number(n));
+	}
 	const alvo = norm(palavra);
 	let n = 0;
 	for (const p of TRECHOS[i].palavras) {
