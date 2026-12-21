@@ -1,0 +1,2 @@
+{"name":"tiktok-quiz","private":true,"type":"module","scripts":{"make":"./make.sh"},
+ "dependencies":{"@fontsource/luckiest-guy":"^5.0.0","flag-icons":"^7.0.0","kokoro-js":"^1.2.0"}}

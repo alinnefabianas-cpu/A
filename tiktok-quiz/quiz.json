@@ -1,0 +1,21 @@
+{
+  "voice": "am_puck",
+  "hook": {"top": "BET YOU CAN'T GET", "big": "10/10", "say": "Bet you can't get ten out of ten. Keep score!"},
+  "rounds": [
+    {"title": "GUESS THE FLAG", "say": "Round one. Guess the flag.", "bg": ["#1557ff", "#0a3fd0"], "items": [
+      {"flag": "ca", "answer": "CANADA", "say": "Canada!", "level": "EASY"},
+      {"flag": "za", "answer": "SOUTH AFRICA", "say": "South Africa!", "level": "MEDIUM"},
+      {"flag": "lk", "answer": "SRI LANKA", "say": "Sri Lanka!", "level": "HARD"}]},
+    {"title": "GUESS THE MOVIE", "say": "Round two. Guess the movie.", "bg": ["#e5203f", "#b90f2f"], "items": [
+      {"emoji": ["🦁", "👑"], "answer": "THE LION KING", "say": "The Lion King!", "level": "EASY"},
+      {"emoji": ["🐀", "👨‍🍳", "🍲"], "answer": "RATATOUILLE", "say": "Ratatouille!", "level": "MEDIUM"},
+      {"emoji": ["🤫", "🐑", "🐑"], "answer": "THE SILENCE OF THE LAMBS", "say": "The Silence of the Lambs!", "level": "HARD"}]},
+    {"title": "GUESS THE WORD", "say": "Round three. Guess the word.", "bg": ["#0a9a5b", "#057a46"], "items": [
+      {"emoji": ["⭐", "🐟"], "answer": "STARFISH", "say": "Starfish!", "level": "EASY"},
+      {"emoji": ["🧈", "🪰"], "answer": "BUTTERFLY", "say": "Butterfly!", "level": "MEDIUM"},
+      {"emoji": ["🍯", "🌙"], "answer": "HONEYMOON", "say": "Honeymoon!", "level": "HARD"}]}
+  ],
+  "final": {"title": "FINAL BOSS", "sub": "WHICH MOVIE?", "emoji": ["🛌", "💭", "🌀", "🏙️"], "bg": ["#7a22e0", "#5a10b4"],
+    "say": "Number ten. The final boss. Which movie is this?",
+    "cta": ["NO ANSWER HERE", "COMMENT IT + YOUR SCORE"], "sayCta": "I'm not telling you. Comment your answer, and your score!"}
+}
