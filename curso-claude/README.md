@@ -22,7 +22,7 @@ Curso em vídeo para iniciantes sobre como usar o Claude no dia a dia. Feito par
 | Aula | Status |
 |------|--------|
 | 1.1 O que é o Claude | ✅ vídeo pronto (versão longa, ~10 min) |
-| 1.2 Conta e tela | ⚠️ rascunho curto (6 min): expandir para 10–15 min |
+| 1.2 Conta e tela | ✅ vídeo pronto (~9:40) |
 | 1.3 Primeira conversa | ⚠️ rascunho curto (6 min): expandir para 10–15 min |
 | 2.1 – 5.3 | ⏳ a escrever |
 

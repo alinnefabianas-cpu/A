@@ -1,0 +1,899 @@
+[
+ {
+  "cena": "generica",
+  "tipo": "abertura",
+  "texto": "Em menos de dois minutos, você vai estar com a sua conta pronta. E, nos minutos seguintes, eu vou te mostrar cada parte da tela, para você nunca mais ficar perdido.",
+  "dados": {
+   "rotulo": "Aula 2 · Módulo 1",
+   "titulo": "Sua conta e a sua tela",
+   "palavra": "conta",
+   "sub": [
+    "perdido",
+    "🧭 Nunca mais fique perdido"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Nesta aula, você vai criar a sua conta, conhecer cada botão da tela, aprender a organizar as suas conversas, ajustar as configurações, e levar o Claude para o celular.",
+  "dados": {
+   "rotulo": "Nesta aula",
+   "titulo": "O que você vai fazer hoje",
+   "itens": [
+    [
+     "criar",
+     "👤",
+     "Criar a sua conta"
+    ],
+    [
+     "botao",
+     "🖱️",
+     "Conhecer cada botão"
+    ],
+    [
+     "organizar",
+     "🗂️",
+     "Organizar as conversas"
+    ],
+    [
+     "configuracoes",
+     "⚙️",
+     "Ajustar as configurações"
+    ],
+    [
+     "celular",
+     "📱",
+     "Levar para o celular"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Antes de tudo, um cuidado importante. O endereço oficial é claude ponto ai. Desconfie de anúncios, de aplicativos com nome parecido, e de sites que prometem Claude grátis e ilimitado. Na loja de aplicativos, confira se o desenvolvedor é a Anthropic.",
+  "dados": {
+   "rotulo": "Cuidado",
+   "titulo": "Use só o endereço oficial: claude.ai",
+   "itens": [
+    [
+     "anuncios",
+     "📢",
+     "Anúncios suspeitos"
+    ],
+    [
+     "parecido",
+     "📲",
+     "Apps com nome parecido"
+    ],
+    [
+     "ilimitado",
+     "🎁",
+     "Promessa de grátis e ilimitado"
+    ]
+   ],
+   "final": [
+    "desenvolvedor",
+    "✅ Na loja: desenvolvedor Anthropic"
+   ],
+   "proibido": true,
+   "alerta": true
+  }
+ },
+ {
+  "cena": "navegador",
+  "texto": "Então, abra o navegador do computador, e digite na barra de endereço: claude ponto ai. Aperte Enter, e você chega na página inicial."
+ },
+ {
+  "cena": "login",
+  "texto": "Você vai ver as opções para entrar. Pode ser com a sua conta do Google, que é o jeito mais rápido: dois cliques, e pronto. Ou com o seu e-mail, se preferir."
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "Qual escolher? Se você já usa o Gmail no dia a dia, vá de Google: é mais rápido, e você não precisa criar mais uma senha. Se prefere separar as coisas, use outro e-mail. Os dois funcionam do mesmo jeito.",
+  "dados": {
+   "titulo": "Google ou e-mail?",
+   "itens": [
+    [
+     "gmail",
+     "⚡",
+     "Google",
+     "mais rápido, sem nova senha"
+    ],
+    [
+     "separar",
+     "✉️",
+     "Outro e-mail",
+     "para separar as coisas"
+    ]
+   ],
+   "final": [
+    "mesmo",
+    "🟰 Funcionam do mesmo jeito"
+   ]
+  }
+ },
+ {
+  "cena": "codigo",
+  "texto": "Se escolher o e-mail, você recebe uma mensagem com um link ou um código de confirmação. Abra a sua caixa de entrada. E, se não aparecer em um minuto, confira a pasta de spam."
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "E um cuidado com a sua conta: nunca compartilhe esse código de confirmação com ninguém. Nenhum suporte de verdade vai te pedir esse código por mensagem, ou por telefone.",
+  "dados": {
+   "rotulo": "Segurança",
+   "titulo": "O código é só seu",
+   "itens": [
+    [
+     "compartilhe",
+     "🔐",
+     "Nunca compartilhe o código"
+    ],
+    [
+     "mensagem",
+     "💬",
+     "Ninguém pede por mensagem"
+    ],
+    [
+     "telefone",
+     "📞",
+     "Nem por telefone"
+    ]
+   ],
+   "proibido": true,
+   "alerta": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Depois, ele pede algumas informações básicas: o seu nome, ou como quer ser chamado. Pede para você confirmar que tem a idade mínima, e aceitar os termos de uso. Em alguns casos, pode pedir também a confirmação pelo número do celular. Preencha, e pronto: você está dentro.",
+  "dados": {
+   "titulo": "Últimos passos do cadastro",
+   "itens": [
+    [
+     "nome",
+     "✍️",
+     "Seu nome"
+    ],
+    [
+     "idade",
+     "🎂",
+     "Confirmar a idade mínima"
+    ],
+    [
+     "termos",
+     "📜",
+     "Aceitar os termos de uso"
+    ],
+    [
+     "numero",
+     "📱",
+     "Às vezes: confirmar o celular"
+    ]
+   ],
+   "final": [
+    "dentro",
+    "🎉 Pronto: você está dentro!"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "Essa é a tela principal. Ela pode mudar um pouco com o tempo, então use o que eu mostro aqui como um mapa, e confira sempre na sua tela. Vamos por partes.",
+  "dados": {
+   "pilulas": [
+    [
+     "mapa",
+     "🗺️ Use como mapa"
+    ],
+    [
+     "confira",
+     "👀 Confira na sua tela"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "Na primeira vez, a tela pode mostrar sugestões de pedidos, ou algumas dicas rápidas. Pode explorar à vontade: nada do que você clicar ali vai quebrar nada. E você sempre pode começar uma conversa nova.",
+  "dados": {
+   "pilulas": [
+    [
+     "sugestoes",
+     "💡 Sugestões e dicas"
+    ],
+    [
+     "explorar",
+     "🧭 Explore à vontade"
+    ],
+    [
+     "quebrar",
+     "👍 Nada quebra"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "No centro, fica a caixa de mensagem. É aqui que você escreve o seu pedido. Para enviar, aperte Enter, ou clique no botão de enviar, com a setinha.",
+  "dados": {
+   "alvo": "caixa",
+   "quando": "centro",
+   "pilulas": [
+    [
+     "enter",
+     "⏎ Enter = enviar"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "teclas",
+  "texto": "E aqui vai a primeira dica, que quase ninguém conhece. Para pular uma linha sem enviar a mensagem, use Shift mais Enter. Isso é muito útil para pedidos maiores, organizados em várias linhas."
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "Olha só: com Shift mais Enter, eu escrevo o pedido em várias linhas, com tudo organizado, e só envio quando estiver pronto. Fica mais fácil de escrever, e de ler.",
+  "dados": {
+   "pedido": "Quero um cardápio para a semana.\nSomos 2 adultos e 1 criança.\nSem carne de porco.\nOrçamento: R$ 300.",
+   "resposta": "## Cardápio da semana · até R$ 300\n- **Segunda:** frango assado com legumes\n- **Terça:** macarrão à bolonhesa\n- **Quarta:** omelete com salada e arroz\n- **Quinta:** peixe com purê de batata\n- **Sexta:** pizza caseira em família\n\nQuer que eu monte a lista de compras?",
+   "conversas": [
+    "Cardápio da semana",
+    "Minha primeira conversa"
+   ],
+   "pilulas": [
+    [
+     "linhas",
+     "↩️ Um pedido, várias linhas"
+    ],
+    [
+     "pronto",
+     "✅ Envia só no final"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "Ao lado da caixa, tem o botão para adicionar arquivos. Por ele, você manda PDFs, imagens, prints, planilhas e documentos para o Claude ler. Tem uma aula inteira sobre isso no Módulo três.",
+  "dados": {
+   "alvo": "anexo",
+   "quando": "lado",
+   "pilulas": [
+    [
+     "pdfs",
+     "📄 PDFs"
+    ],
+    [
+     "imagens",
+     "🖼️ Imagens e prints"
+    ],
+    [
+     "planilhas",
+     "📊 Planilhas"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Uma dica extra: em vez de clicar no botão, você também pode arrastar um arquivo do computador, e soltar em cima da caixa de mensagem. E, se você copiar um print, dá para colar direto, com Control V.",
+  "dados": {
+   "rotulo": "Dica extra",
+   "titulo": "Atalhos para mandar arquivos",
+   "itens": [
+    [
+     "arrastar",
+     "🖱️",
+     "Arraste e solte na caixa"
+    ],
+    [
+     "print",
+     "🖼️",
+     "Copiou um print?"
+    ],
+    [
+     "control",
+     "⌨️",
+     "Cole com Ctrl + V"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "Perto da caixa, também aparece qual versão do Claude você está usando. Como eu falei na aula passada, existem versões mais rápidas, e outras mais caprichadas. Para começar, deixe no padrão.",
+  "dados": {
+   "alvo": "modelo",
+   "quando": "versao",
+   "pilulas": [
+    [
+     "rapidas",
+     "⚡ Mais rápidas"
+    ],
+    [
+     "caprichadas",
+     "🎯 Mais caprichadas"
+    ],
+    [
+     "padrao",
+     "✅ Comece pela padrão"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "Na lateral, ficam as suas conversas. Cada assunto vira uma conversa separada, com um título automático. Você pode voltar em qualquer uma delas depois, e continuar exatamente de onde parou.",
+  "dados": {
+   "alvo": "lateral",
+   "quando": "lateral",
+   "pilulas": [
+    [
+     "titulo",
+     "🏷️ Título automático"
+    ],
+    [
+     "parou",
+     "↪️ Continue de onde parou"
+    ]
+   ],
+   "direita": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "Olha: eu abro aquela conversa do cardápio da semana, e peço: agora, monte a lista de compras. Ele continua exatamente de onde parou, sem eu precisar explicar nada de novo.",
+  "dados": {
+   "pedido": "Agora monte a lista de compras desse cardápio.",
+   "resposta": "## Lista de compras\n- **Carnes:** 1 frango inteiro, 500 g de carne moída, 2 filés de peixe\n- **Hortifrúti:** batata, cenoura, abobrinha, alface, tomate, cebola\n- **Mercearia:** macarrão, arroz, molho de tomate, farinha, fermento\n- **Frios e ovos:** 12 ovos, queijo muçarela\n\nQuer que eu separe por corredor do mercado?",
+   "conversas": [
+    "Cardápio da semana",
+    "Minha primeira conversa"
+   ],
+   "pilulas": [
+    [
+     "parou",
+     "↪️ Continuou de onde parou"
+    ],
+    [
+     "explicar",
+     "✅ Sem explicar de novo"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tour",
+  "texto": "E aqui está o botão de nova conversa. A regra de ouro: mudou de assunto, comece uma conversa nova.",
+  "dados": {
+   "alvo": "nova",
+   "quando": "aqui",
+   "pilulas": [
+    [
+     "regra",
+     "⭐ Regra de ouro"
+    ],
+    [
+     "mudou",
+     "🆕 Mudou de assunto? Conversa nova"
+    ]
+   ],
+   "direita": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Mais três botões que ajudam muito. Passando o mouse sobre a sua mensagem, aparece a opção de editar: dá para corrigir o pedido, e mandar de novo. E, na resposta, tem a opção de copiar o texto, e a de pedir para ele tentar outra vez.",
+  "dados": {
+   "titulo": "3 botões que ajudam muito",
+   "itens": [
+    [
+     "editar",
+     "✏️",
+     "Editar o seu pedido"
+    ],
+    [
+     "copiar",
+     "📋",
+     "Copiar a resposta"
+    ],
+    [
+     "tentar",
+     "🔄",
+     "Tentar outra vez"
+    ]
+   ],
+   "final": [
+    "mouse",
+    "🖱️ Aparecem ao passar o mouse"
+   ],
+   "linha": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Por quê? Porque, numa conversa muito longa, misturando vários assuntos, o Claude precisa levar em conta tudo o que já foi dito. Conversas curtas e focadas dão respostas melhores, e mais rápidas.",
+  "dados": {
+   "titulo": "Por que separar as conversas?",
+   "itens": [
+    [
+     "longa",
+     "🧶",
+     "Conversa longa = tudo misturado"
+    ],
+    [
+     "conta",
+     "🧠",
+     "Ele considera tudo o que foi dito"
+    ],
+    [
+     "focadas",
+     "🎯",
+     "Focada = respostas melhores"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Com o tempo, você vai ter muitas conversas. Para se organizar: use a busca, para encontrar uma conversa antiga. Renomeie as importantes, com um nome fácil. Marque as favoritas com uma estrela. E apague as que não precisa mais.",
+  "dados": {
+   "titulo": "Organize as suas conversas",
+   "itens": [
+    [
+     "busca",
+     "🔍",
+     "Busque as antigas"
+    ],
+    [
+     "renomeie",
+     "✏️",
+     "Renomeie as importantes"
+    ],
+    [
+     "estrela",
+     "⭐",
+     "Favorite com estrela"
+    ],
+    [
+     "apague",
+     "🗑️",
+     "Apague o que não usa"
+    ]
+   ],
+   "linha": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "Agora, clicando no seu nome, ou na sua foto, você abre o menu da conta. Ali ficam as configurações: os seus dados, a aparência, com modo claro ou escuro, e o idioma.",
+  "dados": {
+   "titulo": "Menu da conta",
+   "itens": [
+    [
+     "dados",
+     "👤",
+     "Seus dados",
+     "nome e e-mail"
+    ],
+    [
+     "aparencia",
+     "🌓",
+     "Aparência",
+     "modo claro ou escuro"
+    ],
+    [
+     "idioma",
+     "🌎",
+     "Idioma",
+     "da interface"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Nas configurações, procure também um espaço para contar ao Claude quem você é, e como prefere as respostas. Por exemplo: sou professora, e gosto de respostas curtas e diretas. Se existir na sua conta, preencha. Isso melhora todas as respostas.",
+  "dados": {
+   "rotulo": "Dica",
+   "frase": "Conte quem você é",
+   "palavra": "contar",
+   "destaque": [
+    "você"
+   ],
+   "pilulas": [
+    [
+     "professora",
+     "👩‍🏫 Sou professora"
+    ],
+    [
+     "curtas",
+     "✂️ Respostas curtas e diretas"
+    ],
+    [
+     "melhora",
+     "📈 Melhora tudo"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "E dê uma olhada nas opções de privacidade. Ali, você vê e decide como os seus dados e as suas conversas podem ser usados. Leia com calma, e escolha o que te deixa confortável.",
+  "dados": {
+   "rotulo": "Privacidade",
+   "titulo": "Você decide sobre os seus dados",
+   "itens": [
+    [
+     "privacidade",
+     "🔒",
+     "Abra as opções de privacidade"
+    ],
+    [
+     "decide",
+     "✅",
+     "Veja e decida o uso dos dados"
+    ],
+    [
+     "calma",
+     "☕",
+     "Leia com calma"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "Pergunta que todo mundo faz: preciso pagar? Não. O plano gratuito é suficiente para acompanhar este curso inteiro. A diferença dos planos pagos está, principalmente, no limite de uso, e em alguns recursos extras.",
+  "dados": {
+   "titulo": "Preciso pagar?",
+   "itens": [
+    [
+     "gratuito",
+     "🆓",
+     "Plano gratuito",
+     "dá para fazer o curso inteiro"
+    ],
+    [
+     "pagos",
+     "⭐",
+     "Planos pagos",
+     "mais uso e recursos extras"
+    ]
+   ],
+   "final": [
+    "limite",
+    "📊 A grande diferença: o limite de uso"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Quem usa muito, todo dia, pode bater no limite do plano gratuito, e aí precisa esperar algumas horas para continuar. Minha sugestão: comece no gratuito. Se estiver esbarrando no limite com frequência, aí vale olhar os planos. E os preços mudam, então confira sempre na página oficial.",
+  "dados": {
+   "rotulo": "Minha sugestão",
+   "frase": "Comece no gratuito",
+   "palavra": "comece",
+   "destaque": [
+    "gratuito"
+   ],
+   "pilulas": [
+    [
+     "esperar",
+     "⏳ No limite: espere algumas horas"
+    ],
+    [
+     "frequencia",
+     "🔁 Sempre no limite? Veja os planos"
+    ],
+    [
+     "oficial",
+     "💲 Preços: página oficial"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "E o que acontece quando o limite acaba? Aparece um aviso, dizendo a partir de que horas você pode voltar a usar. As suas conversas continuam salvas: nada se perde. É só esperar, ou continuar outra tarefa enquanto isso.",
+  "dados": {
+   "titulo": "Quando o limite acaba",
+   "itens": [
+    [
+     "aviso",
+     "🔔",
+     "Aparece um aviso"
+    ],
+    [
+     "horas",
+     "🕐",
+     "Mostra quando volta"
+    ],
+    [
+     "salvas",
+     "💾",
+     "Conversas continuam salvas"
+    ]
+   ],
+   "final": [
+    "esperar",
+    "☕ É só esperar"
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "cartoes",
+  "texto": "Agora, leve o Claude no bolso. Baixe o aplicativo na loja do seu celular: na App Store, no iPhone, ou na Google Play, no Android. Entre com a mesma conta, e todas as suas conversas aparecem lá.",
+  "dados": {
+   "titulo": "Claude no celular",
+   "itens": [
+    [
+     "store",
+     "🍎",
+     "App Store",
+     "iPhone"
+    ],
+    [
+     "play",
+     "🤖",
+     "Google Play",
+     "Android"
+    ],
+    [
+     "mesma",
+     "🔄",
+     "Mesma conta",
+     "mesmas conversas"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "No celular, dá para tirar foto de um documento e pedir um resumo, falar em vez de digitar, e continuar no ônibus uma conversa que você começou no computador.",
+  "dados": {
+   "titulo": "O que muda no celular",
+   "itens": [
+    [
+     "foto",
+     "📸",
+     "Foto de documento → resumo"
+    ],
+    [
+     "falar",
+     "🎙️",
+     "Falar em vez de digitar"
+    ],
+    [
+     "onibus",
+     "🚌",
+     "Continuar a conversa em qualquer lugar"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "E se você usa muito no computador, existe também o aplicativo para Windows e para Mac. Ele funciona igual ao site, mas fica sempre à mão, sem precisar abrir o navegador.",
+  "dados": {
+   "rotulo": "Computador",
+   "frase": "App para Windows e Mac",
+   "palavra": "aplicativo",
+   "destaque": [
+    "windows",
+    "mac"
+   ],
+   "pilulas": [
+    [
+     "igual",
+     "🟰 Igual ao site"
+    ],
+    [
+     "mao",
+     "👌 Sempre à mão"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "chat",
+  "texto": "Vamos testar? Escreva: Olá! Me explique em três frases o que você pode fazer por mim. Aperte Enter, e veja a resposta.",
+  "dados": {
+   "pedido": "Olá! Me explique em 3 frases o que você pode fazer por mim.",
+   "resposta": "Olá! Posso te ajudar a escrever e revisar textos, de e-mails a trabalhos inteiros.\n\nTambém explico assuntos difíceis, resumo documentos e organizo ideias, planos e listas.\n\nÉ só me contar o que você precisa, do seu jeito, que a gente resolve junto!",
+   "conversas": [
+    "Minha primeira conversa"
+   ],
+   "pilulas": [
+    [
+     "testar",
+     "🧪 Seu primeiro teste"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Antes de fechar, três erros comuns de quem está começando. Usar uma conversa só para tudo. Achar que precisa escrever de um jeito formal, como se falasse com um robô. E desistir na primeira resposta ruim, em vez de pedir um ajuste.",
+  "dados": {
+   "rotulo": "Evite",
+   "titulo": "3 erros de iniciante",
+   "itens": [
+    [
+     "tudo",
+     "🧶",
+     "Uma conversa só para tudo"
+    ],
+    [
+     "formal",
+     "🤖",
+     "Escrever formal, como robô"
+    ],
+    [
+     "desistir",
+     "🏳️",
+     "Desistir na primeira resposta"
+    ]
+   ],
+   "final": [
+    "ajuste",
+    "✅ Peça um ajuste"
+   ],
+   "proibido": true,
+   "alerta": true
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "E, se você travar em algum ponto do cadastro ou da tela, não tem problema. A central de ajuda do Claude tem respostas para as dúvidas mais comuns. E, se nada resolver, volte nesta aula e refaça o passo a passo com calma.",
+  "dados": {
+   "rotulo": "Travou?",
+   "titulo": "Onde encontrar ajuda",
+   "itens": [
+    [
+     "central",
+     "🛟",
+     "Central de ajuda"
+    ],
+    [
+     "comuns",
+     "❓",
+     "Dúvidas mais comuns"
+    ],
+    [
+     "volte",
+     "🔁",
+     "Refaça esta aula com calma"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "lista",
+  "texto": "Recapitulando. O endereço oficial é claude ponto ai. Você escreve na caixa central, usa Shift mais Enter para pular linha, anexa arquivos pelo botão ao lado, e começa uma conversa nova a cada assunto.",
+  "dados": {
+   "rotulo": "Recapitulando",
+   "titulo": "O que você aprendeu",
+   "itens": [
+    [
+     "oficial",
+     "🌐",
+     "Endereço oficial: claude.ai"
+    ],
+    [
+     "caixa",
+     "💬",
+     "Escreva na caixa central"
+    ],
+    [
+     "shift",
+     "⇧",
+     "Shift + Enter pula linha"
+    ],
+    [
+     "anexa",
+     "📎",
+     "Anexe arquivos ao lado"
+    ],
+    [
+     "assunto",
+     "🆕",
+     "Um assunto, uma conversa"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "frase",
+  "texto": "Pode parecer muita coisa, mas não se preocupe em decorar. Volte nesta aula sempre que precisar. Em uma semana usando, tudo isso vira automático.",
+  "dados": {
+   "frase": "Em uma semana, vira automático",
+   "palavra": "semana",
+   "destaque": [
+    "automático"
+   ],
+   "pilulas": [
+    [
+     "decorar",
+     "🙅 Não precisa decorar"
+    ],
+    [
+     "volte",
+     "🔁 Volte sempre que precisar"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "tarefa",
+  "texto": "Sua tarefa de hoje: crie a sua conta. Instale o aplicativo no celular. Mande a sua primeira mensagem, pedindo para o Claude explicar o que ele pode fazer por você. E, depois, renomeie essa conversa para: Minha primeira conversa.",
+  "dados": {
+   "titulo": "4 passos para hoje",
+   "itens": [
+    [
+     "crie",
+     "✅  Criar a conta em claude.ai"
+    ],
+    [
+     "instale",
+     "📱  Instalar o app no celular"
+    ],
+    [
+     "mande",
+     "💬  Mandar a primeira mensagem"
+    ],
+    [
+     "renomeie",
+     "✏️  Renomear: Minha primeira conversa"
+    ]
+   ]
+  }
+ },
+ {
+  "cena": "generica",
+  "tipo": "abertura",
+  "texto": "Na próxima aula, a gente faz a sua primeira conversa de verdade, e eu vou te mostrar o erro que quase todo iniciante comete no primeiro pedido. Te vejo lá!",
+  "dados": {
+   "rotulo": "Próxima aula",
+   "titulo": "Sua primeira conversa de verdade",
+   "palavra": "primeira",
+   "sub": [
+    "vejo",
+    "👋 Te vejo lá!"
+   ]
+  }
+ }
+]

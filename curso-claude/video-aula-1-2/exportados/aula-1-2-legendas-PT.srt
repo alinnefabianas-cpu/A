@@ -1,0 +1,1131 @@
+1
+00:00:00,367 --> 00:00:02,567
+Em menos de dois minutos, você vai
+
+2
+00:00:02,479 --> 00:00:04,204
+estar com a sua conta pronta.
+
+3
+00:00:04,967 --> 00:00:05,292
+E,
+
+4
+00:00:05,455 --> 00:00:06,755
+nos minutos seguintes,
+
+5
+00:00:06,992 --> 00:00:08,692
+eu vou te mostrar cada parte da
+
+6
+00:00:08,605 --> 00:00:11,330
+tela, para você nunca mais ficar perdido.
+
+7
+00:00:12,933 --> 00:00:13,720
+Nesta aula,
+
+8
+00:00:13,920 --> 00:00:15,483
+você vai criar a sua conta,
+
+9
+00:00:15,695 --> 00:00:17,445
+conhecer cada botão da tela,
+
+10
+00:00:17,608 --> 00:00:20,608
+aprender a organizar as suas conversas, ajustar
+
+11
+00:00:20,521 --> 00:00:21,683
+as configurações,
+
+12
+00:00:21,908 --> 00:00:23,608
+e levar o Claude para o celular.
+
+13
+00:00:25,233 --> 00:00:27,621
+Antes de tudo, um cuidado importante.
+
+14
+00:00:28,383 --> 00:00:30,795
+O endereço oficial é claude ponto ai.
+
+15
+00:00:31,558 --> 00:00:34,558
+Desconfie de anúncios, de aplicativos com nome
+
+16
+00:00:34,471 --> 00:00:35,196
+parecido,
+
+17
+00:00:35,395 --> 00:00:37,571
+e de sites que prometem Claude grátis
+
+18
+00:00:37,483 --> 00:00:38,346
+e ilimitado.
+
+19
+00:00:39,108 --> 00:00:40,645
+Na loja de aplicativos,
+
+20
+00:00:40,846 --> 00:00:43,221
+confira se o desenvolvedor é a Anthropic.
+
+21
+00:00:44,833 --> 00:00:45,395
+Então,
+
+22
+00:00:45,645 --> 00:00:47,371
+abra o navegador do computador,
+
+23
+00:00:47,683 --> 00:00:49,971
+e digite na barra de endereço: claude
+
+24
+00:00:49,883 --> 00:00:50,645
+ponto ai.
+
+25
+00:00:51,408 --> 00:00:52,408
+Aperte Enter,
+
+26
+00:00:52,633 --> 00:00:54,433
+e você chega na página inicial.
+
+27
+00:00:56,033 --> 00:00:57,983
+Você vai ver as opções para entrar.
+
+28
+00:00:58,745 --> 00:01:00,358
+Pode ser com a sua conta do
+
+29
+00:01:00,271 --> 00:01:00,796
+Google,
+
+30
+00:01:00,958 --> 00:01:02,446
+que é o jeito mais rápido:
+
+31
+00:01:02,621 --> 00:01:03,520
+dois cliques,
+
+32
+00:01:03,683 --> 00:01:04,308
+e pronto.
+
+33
+00:01:05,070 --> 00:01:06,233
+Ou com o seu e-mail,
+
+34
+00:01:06,433 --> 00:01:07,208
+se preferir.
+
+35
+00:01:08,833 --> 00:01:09,720
+Qual escolher?
+
+36
+00:01:10,483 --> 00:01:12,108
+Se você já usa o Gmail no
+
+37
+00:01:12,021 --> 00:01:13,683
+dia a dia, vá de Google:
+
+38
+00:01:13,970 --> 00:01:15,996
+é mais rápido, e você não precisa
+
+39
+00:01:15,908 --> 00:01:17,271
+criar mais uma senha.
+
+40
+00:01:18,033 --> 00:01:19,846
+Se prefere separar as coisas,
+
+41
+00:01:20,045 --> 00:01:21,145
+use outro e-mail.
+
+42
+00:01:21,908 --> 00:01:24,133
+Os dois funcionam do mesmo jeito.
+
+43
+00:01:25,767 --> 00:01:26,917
+Se escolher o e-mail,
+
+44
+00:01:27,179 --> 00:01:29,205
+você recebe uma mensagem com um link
+
+45
+00:01:29,117 --> 00:01:30,729
+ou um código de confirmação.
+
+46
+00:01:31,492 --> 00:01:33,142
+Abra a sua caixa de entrada.
+
+47
+00:01:33,905 --> 00:01:34,255
+E,
+
+48
+00:01:34,442 --> 00:01:35,980
+se não aparecer em um minuto,
+
+49
+00:01:36,155 --> 00:01:37,642
+confira a pasta de spam.
+
+50
+00:01:39,267 --> 00:01:40,955
+E um cuidado com a sua conta:
+
+51
+00:01:41,155 --> 00:01:43,905
+nunca compartilhe esse código de confirmação com
+
+52
+00:01:43,817 --> 00:01:44,329
+ninguém.
+
+53
+00:01:45,092 --> 00:01:47,355
+Nenhum suporte de verdade vai te pedir
+
+54
+00:01:47,267 --> 00:01:48,742
+esse código por mensagem,
+
+55
+00:01:48,929 --> 00:01:50,005
+ou por telefone.
+
+56
+00:01:51,633 --> 00:01:54,796
+Depois, ele pede algumas informações básicas: o
+
+57
+00:01:54,708 --> 00:01:55,395
+seu nome,
+
+58
+00:01:55,558 --> 00:01:56,995
+ou como quer ser chamado.
+
+59
+00:01:57,758 --> 00:01:59,608
+Pede para você confirmar que tem a
+
+60
+00:01:59,520 --> 00:02:00,346
+idade mínima,
+
+61
+00:02:00,595 --> 00:02:02,170
+e aceitar os termos de uso.
+
+62
+00:02:02,933 --> 00:02:04,133
+Em alguns casos,
+
+63
+00:02:04,308 --> 00:02:06,746
+pode pedir também a confirmação pelo número
+
+64
+00:02:06,658 --> 00:02:07,371
+do celular.
+
+65
+00:02:08,133 --> 00:02:09,558
+Preencha, e pronto:
+
+66
+00:02:09,758 --> 00:02:10,883
+você está dentro.
+
+67
+00:02:12,500 --> 00:02:14,050
+Essa é a tela principal.
+
+68
+00:02:14,813 --> 00:02:16,462
+Ela pode mudar um pouco com o
+
+69
+00:02:16,375 --> 00:02:18,388
+tempo, então use o que eu mostro
+
+70
+00:02:18,300 --> 00:02:19,238
+aqui como um mapa,
+
+71
+00:02:19,500 --> 00:02:21,413
+e confira sempre na sua tela.
+
+72
+00:02:22,175 --> 00:02:23,488
+Vamos por partes.
+
+73
+00:02:25,100 --> 00:02:27,312
+Na primeira vez, a tela pode mostrar
+
+74
+00:02:27,225 --> 00:02:30,200
+sugestões de pedidos, ou algumas dicas rápidas.
+
+75
+00:02:30,963 --> 00:02:32,363
+Pode explorar à vontade:
+
+76
+00:02:32,525 --> 00:02:34,238
+nada do que você clicar ali vai
+
+77
+00:02:34,150 --> 00:02:35,025
+quebrar nada.
+
+78
+00:02:35,787 --> 00:02:38,162
+E você sempre pode começar uma conversa
+
+79
+00:02:38,075 --> 00:02:38,550
+nova.
+
+80
+00:02:40,167 --> 00:02:42,542
+No centro, fica a caixa de mensagem.
+
+81
+00:02:43,304 --> 00:02:44,879
+É aqui que você escreve o seu
+
+82
+00:02:44,792 --> 00:02:45,355
+pedido.
+
+83
+00:02:46,117 --> 00:02:47,892
+Para enviar, aperte Enter,
+
+84
+00:02:48,192 --> 00:02:49,792
+ou clique no botão de enviar,
+
+85
+00:02:49,967 --> 00:02:50,904
+com a setinha.
+
+86
+00:02:52,533 --> 00:02:54,383
+E aqui vai a primeira dica, que
+
+87
+00:02:54,296 --> 00:02:55,708
+quase ninguém conhece.
+
+88
+00:02:56,470 --> 00:02:58,170
+Para pular uma linha sem enviar a
+
+89
+00:02:58,083 --> 00:02:58,808
+mensagem,
+
+90
+00:02:58,970 --> 00:03:00,270
+use Shift mais Enter.
+
+91
+00:03:01,033 --> 00:03:03,420
+Isso é muito útil para pedidos maiores,
+
+92
+00:03:03,608 --> 00:03:05,483
+organizados em várias linhas.
+
+93
+00:03:07,100 --> 00:03:07,838
+Olha só:
+
+94
+00:03:08,012 --> 00:03:09,237
+com Shift mais Enter,
+
+95
+00:03:09,500 --> 00:03:11,337
+eu escrevo o pedido em várias linhas,
+
+96
+00:03:11,500 --> 00:03:12,763
+com tudo organizado,
+
+97
+00:03:12,975 --> 00:03:14,775
+e só envio quando estiver pronto.
+
+98
+00:03:15,537 --> 00:03:17,213
+Fica mais fácil de escrever,
+
+99
+00:03:17,387 --> 00:03:17,937
+e de ler.
+
+100
+00:03:19,567 --> 00:03:21,580
+Ao lado da caixa, tem o botão
+
+101
+00:03:21,492 --> 00:03:22,879
+para adicionar arquivos.
+
+102
+00:03:23,642 --> 00:03:24,179
+Por ele,
+
+103
+00:03:24,392 --> 00:03:26,817
+você manda PDFs, imagens,
+
+104
+00:03:26,992 --> 00:03:27,617
+prints,
+
+105
+00:03:27,792 --> 00:03:29,980
+planilhas e documentos para o Claude ler.
+
+106
+00:03:30,742 --> 00:03:32,492
+Tem uma aula inteira sobre isso no
+
+107
+00:03:32,405 --> 00:03:33,417
+Módulo três.
+
+108
+00:03:35,033 --> 00:03:37,345
+Uma dica extra: em vez de clicar
+
+109
+00:03:37,258 --> 00:03:37,908
+no botão,
+
+110
+00:03:38,158 --> 00:03:40,171
+você também pode arrastar um arquivo do
+
+111
+00:03:40,083 --> 00:03:40,796
+computador,
+
+112
+00:03:41,033 --> 00:03:42,671
+e soltar em cima da caixa de
+
+113
+00:03:42,583 --> 00:03:43,283
+mensagem.
+
+114
+00:03:44,046 --> 00:03:44,345
+E,
+
+115
+00:03:44,508 --> 00:03:46,583
+se você copiar um print, dá para
+
+116
+00:03:46,495 --> 00:03:47,408
+colar direto,
+
+117
+00:03:47,595 --> 00:03:48,545
+com Control V.
+
+118
+00:03:50,167 --> 00:03:52,892
+Perto da caixa, também aparece qual versão
+
+119
+00:03:52,804 --> 00:03:54,367
+do Claude você está usando.
+
+120
+00:03:55,129 --> 00:03:57,517
+Como eu falei na aula passada, existem
+
+121
+00:03:57,429 --> 00:03:58,742
+versões mais rápidas,
+
+122
+00:03:58,917 --> 00:04:00,630
+e outras mais caprichadas.
+
+123
+00:04:01,392 --> 00:04:03,479
+Para começar, deixe no padrão.
+
+124
+00:04:05,100 --> 00:04:05,912
+Na lateral,
+
+125
+00:04:06,075 --> 00:04:07,700
+ficam as suas conversas.
+
+126
+00:04:08,462 --> 00:04:11,188
+Cada assunto vira uma conversa separada, com
+
+127
+00:04:11,100 --> 00:04:12,350
+um título automático.
+
+128
+00:04:13,113 --> 00:04:15,200
+Você pode voltar em qualquer uma delas
+
+129
+00:04:15,113 --> 00:04:15,675
+depois,
+
+130
+00:04:15,850 --> 00:04:18,112
+e continuar exatamente de onde parou.
+
+131
+00:04:19,733 --> 00:04:22,383
+Olha: eu abro aquela conversa do cardápio
+
+132
+00:04:22,296 --> 00:04:23,821
+da semana, e peço:
+
+133
+00:04:24,021 --> 00:04:26,233
+agora, monte a lista de compras.
+
+134
+00:04:26,995 --> 00:04:29,133
+Ele continua exatamente de onde parou,
+
+135
+00:04:29,295 --> 00:04:31,520
+sem eu precisar explicar nada de novo.
+
+136
+00:04:33,133 --> 00:04:34,783
+E aqui está o botão de nova
+
+137
+00:04:34,696 --> 00:04:35,445
+conversa.
+
+138
+00:04:36,208 --> 00:04:37,245
+A regra de ouro:
+
+139
+00:04:37,408 --> 00:04:40,221
+mudou de assunto, comece uma conversa nova.
+
+140
+00:04:41,867 --> 00:04:44,130
+Mais três botões que ajudam muito.
+
+141
+00:04:44,892 --> 00:04:47,042
+Passando o mouse sobre a sua mensagem,
+
+142
+00:04:47,230 --> 00:04:48,779
+aparece a opção de editar:
+
+143
+00:04:48,980 --> 00:04:50,429
+dá para corrigir o pedido,
+
+144
+00:04:50,617 --> 00:04:51,730
+e mandar de novo.
+
+145
+00:04:52,492 --> 00:04:54,817
+E, na resposta, tem a opção de
+
+146
+00:04:54,730 --> 00:04:55,742
+copiar o texto,
+
+147
+00:04:55,942 --> 00:04:57,592
+e a de pedir para ele tentar
+
+148
+00:04:57,505 --> 00:04:58,317
+outra vez.
+
+149
+00:04:59,933 --> 00:05:00,470
+Por quê?
+
+150
+00:05:01,233 --> 00:05:01,758
+Porque,
+
+151
+00:05:01,908 --> 00:05:03,495
+numa conversa muito longa,
+
+152
+00:05:03,658 --> 00:05:05,095
+misturando vários assuntos,
+
+153
+00:05:05,333 --> 00:05:07,396
+o Claude precisa levar em conta tudo
+
+154
+00:05:07,308 --> 00:05:08,233
+o que já foi dito.
+
+155
+00:05:08,995 --> 00:05:12,096
+Conversas curtas e focadas dão respostas melhores,
+
+156
+00:05:12,296 --> 00:05:13,371
+e mais rápidas.
+
+157
+00:05:15,000 --> 00:05:15,738
+Com o tempo,
+
+158
+00:05:15,925 --> 00:05:17,788
+você vai ter muitas conversas.
+
+159
+00:05:18,550 --> 00:05:21,000
+Para se organizar: use a busca, para
+
+160
+00:05:20,913 --> 00:05:22,638
+encontrar uma conversa antiga.
+
+161
+00:05:23,400 --> 00:05:24,987
+Renomeie as importantes,
+
+162
+00:05:25,138 --> 00:05:26,225
+com um nome fácil.
+
+163
+00:05:26,988 --> 00:05:28,988
+Marque as favoritas com uma estrela.
+
+164
+00:05:29,750 --> 00:05:31,800
+E apague as que não precisa mais.
+
+165
+00:05:33,400 --> 00:05:34,012
+Agora,
+
+166
+00:05:34,163 --> 00:05:35,462
+clicando no seu nome,
+
+167
+00:05:35,637 --> 00:05:36,637
+ou na sua foto,
+
+168
+00:05:36,825 --> 00:05:38,462
+você abre o menu da conta.
+
+169
+00:05:39,225 --> 00:05:41,150
+Ali ficam as configurações:
+
+170
+00:05:41,375 --> 00:05:43,088
+os seus dados, a aparência,
+
+171
+00:05:43,312 --> 00:05:44,875
+com modo claro ou escuro,
+
+172
+00:05:45,062 --> 00:05:45,888
+e o idioma.
+
+173
+00:05:47,533 --> 00:05:50,770
+Nas configurações, procure também um espaço para
+
+174
+00:05:50,683 --> 00:05:52,345
+contar ao Claude quem você é,
+
+175
+00:05:52,608 --> 00:05:54,383
+e como prefere as respostas.
+
+176
+00:05:55,146 --> 00:05:55,858
+Por exemplo:
+
+177
+00:05:56,070 --> 00:05:57,020
+sou professora,
+
+178
+00:05:57,271 --> 00:05:59,795
+e gosto de respostas curtas e diretas.
+
+179
+00:06:00,558 --> 00:06:02,958
+Se existir na sua conta, preencha.
+
+180
+00:06:03,721 --> 00:06:05,896
+Isso melhora todas as respostas.
+
+181
+00:06:07,500 --> 00:06:09,200
+E dê uma olhada nas opções de
+
+182
+00:06:09,112 --> 00:06:10,013
+privacidade.
+
+183
+00:06:10,775 --> 00:06:11,275
+Ali,
+
+184
+00:06:11,512 --> 00:06:12,987
+você vê e decide como os seus
+
+185
+00:06:12,900 --> 00:06:14,962
+dados e as suas conversas podem ser
+
+186
+00:06:14,875 --> 00:06:15,537
+usados.
+
+187
+00:06:16,300 --> 00:06:17,262
+Leia com calma,
+
+188
+00:06:17,425 --> 00:06:19,475
+e escolha o que te deixa confortável.
+
+189
+00:06:21,100 --> 00:06:24,025
+Pergunta que todo mundo faz: preciso pagar?
+
+190
+00:06:24,788 --> 00:06:25,275
+Não.
+
+191
+00:06:26,037 --> 00:06:28,662
+O plano gratuito é suficiente para acompanhar
+
+192
+00:06:28,575 --> 00:06:29,712
+este curso inteiro.
+
+193
+00:06:30,475 --> 00:06:32,750
+A diferença dos planos pagos está,
+
+194
+00:06:32,912 --> 00:06:33,875
+principalmente,
+
+195
+00:06:34,037 --> 00:06:35,113
+no limite de uso,
+
+196
+00:06:35,287 --> 00:06:37,063
+e em alguns recursos extras.
+
+197
+00:06:38,667 --> 00:06:40,567
+Quem usa muito, todo dia,
+
+198
+00:06:40,730 --> 00:06:42,954
+pode bater no limite do plano gratuito,
+
+199
+00:06:43,217 --> 00:06:45,454
+e aí precisa esperar algumas horas para
+
+200
+00:06:45,367 --> 00:06:46,092
+continuar.
+
+201
+00:06:46,854 --> 00:06:49,342
+Minha sugestão: comece no gratuito.
+
+202
+00:06:50,104 --> 00:06:52,605
+Se estiver esbarrando no limite com frequência,
+
+203
+00:06:52,792 --> 00:06:54,367
+aí vale olhar os planos.
+
+204
+00:06:55,129 --> 00:06:57,780
+E os preços mudam, então confira sempre
+
+205
+00:06:57,692 --> 00:06:58,879
+na página oficial.
+
+206
+00:07:00,500 --> 00:07:02,213
+E o que acontece quando o limite
+
+207
+00:07:02,125 --> 00:07:02,650
+acaba?
+
+208
+00:07:03,413 --> 00:07:04,675
+Aparece um aviso,
+
+209
+00:07:04,838 --> 00:07:06,625
+dizendo a partir de que horas você
+
+210
+00:07:06,538 --> 00:07:07,700
+pode voltar a usar.
+
+211
+00:07:08,462 --> 00:07:11,475
+As suas conversas continuam salvas: nada se
+
+212
+00:07:11,388 --> 00:07:11,913
+perde.
+
+213
+00:07:12,675 --> 00:07:13,588
+É só esperar,
+
+214
+00:07:13,787 --> 00:07:16,025
+ou continuar outra tarefa enquanto isso.
+
+215
+00:07:17,633 --> 00:07:18,270
+Agora,
+
+216
+00:07:18,508 --> 00:07:19,870
+leve o Claude no bolso.
+
+217
+00:07:20,633 --> 00:07:22,670
+Baixe o aplicativo na loja do seu
+
+218
+00:07:22,583 --> 00:07:23,158
+celular:
+
+219
+00:07:23,345 --> 00:07:25,608
+na App Store, no iPhone, ou na
+
+220
+00:07:25,520 --> 00:07:27,283
+Google Play, no Android.
+
+221
+00:07:28,045 --> 00:07:29,571
+Entre com a mesma conta,
+
+222
+00:07:29,733 --> 00:07:32,096
+e todas as suas conversas aparecem lá.
+
+223
+00:07:33,733 --> 00:07:35,821
+No celular, dá para tirar foto de
+
+224
+00:07:35,733 --> 00:07:37,333
+um documento e pedir um resumo,
+
+225
+00:07:37,495 --> 00:07:39,008
+falar em vez de digitar,
+
+226
+00:07:39,295 --> 00:07:41,508
+e continuar no ônibus uma conversa que
+
+227
+00:07:41,420 --> 00:07:43,033
+você começou no computador.
+
+228
+00:07:44,667 --> 00:07:46,729
+E se você usa muito no computador,
+
+229
+00:07:46,955 --> 00:07:49,404
+existe também o aplicativo para Windows e
+
+230
+00:07:49,317 --> 00:07:50,005
+para Mac.
+
+231
+00:07:50,767 --> 00:07:52,492
+Ele funciona igual ao site,
+
+232
+00:07:52,680 --> 00:07:54,942
+mas fica sempre à mão, sem precisar
+
+233
+00:07:54,854 --> 00:07:55,817
+abrir o navegador.
+
+234
+00:07:57,433 --> 00:07:58,371
+Vamos testar?
+
+235
+00:07:59,133 --> 00:07:59,908
+Escreva:
+
+236
+00:08:00,133 --> 00:08:00,670
+Olá!
+
+237
+00:08:01,433 --> 00:08:03,108
+Me explique em três frases o que
+
+238
+00:08:03,021 --> 00:08:04,446
+você pode fazer por mim.
+
+239
+00:08:05,208 --> 00:08:06,221
+Aperte Enter,
+
+240
+00:08:06,483 --> 00:08:07,733
+e veja a resposta.
+
+241
+00:08:09,367 --> 00:08:11,817
+Antes de fechar, três erros comuns de
+
+242
+00:08:11,729 --> 00:08:12,929
+quem está começando.
+
+243
+00:08:13,692 --> 00:08:15,667
+Usar uma conversa só para tudo.
+
+244
+00:08:16,429 --> 00:08:18,480
+Achar que precisa escrever de um jeito
+
+245
+00:08:18,392 --> 00:08:18,967
+formal,
+
+246
+00:08:19,192 --> 00:08:20,817
+como se falasse com um robô.
+
+247
+00:08:21,579 --> 00:08:23,642
+E desistir na primeira resposta ruim,
+
+248
+00:08:23,842 --> 00:08:25,480
+em vez de pedir um ajuste.
+
+249
+00:08:27,100 --> 00:08:27,412
+E,
+
+250
+00:08:27,600 --> 00:08:29,312
+se você travar em algum ponto do
+
+251
+00:08:29,225 --> 00:08:31,650
+cadastro ou da tela, não tem problema.
+
+252
+00:08:32,412 --> 00:08:34,250
+A central de ajuda do Claude tem
+
+253
+00:08:34,162 --> 00:08:36,600
+respostas para as dúvidas mais comuns.
+
+254
+00:08:37,363 --> 00:08:37,662
+E,
+
+255
+00:08:37,838 --> 00:08:40,087
+se nada resolver, volte nesta aula e
+
+256
+00:08:40,000 --> 00:08:41,900
+refaça o passo a passo com calma.
+
+257
+00:08:43,533 --> 00:08:44,646
+Recapitulando.
+
+258
+00:08:45,408 --> 00:08:47,821
+O endereço oficial é claude ponto ai.
+
+259
+00:08:48,583 --> 00:08:51,208
+Você escreve na caixa central, usa Shift
+
+260
+00:08:51,121 --> 00:08:53,733
+mais Enter para pular linha, anexa arquivos
+
+261
+00:08:53,646 --> 00:08:54,771
+pelo botão ao lado,
+
+262
+00:08:54,983 --> 00:08:56,870
+e começa uma conversa nova a cada
+
+263
+00:08:56,783 --> 00:08:57,333
+assunto.
+
+264
+00:08:58,933 --> 00:09:00,471
+Pode parecer muita coisa,
+
+265
+00:09:00,696 --> 00:09:02,258
+mas não se preocupe em decorar.
+
+266
+00:09:03,021 --> 00:09:05,220
+Volte nesta aula sempre que precisar.
+
+267
+00:09:05,983 --> 00:09:08,371
+Em uma semana usando, tudo isso vira
+
+268
+00:09:08,283 --> 00:09:09,070
+automático.
+
+269
+00:09:10,700 --> 00:09:12,950
+Sua tarefa de hoje: crie a sua
+
+270
+00:09:12,863 --> 00:09:13,375
+conta.
+
+271
+00:09:14,138 --> 00:09:16,138
+Instale o aplicativo no celular.
+
+272
+00:09:16,900 --> 00:09:19,413
+Mande a sua primeira mensagem, pedindo para
+
+273
+00:09:19,325 --> 00:09:20,862
+o Claude explicar o que ele pode
+
+274
+00:09:20,775 --> 00:09:21,862
+fazer por você.
+
+275
+00:09:22,625 --> 00:09:22,987
+E,
+
+276
+00:09:23,162 --> 00:09:26,500
+depois, renomeie essa conversa para: Minha primeira
+
+277
+00:09:26,412 --> 00:09:27,138
+conversa.
+
+278
+00:09:28,767 --> 00:09:30,767
+Na próxima aula, a gente faz a
+
+279
+00:09:30,680 --> 00:09:32,554
+sua primeira conversa de verdade,
+
+280
+00:09:32,792 --> 00:09:34,192
+e eu vou te mostrar o erro
+
+281
+00:09:34,105 --> 00:09:36,529
+que quase todo iniciante comete no primeiro
+
+282
+00:09:36,442 --> 00:09:37,005
+pedido.
+
+283
+00:09:37,767 --> 00:09:38,780
+Te vejo lá!

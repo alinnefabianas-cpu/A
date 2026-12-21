@@ -1,0 +1,6792 @@
+{
+ "00": {
+  "texto": "Em menos de dois minutos, você vai estar com a sua conta pronta. E, nos minutos seguintes, eu vou te mostrar cada parte da tela, para você nunca mais ficar perdido.",
+  "palavras": [
+   {
+    "t": "Em",
+    "ini": 0.1,
+    "fim": 0.275
+   },
+   {
+    "t": "menos",
+    "ini": 0.287,
+    "fim": 0.613
+   },
+   {
+    "t": "de",
+    "ini": 0.625,
+    "fim": 0.738
+   },
+   {
+    "t": "dois",
+    "ini": 0.75,
+    "fim": 1.012
+   },
+   {
+    "t": "minutos",
+    "ini": 1.025,
+    "fim": 1.55
+   },
+   {
+    "t": "você",
+    "ini": 1.775,
+    "fim": 2.062
+   },
+   {
+    "t": "vai",
+    "ini": 2.075,
+    "fim": 2.2
+   },
+   {
+    "t": "estar",
+    "ini": 2.212,
+    "fim": 2.525
+   },
+   {
+    "t": "com",
+    "ini": 2.538,
+    "fim": 2.725
+   },
+   {
+    "t": "a",
+    "ini": 2.737,
+    "fim": 2.775
+   },
+   {
+    "t": "sua",
+    "ini": 2.788,
+    "fim": 3.05
+   },
+   {
+    "t": "conta",
+    "ini": 3.062,
+    "fim": 3.413
+   },
+   {
+    "t": "pronta",
+    "ini": 3.425,
+    "fim": 3.837
+   },
+   {
+    "t": "E",
+    "ini": 4.7,
+    "fim": 4.925
+   },
+   {
+    "t": "nos",
+    "ini": 5.188,
+    "fim": 5.375
+   },
+   {
+    "t": "minutos",
+    "ini": 5.388,
+    "fim": 5.788
+   },
+   {
+    "t": "seguintes",
+    "ini": 5.8,
+    "fim": 6.388
+   },
+   {
+    "t": "eu",
+    "ini": 6.725,
+    "fim": 6.85
+   },
+   {
+    "t": "vou",
+    "ini": 6.862,
+    "fim": 7.025
+   },
+   {
+    "t": "te",
+    "ini": 7.037,
+    "fim": 7.125
+   },
+   {
+    "t": "mostrar",
+    "ini": 7.138,
+    "fim": 7.562
+   },
+   {
+    "t": "cada",
+    "ini": 7.575,
+    "fim": 7.862
+   },
+   {
+    "t": "parte",
+    "ini": 7.875,
+    "fim": 8.2
+   },
+   {
+    "t": "da",
+    "ini": 8.213,
+    "fim": 8.325
+   },
+   {
+    "t": "tela",
+    "ini": 8.338,
+    "fim": 8.662
+   },
+   {
+    "t": "para",
+    "ini": 8.912,
+    "fim": 9.1
+   },
+   {
+    "t": "você",
+    "ini": 9.113,
+    "fim": 9.375
+   },
+   {
+    "t": "nunca",
+    "ini": 9.387,
+    "fim": 9.8
+   },
+   {
+    "t": "mais",
+    "ini": 9.812,
+    "fim": 10.075
+   },
+   {
+    "t": "ficar",
+    "ini": 10.088,
+    "fim": 10.388
+   },
+   {
+    "t": "perdido",
+    "ini": 10.4,
+    "fim": 10.963
+   }
+  ]
+ },
+ "01": {
+  "texto": "Nesta aula, você vai criar a sua conta, conhecer cada botão da tela, aprender a organizar as suas conversas, ajustar as configurações, e levar o Claude para o celular.",
+  "palavras": [
+   {
+    "t": "Nesta",
+    "ini": 0.1,
+    "fim": 0.475
+   },
+   {
+    "t": "aula",
+    "ini": 0.487,
+    "fim": 0.787
+   },
+   {
+    "t": "você",
+    "ini": 1.087,
+    "fim": 1.35
+   },
+   {
+    "t": "vai",
+    "ini": 1.363,
+    "fim": 1.512
+   },
+   {
+    "t": "criar",
+    "ini": 1.525,
+    "fim": 1.85
+   },
+   {
+    "t": "a",
+    "ini": 1.863,
+    "fim": 1.9
+   },
+   {
+    "t": "sua",
+    "ini": 1.913,
+    "fim": 2.163
+   },
+   {
+    "t": "conta",
+    "ini": 2.175,
+    "fim": 2.55
+   },
+   {
+    "t": "conhecer",
+    "ini": 2.862,
+    "fim": 3.375
+   },
+   {
+    "t": "cada",
+    "ini": 3.388,
+    "fim": 3.663
+   },
+   {
+    "t": "botão",
+    "ini": 3.675,
+    "fim": 4.0
+   },
+   {
+    "t": "da",
+    "ini": 4.013,
+    "fim": 4.15
+   },
+   {
+    "t": "tela",
+    "ini": 4.162,
+    "fim": 4.512
+   },
+   {
+    "t": "aprender",
+    "ini": 4.775,
+    "fim": 5.225
+   },
+   {
+    "t": "a",
+    "ini": 5.237,
+    "fim": 5.287
+   },
+   {
+    "t": "organizar",
+    "ini": 5.3,
+    "fim": 5.85
+   },
+   {
+    "t": "as",
+    "ini": 5.862,
+    "fim": 5.975
+   },
+   {
+    "t": "suas",
+    "ini": 5.987,
+    "fim": 6.225
+   },
+   {
+    "t": "conversas",
+    "ini": 6.237,
+    "fim": 6.95
+   },
+   {
+    "t": "ajustar",
+    "ini": 7.188,
+    "fim": 7.675
+   },
+   {
+    "t": "as",
+    "ini": 7.688,
+    "fim": 7.812
+   },
+   {
+    "t": "configurações",
+    "ini": 7.825,
+    "fim": 8.75
+   },
+   {
+    "t": "e",
+    "ini": 9.075,
+    "fim": 9.137
+   },
+   {
+    "t": "levar",
+    "ini": 9.15,
+    "fim": 9.525
+   },
+   {
+    "t": "o",
+    "ini": 9.537,
+    "fim": 9.6
+   },
+   {
+    "t": "Claude",
+    "ini": 9.613,
+    "fim": 9.975
+   },
+   {
+    "t": "para",
+    "ini": 9.988,
+    "fim": 10.138
+   },
+   {
+    "t": "o",
+    "ini": 10.15,
+    "fim": 10.175
+   },
+   {
+    "t": "celular",
+    "ini": 10.188,
+    "fim": 10.675
+   }
+  ]
+ },
+ "02": {
+  "texto": "Antes de tudo, um cuidado importante. O endereço oficial é claude ponto ai. Desconfie de anúncios, de aplicativos com nome parecido, e de sites que prometem Claude grátis e ilimitado. Na loja de aplicativos, confira se o desenvolvedor é a Anthropic.",
+  "palavras": [
+   {
+    "t": "Antes",
+    "ini": 0.1,
+    "fim": 0.45
+   },
+   {
+    "t": "de",
+    "ini": 0.463,
+    "fim": 0.588
+   },
+   {
+    "t": "tudo",
+    "ini": 0.6,
+    "fim": 0.925
+   },
+   {
+    "t": "um",
+    "ini": 1.1,
+    "fim": 1.225
+   },
+   {
+    "t": "cuidado",
+    "ini": 1.238,
+    "fim": 1.675
+   },
+   {
+    "t": "importante",
+    "ini": 1.688,
+    "fim": 2.388
+   },
+   {
+    "t": "O",
+    "ini": 3.25,
+    "fim": 3.35
+   },
+   {
+    "t": "endereço",
+    "ini": 3.362,
+    "fim": 3.812
+   },
+   {
+    "t": "oficial",
+    "ini": 3.825,
+    "fim": 4.4
+   },
+   {
+    "t": "é",
+    "ini": 4.412,
+    "fim": 4.475
+   },
+   {
+    "t": "claude",
+    "ini": 4.487,
+    "fim": 4.912
+   },
+   {
+    "t": "ponto",
+    "ini": 4.925,
+    "fim": 5.287
+   },
+   {
+    "t": "ai",
+    "ini": 5.3,
+    "fim": 5.562
+   },
+   {
+    "t": "Desconfie",
+    "ini": 6.425,
+    "fim": 7.112
+   },
+   {
+    "t": "de",
+    "ini": 7.125,
+    "fim": 7.213
+   },
+   {
+    "t": "anúncios",
+    "ini": 7.225,
+    "fim": 7.787
+   },
+   {
+    "t": "de",
+    "ini": 8.0,
+    "fim": 8.1
+   },
+   {
+    "t": "aplicativos",
+    "ini": 8.113,
+    "fim": 8.85
+   },
+   {
+    "t": "com",
+    "ini": 8.863,
+    "fim": 9.05
+   },
+   {
+    "t": "nome",
+    "ini": 9.062,
+    "fim": 9.325
+   },
+   {
+    "t": "parecido",
+    "ini": 9.338,
+    "fim": 9.963
+   },
+   {
+    "t": "e",
+    "ini": 10.262,
+    "fim": 10.337
+   },
+   {
+    "t": "de",
+    "ini": 10.35,
+    "fim": 10.487
+   },
+   {
+    "t": "sites",
+    "ini": 10.5,
+    "fim": 10.95
+   },
+   {
+    "t": "que",
+    "ini": 10.963,
+    "fim": 11.075
+   },
+   {
+    "t": "prometem",
+    "ini": 11.088,
+    "fim": 11.575
+   },
+   {
+    "t": "Claude",
+    "ini": 11.588,
+    "fim": 11.925
+   },
+   {
+    "t": "grátis",
+    "ini": 11.938,
+    "fim": 12.338
+   },
+   {
+    "t": "e",
+    "ini": 12.35,
+    "fim": 12.487
+   },
+   {
+    "t": "ilimitado",
+    "ini": 12.5,
+    "fim": 13.113
+   },
+   {
+    "t": "Na",
+    "ini": 13.975,
+    "fim": 14.162
+   },
+   {
+    "t": "loja",
+    "ini": 14.175,
+    "fim": 14.525
+   },
+   {
+    "t": "de",
+    "ini": 14.537,
+    "fim": 14.612
+   },
+   {
+    "t": "aplicativos",
+    "ini": 14.625,
+    "fim": 15.412
+   },
+   {
+    "t": "confira",
+    "ini": 15.713,
+    "fim": 16.238
+   },
+   {
+    "t": "se",
+    "ini": 16.25,
+    "fim": 16.375
+   },
+   {
+    "t": "o",
+    "ini": 16.387,
+    "fim": 16.425
+   },
+   {
+    "t": "desenvolvedor",
+    "ini": 16.438,
+    "fim": 17.188
+   },
+   {
+    "t": "é",
+    "ini": 17.2,
+    "fim": 17.312
+   },
+   {
+    "t": "a",
+    "ini": 17.325,
+    "fim": 17.375
+   },
+   {
+    "t": "Anthropic",
+    "ini": 17.387,
+    "fim": 17.988
+   }
+  ]
+ },
+ "03": {
+  "texto": "Então, abra o navegador do computador, e digite na barra de endereço: claude ponto ai. Aperte Enter, e você chega na página inicial.",
+  "palavras": [
+   {
+    "t": "Então",
+    "ini": 0.1,
+    "fim": 0.562
+   },
+   {
+    "t": "abra",
+    "ini": 0.912,
+    "fim": 1.137
+   },
+   {
+    "t": "o",
+    "ini": 1.15,
+    "fim": 1.162
+   },
+   {
+    "t": "navegador",
+    "ini": 1.175,
+    "fim": 1.75
+   },
+   {
+    "t": "do",
+    "ini": 1.762,
+    "fim": 1.863
+   },
+   {
+    "t": "computador",
+    "ini": 1.875,
+    "fim": 2.538
+   },
+   {
+    "t": "e",
+    "ini": 2.95,
+    "fim": 3.0
+   },
+   {
+    "t": "digite",
+    "ini": 3.013,
+    "fim": 3.45
+   },
+   {
+    "t": "na",
+    "ini": 3.462,
+    "fim": 3.575
+   },
+   {
+    "t": "barra",
+    "ini": 3.587,
+    "fim": 3.875
+   },
+   {
+    "t": "de",
+    "ini": 3.888,
+    "fim": 3.975
+   },
+   {
+    "t": "endereço",
+    "ini": 3.987,
+    "fim": 4.537
+   },
+   {
+    "t": "claude",
+    "ini": 4.763,
+    "fim": 5.138
+   },
+   {
+    "t": "ponto",
+    "ini": 5.15,
+    "fim": 5.55
+   },
+   {
+    "t": "ai",
+    "ini": 5.562,
+    "fim": 5.812
+   },
+   {
+    "t": "Aperte",
+    "ini": 6.675,
+    "fim": 7.225
+   },
+   {
+    "t": "Enter",
+    "ini": 7.237,
+    "fim": 7.575
+   },
+   {
+    "t": "e",
+    "ini": 7.9,
+    "fim": 7.95
+   },
+   {
+    "t": "você",
+    "ini": 7.963,
+    "fim": 8.225
+   },
+   {
+    "t": "chega",
+    "ini": 8.238,
+    "fim": 8.5
+   },
+   {
+    "t": "na",
+    "ini": 8.512,
+    "fim": 8.65
+   },
+   {
+    "t": "página",
+    "ini": 8.662,
+    "fim": 9.025
+   },
+   {
+    "t": "inicial",
+    "ini": 9.037,
+    "fim": 9.6
+   }
+  ]
+ },
+ "04": {
+  "texto": "Você vai ver as opções para entrar. Pode ser com a sua conta do Google, que é o jeito mais rápido: dois cliques, e pronto. Ou com o seu e-mail, se preferir.",
+  "palavras": [
+   {
+    "t": "Você",
+    "ini": 0.1,
+    "fim": 0.45
+   },
+   {
+    "t": "vai",
+    "ini": 0.463,
+    "fim": 0.6
+   },
+   {
+    "t": "ver",
+    "ini": 0.613,
+    "fim": 0.788
+   },
+   {
+    "t": "as",
+    "ini": 0.8,
+    "fim": 0.838
+   },
+   {
+    "t": "opções",
+    "ini": 0.85,
+    "fim": 1.4
+   },
+   {
+    "t": "para",
+    "ini": 1.413,
+    "fim": 1.588
+   },
+   {
+    "t": "entrar",
+    "ini": 1.6,
+    "fim": 1.95
+   },
+   {
+    "t": "Pode",
+    "ini": 2.812,
+    "fim": 3.125
+   },
+   {
+    "t": "ser",
+    "ini": 3.138,
+    "fim": 3.338
+   },
+   {
+    "t": "com",
+    "ini": 3.35,
+    "fim": 3.538
+   },
+   {
+    "t": "a",
+    "ini": 3.55,
+    "fim": 3.587
+   },
+   {
+    "t": "sua",
+    "ini": 3.6,
+    "fim": 3.863
+   },
+   {
+    "t": "conta",
+    "ini": 3.875,
+    "fim": 4.213
+   },
+   {
+    "t": "do",
+    "ini": 4.225,
+    "fim": 4.325
+   },
+   {
+    "t": "Google",
+    "ini": 4.338,
+    "fim": 4.763
+   },
+   {
+    "t": "que",
+    "ini": 5.025,
+    "fim": 5.163
+   },
+   {
+    "t": "é",
+    "ini": 5.175,
+    "fim": 5.263
+   },
+   {
+    "t": "o",
+    "ini": 5.275,
+    "fim": 5.338
+   },
+   {
+    "t": "jeito",
+    "ini": 5.35,
+    "fim": 5.7
+   },
+   {
+    "t": "mais",
+    "ini": 5.713,
+    "fim": 5.938
+   },
+   {
+    "t": "rápido",
+    "ini": 5.95,
+    "fim": 6.413
+   },
+   {
+    "t": "dois",
+    "ini": 6.688,
+    "fim": 7.062
+   },
+   {
+    "t": "cliques",
+    "ini": 7.075,
+    "fim": 7.487
+   },
+   {
+    "t": "e",
+    "ini": 7.75,
+    "fim": 7.825
+   },
+   {
+    "t": "pronto",
+    "ini": 7.838,
+    "fim": 8.275
+   },
+   {
+    "t": "Ou",
+    "ini": 9.137,
+    "fim": 9.337
+   },
+   {
+    "t": "com",
+    "ini": 9.35,
+    "fim": 9.525
+   },
+   {
+    "t": "o",
+    "ini": 9.537,
+    "fim": 9.575
+   },
+   {
+    "t": "seu",
+    "ini": 9.588,
+    "fim": 9.812
+   },
+   {
+    "t": "e-mail",
+    "ini": 9.825,
+    "fim": 10.2
+   },
+   {
+    "t": "se",
+    "ini": 10.5,
+    "fim": 10.637
+   },
+   {
+    "t": "preferir",
+    "ini": 10.65,
+    "fim": 11.175
+   }
+  ]
+ },
+ "05": {
+  "texto": "Qual escolher? Se você já usa o Gmail no dia a dia, vá de Google: é mais rápido, e você não precisa criar mais uma senha. Se prefere separar as coisas, use outro e-mail. Os dois funcionam do mesmo jeito.",
+  "palavras": [
+   {
+    "t": "Qual",
+    "ini": 0.1,
+    "fim": 0.363
+   },
+   {
+    "t": "escolher",
+    "ini": 0.375,
+    "fim": 0.887
+   },
+   {
+    "t": "Se",
+    "ini": 1.75,
+    "fim": 1.962
+   },
+   {
+    "t": "você",
+    "ini": 1.975,
+    "fim": 2.25
+   },
+   {
+    "t": "já",
+    "ini": 2.263,
+    "fim": 2.475
+   },
+   {
+    "t": "usa",
+    "ini": 2.487,
+    "fim": 2.7
+   },
+   {
+    "t": "o",
+    "ini": 2.712,
+    "fim": 2.737
+   },
+   {
+    "t": "Gmail",
+    "ini": 2.75,
+    "fim": 3.138
+   },
+   {
+    "t": "no",
+    "ini": 3.15,
+    "fim": 3.275
+   },
+   {
+    "t": "dia",
+    "ini": 3.288,
+    "fim": 3.462
+   },
+   {
+    "t": "a",
+    "ini": 3.475,
+    "fim": 3.513
+   },
+   {
+    "t": "dia",
+    "ini": 3.525,
+    "fim": 3.862
+   },
+   {
+    "t": "vá",
+    "ini": 4.1,
+    "fim": 4.262
+   },
+   {
+    "t": "de",
+    "ini": 4.275,
+    "fim": 4.4
+   },
+   {
+    "t": "Google",
+    "ini": 4.412,
+    "fim": 4.85
+   },
+   {
+    "t": "é",
+    "ini": 5.237,
+    "fim": 5.325
+   },
+   {
+    "t": "mais",
+    "ini": 5.338,
+    "fim": 5.575
+   },
+   {
+    "t": "rápido",
+    "ini": 5.588,
+    "fim": 6.025
+   },
+   {
+    "t": "e",
+    "ini": 6.263,
+    "fim": 6.338
+   },
+   {
+    "t": "você",
+    "ini": 6.35,
+    "fim": 6.612
+   },
+   {
+    "t": "não",
+    "ini": 6.625,
+    "fim": 6.75
+   },
+   {
+    "t": "precisa",
+    "ini": 6.763,
+    "fim": 7.163
+   },
+   {
+    "t": "criar",
+    "ini": 7.175,
+    "fim": 7.5
+   },
+   {
+    "t": "mais",
+    "ini": 7.513,
+    "fim": 7.737
+   },
+   {
+    "t": "uma",
+    "ini": 7.75,
+    "fim": 8.025
+   },
+   {
+    "t": "senha",
+    "ini": 8.037,
+    "fim": 8.438
+   },
+   {
+    "t": "Se",
+    "ini": 9.3,
+    "fim": 9.513
+   },
+   {
+    "t": "prefere",
+    "ini": 9.525,
+    "fim": 9.95
+   },
+   {
+    "t": "separar",
+    "ini": 9.963,
+    "fim": 10.375
+   },
+   {
+    "t": "as",
+    "ini": 10.387,
+    "fim": 10.537
+   },
+   {
+    "t": "coisas",
+    "ini": 10.55,
+    "fim": 11.013
+   },
+   {
+    "t": "use",
+    "ini": 11.312,
+    "fim": 11.625
+   },
+   {
+    "t": "outro",
+    "ini": 11.637,
+    "fim": 11.938
+   },
+   {
+    "t": "e-mail",
+    "ini": 11.95,
+    "fim": 12.312
+   },
+   {
+    "t": "Os",
+    "ini": 13.175,
+    "fim": 13.375
+   },
+   {
+    "t": "dois",
+    "ini": 13.387,
+    "fim": 13.7
+   },
+   {
+    "t": "funcionam",
+    "ini": 13.713,
+    "fim": 14.363
+   },
+   {
+    "t": "do",
+    "ini": 14.375,
+    "fim": 14.5
+   },
+   {
+    "t": "mesmo",
+    "ini": 14.512,
+    "fim": 14.912
+   },
+   {
+    "t": "jeito",
+    "ini": 14.925,
+    "fim": 15.3
+   }
+  ]
+ },
+ "06": {
+  "texto": "Se escolher o e-mail, você recebe uma mensagem com um link ou um código de confirmação. Abra a sua caixa de entrada. E, se não aparecer em um minuto, confira a pasta de spam.",
+  "palavras": [
+   {
+    "t": "Se",
+    "ini": 0.1,
+    "fim": 0.25
+   },
+   {
+    "t": "escolher",
+    "ini": 0.263,
+    "fim": 0.7
+   },
+   {
+    "t": "o",
+    "ini": 0.713,
+    "fim": 0.775
+   },
+   {
+    "t": "e-mail",
+    "ini": 0.787,
+    "fim": 1.15
+   },
+   {
+    "t": "você",
+    "ini": 1.512,
+    "fim": 1.75
+   },
+   {
+    "t": "recebe",
+    "ini": 1.762,
+    "fim": 2.138
+   },
+   {
+    "t": "uma",
+    "ini": 2.15,
+    "fim": 2.275
+   },
+   {
+    "t": "mensagem",
+    "ini": 2.288,
+    "fim": 2.888
+   },
+   {
+    "t": "com",
+    "ini": 2.9,
+    "fim": 3.038
+   },
+   {
+    "t": "um",
+    "ini": 3.05,
+    "fim": 3.125
+   },
+   {
+    "t": "link",
+    "ini": 3.138,
+    "fim": 3.438
+   },
+   {
+    "t": "ou",
+    "ini": 3.45,
+    "fim": 3.538
+   },
+   {
+    "t": "um",
+    "ini": 3.55,
+    "fim": 3.65
+   },
+   {
+    "t": "código",
+    "ini": 3.663,
+    "fim": 4.075
+   },
+   {
+    "t": "de",
+    "ini": 4.088,
+    "fim": 4.163
+   },
+   {
+    "t": "confirmação",
+    "ini": 4.175,
+    "fim": 4.962
+   },
+   {
+    "t": "Abra",
+    "ini": 5.825,
+    "fim": 6.112
+   },
+   {
+    "t": "a",
+    "ini": 6.125,
+    "fim": 6.15
+   },
+   {
+    "t": "sua",
+    "ini": 6.162,
+    "fim": 6.412
+   },
+   {
+    "t": "caixa",
+    "ini": 6.425,
+    "fim": 6.787
+   },
+   {
+    "t": "de",
+    "ini": 6.8,
+    "fim": 6.888
+   },
+   {
+    "t": "entrada",
+    "ini": 6.9,
+    "fim": 7.375
+   },
+   {
+    "t": "E",
+    "ini": 8.238,
+    "fim": 8.488
+   },
+   {
+    "t": "se",
+    "ini": 8.775,
+    "fim": 8.912
+   },
+   {
+    "t": "não",
+    "ini": 8.925,
+    "fim": 9.113
+   },
+   {
+    "t": "aparecer",
+    "ini": 9.125,
+    "fim": 9.588
+   },
+   {
+    "t": "em",
+    "ini": 9.6,
+    "fim": 9.675
+   },
+   {
+    "t": "um",
+    "ini": 9.688,
+    "fim": 9.762
+   },
+   {
+    "t": "minuto",
+    "ini": 9.775,
+    "fim": 10.213
+   },
+   {
+    "t": "confira",
+    "ini": 10.488,
+    "fim": 10.95
+   },
+   {
+    "t": "a",
+    "ini": 10.963,
+    "fim": 11.013
+   },
+   {
+    "t": "pasta",
+    "ini": 11.025,
+    "fim": 11.4
+   },
+   {
+    "t": "de",
+    "ini": 11.412,
+    "fim": 11.512
+   },
+   {
+    "t": "spam",
+    "ini": 11.525,
+    "fim": 11.875
+   }
+  ]
+ },
+ "07": {
+  "texto": "E um cuidado com a sua conta: nunca compartilhe esse código de confirmação com ninguém. Nenhum suporte de verdade vai te pedir esse código por mensagem, ou por telefone.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.2
+   },
+   {
+    "t": "um",
+    "ini": 0.212,
+    "fim": 0.312
+   },
+   {
+    "t": "cuidado",
+    "ini": 0.325,
+    "fim": 0.837
+   },
+   {
+    "t": "com",
+    "ini": 0.85,
+    "fim": 0.975
+   },
+   {
+    "t": "a",
+    "ini": 0.988,
+    "fim": 1.025
+   },
+   {
+    "t": "sua",
+    "ini": 1.038,
+    "fim": 1.3
+   },
+   {
+    "t": "conta",
+    "ini": 1.312,
+    "fim": 1.688
+   },
+   {
+    "t": "nunca",
+    "ini": 1.988,
+    "fim": 2.388
+   },
+   {
+    "t": "compartilhe",
+    "ini": 2.4,
+    "fim": 3.025
+   },
+   {
+    "t": "esse",
+    "ini": 3.038,
+    "fim": 3.225
+   },
+   {
+    "t": "código",
+    "ini": 3.237,
+    "fim": 3.625
+   },
+   {
+    "t": "de",
+    "ini": 3.638,
+    "fim": 3.725
+   },
+   {
+    "t": "confirmação",
+    "ini": 3.737,
+    "fim": 4.487
+   },
+   {
+    "t": "com",
+    "ini": 4.5,
+    "fim": 4.638
+   },
+   {
+    "t": "ninguém",
+    "ini": 4.65,
+    "fim": 5.062
+   },
+   {
+    "t": "Nenhum",
+    "ini": 5.925,
+    "fim": 6.312
+   },
+   {
+    "t": "suporte",
+    "ini": 6.325,
+    "fim": 6.85
+   },
+   {
+    "t": "de",
+    "ini": 6.862,
+    "fim": 6.938
+   },
+   {
+    "t": "verdade",
+    "ini": 6.95,
+    "fim": 7.487
+   },
+   {
+    "t": "vai",
+    "ini": 7.5,
+    "fim": 7.65
+   },
+   {
+    "t": "te",
+    "ini": 7.662,
+    "fim": 7.762
+   },
+   {
+    "t": "pedir",
+    "ini": 7.775,
+    "fim": 8.088
+   },
+   {
+    "t": "esse",
+    "ini": 8.1,
+    "fim": 8.287
+   },
+   {
+    "t": "código",
+    "ini": 8.3,
+    "fim": 8.675
+   },
+   {
+    "t": "por",
+    "ini": 8.688,
+    "fim": 8.812
+   },
+   {
+    "t": "mensagem",
+    "ini": 8.825,
+    "fim": 9.475
+   },
+   {
+    "t": "ou",
+    "ini": 9.762,
+    "fim": 9.887
+   },
+   {
+    "t": "por",
+    "ini": 9.9,
+    "fim": 10.075
+   },
+   {
+    "t": "telefone",
+    "ini": 10.088,
+    "fim": 10.738
+   }
+  ]
+ },
+ "08": {
+  "texto": "Depois, ele pede algumas informações básicas: o seu nome, ou como quer ser chamado. Pede para você confirmar que tem a idade mínima, e aceitar os termos de uso. Em alguns casos, pode pedir também a confirmação pelo número do celular. Preencha, e pronto: você está dentro.",
+  "palavras": [
+   {
+    "t": "Depois",
+    "ini": 0.1,
+    "fim": 0.675
+   },
+   {
+    "t": "ele",
+    "ini": 0.925,
+    "fim": 1.062
+   },
+   {
+    "t": "pede",
+    "ini": 1.075,
+    "fim": 1.325
+   },
+   {
+    "t": "algumas",
+    "ini": 1.337,
+    "fim": 1.625
+   },
+   {
+    "t": "informações",
+    "ini": 1.637,
+    "fim": 2.288
+   },
+   {
+    "t": "básicas",
+    "ini": 2.3,
+    "fim": 2.875
+   },
+   {
+    "t": "o",
+    "ini": 3.125,
+    "fim": 3.163
+   },
+   {
+    "t": "seu",
+    "ini": 3.175,
+    "fim": 3.387
+   },
+   {
+    "t": "nome",
+    "ini": 3.4,
+    "fim": 3.762
+   },
+   {
+    "t": "ou",
+    "ini": 4.025,
+    "fim": 4.15
+   },
+   {
+    "t": "como",
+    "ini": 4.162,
+    "fim": 4.462
+   },
+   {
+    "t": "quer",
+    "ini": 4.475,
+    "fim": 4.662
+   },
+   {
+    "t": "ser",
+    "ini": 4.675,
+    "fim": 4.862
+   },
+   {
+    "t": "chamado",
+    "ini": 4.875,
+    "fim": 5.362
+   },
+   {
+    "t": "Pede",
+    "ini": 6.225,
+    "fim": 6.525
+   },
+   {
+    "t": "para",
+    "ini": 6.537,
+    "fim": 6.712
+   },
+   {
+    "t": "você",
+    "ini": 6.725,
+    "fim": 6.962
+   },
+   {
+    "t": "confirmar",
+    "ini": 6.975,
+    "fim": 7.575
+   },
+   {
+    "t": "que",
+    "ini": 7.588,
+    "fim": 7.713
+   },
+   {
+    "t": "tem",
+    "ini": 7.725,
+    "fim": 7.875
+   },
+   {
+    "t": "a",
+    "ini": 7.888,
+    "fim": 7.975
+   },
+   {
+    "t": "idade",
+    "ini": 7.987,
+    "fim": 8.325
+   },
+   {
+    "t": "mínima",
+    "ini": 8.338,
+    "fim": 8.713
+   },
+   {
+    "t": "e",
+    "ini": 9.062,
+    "fim": 9.15
+   },
+   {
+    "t": "aceitar",
+    "ini": 9.162,
+    "fim": 9.637
+   },
+   {
+    "t": "os",
+    "ini": 9.65,
+    "fim": 9.775
+   },
+   {
+    "t": "termos",
+    "ini": 9.787,
+    "fim": 10.112
+   },
+   {
+    "t": "de",
+    "ini": 10.125,
+    "fim": 10.25
+   },
+   {
+    "t": "uso",
+    "ini": 10.262,
+    "fim": 10.537
+   },
+   {
+    "t": "Em",
+    "ini": 11.4,
+    "fim": 11.55
+   },
+   {
+    "t": "alguns",
+    "ini": 11.562,
+    "fim": 11.975
+   },
+   {
+    "t": "casos",
+    "ini": 11.988,
+    "fim": 12.5
+   },
+   {
+    "t": "pode",
+    "ini": 12.775,
+    "fim": 13.037
+   },
+   {
+    "t": "pedir",
+    "ini": 13.05,
+    "fim": 13.338
+   },
+   {
+    "t": "também",
+    "ini": 13.35,
+    "fim": 13.737
+   },
+   {
+    "t": "a",
+    "ini": 13.75,
+    "fim": 13.812
+   },
+   {
+    "t": "confirmação",
+    "ini": 13.825,
+    "fim": 14.537
+   },
+   {
+    "t": "pelo",
+    "ini": 14.55,
+    "fim": 14.763
+   },
+   {
+    "t": "número",
+    "ini": 14.775,
+    "fim": 15.113
+   },
+   {
+    "t": "do",
+    "ini": 15.125,
+    "fim": 15.225
+   },
+   {
+    "t": "celular",
+    "ini": 15.238,
+    "fim": 15.738
+   },
+   {
+    "t": "Preencha",
+    "ini": 16.6,
+    "fim": 17.238
+   },
+   {
+    "t": "e",
+    "ini": 17.413,
+    "fim": 17.513
+   },
+   {
+    "t": "pronto",
+    "ini": 17.525,
+    "fim": 17.925
+   },
+   {
+    "t": "você",
+    "ini": 18.225,
+    "fim": 18.525
+   },
+   {
+    "t": "está",
+    "ini": 18.538,
+    "fim": 18.8
+   },
+   {
+    "t": "dentro",
+    "ini": 18.812,
+    "fim": 19.25
+   }
+  ]
+ },
+ "09": {
+  "texto": "Essa é a tela principal. Ela pode mudar um pouco com o tempo, então use o que eu mostro aqui como um mapa, e confira sempre na sua tela. Vamos por partes.",
+  "palavras": [
+   {
+    "t": "Essa",
+    "ini": 0.1,
+    "fim": 0.463
+   },
+   {
+    "t": "é",
+    "ini": 0.475,
+    "fim": 0.588
+   },
+   {
+    "t": "a",
+    "ini": 0.6,
+    "fim": 0.662
+   },
+   {
+    "t": "tela",
+    "ini": 0.675,
+    "fim": 0.963
+   },
+   {
+    "t": "principal",
+    "ini": 0.975,
+    "fim": 1.55
+   },
+   {
+    "t": "Ela",
+    "ini": 2.413,
+    "fim": 2.7
+   },
+   {
+    "t": "pode",
+    "ini": 2.712,
+    "fim": 2.962
+   },
+   {
+    "t": "mudar",
+    "ini": 2.975,
+    "fim": 3.263
+   },
+   {
+    "t": "um",
+    "ini": 3.275,
+    "fim": 3.387
+   },
+   {
+    "t": "pouco",
+    "ini": 3.4,
+    "fim": 3.725
+   },
+   {
+    "t": "com",
+    "ini": 3.737,
+    "fim": 3.9
+   },
+   {
+    "t": "o",
+    "ini": 3.913,
+    "fim": 3.962
+   },
+   {
+    "t": "tempo",
+    "ini": 3.975,
+    "fim": 4.375
+   },
+   {
+    "t": "então",
+    "ini": 4.625,
+    "fim": 5.05
+   },
+   {
+    "t": "use",
+    "ini": 5.062,
+    "fim": 5.287
+   },
+   {
+    "t": "o",
+    "ini": 5.3,
+    "fim": 5.337
+   },
+   {
+    "t": "que",
+    "ini": 5.35,
+    "fim": 5.4
+   },
+   {
+    "t": "eu",
+    "ini": 5.412,
+    "fim": 5.5
+   },
+   {
+    "t": "mostro",
+    "ini": 5.513,
+    "fim": 5.888
+   },
+   {
+    "t": "aqui",
+    "ini": 5.9,
+    "fim": 6.088
+   },
+   {
+    "t": "como",
+    "ini": 6.1,
+    "fim": 6.3
+   },
+   {
+    "t": "um",
+    "ini": 6.312,
+    "fim": 6.388
+   },
+   {
+    "t": "mapa",
+    "ini": 6.4,
+    "fim": 6.738
+   },
+   {
+    "t": "e",
+    "ini": 7.1,
+    "fim": 7.188
+   },
+   {
+    "t": "confira",
+    "ini": 7.2,
+    "fim": 7.7
+   },
+   {
+    "t": "sempre",
+    "ini": 7.713,
+    "fim": 8.138
+   },
+   {
+    "t": "na",
+    "ini": 8.15,
+    "fim": 8.25
+   },
+   {
+    "t": "sua",
+    "ini": 8.262,
+    "fim": 8.537
+   },
+   {
+    "t": "tela",
+    "ini": 8.55,
+    "fim": 8.913
+   },
+   {
+    "t": "Vamos",
+    "ini": 9.775,
+    "fim": 10.162
+   },
+   {
+    "t": "por",
+    "ini": 10.175,
+    "fim": 10.363
+   },
+   {
+    "t": "partes",
+    "ini": 10.375,
+    "fim": 10.988
+   }
+  ]
+ },
+ "10": {
+  "texto": "Na primeira vez, a tela pode mostrar sugestões de pedidos, ou algumas dicas rápidas. Pode explorar à vontade: nada do que você clicar ali vai quebrar nada. E você sempre pode começar uma conversa nova.",
+  "palavras": [
+   {
+    "t": "Na",
+    "ini": 0.1,
+    "fim": 0.275
+   },
+   {
+    "t": "primeira",
+    "ini": 0.287,
+    "fim": 0.637
+   },
+   {
+    "t": "vez",
+    "ini": 0.65,
+    "fim": 1.025
+   },
+   {
+    "t": "a",
+    "ini": 1.212,
+    "fim": 1.312
+   },
+   {
+    "t": "tela",
+    "ini": 1.325,
+    "fim": 1.6
+   },
+   {
+    "t": "pode",
+    "ini": 1.613,
+    "fim": 1.825
+   },
+   {
+    "t": "mostrar",
+    "ini": 1.837,
+    "fim": 2.212
+   },
+   {
+    "t": "sugestões",
+    "ini": 2.225,
+    "fim": 2.812
+   },
+   {
+    "t": "de",
+    "ini": 2.825,
+    "fim": 2.9
+   },
+   {
+    "t": "pedidos",
+    "ini": 2.913,
+    "fim": 3.438
+   },
+   {
+    "t": "ou",
+    "ini": 3.625,
+    "fim": 3.763
+   },
+   {
+    "t": "algumas",
+    "ini": 3.775,
+    "fim": 4.175
+   },
+   {
+    "t": "dicas",
+    "ini": 4.188,
+    "fim": 4.5
+   },
+   {
+    "t": "rápidas",
+    "ini": 4.513,
+    "fim": 5.1
+   },
+   {
+    "t": "Pode",
+    "ini": 5.963,
+    "fim": 6.225
+   },
+   {
+    "t": "explorar",
+    "ini": 6.237,
+    "fim": 6.638
+   },
+   {
+    "t": "à",
+    "ini": 6.65,
+    "fim": 6.7
+   },
+   {
+    "t": "vontade",
+    "ini": 6.713,
+    "fim": 7.263
+   },
+   {
+    "t": "nada",
+    "ini": 7.525,
+    "fim": 7.825
+   },
+   {
+    "t": "do",
+    "ini": 7.838,
+    "fim": 7.95
+   },
+   {
+    "t": "que",
+    "ini": 7.963,
+    "fim": 8.05
+   },
+   {
+    "t": "você",
+    "ini": 8.062,
+    "fim": 8.338
+   },
+   {
+    "t": "clicar",
+    "ini": 8.35,
+    "fim": 8.75
+   },
+   {
+    "t": "ali",
+    "ini": 8.762,
+    "fim": 8.975
+   },
+   {
+    "t": "vai",
+    "ini": 8.988,
+    "fim": 9.138
+   },
+   {
+    "t": "quebrar",
+    "ini": 9.15,
+    "fim": 9.537
+   },
+   {
+    "t": "nada",
+    "ini": 9.55,
+    "fim": 9.925
+   },
+   {
+    "t": "E",
+    "ini": 10.787,
+    "fim": 10.887
+   },
+   {
+    "t": "você",
+    "ini": 10.9,
+    "fim": 11.162
+   },
+   {
+    "t": "sempre",
+    "ini": 11.175,
+    "fim": 11.638
+   },
+   {
+    "t": "pode",
+    "ini": 11.65,
+    "fim": 11.888
+   },
+   {
+    "t": "começar",
+    "ini": 11.9,
+    "fim": 12.375
+   },
+   {
+    "t": "uma",
+    "ini": 12.387,
+    "fim": 12.525
+   },
+   {
+    "t": "conversa",
+    "ini": 12.537,
+    "fim": 13.062
+   },
+   {
+    "t": "nova",
+    "ini": 13.075,
+    "fim": 13.45
+   }
+  ]
+ },
+ "11": {
+  "texto": "No centro, fica a caixa de mensagem. É aqui que você escreve o seu pedido. Para enviar, aperte Enter, ou clique no botão de enviar, com a setinha.",
+  "palavras": [
+   {
+    "t": "No",
+    "ini": 0.1,
+    "fim": 0.275
+   },
+   {
+    "t": "centro",
+    "ini": 0.287,
+    "fim": 0.75
+   },
+   {
+    "t": "fica",
+    "ini": 1.0,
+    "fim": 1.225
+   },
+   {
+    "t": "a",
+    "ini": 1.238,
+    "fim": 1.275
+   },
+   {
+    "t": "caixa",
+    "ini": 1.288,
+    "fim": 1.625
+   },
+   {
+    "t": "de",
+    "ini": 1.637,
+    "fim": 1.725
+   },
+   {
+    "t": "mensagem",
+    "ini": 1.738,
+    "fim": 2.375
+   },
+   {
+    "t": "É",
+    "ini": 3.237,
+    "fim": 3.375
+   },
+   {
+    "t": "aqui",
+    "ini": 3.388,
+    "fim": 3.65
+   },
+   {
+    "t": "que",
+    "ini": 3.663,
+    "fim": 3.75
+   },
+   {
+    "t": "você",
+    "ini": 3.763,
+    "fim": 4.038
+   },
+   {
+    "t": "escreve",
+    "ini": 4.05,
+    "fim": 4.487
+   },
+   {
+    "t": "o",
+    "ini": 4.5,
+    "fim": 4.525
+   },
+   {
+    "t": "seu",
+    "ini": 4.537,
+    "fim": 4.712
+   },
+   {
+    "t": "pedido",
+    "ini": 4.725,
+    "fim": 5.188
+   },
+   {
+    "t": "Para",
+    "ini": 6.05,
+    "fim": 6.237
+   },
+   {
+    "t": "enviar",
+    "ini": 6.25,
+    "fim": 6.688
+   },
+   {
+    "t": "aperte",
+    "ini": 6.925,
+    "fim": 7.375
+   },
+   {
+    "t": "Enter",
+    "ini": 7.388,
+    "fim": 7.725
+   },
+   {
+    "t": "ou",
+    "ini": 8.125,
+    "fim": 8.262
+   },
+   {
+    "t": "clique",
+    "ini": 8.275,
+    "fim": 8.588
+   },
+   {
+    "t": "no",
+    "ini": 8.6,
+    "fim": 8.688
+   },
+   {
+    "t": "botão",
+    "ini": 8.7,
+    "fim": 9.075
+   },
+   {
+    "t": "de",
+    "ini": 9.088,
+    "fim": 9.175
+   },
+   {
+    "t": "enviar",
+    "ini": 9.188,
+    "fim": 9.625
+   },
+   {
+    "t": "com",
+    "ini": 9.9,
+    "fim": 10.062
+   },
+   {
+    "t": "a",
+    "ini": 10.075,
+    "fim": 10.125
+   },
+   {
+    "t": "setinha",
+    "ini": 10.137,
+    "fim": 10.737
+   }
+  ]
+ },
+ "12": {
+  "texto": "E aqui vai a primeira dica, que quase ninguém conhece. Para pular uma linha sem enviar a mensagem, use Shift mais Enter. Isso é muito útil para pedidos maiores, organizados em várias linhas.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.225
+   },
+   {
+    "t": "aqui",
+    "ini": 0.237,
+    "fim": 0.5
+   },
+   {
+    "t": "vai",
+    "ini": 0.512,
+    "fim": 0.65
+   },
+   {
+    "t": "a",
+    "ini": 0.662,
+    "fim": 0.713
+   },
+   {
+    "t": "primeira",
+    "ini": 0.725,
+    "fim": 1.1
+   },
+   {
+    "t": "dica",
+    "ini": 1.113,
+    "fim": 1.513
+   },
+   {
+    "t": "que",
+    "ini": 1.688,
+    "fim": 1.85
+   },
+   {
+    "t": "quase",
+    "ini": 1.863,
+    "fim": 2.212
+   },
+   {
+    "t": "ninguém",
+    "ini": 2.225,
+    "fim": 2.55
+   },
+   {
+    "t": "conhece",
+    "ini": 2.562,
+    "fim": 3.175
+   },
+   {
+    "t": "Para",
+    "ini": 4.037,
+    "fim": 4.25
+   },
+   {
+    "t": "pular",
+    "ini": 4.263,
+    "fim": 4.588
+   },
+   {
+    "t": "uma",
+    "ini": 4.6,
+    "fim": 4.75
+   },
+   {
+    "t": "linha",
+    "ini": 4.763,
+    "fim": 5.038
+   },
+   {
+    "t": "sem",
+    "ini": 5.05,
+    "fim": 5.263
+   },
+   {
+    "t": "enviar",
+    "ini": 5.275,
+    "fim": 5.588
+   },
+   {
+    "t": "a",
+    "ini": 5.6,
+    "fim": 5.637
+   },
+   {
+    "t": "mensagem",
+    "ini": 5.65,
+    "fim": 6.275
+   },
+   {
+    "t": "use",
+    "ini": 6.537,
+    "fim": 6.787
+   },
+   {
+    "t": "Shift",
+    "ini": 6.8,
+    "fim": 7.138
+   },
+   {
+    "t": "mais",
+    "ini": 7.15,
+    "fim": 7.312
+   },
+   {
+    "t": "Enter",
+    "ini": 7.325,
+    "fim": 7.737
+   },
+   {
+    "t": "Isso",
+    "ini": 8.6,
+    "fim": 8.925
+   },
+   {
+    "t": "é",
+    "ini": 8.938,
+    "fim": 8.975
+   },
+   {
+    "t": "muito",
+    "ini": 8.988,
+    "fim": 9.45
+   },
+   {
+    "t": "útil",
+    "ini": 9.463,
+    "fim": 9.7
+   },
+   {
+    "t": "para",
+    "ini": 9.713,
+    "fim": 9.9
+   },
+   {
+    "t": "pedidos",
+    "ini": 9.912,
+    "fim": 10.3
+   },
+   {
+    "t": "maiores",
+    "ini": 10.312,
+    "fim": 10.887
+   },
+   {
+    "t": "organizados",
+    "ini": 11.175,
+    "fim": 11.888
+   },
+   {
+    "t": "em",
+    "ini": 11.9,
+    "fim": 12.075
+   },
+   {
+    "t": "várias",
+    "ini": 12.088,
+    "fim": 12.463
+   },
+   {
+    "t": "linhas",
+    "ini": 12.475,
+    "fim": 12.95
+   }
+  ]
+ },
+ "13": {
+  "texto": "Olha só: com Shift mais Enter, eu escrevo o pedido em várias linhas, com tudo organizado, e só envio quando estiver pronto. Fica mais fácil de escrever, e de ler.",
+  "palavras": [
+   {
+    "t": "Olha",
+    "ini": 0.1,
+    "fim": 0.412
+   },
+   {
+    "t": "só",
+    "ini": 0.425,
+    "fim": 0.738
+   },
+   {
+    "t": "com",
+    "ini": 1.012,
+    "fim": 1.162
+   },
+   {
+    "t": "Shift",
+    "ini": 1.175,
+    "fim": 1.513
+   },
+   {
+    "t": "mais",
+    "ini": 1.525,
+    "fim": 1.7
+   },
+   {
+    "t": "Enter",
+    "ini": 1.712,
+    "fim": 2.137
+   },
+   {
+    "t": "eu",
+    "ini": 2.5,
+    "fim": 2.6
+   },
+   {
+    "t": "escrevo",
+    "ini": 2.612,
+    "fim": 3.025
+   },
+   {
+    "t": "o",
+    "ini": 3.038,
+    "fim": 3.062
+   },
+   {
+    "t": "pedido",
+    "ini": 3.075,
+    "fim": 3.375
+   },
+   {
+    "t": "em",
+    "ini": 3.388,
+    "fim": 3.475
+   },
+   {
+    "t": "várias",
+    "ini": 3.487,
+    "fim": 3.85
+   },
+   {
+    "t": "linhas",
+    "ini": 3.862,
+    "fim": 4.237
+   },
+   {
+    "t": "com",
+    "ini": 4.5,
+    "fim": 4.75
+   },
+   {
+    "t": "tudo",
+    "ini": 4.763,
+    "fim": 5.013
+   },
+   {
+    "t": "organizado",
+    "ini": 5.025,
+    "fim": 5.663
+   },
+   {
+    "t": "e",
+    "ini": 5.975,
+    "fim": 6.037
+   },
+   {
+    "t": "só",
+    "ini": 6.05,
+    "fim": 6.25
+   },
+   {
+    "t": "envio",
+    "ini": 6.263,
+    "fim": 6.65
+   },
+   {
+    "t": "quando",
+    "ini": 6.662,
+    "fim": 6.837
+   },
+   {
+    "t": "estiver",
+    "ini": 6.85,
+    "fim": 7.225
+   },
+   {
+    "t": "pronto",
+    "ini": 7.237,
+    "fim": 7.675
+   },
+   {
+    "t": "Fica",
+    "ini": 8.537,
+    "fim": 8.85
+   },
+   {
+    "t": "mais",
+    "ini": 8.863,
+    "fim": 9.088
+   },
+   {
+    "t": "fácil",
+    "ini": 9.1,
+    "fim": 9.487
+   },
+   {
+    "t": "de",
+    "ini": 9.5,
+    "fim": 9.575
+   },
+   {
+    "t": "escrever",
+    "ini": 9.588,
+    "fim": 10.113
+   },
+   {
+    "t": "e",
+    "ini": 10.387,
+    "fim": 10.438
+   },
+   {
+    "t": "de",
+    "ini": 10.45,
+    "fim": 10.562
+   },
+   {
+    "t": "ler",
+    "ini": 10.575,
+    "fim": 10.837
+   }
+  ]
+ },
+ "14": {
+  "texto": "Ao lado da caixa, tem o botão para adicionar arquivos. Por ele, você manda PDFs, imagens, prints, planilhas e documentos para o Claude ler. Tem uma aula inteira sobre isso no Módulo três.",
+  "palavras": [
+   {
+    "t": "Ao",
+    "ini": 0.1,
+    "fim": 0.3
+   },
+   {
+    "t": "lado",
+    "ini": 0.312,
+    "fim": 0.625
+   },
+   {
+    "t": "da",
+    "ini": 0.637,
+    "fim": 0.762
+   },
+   {
+    "t": "caixa",
+    "ini": 0.775,
+    "fim": 1.2
+   },
+   {
+    "t": "tem",
+    "ini": 1.4,
+    "fim": 1.537
+   },
+   {
+    "t": "o",
+    "ini": 1.55,
+    "fim": 1.6
+   },
+   {
+    "t": "botão",
+    "ini": 1.613,
+    "fim": 2.013
+   },
+   {
+    "t": "para",
+    "ini": 2.025,
+    "fim": 2.175
+   },
+   {
+    "t": "adicionar",
+    "ini": 2.188,
+    "fim": 2.65
+   },
+   {
+    "t": "arquivos",
+    "ini": 2.663,
+    "fim": 3.312
+   },
+   {
+    "t": "Por",
+    "ini": 4.175,
+    "fim": 4.362
+   },
+   {
+    "t": "ele",
+    "ini": 4.375,
+    "fim": 4.612
+   },
+   {
+    "t": "você",
+    "ini": 4.925,
+    "fim": 5.225
+   },
+   {
+    "t": "manda",
+    "ini": 5.237,
+    "fim": 5.587
+   },
+   {
+    "t": "PDFs",
+    "ini": 5.6,
+    "fim": 6.375
+   },
+   {
+    "t": "imagens",
+    "ini": 6.625,
+    "fim": 7.25
+   },
+   {
+    "t": "prints",
+    "ini": 7.525,
+    "fim": 8.05
+   },
+   {
+    "t": "planilhas",
+    "ini": 8.325,
+    "fim": 8.825
+   },
+   {
+    "t": "e",
+    "ini": 8.838,
+    "fim": 8.938
+   },
+   {
+    "t": "documentos",
+    "ini": 8.95,
+    "fim": 9.587
+   },
+   {
+    "t": "para",
+    "ini": 9.6,
+    "fim": 9.762
+   },
+   {
+    "t": "o",
+    "ini": 9.775,
+    "fim": 9.812
+   },
+   {
+    "t": "Claude",
+    "ini": 9.825,
+    "fim": 10.162
+   },
+   {
+    "t": "ler",
+    "ini": 10.175,
+    "fim": 10.413
+   },
+   {
+    "t": "Tem",
+    "ini": 11.275,
+    "fim": 11.412
+   },
+   {
+    "t": "uma",
+    "ini": 11.425,
+    "fim": 11.562
+   },
+   {
+    "t": "aula",
+    "ini": 11.575,
+    "fim": 11.85
+   },
+   {
+    "t": "inteira",
+    "ini": 11.863,
+    "fim": 12.25
+   },
+   {
+    "t": "sobre",
+    "ini": 12.262,
+    "fim": 12.6
+   },
+   {
+    "t": "isso",
+    "ini": 12.613,
+    "fim": 12.838
+   },
+   {
+    "t": "no",
+    "ini": 12.85,
+    "fim": 12.925
+   },
+   {
+    "t": "Módulo",
+    "ini": 12.938,
+    "fim": 13.387
+   },
+   {
+    "t": "três",
+    "ini": 13.4,
+    "fim": 13.85
+   }
+  ]
+ },
+ "15": {
+  "texto": "Uma dica extra: em vez de clicar no botão, você também pode arrastar um arquivo do computador, e soltar em cima da caixa de mensagem. E, se você copiar um print, dá para colar direto, com Control V.",
+  "palavras": [
+   {
+    "t": "Uma",
+    "ini": 0.1,
+    "fim": 0.35
+   },
+   {
+    "t": "dica",
+    "ini": 0.362,
+    "fim": 0.675
+   },
+   {
+    "t": "extra",
+    "ini": 0.688,
+    "fim": 1.1
+   },
+   {
+    "t": "em",
+    "ini": 1.35,
+    "fim": 1.525
+   },
+   {
+    "t": "vez",
+    "ini": 1.538,
+    "fim": 1.8
+   },
+   {
+    "t": "de",
+    "ini": 1.812,
+    "fim": 1.9
+   },
+   {
+    "t": "clicar",
+    "ini": 1.913,
+    "fim": 2.312
+   },
+   {
+    "t": "no",
+    "ini": 2.325,
+    "fim": 2.425
+   },
+   {
+    "t": "botão",
+    "ini": 2.438,
+    "fim": 2.875
+   },
+   {
+    "t": "você",
+    "ini": 3.225,
+    "fim": 3.513
+   },
+   {
+    "t": "também",
+    "ini": 3.525,
+    "fim": 3.875
+   },
+   {
+    "t": "pode",
+    "ini": 3.888,
+    "fim": 4.1
+   },
+   {
+    "t": "arrastar",
+    "ini": 4.112,
+    "fim": 4.5
+   },
+   {
+    "t": "um",
+    "ini": 4.513,
+    "fim": 4.625
+   },
+   {
+    "t": "arquivo",
+    "ini": 4.638,
+    "fim": 5.038
+   },
+   {
+    "t": "do",
+    "ini": 5.05,
+    "fim": 5.138
+   },
+   {
+    "t": "computador",
+    "ini": 5.15,
+    "fim": 5.763
+   },
+   {
+    "t": "e",
+    "ini": 6.1,
+    "fim": 6.137
+   },
+   {
+    "t": "soltar",
+    "ini": 6.15,
+    "fim": 6.588
+   },
+   {
+    "t": "em",
+    "ini": 6.6,
+    "fim": 6.712
+   },
+   {
+    "t": "cima",
+    "ini": 6.725,
+    "fim": 7.075
+   },
+   {
+    "t": "da",
+    "ini": 7.088,
+    "fim": 7.2
+   },
+   {
+    "t": "caixa",
+    "ini": 7.213,
+    "fim": 7.538
+   },
+   {
+    "t": "de",
+    "ini": 7.55,
+    "fim": 7.638
+   },
+   {
+    "t": "mensagem",
+    "ini": 7.65,
+    "fim": 8.25
+   },
+   {
+    "t": "E",
+    "ini": 9.113,
+    "fim": 9.312
+   },
+   {
+    "t": "se",
+    "ini": 9.575,
+    "fim": 9.725
+   },
+   {
+    "t": "você",
+    "ini": 9.738,
+    "fim": 10.025
+   },
+   {
+    "t": "copiar",
+    "ini": 10.037,
+    "fim": 10.4
+   },
+   {
+    "t": "um",
+    "ini": 10.412,
+    "fim": 10.512
+   },
+   {
+    "t": "print",
+    "ini": 10.525,
+    "fim": 10.912
+   },
+   {
+    "t": "dá",
+    "ini": 11.162,
+    "fim": 11.325
+   },
+   {
+    "t": "para",
+    "ini": 11.338,
+    "fim": 11.55
+   },
+   {
+    "t": "colar",
+    "ini": 11.562,
+    "fim": 11.863
+   },
+   {
+    "t": "direto",
+    "ini": 11.875,
+    "fim": 12.375
+   },
+   {
+    "t": "com",
+    "ini": 12.662,
+    "fim": 12.85
+   },
+   {
+    "t": "Control",
+    "ini": 12.863,
+    "fim": 13.238
+   },
+   {
+    "t": "V.",
+    "ini": 13.25,
+    "fim": 13.512
+   }
+  ]
+ },
+ "16": {
+  "texto": "Perto da caixa, também aparece qual versão do Claude você está usando. Como eu falei na aula passada, existem versões mais rápidas, e outras mais caprichadas. Para começar, deixe no padrão.",
+  "palavras": [
+   {
+    "t": "Perto",
+    "ini": 0.1,
+    "fim": 0.412
+   },
+   {
+    "t": "da",
+    "ini": 0.425,
+    "fim": 0.537
+   },
+   {
+    "t": "caixa",
+    "ini": 0.55,
+    "fim": 1.013
+   },
+   {
+    "t": "também",
+    "ini": 1.238,
+    "fim": 1.625
+   },
+   {
+    "t": "aparece",
+    "ini": 1.637,
+    "fim": 2.125
+   },
+   {
+    "t": "qual",
+    "ini": 2.138,
+    "fim": 2.363
+   },
+   {
+    "t": "versão",
+    "ini": 2.375,
+    "fim": 2.725
+   },
+   {
+    "t": "do",
+    "ini": 2.737,
+    "fim": 2.85
+   },
+   {
+    "t": "Claude",
+    "ini": 2.862,
+    "fim": 3.175
+   },
+   {
+    "t": "você",
+    "ini": 3.188,
+    "fim": 3.462
+   },
+   {
+    "t": "está",
+    "ini": 3.475,
+    "fim": 3.738
+   },
+   {
+    "t": "usando",
+    "ini": 3.75,
+    "fim": 4.2
+   },
+   {
+    "t": "Como",
+    "ini": 5.062,
+    "fim": 5.325
+   },
+   {
+    "t": "eu",
+    "ini": 5.338,
+    "fim": 5.413
+   },
+   {
+    "t": "falei",
+    "ini": 5.425,
+    "fim": 5.725
+   },
+   {
+    "t": "na",
+    "ini": 5.737,
+    "fim": 5.825
+   },
+   {
+    "t": "aula",
+    "ini": 5.838,
+    "fim": 6.088
+   },
+   {
+    "t": "passada",
+    "ini": 6.1,
+    "fim": 6.662
+   },
+   {
+    "t": "existem",
+    "ini": 6.9,
+    "fim": 7.35
+   },
+   {
+    "t": "versões",
+    "ini": 7.362,
+    "fim": 7.787
+   },
+   {
+    "t": "mais",
+    "ini": 7.8,
+    "fim": 8.025
+   },
+   {
+    "t": "rápidas",
+    "ini": 8.037,
+    "fim": 8.575
+   },
+   {
+    "t": "e",
+    "ini": 8.85,
+    "fim": 8.975
+   },
+   {
+    "t": "outras",
+    "ini": 8.988,
+    "fim": 9.363
+   },
+   {
+    "t": "mais",
+    "ini": 9.375,
+    "fim": 9.637
+   },
+   {
+    "t": "caprichadas",
+    "ini": 9.65,
+    "fim": 10.463
+   },
+   {
+    "t": "Para",
+    "ini": 11.325,
+    "fim": 11.55
+   },
+   {
+    "t": "começar",
+    "ini": 11.562,
+    "fim": 12.113
+   },
+   {
+    "t": "deixe",
+    "ini": 12.363,
+    "fim": 12.738
+   },
+   {
+    "t": "no",
+    "ini": 12.75,
+    "fim": 12.85
+   },
+   {
+    "t": "padrão",
+    "ini": 12.863,
+    "fim": 13.312
+   }
+  ]
+ },
+ "17": {
+  "texto": "Na lateral, ficam as suas conversas. Cada assunto vira uma conversa separada, com um título automático. Você pode voltar em qualquer uma delas depois, e continuar exatamente de onde parou.",
+  "palavras": [
+   {
+    "t": "Na",
+    "ini": 0.1,
+    "fim": 0.263
+   },
+   {
+    "t": "lateral",
+    "ini": 0.275,
+    "fim": 0.812
+   },
+   {
+    "t": "ficam",
+    "ini": 1.075,
+    "fim": 1.413
+   },
+   {
+    "t": "as",
+    "ini": 1.425,
+    "fim": 1.525
+   },
+   {
+    "t": "suas",
+    "ini": 1.538,
+    "fim": 1.812
+   },
+   {
+    "t": "conversas",
+    "ini": 1.825,
+    "fim": 2.6
+   },
+   {
+    "t": "Cada",
+    "ini": 3.462,
+    "fim": 3.725
+   },
+   {
+    "t": "assunto",
+    "ini": 3.737,
+    "fim": 4.175
+   },
+   {
+    "t": "vira",
+    "ini": 4.188,
+    "fim": 4.388
+   },
+   {
+    "t": "uma",
+    "ini": 4.4,
+    "fim": 4.525
+   },
+   {
+    "t": "conversa",
+    "ini": 4.537,
+    "fim": 5.075
+   },
+   {
+    "t": "separada",
+    "ini": 5.088,
+    "fim": 5.713
+   },
+   {
+    "t": "com",
+    "ini": 5.963,
+    "fim": 6.088
+   },
+   {
+    "t": "um",
+    "ini": 6.1,
+    "fim": 6.162
+   },
+   {
+    "t": "título",
+    "ini": 6.175,
+    "fim": 6.55
+   },
+   {
+    "t": "automático",
+    "ini": 6.562,
+    "fim": 7.25
+   },
+   {
+    "t": "Você",
+    "ini": 8.113,
+    "fim": 8.425
+   },
+   {
+    "t": "pode",
+    "ini": 8.438,
+    "fim": 8.7
+   },
+   {
+    "t": "voltar",
+    "ini": 8.713,
+    "fim": 9.113
+   },
+   {
+    "t": "em",
+    "ini": 9.125,
+    "fim": 9.2
+   },
+   {
+    "t": "qualquer",
+    "ini": 9.213,
+    "fim": 9.613
+   },
+   {
+    "t": "uma",
+    "ini": 9.625,
+    "fim": 9.787
+   },
+   {
+    "t": "delas",
+    "ini": 9.8,
+    "fim": 10.1
+   },
+   {
+    "t": "depois",
+    "ini": 10.113,
+    "fim": 10.575
+   },
+   {
+    "t": "e",
+    "ini": 10.85,
+    "fim": 10.912
+   },
+   {
+    "t": "continuar",
+    "ini": 10.925,
+    "fim": 11.513
+   },
+   {
+    "t": "exatamente",
+    "ini": 11.525,
+    "fim": 12.213
+   },
+   {
+    "t": "de",
+    "ini": 12.225,
+    "fim": 12.338
+   },
+   {
+    "t": "onde",
+    "ini": 12.35,
+    "fim": 12.612
+   },
+   {
+    "t": "parou",
+    "ini": 12.625,
+    "fim": 13.012
+   }
+  ]
+ },
+ "18": {
+  "texto": "Olha: eu abro aquela conversa do cardápio da semana, e peço: agora, monte a lista de compras. Ele continua exatamente de onde parou, sem eu precisar explicar nada de novo.",
+  "palavras": [
+   {
+    "t": "Olha",
+    "ini": 0.1,
+    "fim": 0.463
+   },
+   {
+    "t": "eu",
+    "ini": 0.713,
+    "fim": 0.9
+   },
+   {
+    "t": "abro",
+    "ini": 0.912,
+    "fim": 1.163
+   },
+   {
+    "t": "aquela",
+    "ini": 1.175,
+    "fim": 1.425
+   },
+   {
+    "t": "conversa",
+    "ini": 1.438,
+    "fim": 1.988
+   },
+   {
+    "t": "do",
+    "ini": 2.0,
+    "fim": 2.112
+   },
+   {
+    "t": "cardápio",
+    "ini": 2.125,
+    "fim": 2.65
+   },
+   {
+    "t": "da",
+    "ini": 2.663,
+    "fim": 2.75
+   },
+   {
+    "t": "semana",
+    "ini": 2.763,
+    "fim": 3.263
+   },
+   {
+    "t": "e",
+    "ini": 3.513,
+    "fim": 3.625
+   },
+   {
+    "t": "peço",
+    "ini": 3.638,
+    "fim": 4.088
+   },
+   {
+    "t": "agora",
+    "ini": 4.388,
+    "fim": 4.825
+   },
+   {
+    "t": "monte",
+    "ini": 5.075,
+    "fim": 5.413
+   },
+   {
+    "t": "a",
+    "ini": 5.425,
+    "fim": 5.462
+   },
+   {
+    "t": "lista",
+    "ini": 5.475,
+    "fim": 5.812
+   },
+   {
+    "t": "de",
+    "ini": 5.825,
+    "fim": 5.925
+   },
+   {
+    "t": "compras",
+    "ini": 5.938,
+    "fim": 6.5
+   },
+   {
+    "t": "Ele",
+    "ini": 7.362,
+    "fim": 7.55
+   },
+   {
+    "t": "continua",
+    "ini": 7.562,
+    "fim": 8.025
+   },
+   {
+    "t": "exatamente",
+    "ini": 8.037,
+    "fim": 8.688
+   },
+   {
+    "t": "de",
+    "ini": 8.7,
+    "fim": 8.812
+   },
+   {
+    "t": "onde",
+    "ini": 8.825,
+    "fim": 9.05
+   },
+   {
+    "t": "parou",
+    "ini": 9.062,
+    "fim": 9.4
+   },
+   {
+    "t": "sem",
+    "ini": 9.662,
+    "fim": 9.85
+   },
+   {
+    "t": "eu",
+    "ini": 9.863,
+    "fim": 9.95
+   },
+   {
+    "t": "precisar",
+    "ini": 9.963,
+    "fim": 10.4
+   },
+   {
+    "t": "explicar",
+    "ini": 10.412,
+    "fim": 10.938
+   },
+   {
+    "t": "nada",
+    "ini": 10.95,
+    "fim": 11.275
+   },
+   {
+    "t": "de",
+    "ini": 11.287,
+    "fim": 11.4
+   },
+   {
+    "t": "novo",
+    "ini": 11.412,
+    "fim": 11.787
+   }
+  ]
+ },
+ "19": {
+  "texto": "E aqui está o botão de nova conversa. A regra de ouro: mudou de assunto, comece uma conversa nova.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.238
+   },
+   {
+    "t": "aqui",
+    "ini": 0.25,
+    "fim": 0.45
+   },
+   {
+    "t": "está",
+    "ini": 0.463,
+    "fim": 0.762
+   },
+   {
+    "t": "o",
+    "ini": 0.775,
+    "fim": 0.825
+   },
+   {
+    "t": "botão",
+    "ini": 0.838,
+    "fim": 1.225
+   },
+   {
+    "t": "de",
+    "ini": 1.238,
+    "fim": 1.338
+   },
+   {
+    "t": "nova",
+    "ini": 1.35,
+    "fim": 1.65
+   },
+   {
+    "t": "conversa",
+    "ini": 1.663,
+    "fim": 2.312
+   },
+   {
+    "t": "A",
+    "ini": 3.175,
+    "fim": 3.3
+   },
+   {
+    "t": "regra",
+    "ini": 3.312,
+    "fim": 3.675
+   },
+   {
+    "t": "de",
+    "ini": 3.688,
+    "fim": 3.837
+   },
+   {
+    "t": "ouro",
+    "ini": 3.85,
+    "fim": 4.112
+   },
+   {
+    "t": "mudou",
+    "ini": 4.375,
+    "fim": 4.737
+   },
+   {
+    "t": "de",
+    "ini": 4.75,
+    "fim": 4.825
+   },
+   {
+    "t": "assunto",
+    "ini": 4.838,
+    "fim": 5.3
+   },
+   {
+    "t": "comece",
+    "ini": 5.55,
+    "fim": 6.0
+   },
+   {
+    "t": "uma",
+    "ini": 6.013,
+    "fim": 6.138
+   },
+   {
+    "t": "conversa",
+    "ini": 6.15,
+    "fim": 6.688
+   },
+   {
+    "t": "nova",
+    "ini": 6.7,
+    "fim": 7.088
+   }
+  ]
+ },
+ "20": {
+  "texto": "Mais três botões que ajudam muito. Passando o mouse sobre a sua mensagem, aparece a opção de editar: dá para corrigir o pedido, e mandar de novo. E, na resposta, tem a opção de copiar o texto, e a de pedir para ele tentar outra vez.",
+  "palavras": [
+   {
+    "t": "Mais",
+    "ini": 0.1,
+    "fim": 0.475
+   },
+   {
+    "t": "três",
+    "ini": 0.487,
+    "fim": 0.75
+   },
+   {
+    "t": "botões",
+    "ini": 0.762,
+    "fim": 1.237
+   },
+   {
+    "t": "que",
+    "ini": 1.25,
+    "fim": 1.337
+   },
+   {
+    "t": "ajudam",
+    "ini": 1.35,
+    "fim": 1.838
+   },
+   {
+    "t": "muito",
+    "ini": 1.85,
+    "fim": 2.263
+   },
+   {
+    "t": "Passando",
+    "ini": 3.125,
+    "fim": 3.6
+   },
+   {
+    "t": "o",
+    "ini": 3.612,
+    "fim": 3.637
+   },
+   {
+    "t": "mouse",
+    "ini": 3.65,
+    "fim": 4.0
+   },
+   {
+    "t": "sobre",
+    "ini": 4.013,
+    "fim": 4.263
+   },
+   {
+    "t": "a",
+    "ini": 4.275,
+    "fim": 4.312
+   },
+   {
+    "t": "sua",
+    "ini": 4.325,
+    "fim": 4.538
+   },
+   {
+    "t": "mensagem",
+    "ini": 4.55,
+    "fim": 5.175
+   },
+   {
+    "t": "aparece",
+    "ini": 5.463,
+    "fim": 5.963
+   },
+   {
+    "t": "a",
+    "ini": 5.975,
+    "fim": 6.012
+   },
+   {
+    "t": "opção",
+    "ini": 6.025,
+    "fim": 6.375
+   },
+   {
+    "t": "de",
+    "ini": 6.388,
+    "fim": 6.463
+   },
+   {
+    "t": "editar",
+    "ini": 6.475,
+    "fim": 6.912
+   },
+   {
+    "t": "dá",
+    "ini": 7.213,
+    "fim": 7.388
+   },
+   {
+    "t": "para",
+    "ini": 7.4,
+    "fim": 7.6
+   },
+   {
+    "t": "corrigir",
+    "ini": 7.612,
+    "fim": 8.037
+   },
+   {
+    "t": "o",
+    "ini": 8.05,
+    "fim": 8.088
+   },
+   {
+    "t": "pedido",
+    "ini": 8.1,
+    "fim": 8.562
+   },
+   {
+    "t": "e",
+    "ini": 8.85,
+    "fim": 8.912
+   },
+   {
+    "t": "mandar",
+    "ini": 8.925,
+    "fim": 9.363
+   },
+   {
+    "t": "de",
+    "ini": 9.375,
+    "fim": 9.488
+   },
+   {
+    "t": "novo",
+    "ini": 9.5,
+    "fim": 9.863
+   },
+   {
+    "t": "E",
+    "ini": 10.725,
+    "fim": 11.012
+   },
+   {
+    "t": "na",
+    "ini": 11.2,
+    "fim": 11.312
+   },
+   {
+    "t": "resposta",
+    "ini": 11.325,
+    "fim": 12.0
+   },
+   {
+    "t": "tem",
+    "ini": 12.225,
+    "fim": 12.362
+   },
+   {
+    "t": "a",
+    "ini": 12.375,
+    "fim": 12.45
+   },
+   {
+    "t": "opção",
+    "ini": 12.463,
+    "fim": 12.838
+   },
+   {
+    "t": "de",
+    "ini": 12.85,
+    "fim": 12.95
+   },
+   {
+    "t": "copiar",
+    "ini": 12.963,
+    "fim": 13.35
+   },
+   {
+    "t": "o",
+    "ini": 13.363,
+    "fim": 13.438
+   },
+   {
+    "t": "texto",
+    "ini": 13.45,
+    "fim": 13.875
+   },
+   {
+    "t": "e",
+    "ini": 14.175,
+    "fim": 14.275
+   },
+   {
+    "t": "a",
+    "ini": 14.287,
+    "fim": 14.387
+   },
+   {
+    "t": "de",
+    "ini": 14.4,
+    "fim": 14.513
+   },
+   {
+    "t": "pedir",
+    "ini": 14.525,
+    "fim": 14.863
+   },
+   {
+    "t": "para",
+    "ini": 14.875,
+    "fim": 15.125
+   },
+   {
+    "t": "ele",
+    "ini": 15.137,
+    "fim": 15.3
+   },
+   {
+    "t": "tentar",
+    "ini": 15.312,
+    "fim": 15.725
+   },
+   {
+    "t": "outra",
+    "ini": 15.738,
+    "fim": 16.025
+   },
+   {
+    "t": "vez",
+    "ini": 16.038,
+    "fim": 16.45
+   }
+  ]
+ },
+ "21": {
+  "texto": "Por quê? Porque, numa conversa muito longa, misturando vários assuntos, o Claude precisa levar em conta tudo o que já foi dito. Conversas curtas e focadas dão respostas melhores, e mais rápidas.",
+  "palavras": [
+   {
+    "t": "Por",
+    "ini": 0.1,
+    "fim": 0.275
+   },
+   {
+    "t": "quê",
+    "ini": 0.287,
+    "fim": 0.537
+   },
+   {
+    "t": "Porque",
+    "ini": 1.4,
+    "fim": 1.825
+   },
+   {
+    "t": "numa",
+    "ini": 2.075,
+    "fim": 2.275
+   },
+   {
+    "t": "conversa",
+    "ini": 2.288,
+    "fim": 2.825
+   },
+   {
+    "t": "muito",
+    "ini": 2.837,
+    "fim": 3.2
+   },
+   {
+    "t": "longa",
+    "ini": 3.212,
+    "fim": 3.562
+   },
+   {
+    "t": "misturando",
+    "ini": 3.825,
+    "fim": 4.288
+   },
+   {
+    "t": "vários",
+    "ini": 4.3,
+    "fim": 4.55
+   },
+   {
+    "t": "assuntos",
+    "ini": 4.562,
+    "fim": 5.162
+   },
+   {
+    "t": "o",
+    "ini": 5.5,
+    "fim": 5.588
+   },
+   {
+    "t": "Claude",
+    "ini": 5.6,
+    "fim": 5.925
+   },
+   {
+    "t": "precisa",
+    "ini": 5.938,
+    "fim": 6.312
+   },
+   {
+    "t": "levar",
+    "ini": 6.325,
+    "fim": 6.625
+   },
+   {
+    "t": "em",
+    "ini": 6.638,
+    "fim": 6.713
+   },
+   {
+    "t": "conta",
+    "ini": 6.725,
+    "fim": 7.125
+   },
+   {
+    "t": "tudo",
+    "ini": 7.138,
+    "fim": 7.463
+   },
+   {
+    "t": "o",
+    "ini": 7.475,
+    "fim": 7.5
+   },
+   {
+    "t": "que",
+    "ini": 7.513,
+    "fim": 7.6
+   },
+   {
+    "t": "já",
+    "ini": 7.612,
+    "fim": 7.763
+   },
+   {
+    "t": "foi",
+    "ini": 7.775,
+    "fim": 7.95
+   },
+   {
+    "t": "dito",
+    "ini": 7.963,
+    "fim": 8.3
+   },
+   {
+    "t": "Conversas",
+    "ini": 9.162,
+    "fim": 9.85
+   },
+   {
+    "t": "curtas",
+    "ini": 9.863,
+    "fim": 10.213
+   },
+   {
+    "t": "e",
+    "ini": 10.225,
+    "fim": 10.338
+   },
+   {
+    "t": "focadas",
+    "ini": 10.35,
+    "fim": 10.825
+   },
+   {
+    "t": "dão",
+    "ini": 10.838,
+    "fim": 10.988
+   },
+   {
+    "t": "respostas",
+    "ini": 11.0,
+    "fim": 11.6
+   },
+   {
+    "t": "melhores",
+    "ini": 11.613,
+    "fim": 12.163
+   },
+   {
+    "t": "e",
+    "ini": 12.463,
+    "fim": 12.525
+   },
+   {
+    "t": "mais",
+    "ini": 12.537,
+    "fim": 12.8
+   },
+   {
+    "t": "rápidas",
+    "ini": 12.812,
+    "fim": 13.438
+   }
+  ]
+ },
+ "22": {
+  "texto": "Com o tempo, você vai ter muitas conversas. Para se organizar: use a busca, para encontrar uma conversa antiga. Renomeie as importantes, com um nome fácil. Marque as favoritas com uma estrela. E apague as que não precisa mais.",
+  "palavras": [
+   {
+    "t": "Com",
+    "ini": 0.1,
+    "fim": 0.3
+   },
+   {
+    "t": "o",
+    "ini": 0.312,
+    "fim": 0.375
+   },
+   {
+    "t": "tempo",
+    "ini": 0.388,
+    "fim": 0.738
+   },
+   {
+    "t": "você",
+    "ini": 1.025,
+    "fim": 1.262
+   },
+   {
+    "t": "vai",
+    "ini": 1.275,
+    "fim": 1.425
+   },
+   {
+    "t": "ter",
+    "ini": 1.438,
+    "fim": 1.587
+   },
+   {
+    "t": "muitas",
+    "ini": 1.6,
+    "fim": 2.05
+   },
+   {
+    "t": "conversas",
+    "ini": 2.062,
+    "fim": 2.788
+   },
+   {
+    "t": "Para",
+    "ini": 3.65,
+    "fim": 3.875
+   },
+   {
+    "t": "se",
+    "ini": 3.888,
+    "fim": 4.013
+   },
+   {
+    "t": "organizar",
+    "ini": 4.025,
+    "fim": 4.613
+   },
+   {
+    "t": "use",
+    "ini": 4.812,
+    "fim": 5.1
+   },
+   {
+    "t": "a",
+    "ini": 5.112,
+    "fim": 5.188
+   },
+   {
+    "t": "busca",
+    "ini": 5.2,
+    "fim": 5.625
+   },
+   {
+    "t": "para",
+    "ini": 5.85,
+    "fim": 6.0
+   },
+   {
+    "t": "encontrar",
+    "ini": 6.013,
+    "fim": 6.463
+   },
+   {
+    "t": "uma",
+    "ini": 6.475,
+    "fim": 6.612
+   },
+   {
+    "t": "conversa",
+    "ini": 6.625,
+    "fim": 7.162
+   },
+   {
+    "t": "antiga",
+    "ini": 7.175,
+    "fim": 7.638
+   },
+   {
+    "t": "Renomeie",
+    "ini": 8.5,
+    "fim": 9.062
+   },
+   {
+    "t": "as",
+    "ini": 9.075,
+    "fim": 9.125
+   },
+   {
+    "t": "importantes",
+    "ini": 9.137,
+    "fim": 9.987
+   },
+   {
+    "t": "com",
+    "ini": 10.238,
+    "fim": 10.375
+   },
+   {
+    "t": "um",
+    "ini": 10.387,
+    "fim": 10.45
+   },
+   {
+    "t": "nome",
+    "ini": 10.463,
+    "fim": 10.738
+   },
+   {
+    "t": "fácil",
+    "ini": 10.75,
+    "fim": 11.225
+   },
+   {
+    "t": "Marque",
+    "ini": 12.088,
+    "fim": 12.45
+   },
+   {
+    "t": "as",
+    "ini": 12.463,
+    "fim": 12.55
+   },
+   {
+    "t": "favoritas",
+    "ini": 12.562,
+    "fim": 13.188
+   },
+   {
+    "t": "com",
+    "ini": 13.2,
+    "fim": 13.35
+   },
+   {
+    "t": "uma",
+    "ini": 13.363,
+    "fim": 13.45
+   },
+   {
+    "t": "estrela",
+    "ini": 13.463,
+    "fim": 13.988
+   },
+   {
+    "t": "E",
+    "ini": 14.85,
+    "fim": 14.963
+   },
+   {
+    "t": "apague",
+    "ini": 14.975,
+    "fim": 15.412
+   },
+   {
+    "t": "as",
+    "ini": 15.425,
+    "fim": 15.575
+   },
+   {
+    "t": "que",
+    "ini": 15.588,
+    "fim": 15.688
+   },
+   {
+    "t": "não",
+    "ini": 15.7,
+    "fim": 15.875
+   },
+   {
+    "t": "precisa",
+    "ini": 15.887,
+    "fim": 16.337
+   },
+   {
+    "t": "mais",
+    "ini": 16.35,
+    "fim": 16.8
+   }
+  ]
+ },
+ "23": {
+  "texto": "Agora, clicando no seu nome, ou na sua foto, você abre o menu da conta. Ali ficam as configurações: os seus dados, a aparência, com modo claro ou escuro, e o idioma.",
+  "palavras": [
+   {
+    "t": "Agora",
+    "ini": 0.1,
+    "fim": 0.612
+   },
+   {
+    "t": "clicando",
+    "ini": 0.863,
+    "fim": 1.35
+   },
+   {
+    "t": "no",
+    "ini": 1.363,
+    "fim": 1.45
+   },
+   {
+    "t": "seu",
+    "ini": 1.462,
+    "fim": 1.65
+   },
+   {
+    "t": "nome",
+    "ini": 1.663,
+    "fim": 2.062
+   },
+   {
+    "t": "ou",
+    "ini": 2.337,
+    "fim": 2.45
+   },
+   {
+    "t": "na",
+    "ini": 2.462,
+    "fim": 2.562
+   },
+   {
+    "t": "sua",
+    "ini": 2.575,
+    "fim": 2.825
+   },
+   {
+    "t": "foto",
+    "ini": 2.837,
+    "fim": 3.237
+   },
+   {
+    "t": "você",
+    "ini": 3.525,
+    "fim": 3.85
+   },
+   {
+    "t": "abre",
+    "ini": 3.862,
+    "fim": 4.15
+   },
+   {
+    "t": "o",
+    "ini": 4.162,
+    "fim": 4.175
+   },
+   {
+    "t": "menu",
+    "ini": 4.188,
+    "fim": 4.5
+   },
+   {
+    "t": "da",
+    "ini": 4.513,
+    "fim": 4.625
+   },
+   {
+    "t": "conta",
+    "ini": 4.638,
+    "fim": 5.062
+   },
+   {
+    "t": "Ali",
+    "ini": 5.925,
+    "fim": 6.225
+   },
+   {
+    "t": "ficam",
+    "ini": 6.237,
+    "fim": 6.612
+   },
+   {
+    "t": "as",
+    "ini": 6.625,
+    "fim": 6.75
+   },
+   {
+    "t": "configurações",
+    "ini": 6.763,
+    "fim": 7.75
+   },
+   {
+    "t": "os",
+    "ini": 8.075,
+    "fim": 8.212
+   },
+   {
+    "t": "seus",
+    "ini": 8.225,
+    "fim": 8.412
+   },
+   {
+    "t": "dados",
+    "ini": 8.425,
+    "fim": 8.888
+   },
+   {
+    "t": "a",
+    "ini": 9.012,
+    "fim": 9.087
+   },
+   {
+    "t": "aparência",
+    "ini": 9.1,
+    "fim": 9.688
+   },
+   {
+    "t": "com",
+    "ini": 10.012,
+    "fim": 10.2
+   },
+   {
+    "t": "modo",
+    "ini": 10.213,
+    "fim": 10.525
+   },
+   {
+    "t": "claro",
+    "ini": 10.537,
+    "fim": 10.862
+   },
+   {
+    "t": "ou",
+    "ini": 10.875,
+    "fim": 10.988
+   },
+   {
+    "t": "escuro",
+    "ini": 11.0,
+    "fim": 11.475
+   },
+   {
+    "t": "e",
+    "ini": 11.762,
+    "fim": 11.875
+   },
+   {
+    "t": "o",
+    "ini": 11.887,
+    "fim": 11.975
+   },
+   {
+    "t": "idioma",
+    "ini": 11.988,
+    "fim": 12.488
+   }
+  ]
+ },
+ "24": {
+  "texto": "Nas configurações, procure também um espaço para contar ao Claude quem você é, e como prefere as respostas. Por exemplo: sou professora, e gosto de respostas curtas e diretas. Se existir na sua conta, preencha. Isso melhora todas as respostas.",
+  "palavras": [
+   {
+    "t": "Nas",
+    "ini": 0.1,
+    "fim": 0.363
+   },
+   {
+    "t": "configurações",
+    "ini": 0.375,
+    "fim": 1.337
+   },
+   {
+    "t": "procure",
+    "ini": 1.587,
+    "fim": 2.062
+   },
+   {
+    "t": "também",
+    "ini": 2.075,
+    "fim": 2.45
+   },
+   {
+    "t": "um",
+    "ini": 2.462,
+    "fim": 2.55
+   },
+   {
+    "t": "espaço",
+    "ini": 2.562,
+    "fim": 3.038
+   },
+   {
+    "t": "para",
+    "ini": 3.05,
+    "fim": 3.237
+   },
+   {
+    "t": "contar",
+    "ini": 3.25,
+    "fim": 3.587
+   },
+   {
+    "t": "ao",
+    "ini": 3.6,
+    "fim": 3.688
+   },
+   {
+    "t": "Claude",
+    "ini": 3.7,
+    "fim": 4.05
+   },
+   {
+    "t": "quem",
+    "ini": 4.062,
+    "fim": 4.213
+   },
+   {
+    "t": "você",
+    "ini": 4.225,
+    "fim": 4.537
+   },
+   {
+    "t": "é",
+    "ini": 4.55,
+    "fim": 4.812
+   },
+   {
+    "t": "e",
+    "ini": 5.175,
+    "fim": 5.263
+   },
+   {
+    "t": "como",
+    "ini": 5.275,
+    "fim": 5.55
+   },
+   {
+    "t": "prefere",
+    "ini": 5.562,
+    "fim": 6.0
+   },
+   {
+    "t": "as",
+    "ini": 6.013,
+    "fim": 6.088
+   },
+   {
+    "t": "respostas",
+    "ini": 6.1,
+    "fim": 6.85
+   },
+   {
+    "t": "Por",
+    "ini": 7.713,
+    "fim": 7.875
+   },
+   {
+    "t": "exemplo",
+    "ini": 7.888,
+    "fim": 8.325
+   },
+   {
+    "t": "sou",
+    "ini": 8.637,
+    "fim": 8.812
+   },
+   {
+    "t": "professora",
+    "ini": 8.825,
+    "fim": 9.487
+   },
+   {
+    "t": "e",
+    "ini": 9.838,
+    "fim": 9.925
+   },
+   {
+    "t": "gosto",
+    "ini": 9.938,
+    "fim": 10.363
+   },
+   {
+    "t": "de",
+    "ini": 10.375,
+    "fim": 10.463
+   },
+   {
+    "t": "respostas",
+    "ini": 10.475,
+    "fim": 11.112
+   },
+   {
+    "t": "curtas",
+    "ini": 11.125,
+    "fim": 11.488
+   },
+   {
+    "t": "e",
+    "ini": 11.5,
+    "fim": 11.613
+   },
+   {
+    "t": "diretas",
+    "ini": 11.625,
+    "fim": 12.262
+   },
+   {
+    "t": "Se",
+    "ini": 13.125,
+    "fim": 13.312
+   },
+   {
+    "t": "existir",
+    "ini": 13.325,
+    "fim": 13.825
+   },
+   {
+    "t": "na",
+    "ini": 13.838,
+    "fim": 13.938
+   },
+   {
+    "t": "sua",
+    "ini": 13.95,
+    "fim": 14.2
+   },
+   {
+    "t": "conta",
+    "ini": 14.213,
+    "fim": 14.65
+   },
+   {
+    "t": "preencha",
+    "ini": 14.863,
+    "fim": 15.425
+   },
+   {
+    "t": "Isso",
+    "ini": 16.288,
+    "fim": 16.6
+   },
+   {
+    "t": "melhora",
+    "ini": 16.613,
+    "fim": 17.1
+   },
+   {
+    "t": "todas",
+    "ini": 17.113,
+    "fim": 17.413
+   },
+   {
+    "t": "as",
+    "ini": 17.425,
+    "fim": 17.588
+   },
+   {
+    "t": "respostas",
+    "ini": 17.6,
+    "fim": 18.363
+   }
+  ]
+ },
+ "25": {
+  "texto": "E dê uma olhada nas opções de privacidade. Ali, você vê e decide como os seus dados e as suas conversas podem ser usados. Leia com calma, e escolha o que te deixa confortável.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.225
+   },
+   {
+    "t": "dê",
+    "ini": 0.237,
+    "fim": 0.387
+   },
+   {
+    "t": "uma",
+    "ini": 0.4,
+    "fim": 0.55
+   },
+   {
+    "t": "olhada",
+    "ini": 0.562,
+    "fim": 0.938
+   },
+   {
+    "t": "nas",
+    "ini": 0.95,
+    "fim": 1.05
+   },
+   {
+    "t": "opções",
+    "ini": 1.062,
+    "fim": 1.6
+   },
+   {
+    "t": "de",
+    "ini": 1.613,
+    "fim": 1.7
+   },
+   {
+    "t": "privacidade",
+    "ini": 1.712,
+    "fim": 2.513
+   },
+   {
+    "t": "Ali",
+    "ini": 3.375,
+    "fim": 3.775
+   },
+   {
+    "t": "você",
+    "ini": 4.112,
+    "fim": 4.388
+   },
+   {
+    "t": "vê",
+    "ini": 4.4,
+    "fim": 4.55
+   },
+   {
+    "t": "e",
+    "ini": 4.562,
+    "fim": 4.6
+   },
+   {
+    "t": "decide",
+    "ini": 4.612,
+    "fim": 5.037
+   },
+   {
+    "t": "como",
+    "ini": 5.05,
+    "fim": 5.237
+   },
+   {
+    "t": "os",
+    "ini": 5.25,
+    "fim": 5.3
+   },
+   {
+    "t": "seus",
+    "ini": 5.312,
+    "fim": 5.487
+   },
+   {
+    "t": "dados",
+    "ini": 5.5,
+    "fim": 5.825
+   },
+   {
+    "t": "e",
+    "ini": 5.838,
+    "fim": 5.963
+   },
+   {
+    "t": "as",
+    "ini": 5.975,
+    "fim": 6.1
+   },
+   {
+    "t": "suas",
+    "ini": 6.112,
+    "fim": 6.35
+   },
+   {
+    "t": "conversas",
+    "ini": 6.362,
+    "fim": 6.987
+   },
+   {
+    "t": "podem",
+    "ini": 7.0,
+    "fim": 7.275
+   },
+   {
+    "t": "ser",
+    "ini": 7.287,
+    "fim": 7.462
+   },
+   {
+    "t": "usados",
+    "ini": 7.475,
+    "fim": 8.037
+   },
+   {
+    "t": "Leia",
+    "ini": 8.9,
+    "fim": 9.2
+   },
+   {
+    "t": "com",
+    "ini": 9.213,
+    "fim": 9.4
+   },
+   {
+    "t": "calma",
+    "ini": 9.412,
+    "fim": 9.762
+   },
+   {
+    "t": "e",
+    "ini": 10.025,
+    "fim": 10.088
+   },
+   {
+    "t": "escolha",
+    "ini": 10.1,
+    "fim": 10.562
+   },
+   {
+    "t": "o",
+    "ini": 10.575,
+    "fim": 10.612
+   },
+   {
+    "t": "que",
+    "ini": 10.625,
+    "fim": 10.75
+   },
+   {
+    "t": "te",
+    "ini": 10.762,
+    "fim": 10.875
+   },
+   {
+    "t": "deixa",
+    "ini": 10.887,
+    "fim": 11.2
+   },
+   {
+    "t": "confortável",
+    "ini": 11.213,
+    "fim": 11.975
+   }
+  ]
+ },
+ "26": {
+  "texto": "Pergunta que todo mundo faz: preciso pagar? Não. O plano gratuito é suficiente para acompanhar este curso inteiro. A diferença dos planos pagos está, principalmente, no limite de uso, e em alguns recursos extras.",
+  "palavras": [
+   {
+    "t": "Pergunta",
+    "ini": 0.1,
+    "fim": 0.637
+   },
+   {
+    "t": "que",
+    "ini": 0.65,
+    "fim": 0.812
+   },
+   {
+    "t": "todo",
+    "ini": 0.825,
+    "fim": 1.125
+   },
+   {
+    "t": "mundo",
+    "ini": 1.137,
+    "fim": 1.413
+   },
+   {
+    "t": "faz",
+    "ini": 1.425,
+    "fim": 1.863
+   },
+   {
+    "t": "preciso",
+    "ini": 2.1,
+    "fim": 2.55
+   },
+   {
+    "t": "pagar",
+    "ini": 2.562,
+    "fim": 2.925
+   },
+   {
+    "t": "Não",
+    "ini": 3.788,
+    "fim": 4.175
+   },
+   {
+    "t": "O",
+    "ini": 5.037,
+    "fim": 5.175
+   },
+   {
+    "t": "plano",
+    "ini": 5.188,
+    "fim": 5.513
+   },
+   {
+    "t": "gratuito",
+    "ini": 5.525,
+    "fim": 6.088
+   },
+   {
+    "t": "é",
+    "ini": 6.1,
+    "fim": 6.137
+   },
+   {
+    "t": "suficiente",
+    "ini": 6.15,
+    "fim": 6.863
+   },
+   {
+    "t": "para",
+    "ini": 6.875,
+    "fim": 7.013
+   },
+   {
+    "t": "acompanhar",
+    "ini": 7.025,
+    "fim": 7.562
+   },
+   {
+    "t": "este",
+    "ini": 7.575,
+    "fim": 7.812
+   },
+   {
+    "t": "curso",
+    "ini": 7.825,
+    "fim": 8.15
+   },
+   {
+    "t": "inteiro",
+    "ini": 8.162,
+    "fim": 8.612
+   },
+   {
+    "t": "A",
+    "ini": 9.475,
+    "fim": 9.6
+   },
+   {
+    "t": "diferença",
+    "ini": 9.613,
+    "fim": 10.2
+   },
+   {
+    "t": "dos",
+    "ini": 10.213,
+    "fim": 10.4
+   },
+   {
+    "t": "planos",
+    "ini": 10.412,
+    "fim": 10.8
+   },
+   {
+    "t": "pagos",
+    "ini": 10.812,
+    "fim": 11.175
+   },
+   {
+    "t": "está",
+    "ini": 11.188,
+    "fim": 11.65
+   },
+   {
+    "t": "principalmente",
+    "ini": 11.912,
+    "fim": 12.775
+   },
+   {
+    "t": "no",
+    "ini": 13.037,
+    "fim": 13.15
+   },
+   {
+    "t": "limite",
+    "ini": 13.162,
+    "fim": 13.575
+   },
+   {
+    "t": "de",
+    "ini": 13.588,
+    "fim": 13.7
+   },
+   {
+    "t": "uso",
+    "ini": 13.713,
+    "fim": 14.013
+   },
+   {
+    "t": "e",
+    "ini": 14.287,
+    "fim": 14.35
+   },
+   {
+    "t": "em",
+    "ini": 14.363,
+    "fim": 14.475
+   },
+   {
+    "t": "alguns",
+    "ini": 14.488,
+    "fim": 14.838
+   },
+   {
+    "t": "recursos",
+    "ini": 14.85,
+    "fim": 15.362
+   },
+   {
+    "t": "extras",
+    "ini": 15.375,
+    "fim": 15.963
+   }
+  ]
+ },
+ "27": {
+  "texto": "Quem usa muito, todo dia, pode bater no limite do plano gratuito, e aí precisa esperar algumas horas para continuar. Minha sugestão: comece no gratuito. Se estiver esbarrando no limite com frequência, aí vale olhar os planos. E os preços mudam, então confira sempre na página oficial.",
+  "palavras": [
+   {
+    "t": "Quem",
+    "ini": 0.1,
+    "fim": 0.4
+   },
+   {
+    "t": "usa",
+    "ini": 0.412,
+    "fim": 0.637
+   },
+   {
+    "t": "muito",
+    "ini": 0.65,
+    "fim": 1.075
+   },
+   {
+    "t": "todo",
+    "ini": 1.3,
+    "fim": 1.587
+   },
+   {
+    "t": "dia",
+    "ini": 1.6,
+    "fim": 1.9
+   },
+   {
+    "t": "pode",
+    "ini": 2.163,
+    "fim": 2.425
+   },
+   {
+    "t": "bater",
+    "ini": 2.438,
+    "fim": 2.8
+   },
+   {
+    "t": "no",
+    "ini": 2.812,
+    "fim": 2.9
+   },
+   {
+    "t": "limite",
+    "ini": 2.913,
+    "fim": 3.312
+   },
+   {
+    "t": "do",
+    "ini": 3.325,
+    "fim": 3.425
+   },
+   {
+    "t": "plano",
+    "ini": 3.438,
+    "fim": 3.712
+   },
+   {
+    "t": "gratuito",
+    "ini": 3.725,
+    "fim": 4.287
+   },
+   {
+    "t": "e",
+    "ini": 4.65,
+    "fim": 4.763
+   },
+   {
+    "t": "aí",
+    "ini": 4.775,
+    "fim": 5.013
+   },
+   {
+    "t": "precisa",
+    "ini": 5.025,
+    "fim": 5.425
+   },
+   {
+    "t": "esperar",
+    "ini": 5.438,
+    "fim": 5.763
+   },
+   {
+    "t": "algumas",
+    "ini": 5.775,
+    "fim": 6.15
+   },
+   {
+    "t": "horas",
+    "ini": 6.162,
+    "fim": 6.587
+   },
+   {
+    "t": "para",
+    "ini": 6.6,
+    "fim": 6.787
+   },
+   {
+    "t": "continuar",
+    "ini": 6.8,
+    "fim": 7.425
+   },
+   {
+    "t": "Minha",
+    "ini": 8.287,
+    "fim": 8.55
+   },
+   {
+    "t": "sugestão",
+    "ini": 8.562,
+    "fim": 9.213
+   },
+   {
+    "t": "comece",
+    "ini": 9.463,
+    "fim": 9.963
+   },
+   {
+    "t": "no",
+    "ini": 9.975,
+    "fim": 10.05
+   },
+   {
+    "t": "gratuito",
+    "ini": 10.062,
+    "fim": 10.675
+   },
+   {
+    "t": "Se",
+    "ini": 11.537,
+    "fim": 11.7
+   },
+   {
+    "t": "estiver",
+    "ini": 11.713,
+    "fim": 12.088
+   },
+   {
+    "t": "esbarrando",
+    "ini": 12.1,
+    "fim": 12.7
+   },
+   {
+    "t": "no",
+    "ini": 12.713,
+    "fim": 12.775
+   },
+   {
+    "t": "limite",
+    "ini": 12.787,
+    "fim": 13.175
+   },
+   {
+    "t": "com",
+    "ini": 13.188,
+    "fim": 13.325
+   },
+   {
+    "t": "frequência",
+    "ini": 13.338,
+    "fim": 13.938
+   },
+   {
+    "t": "aí",
+    "ini": 14.225,
+    "fim": 14.45
+   },
+   {
+    "t": "vale",
+    "ini": 14.463,
+    "fim": 14.738
+   },
+   {
+    "t": "olhar",
+    "ini": 14.75,
+    "fim": 15.012
+   },
+   {
+    "t": "os",
+    "ini": 15.025,
+    "fim": 15.15
+   },
+   {
+    "t": "planos",
+    "ini": 15.162,
+    "fim": 15.7
+   },
+   {
+    "t": "E",
+    "ini": 16.562,
+    "fim": 16.663
+   },
+   {
+    "t": "os",
+    "ini": 16.675,
+    "fim": 16.8
+   },
+   {
+    "t": "preços",
+    "ini": 16.812,
+    "fim": 17.288
+   },
+   {
+    "t": "mudam",
+    "ini": 17.3,
+    "fim": 17.663
+   },
+   {
+    "t": "então",
+    "ini": 17.9,
+    "fim": 18.175
+   },
+   {
+    "t": "confira",
+    "ini": 18.188,
+    "fim": 18.675
+   },
+   {
+    "t": "sempre",
+    "ini": 18.688,
+    "fim": 19.113
+   },
+   {
+    "t": "na",
+    "ini": 19.125,
+    "fim": 19.25
+   },
+   {
+    "t": "página",
+    "ini": 19.262,
+    "fim": 19.637
+   },
+   {
+    "t": "oficial",
+    "ini": 19.65,
+    "fim": 20.212
+   }
+  ]
+ },
+ "28": {
+  "texto": "E o que acontece quando o limite acaba? Aparece um aviso, dizendo a partir de que horas você pode voltar a usar. As suas conversas continuam salvas: nada se perde. É só esperar, ou continuar outra tarefa enquanto isso.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.238
+   },
+   {
+    "t": "o",
+    "ini": 0.25,
+    "fim": 0.312
+   },
+   {
+    "t": "que",
+    "ini": 0.325,
+    "fim": 0.438
+   },
+   {
+    "t": "acontece",
+    "ini": 0.45,
+    "fim": 1.113
+   },
+   {
+    "t": "quando",
+    "ini": 1.125,
+    "fim": 1.312
+   },
+   {
+    "t": "o",
+    "ini": 1.325,
+    "fim": 1.337
+   },
+   {
+    "t": "limite",
+    "ini": 1.35,
+    "fim": 1.713
+   },
+   {
+    "t": "acaba",
+    "ini": 1.725,
+    "fim": 2.15
+   },
+   {
+    "t": "Aparece",
+    "ini": 3.013,
+    "fim": 3.613
+   },
+   {
+    "t": "um",
+    "ini": 3.625,
+    "fim": 3.737
+   },
+   {
+    "t": "aviso",
+    "ini": 3.75,
+    "fim": 4.175
+   },
+   {
+    "t": "dizendo",
+    "ini": 4.438,
+    "fim": 4.825
+   },
+   {
+    "t": "a",
+    "ini": 4.838,
+    "fim": 4.888
+   },
+   {
+    "t": "partir",
+    "ini": 4.9,
+    "fim": 5.275
+   },
+   {
+    "t": "de",
+    "ini": 5.287,
+    "fim": 5.4
+   },
+   {
+    "t": "que",
+    "ini": 5.412,
+    "fim": 5.55
+   },
+   {
+    "t": "horas",
+    "ini": 5.562,
+    "fim": 5.85
+   },
+   {
+    "t": "você",
+    "ini": 5.862,
+    "fim": 6.125
+   },
+   {
+    "t": "pode",
+    "ini": 6.138,
+    "fim": 6.413
+   },
+   {
+    "t": "voltar",
+    "ini": 6.425,
+    "fim": 6.787
+   },
+   {
+    "t": "a",
+    "ini": 6.8,
+    "fim": 6.875
+   },
+   {
+    "t": "usar",
+    "ini": 6.888,
+    "fim": 7.2
+   },
+   {
+    "t": "As",
+    "ini": 8.062,
+    "fim": 8.25
+   },
+   {
+    "t": "suas",
+    "ini": 8.262,
+    "fim": 8.525
+   },
+   {
+    "t": "conversas",
+    "ini": 8.537,
+    "fim": 9.162
+   },
+   {
+    "t": "continuam",
+    "ini": 9.175,
+    "fim": 9.65
+   },
+   {
+    "t": "salvas",
+    "ini": 9.662,
+    "fim": 10.262
+   },
+   {
+    "t": "nada",
+    "ini": 10.438,
+    "fim": 10.8
+   },
+   {
+    "t": "se",
+    "ini": 10.812,
+    "fim": 10.975
+   },
+   {
+    "t": "perde",
+    "ini": 10.988,
+    "fim": 11.413
+   },
+   {
+    "t": "É",
+    "ini": 12.275,
+    "fim": 12.4
+   },
+   {
+    "t": "só",
+    "ini": 12.412,
+    "fim": 12.612
+   },
+   {
+    "t": "esperar",
+    "ini": 12.625,
+    "fim": 13.088
+   },
+   {
+    "t": "ou",
+    "ini": 13.387,
+    "fim": 13.487
+   },
+   {
+    "t": "continuar",
+    "ini": 13.5,
+    "fim": 14.1
+   },
+   {
+    "t": "outra",
+    "ini": 14.113,
+    "fim": 14.388
+   },
+   {
+    "t": "tarefa",
+    "ini": 14.4,
+    "fim": 14.763
+   },
+   {
+    "t": "enquanto",
+    "ini": 14.775,
+    "fim": 15.188
+   },
+   {
+    "t": "isso",
+    "ini": 15.2,
+    "fim": 15.525
+   }
+  ]
+ },
+ "29": {
+  "texto": "Agora, leve o Claude no bolso. Baixe o aplicativo na loja do seu celular: na App Store, no iPhone, ou na Google Play, no Android. Entre com a mesma conta, e todas as suas conversas aparecem lá.",
+  "palavras": [
+   {
+    "t": "Agora",
+    "ini": 0.1,
+    "fim": 0.637
+   },
+   {
+    "t": "leve",
+    "ini": 0.975,
+    "fim": 1.25
+   },
+   {
+    "t": "o",
+    "ini": 1.262,
+    "fim": 1.312
+   },
+   {
+    "t": "Claude",
+    "ini": 1.325,
+    "fim": 1.688
+   },
+   {
+    "t": "no",
+    "ini": 1.7,
+    "fim": 1.8
+   },
+   {
+    "t": "bolso",
+    "ini": 1.812,
+    "fim": 2.237
+   },
+   {
+    "t": "Baixe",
+    "ini": 3.1,
+    "fim": 3.525
+   },
+   {
+    "t": "o",
+    "ini": 3.538,
+    "fim": 3.562
+   },
+   {
+    "t": "aplicativo",
+    "ini": 3.575,
+    "fim": 4.263
+   },
+   {
+    "t": "na",
+    "ini": 4.275,
+    "fim": 4.375
+   },
+   {
+    "t": "loja",
+    "ini": 4.388,
+    "fim": 4.763
+   },
+   {
+    "t": "do",
+    "ini": 4.775,
+    "fim": 4.863
+   },
+   {
+    "t": "seu",
+    "ini": 4.875,
+    "fim": 5.037
+   },
+   {
+    "t": "celular",
+    "ini": 5.05,
+    "fim": 5.525
+   },
+   {
+    "t": "na",
+    "ini": 5.812,
+    "fim": 5.975
+   },
+   {
+    "t": "App",
+    "ini": 5.987,
+    "fim": 6.2
+   },
+   {
+    "t": "Store",
+    "ini": 6.213,
+    "fim": 6.588
+   },
+   {
+    "t": "no",
+    "ini": 6.838,
+    "fim": 6.95
+   },
+   {
+    "t": "iPhone",
+    "ini": 6.963,
+    "fim": 7.463
+   },
+   {
+    "t": "ou",
+    "ini": 7.713,
+    "fim": 7.825
+   },
+   {
+    "t": "na",
+    "ini": 7.838,
+    "fim": 7.975
+   },
+   {
+    "t": "Google",
+    "ini": 7.987,
+    "fim": 8.363
+   },
+   {
+    "t": "Play",
+    "ini": 8.375,
+    "fim": 8.725
+   },
+   {
+    "t": "no",
+    "ini": 8.975,
+    "fim": 9.1
+   },
+   {
+    "t": "Android",
+    "ini": 9.113,
+    "fim": 9.65
+   },
+   {
+    "t": "Entre",
+    "ini": 10.512,
+    "fim": 10.862
+   },
+   {
+    "t": "com",
+    "ini": 10.875,
+    "fim": 11.075
+   },
+   {
+    "t": "a",
+    "ini": 11.088,
+    "fim": 11.125
+   },
+   {
+    "t": "mesma",
+    "ini": 11.137,
+    "fim": 11.525
+   },
+   {
+    "t": "conta",
+    "ini": 11.537,
+    "fim": 11.938
+   },
+   {
+    "t": "e",
+    "ini": 12.2,
+    "fim": 12.325
+   },
+   {
+    "t": "todas",
+    "ini": 12.338,
+    "fim": 12.662
+   },
+   {
+    "t": "as",
+    "ini": 12.675,
+    "fim": 12.838
+   },
+   {
+    "t": "suas",
+    "ini": 12.85,
+    "fim": 13.062
+   },
+   {
+    "t": "conversas",
+    "ini": 13.075,
+    "fim": 13.612
+   },
+   {
+    "t": "aparecem",
+    "ini": 13.625,
+    "fim": 14.213
+   },
+   {
+    "t": "lá",
+    "ini": 14.225,
+    "fim": 14.463
+   }
+  ]
+ },
+ "30": {
+  "texto": "No celular, dá para tirar foto de um documento e pedir um resumo, falar em vez de digitar, e continuar no ônibus uma conversa que você começou no computador.",
+  "palavras": [
+   {
+    "t": "No",
+    "ini": 0.1,
+    "fim": 0.263
+   },
+   {
+    "t": "celular",
+    "ini": 0.275,
+    "fim": 0.762
+   },
+   {
+    "t": "dá",
+    "ini": 0.975,
+    "fim": 1.15
+   },
+   {
+    "t": "para",
+    "ini": 1.163,
+    "fim": 1.363
+   },
+   {
+    "t": "tirar",
+    "ini": 1.375,
+    "fim": 1.637
+   },
+   {
+    "t": "foto",
+    "ini": 1.65,
+    "fim": 2.0
+   },
+   {
+    "t": "de",
+    "ini": 2.013,
+    "fim": 2.088
+   },
+   {
+    "t": "um",
+    "ini": 2.1,
+    "fim": 2.15
+   },
+   {
+    "t": "documento",
+    "ini": 2.163,
+    "fim": 2.7
+   },
+   {
+    "t": "e",
+    "ini": 2.712,
+    "fim": 2.75
+   },
+   {
+    "t": "pedir",
+    "ini": 2.763,
+    "fim": 3.038
+   },
+   {
+    "t": "um",
+    "ini": 3.05,
+    "fim": 3.112
+   },
+   {
+    "t": "resumo",
+    "ini": 3.125,
+    "fim": 3.6
+   },
+   {
+    "t": "falar",
+    "ini": 3.862,
+    "fim": 4.225
+   },
+   {
+    "t": "em",
+    "ini": 4.237,
+    "fim": 4.35
+   },
+   {
+    "t": "vez",
+    "ini": 4.362,
+    "fim": 4.65
+   },
+   {
+    "t": "de",
+    "ini": 4.662,
+    "fim": 4.75
+   },
+   {
+    "t": "digitar",
+    "ini": 4.763,
+    "fim": 5.275
+   },
+   {
+    "t": "e",
+    "ini": 5.662,
+    "fim": 5.725
+   },
+   {
+    "t": "continuar",
+    "ini": 5.737,
+    "fim": 6.35
+   },
+   {
+    "t": "no",
+    "ini": 6.362,
+    "fim": 6.5
+   },
+   {
+    "t": "ônibus",
+    "ini": 6.513,
+    "fim": 6.838
+   },
+   {
+    "t": "uma",
+    "ini": 6.85,
+    "fim": 7.062
+   },
+   {
+    "t": "conversa",
+    "ini": 7.075,
+    "fim": 7.663
+   },
+   {
+    "t": "que",
+    "ini": 7.675,
+    "fim": 7.775
+   },
+   {
+    "t": "você",
+    "ini": 7.787,
+    "fim": 8.075
+   },
+   {
+    "t": "começou",
+    "ini": 8.088,
+    "fim": 8.55
+   },
+   {
+    "t": "no",
+    "ini": 8.562,
+    "fim": 8.662
+   },
+   {
+    "t": "computador",
+    "ini": 8.675,
+    "fim": 9.3
+   }
+  ]
+ },
+ "31": {
+  "texto": "E se você usa muito no computador, existe também o aplicativo para Windows e para Mac. Ele funciona igual ao site, mas fica sempre à mão, sem precisar abrir o navegador.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.213
+   },
+   {
+    "t": "se",
+    "ini": 0.225,
+    "fim": 0.338
+   },
+   {
+    "t": "você",
+    "ini": 0.35,
+    "fim": 0.662
+   },
+   {
+    "t": "usa",
+    "ini": 0.675,
+    "fim": 0.963
+   },
+   {
+    "t": "muito",
+    "ini": 0.975,
+    "fim": 1.325
+   },
+   {
+    "t": "no",
+    "ini": 1.337,
+    "fim": 1.438
+   },
+   {
+    "t": "computador",
+    "ini": 1.45,
+    "fim": 2.062
+   },
+   {
+    "t": "existe",
+    "ini": 2.388,
+    "fim": 2.85
+   },
+   {
+    "t": "também",
+    "ini": 2.862,
+    "fim": 3.2
+   },
+   {
+    "t": "o",
+    "ini": 3.212,
+    "fim": 3.262
+   },
+   {
+    "t": "aplicativo",
+    "ini": 3.275,
+    "fim": 3.987
+   },
+   {
+    "t": "para",
+    "ini": 4.0,
+    "fim": 4.188
+   },
+   {
+    "t": "Windows",
+    "ini": 4.2,
+    "fim": 4.612
+   },
+   {
+    "t": "e",
+    "ini": 4.625,
+    "fim": 4.737
+   },
+   {
+    "t": "para",
+    "ini": 4.75,
+    "fim": 4.95
+   },
+   {
+    "t": "Mac",
+    "ini": 4.963,
+    "fim": 5.338
+   },
+   {
+    "t": "Ele",
+    "ini": 6.2,
+    "fim": 6.425
+   },
+   {
+    "t": "funciona",
+    "ini": 6.438,
+    "fim": 6.938
+   },
+   {
+    "t": "igual",
+    "ini": 6.95,
+    "fim": 7.225
+   },
+   {
+    "t": "ao",
+    "ini": 7.237,
+    "fim": 7.337
+   },
+   {
+    "t": "site",
+    "ini": 7.35,
+    "fim": 7.825
+   },
+   {
+    "t": "mas",
+    "ini": 8.113,
+    "fim": 8.338
+   },
+   {
+    "t": "fica",
+    "ini": 8.35,
+    "fim": 8.612
+   },
+   {
+    "t": "sempre",
+    "ini": 8.625,
+    "fim": 9.0
+   },
+   {
+    "t": "à",
+    "ini": 9.012,
+    "fim": 9.062
+   },
+   {
+    "t": "mão",
+    "ini": 9.075,
+    "fim": 9.35
+   },
+   {
+    "t": "sem",
+    "ini": 9.6,
+    "fim": 9.8
+   },
+   {
+    "t": "precisar",
+    "ini": 9.812,
+    "fim": 10.275
+   },
+   {
+    "t": "abrir",
+    "ini": 10.287,
+    "fim": 10.55
+   },
+   {
+    "t": "o",
+    "ini": 10.562,
+    "fim": 10.588
+   },
+   {
+    "t": "navegador",
+    "ini": 10.6,
+    "fim": 11.15
+   }
+  ]
+ },
+ "32": {
+  "texto": "Vamos testar? Escreva: Olá! Me explique em três frases o que você pode fazer por mim. Aperte Enter, e veja a resposta.",
+  "palavras": [
+   {
+    "t": "Vamos",
+    "ini": 0.1,
+    "fim": 0.463
+   },
+   {
+    "t": "testar",
+    "ini": 0.475,
+    "fim": 0.938
+   },
+   {
+    "t": "Escreva",
+    "ini": 1.8,
+    "fim": 2.475
+   },
+   {
+    "t": "Olá",
+    "ini": 2.8,
+    "fim": 3.237
+   },
+   {
+    "t": "Me",
+    "ini": 4.1,
+    "fim": 4.212
+   },
+   {
+    "t": "explique",
+    "ini": 4.225,
+    "fim": 4.65
+   },
+   {
+    "t": "em",
+    "ini": 4.662,
+    "fim": 4.737
+   },
+   {
+    "t": "três",
+    "ini": 4.75,
+    "fim": 5.0
+   },
+   {
+    "t": "frases",
+    "ini": 5.013,
+    "fim": 5.438
+   },
+   {
+    "t": "o",
+    "ini": 5.45,
+    "fim": 5.575
+   },
+   {
+    "t": "que",
+    "ini": 5.588,
+    "fim": 5.675
+   },
+   {
+    "t": "você",
+    "ini": 5.688,
+    "fim": 5.95
+   },
+   {
+    "t": "pode",
+    "ini": 5.963,
+    "fim": 6.225
+   },
+   {
+    "t": "fazer",
+    "ini": 6.237,
+    "fim": 6.537
+   },
+   {
+    "t": "por",
+    "ini": 6.55,
+    "fim": 6.737
+   },
+   {
+    "t": "mim",
+    "ini": 6.75,
+    "fim": 7.013
+   },
+   {
+    "t": "Aperte",
+    "ini": 7.875,
+    "fim": 8.412
+   },
+   {
+    "t": "Enter",
+    "ini": 8.425,
+    "fim": 8.788
+   },
+   {
+    "t": "e",
+    "ini": 9.15,
+    "fim": 9.238
+   },
+   {
+    "t": "veja",
+    "ini": 9.25,
+    "fim": 9.588
+   },
+   {
+    "t": "a",
+    "ini": 9.6,
+    "fim": 9.625
+   },
+   {
+    "t": "resposta",
+    "ini": 9.637,
+    "fim": 10.3
+   }
+  ]
+ },
+ "33": {
+  "texto": "Antes de fechar, três erros comuns de quem está começando. Usar uma conversa só para tudo. Achar que precisa escrever de um jeito formal, como se falasse com um robô. E desistir na primeira resposta ruim, em vez de pedir um ajuste.",
+  "palavras": [
+   {
+    "t": "Antes",
+    "ini": 0.1,
+    "fim": 0.475
+   },
+   {
+    "t": "de",
+    "ini": 0.487,
+    "fim": 0.575
+   },
+   {
+    "t": "fechar",
+    "ini": 0.588,
+    "fim": 1.05
+   },
+   {
+    "t": "três",
+    "ini": 1.262,
+    "fim": 1.538
+   },
+   {
+    "t": "erros",
+    "ini": 1.55,
+    "fim": 1.913
+   },
+   {
+    "t": "comuns",
+    "ini": 1.925,
+    "fim": 2.337
+   },
+   {
+    "t": "de",
+    "ini": 2.35,
+    "fim": 2.45
+   },
+   {
+    "t": "quem",
+    "ini": 2.462,
+    "fim": 2.65
+   },
+   {
+    "t": "está",
+    "ini": 2.663,
+    "fim": 2.913
+   },
+   {
+    "t": "começando",
+    "ini": 2.925,
+    "fim": 3.562
+   },
+   {
+    "t": "Usar",
+    "ini": 4.425,
+    "fim": 4.812
+   },
+   {
+    "t": "uma",
+    "ini": 4.825,
+    "fim": 4.963
+   },
+   {
+    "t": "conversa",
+    "ini": 4.975,
+    "fim": 5.512
+   },
+   {
+    "t": "só",
+    "ini": 5.525,
+    "fim": 5.7
+   },
+   {
+    "t": "para",
+    "ini": 5.713,
+    "fim": 5.938
+   },
+   {
+    "t": "tudo",
+    "ini": 5.95,
+    "fim": 6.3
+   },
+   {
+    "t": "Achar",
+    "ini": 7.162,
+    "fim": 7.612
+   },
+   {
+    "t": "que",
+    "ini": 7.625,
+    "fim": 7.725
+   },
+   {
+    "t": "precisa",
+    "ini": 7.737,
+    "fim": 8.125
+   },
+   {
+    "t": "escrever",
+    "ini": 8.137,
+    "fim": 8.612
+   },
+   {
+    "t": "de",
+    "ini": 8.625,
+    "fim": 8.7
+   },
+   {
+    "t": "um",
+    "ini": 8.713,
+    "fim": 8.8
+   },
+   {
+    "t": "jeito",
+    "ini": 8.812,
+    "fim": 9.113
+   },
+   {
+    "t": "formal",
+    "ini": 9.125,
+    "fim": 9.6
+   },
+   {
+    "t": "como",
+    "ini": 9.925,
+    "fim": 10.163
+   },
+   {
+    "t": "se",
+    "ini": 10.175,
+    "fim": 10.3
+   },
+   {
+    "t": "falasse",
+    "ini": 10.312,
+    "fim": 10.825
+   },
+   {
+    "t": "com",
+    "ini": 10.838,
+    "fim": 10.963
+   },
+   {
+    "t": "um",
+    "ini": 10.975,
+    "fim": 11.05
+   },
+   {
+    "t": "robô",
+    "ini": 11.062,
+    "fim": 11.45
+   },
+   {
+    "t": "E",
+    "ini": 12.312,
+    "fim": 12.412
+   },
+   {
+    "t": "desistir",
+    "ini": 12.425,
+    "fim": 12.975
+   },
+   {
+    "t": "na",
+    "ini": 12.988,
+    "fim": 13.1
+   },
+   {
+    "t": "primeira",
+    "ini": 13.113,
+    "fim": 13.45
+   },
+   {
+    "t": "resposta",
+    "ini": 13.463,
+    "fim": 13.975
+   },
+   {
+    "t": "ruim",
+    "ini": 13.988,
+    "fim": 14.275
+   },
+   {
+    "t": "em",
+    "ini": 14.575,
+    "fim": 14.7
+   },
+   {
+    "t": "vez",
+    "ini": 14.713,
+    "fim": 14.975
+   },
+   {
+    "t": "de",
+    "ini": 14.988,
+    "fim": 15.075
+   },
+   {
+    "t": "pedir",
+    "ini": 15.088,
+    "fim": 15.412
+   },
+   {
+    "t": "um",
+    "ini": 15.425,
+    "fim": 15.55
+   },
+   {
+    "t": "ajuste",
+    "ini": 15.562,
+    "fim": 16.113
+   }
+  ]
+ },
+ "34": {
+  "texto": "E, se você travar em algum ponto do cadastro ou da tela, não tem problema. A central de ajuda do Claude tem respostas para as dúvidas mais comuns. E, se nada resolver, volte nesta aula e refaça o passo a passo com calma.",
+  "palavras": [
+   {
+    "t": "E",
+    "ini": 0.1,
+    "fim": 0.312
+   },
+   {
+    "t": "se",
+    "ini": 0.6,
+    "fim": 0.75
+   },
+   {
+    "t": "você",
+    "ini": 0.762,
+    "fim": 1.012
+   },
+   {
+    "t": "travar",
+    "ini": 1.025,
+    "fim": 1.35
+   },
+   {
+    "t": "em",
+    "ini": 1.363,
+    "fim": 1.45
+   },
+   {
+    "t": "algum",
+    "ini": 1.462,
+    "fim": 1.8
+   },
+   {
+    "t": "ponto",
+    "ini": 1.812,
+    "fim": 2.112
+   },
+   {
+    "t": "do",
+    "ini": 2.125,
+    "fim": 2.212
+   },
+   {
+    "t": "cadastro",
+    "ini": 2.225,
+    "fim": 2.775
+   },
+   {
+    "t": "ou",
+    "ini": 2.788,
+    "fim": 2.863
+   },
+   {
+    "t": "da",
+    "ini": 2.875,
+    "fim": 3.0
+   },
+   {
+    "t": "tela",
+    "ini": 3.013,
+    "fim": 3.375
+   },
+   {
+    "t": "não",
+    "ini": 3.575,
+    "fim": 3.838
+   },
+   {
+    "t": "tem",
+    "ini": 3.85,
+    "fim": 4.025
+   },
+   {
+    "t": "problema",
+    "ini": 4.037,
+    "fim": 4.55
+   },
+   {
+    "t": "A",
+    "ini": 5.412,
+    "fim": 5.525
+   },
+   {
+    "t": "central",
+    "ini": 5.537,
+    "fim": 6.025
+   },
+   {
+    "t": "de",
+    "ini": 6.037,
+    "fim": 6.125
+   },
+   {
+    "t": "ajuda",
+    "ini": 6.138,
+    "fim": 6.525
+   },
+   {
+    "t": "do",
+    "ini": 6.537,
+    "fim": 6.65
+   },
+   {
+    "t": "Claude",
+    "ini": 6.662,
+    "fim": 7.0
+   },
+   {
+    "t": "tem",
+    "ini": 7.013,
+    "fim": 7.15
+   },
+   {
+    "t": "respostas",
+    "ini": 7.162,
+    "fim": 7.837
+   },
+   {
+    "t": "para",
+    "ini": 7.85,
+    "fim": 8.025
+   },
+   {
+    "t": "as",
+    "ini": 8.037,
+    "fim": 8.125
+   },
+   {
+    "t": "dúvidas",
+    "ini": 8.137,
+    "fim": 8.612
+   },
+   {
+    "t": "mais",
+    "ini": 8.625,
+    "fim": 8.9
+   },
+   {
+    "t": "comuns",
+    "ini": 8.912,
+    "fim": 9.5
+   },
+   {
+    "t": "E",
+    "ini": 10.363,
+    "fim": 10.562
+   },
+   {
+    "t": "se",
+    "ini": 10.838,
+    "fim": 10.988
+   },
+   {
+    "t": "nada",
+    "ini": 11.0,
+    "fim": 11.287
+   },
+   {
+    "t": "resolver",
+    "ini": 11.3,
+    "fim": 11.812
+   },
+   {
+    "t": "volte",
+    "ini": 12.062,
+    "fim": 12.4
+   },
+   {
+    "t": "nesta",
+    "ini": 12.412,
+    "fim": 12.637
+   },
+   {
+    "t": "aula",
+    "ini": 12.65,
+    "fim": 12.963
+   },
+   {
+    "t": "e",
+    "ini": 12.975,
+    "fim": 12.987
+   },
+   {
+    "t": "refaça",
+    "ini": 13.0,
+    "fim": 13.425
+   },
+   {
+    "t": "o",
+    "ini": 13.438,
+    "fim": 13.475
+   },
+   {
+    "t": "passo",
+    "ini": 13.488,
+    "fim": 13.8
+   },
+   {
+    "t": "a",
+    "ini": 13.812,
+    "fim": 13.863
+   },
+   {
+    "t": "passo",
+    "ini": 13.875,
+    "fim": 14.238
+   },
+   {
+    "t": "com",
+    "ini": 14.25,
+    "fim": 14.412
+   },
+   {
+    "t": "calma",
+    "ini": 14.425,
+    "fim": 14.8
+   }
+  ]
+ },
+ "35": {
+  "texto": "Recapitulando. O endereço oficial é claude ponto ai. Você escreve na caixa central, usa Shift mais Enter para pular linha, anexa arquivos pelo botão ao lado, e começa uma conversa nova a cada assunto.",
+  "palavras": [
+   {
+    "t": "Recapitulando",
+    "ini": 0.1,
+    "fim": 1.113
+   },
+   {
+    "t": "O",
+    "ini": 1.975,
+    "fim": 2.075
+   },
+   {
+    "t": "endereço",
+    "ini": 2.087,
+    "fim": 2.538
+   },
+   {
+    "t": "oficial",
+    "ini": 2.55,
+    "fim": 3.125
+   },
+   {
+    "t": "é",
+    "ini": 3.138,
+    "fim": 3.2
+   },
+   {
+    "t": "claude",
+    "ini": 3.212,
+    "fim": 3.637
+   },
+   {
+    "t": "ponto",
+    "ini": 3.65,
+    "fim": 4.013
+   },
+   {
+    "t": "ai",
+    "ini": 4.025,
+    "fim": 4.288
+   },
+   {
+    "t": "Você",
+    "ini": 5.15,
+    "fim": 5.45
+   },
+   {
+    "t": "escreve",
+    "ini": 5.463,
+    "fim": 5.913
+   },
+   {
+    "t": "na",
+    "ini": 5.925,
+    "fim": 6.025
+   },
+   {
+    "t": "caixa",
+    "ini": 6.037,
+    "fim": 6.325
+   },
+   {
+    "t": "central",
+    "ini": 6.338,
+    "fim": 6.825
+   },
+   {
+    "t": "usa",
+    "ini": 7.075,
+    "fim": 7.3
+   },
+   {
+    "t": "Shift",
+    "ini": 7.312,
+    "fim": 7.675
+   },
+   {
+    "t": "mais",
+    "ini": 7.688,
+    "fim": 7.862
+   },
+   {
+    "t": "Enter",
+    "ini": 7.875,
+    "fim": 8.238
+   },
+   {
+    "t": "para",
+    "ini": 8.25,
+    "fim": 8.463
+   },
+   {
+    "t": "pular",
+    "ini": 8.475,
+    "fim": 8.8
+   },
+   {
+    "t": "linha",
+    "ini": 8.812,
+    "fim": 9.113
+   },
+   {
+    "t": "anexa",
+    "ini": 9.338,
+    "fim": 9.725
+   },
+   {
+    "t": "arquivos",
+    "ini": 9.738,
+    "fim": 10.2
+   },
+   {
+    "t": "pelo",
+    "ini": 10.213,
+    "fim": 10.4
+   },
+   {
+    "t": "botão",
+    "ini": 10.412,
+    "fim": 10.775
+   },
+   {
+    "t": "ao",
+    "ini": 10.787,
+    "fim": 10.85
+   },
+   {
+    "t": "lado",
+    "ini": 10.863,
+    "fim": 11.238
+   },
+   {
+    "t": "e",
+    "ini": 11.55,
+    "fim": 11.638
+   },
+   {
+    "t": "começa",
+    "ini": 11.65,
+    "fim": 12.062
+   },
+   {
+    "t": "uma",
+    "ini": 12.075,
+    "fim": 12.2
+   },
+   {
+    "t": "conversa",
+    "ini": 12.213,
+    "fim": 12.763
+   },
+   {
+    "t": "nova",
+    "ini": 12.775,
+    "fim": 13.075
+   },
+   {
+    "t": "a",
+    "ini": 13.088,
+    "fim": 13.125
+   },
+   {
+    "t": "cada",
+    "ini": 13.137,
+    "fim": 13.337
+   },
+   {
+    "t": "assunto",
+    "ini": 13.35,
+    "fim": 13.8
+   }
+  ]
+ },
+ "36": {
+  "texto": "Pode parecer muita coisa, mas não se preocupe em decorar. Volte nesta aula sempre que precisar. Em uma semana usando, tudo isso vira automático.",
+  "palavras": [
+   {
+    "t": "Pode",
+    "ini": 0.1,
+    "fim": 0.375
+   },
+   {
+    "t": "parecer",
+    "ini": 0.388,
+    "fim": 0.8
+   },
+   {
+    "t": "muita",
+    "ini": 0.812,
+    "fim": 1.163
+   },
+   {
+    "t": "coisa",
+    "ini": 1.175,
+    "fim": 1.538
+   },
+   {
+    "t": "mas",
+    "ini": 1.863,
+    "fim": 2.075
+   },
+   {
+    "t": "não",
+    "ini": 2.087,
+    "fim": 2.225
+   },
+   {
+    "t": "se",
+    "ini": 2.237,
+    "fim": 2.35
+   },
+   {
+    "t": "preocupe",
+    "ini": 2.362,
+    "fim": 2.8
+   },
+   {
+    "t": "em",
+    "ini": 2.812,
+    "fim": 2.862
+   },
+   {
+    "t": "decorar",
+    "ini": 2.875,
+    "fim": 3.325
+   },
+   {
+    "t": "Volte",
+    "ini": 4.188,
+    "fim": 4.625
+   },
+   {
+    "t": "nesta",
+    "ini": 4.638,
+    "fim": 4.875
+   },
+   {
+    "t": "aula",
+    "ini": 4.888,
+    "fim": 5.163
+   },
+   {
+    "t": "sempre",
+    "ini": 5.175,
+    "fim": 5.638
+   },
+   {
+    "t": "que",
+    "ini": 5.65,
+    "fim": 5.738
+   },
+   {
+    "t": "precisar",
+    "ini": 5.75,
+    "fim": 6.287
+   },
+   {
+    "t": "Em",
+    "ini": 7.15,
+    "fim": 7.288
+   },
+   {
+    "t": "uma",
+    "ini": 7.3,
+    "fim": 7.462
+   },
+   {
+    "t": "semana",
+    "ini": 7.475,
+    "fim": 7.938
+   },
+   {
+    "t": "usando",
+    "ini": 7.95,
+    "fim": 8.387
+   },
+   {
+    "t": "tudo",
+    "ini": 8.6,
+    "fim": 8.925
+   },
+   {
+    "t": "isso",
+    "ini": 8.938,
+    "fim": 9.213
+   },
+   {
+    "t": "vira",
+    "ini": 9.225,
+    "fim": 9.438
+   },
+   {
+    "t": "automático",
+    "ini": 9.45,
+    "fim": 10.137
+   }
+  ]
+ },
+ "37": {
+  "texto": "Sua tarefa de hoje: crie a sua conta. Instale o aplicativo no celular. Mande a sua primeira mensagem, pedindo para o Claude explicar o que ele pode fazer por você. E, depois, renomeie essa conversa para: Minha primeira conversa.",
+  "palavras": [
+   {
+    "t": "Sua",
+    "ini": 0.1,
+    "fim": 0.4
+   },
+   {
+    "t": "tarefa",
+    "ini": 0.412,
+    "fim": 0.887
+   },
+   {
+    "t": "de",
+    "ini": 0.9,
+    "fim": 1.038
+   },
+   {
+    "t": "hoje",
+    "ini": 1.05,
+    "fim": 1.4
+   },
+   {
+    "t": "crie",
+    "ini": 1.625,
+    "fim": 1.887
+   },
+   {
+    "t": "a",
+    "ini": 1.9,
+    "fim": 1.962
+   },
+   {
+    "t": "sua",
+    "ini": 1.975,
+    "fim": 2.25
+   },
+   {
+    "t": "conta",
+    "ini": 2.263,
+    "fim": 2.675
+   },
+   {
+    "t": "Instale",
+    "ini": 3.538,
+    "fim": 4.05
+   },
+   {
+    "t": "o",
+    "ini": 4.062,
+    "fim": 4.1
+   },
+   {
+    "t": "aplicativo",
+    "ini": 4.112,
+    "fim": 4.812
+   },
+   {
+    "t": "no",
+    "ini": 4.825,
+    "fim": 4.913
+   },
+   {
+    "t": "celular",
+    "ini": 4.925,
+    "fim": 5.438
+   },
+   {
+    "t": "Mande",
+    "ini": 6.3,
+    "fim": 6.662
+   },
+   {
+    "t": "a",
+    "ini": 6.675,
+    "fim": 6.712
+   },
+   {
+    "t": "sua",
+    "ini": 6.725,
+    "fim": 6.95
+   },
+   {
+    "t": "primeira",
+    "ini": 6.963,
+    "fim": 7.275
+   },
+   {
+    "t": "mensagem",
+    "ini": 7.287,
+    "fim": 7.9
+   },
+   {
+    "t": "pedindo",
+    "ini": 8.15,
+    "fim": 8.55
+   },
+   {
+    "t": "para",
+    "ini": 8.562,
+    "fim": 8.713
+   },
+   {
+    "t": "o",
+    "ini": 8.725,
+    "fim": 8.762
+   },
+   {
+    "t": "Claude",
+    "ini": 8.775,
+    "fim": 9.062
+   },
+   {
+    "t": "explicar",
+    "ini": 9.075,
+    "fim": 9.55
+   },
+   {
+    "t": "o",
+    "ini": 9.562,
+    "fim": 9.625
+   },
+   {
+    "t": "que",
+    "ini": 9.637,
+    "fim": 9.737
+   },
+   {
+    "t": "ele",
+    "ini": 9.75,
+    "fim": 9.875
+   },
+   {
+    "t": "pode",
+    "ini": 9.887,
+    "fim": 10.162
+   },
+   {
+    "t": "fazer",
+    "ini": 10.175,
+    "fim": 10.538
+   },
+   {
+    "t": "por",
+    "ini": 10.55,
+    "fim": 10.713
+   },
+   {
+    "t": "você",
+    "ini": 10.725,
+    "fim": 11.162
+   },
+   {
+    "t": "E",
+    "ini": 12.025,
+    "fim": 12.287
+   },
+   {
+    "t": "depois",
+    "ini": 12.562,
+    "fim": 13.15
+   },
+   {
+    "t": "renomeie",
+    "ini": 13.375,
+    "fim": 13.85
+   },
+   {
+    "t": "essa",
+    "ini": 13.863,
+    "fim": 14.075
+   },
+   {
+    "t": "conversa",
+    "ini": 14.088,
+    "fim": 14.65
+   },
+   {
+    "t": "para",
+    "ini": 14.662,
+    "fim": 14.925
+   },
+   {
+    "t": "Minha",
+    "ini": 15.137,
+    "fim": 15.387
+   },
+   {
+    "t": "primeira",
+    "ini": 15.4,
+    "fim": 15.8
+   },
+   {
+    "t": "conversa",
+    "ini": 15.812,
+    "fim": 16.438
+   }
+  ]
+ },
+ "38": {
+  "texto": "Na próxima aula, a gente faz a sua primeira conversa de verdade, e eu vou te mostrar o erro que quase todo iniciante comete no primeiro pedido. Te vejo lá!",
+  "palavras": [
+   {
+    "t": "Na",
+    "ini": 0.1,
+    "fim": 0.3
+   },
+   {
+    "t": "próxima",
+    "ini": 0.312,
+    "fim": 0.75
+   },
+   {
+    "t": "aula",
+    "ini": 0.762,
+    "fim": 1.1
+   },
+   {
+    "t": "a",
+    "ini": 1.312,
+    "fim": 1.375
+   },
+   {
+    "t": "gente",
+    "ini": 1.387,
+    "fim": 1.7
+   },
+   {
+    "t": "faz",
+    "ini": 1.712,
+    "fim": 1.887
+   },
+   {
+    "t": "a",
+    "ini": 1.9,
+    "fim": 2.0
+   },
+   {
+    "t": "sua",
+    "ini": 2.013,
+    "fim": 2.213
+   },
+   {
+    "t": "primeira",
+    "ini": 2.225,
+    "fim": 2.538
+   },
+   {
+    "t": "conversa",
+    "ini": 2.55,
+    "fim": 3.1
+   },
+   {
+    "t": "de",
+    "ini": 3.112,
+    "fim": 3.2
+   },
+   {
+    "t": "verdade",
+    "ini": 3.212,
+    "fim": 3.787
+   },
+   {
+    "t": "e",
+    "ini": 4.125,
+    "fim": 4.175
+   },
+   {
+    "t": "eu",
+    "ini": 4.188,
+    "fim": 4.312
+   },
+   {
+    "t": "vou",
+    "ini": 4.325,
+    "fim": 4.5
+   },
+   {
+    "t": "te",
+    "ini": 4.513,
+    "fim": 4.6
+   },
+   {
+    "t": "mostrar",
+    "ini": 4.612,
+    "fim": 5.037
+   },
+   {
+    "t": "o",
+    "ini": 5.05,
+    "fim": 5.175
+   },
+   {
+    "t": "erro",
+    "ini": 5.188,
+    "fim": 5.425
+   },
+   {
+    "t": "que",
+    "ini": 5.438,
+    "fim": 5.575
+   },
+   {
+    "t": "quase",
+    "ini": 5.588,
+    "fim": 5.988
+   },
+   {
+    "t": "todo",
+    "ini": 6.0,
+    "fim": 6.3
+   },
+   {
+    "t": "iniciante",
+    "ini": 6.312,
+    "fim": 6.838
+   },
+   {
+    "t": "comete",
+    "ini": 6.85,
+    "fim": 7.287
+   },
+   {
+    "t": "no",
+    "ini": 7.3,
+    "fim": 7.4
+   },
+   {
+    "t": "primeiro",
+    "ini": 7.412,
+    "fim": 7.762
+   },
+   {
+    "t": "pedido",
+    "ini": 7.775,
+    "fim": 8.238
+   },
+   {
+    "t": "Te",
+    "ini": 9.1,
+    "fim": 9.3
+   },
+   {
+    "t": "vejo",
+    "ini": 9.312,
+    "fim": 9.725
+   },
+   {
+    "t": "lá",
+    "ini": 9.738,
+    "fim": 10.013
+   }
+  ]
+ }
+}
