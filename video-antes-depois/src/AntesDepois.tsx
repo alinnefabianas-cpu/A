@@ -163,7 +163,8 @@ const Final: React.FC = () => {
       <div style={{fontWeight: 800, fontSize: 158, lineHeight: 1, letterSpacing: '-0.04em'}}>
         <Linha d={8}>O próximo</Linha><Linha d={11}>“depois”</Linha><Linha d={14}>pode ser</Linha><Linha d={17}>o seu.</Linha>
       </div>
-      <div style={{marginTop: 72, alignSelf: 'flex-start', background: C.off, color: C.azul, borderRadius: 80, padding: '26px 52px 32px', fontWeight: 700, fontSize: 58, lineHeight: 1.1, letterSpacing: '-0.02em', opacity: bt, transform: `translateY(${(1 - bt) * 30}px)`}}>Me chama no direct</div>
+      <div style={{marginTop: 72, alignSelf: 'flex-start', background: C.off, color: C.azul, borderRadius: 80, padding: '28px 50px 38px', fontWeight: 800, fontSize: 92, lineHeight: 1.1, letterSpacing: '-0.02em', opacity: bt, transform: `translateY(${(1 - bt) * 30}px)`}}>@gabilimaeditora</div>
+      <div style={{marginTop: 34, fontWeight: 600, fontSize: 58, lineHeight: 1.1, letterSpacing: '-0.02em', opacity: bt}}>Me chama no direct</div>
     </AbsoluteFill>
   );
 };

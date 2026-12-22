@@ -13,3 +13,8 @@ npm run render                           # exportados/antes-depois.mp4
 - `scripts/sincronizar.py`: alinha o bruto com o editado pelo áudio e sintetiza os efeitos.
 - `bruto-sync.mp4` acelera o bruto nas pausas cortadas, só para manter a sincronia.
 - Os vídeos originais e a versão em qualidade máxima não são commitados; a versão leve é.
+
+## Reels "Motion" (`src/Motion.tsx`, 26s)
+
+Só motion, sem imagens de clientes: `npm run trilha` e `npm run render:motion`.
+Trilha original sintetizada (`scripts/trilha.py`, 120 bpm); os cortes caem nas batidas, então mude os dois juntos.
