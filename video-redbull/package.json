@@ -1,0 +1,26 @@
+{
+  "name": "video-redbull",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "audio": "node scripts/gerar-audio.mjs",
+    "render": "remotion render src/index.ts RedBull exportados/comercial-redbull.mp4",
+    "still": "remotion still src/index.ts RedBull out/frame.png"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/jost": "^5.3.1",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "4.0.539",
+    "@remotion/three": "^4.0.539",
+    "@types/react": "^18.3.33",
+    "@types/three": "^0.170.0",
+    "lucide-react": "^1.95.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539",
+    "simple-icons": "^16.41.0",
+    "three": "^0.170.0",
+    "typescript": "^7.0.2"
+  }
+}
