@@ -1,21 +1,21 @@
 {
   "voice": "am_puck",
-  "hook": {"top": "BET YOU CAN'T GET", "big": "10/10", "say": "Bet you can't get ten out of ten. Keep score!"},
+  "hook": {"top": "CAN YOU REALLY GET", "big": "10/10", "say": "Can you really get ten out of ten? Keep score!", "bg": ["#ff4fa0", "#e02c80"], "flag": "bt", "emoji": ["🐺", "💵"]},
   "rounds": [
-    {"title": "GUESS THE FLAG", "say": "Round one. Guess the flag.", "bg": ["#1557ff", "#0a3fd0"], "items": [
-      {"flag": "ca", "answer": "CANADA", "say": "Canada!", "level": "EASY"},
-      {"flag": "za", "answer": "SOUTH AFRICA", "say": "South Africa!", "level": "MEDIUM"},
-      {"flag": "lk", "answer": "SRI LANKA", "say": "Sri Lanka!", "level": "HARD"}]},
-    {"title": "GUESS THE MOVIE", "say": "Round two. Guess the movie.", "bg": ["#e5203f", "#b90f2f"], "items": [
-      {"emoji": ["🦁", "👑"], "answer": "THE LION KING", "say": "The Lion King!", "level": "EASY"},
-      {"emoji": ["🐀", "👨‍🍳", "🍲"], "answer": "RATATOUILLE", "say": "Ratatouille!", "level": "MEDIUM"},
-      {"emoji": ["🤫", "🐑", "🐑"], "answer": "THE SILENCE OF THE LAMBS", "say": "The Silence of the Lambs!", "level": "HARD"}]},
-    {"title": "GUESS THE WORD", "say": "Round three. Guess the word.", "bg": ["#0a9a5b", "#057a46"], "items": [
-      {"emoji": ["⭐", "🐟"], "answer": "STARFISH", "say": "Starfish!", "level": "EASY"},
-      {"emoji": ["🧈", "🪰"], "answer": "BUTTERFLY", "say": "Butterfly!", "level": "MEDIUM"},
-      {"emoji": ["🍯", "🌙"], "answer": "HONEYMOON", "say": "Honeymoon!", "level": "HARD"}]}
+    {"title": "GUESS THE FLAG", "say": "Round one. Guess the flag.", "bg": ["#0a93c9", "#0676a6"], "items": [
+      {"flag": "jp", "answer": "JAPAN", "say": "Japan!", "level": "EASY"},
+      {"flag": "jm", "answer": "JAMAICA", "say": "Jamaica!", "level": "MEDIUM"},
+      {"flag": "bt", "answer": "BHUTAN", "say": "Bhutan!", "level": "HARD"}]},
+    {"title": "GUESS THE MOVIE", "say": "Round two. Guess the movie.", "bg": ["#7a22e0", "#5a10b4"], "items": [
+      {"emoji": ["🔍", "🐠"], "answer": "FINDING NEMO", "say": "Finding Nemo!", "level": "EASY"},
+      {"emoji": ["🦖", "🏞️"], "answer": "JURASSIC PARK", "say": "Jurassic Park!", "level": "MEDIUM"},
+      {"emoji": ["🐺", "💵", "🏦"], "answer": "THE WOLF OF WALL STREET", "say": "The Wolf of Wall Street!", "level": "HARD"}]},
+    {"title": "GUESS THE FOOD", "say": "Round three. Guess the food.", "bg": ["#ff7a1a", "#e65f00"], "items": [
+      {"emoji": ["🔥", "🐶"], "answer": "HOT DOG", "say": "Hot dog!", "level": "EASY"},
+      {"emoji": ["🧀", "🎂"], "answer": "CHEESECAKE", "say": "Cheesecake!", "level": "MEDIUM"},
+      {"emoji": ["🥚", "🪴"], "answer": "EGGPLANT", "say": "Eggplant!", "level": "HARD"}]}
   ],
-  "final": {"title": "FINAL BOSS", "sub": "WHICH MOVIE?", "emoji": ["🛌", "💭", "🌀", "🏙️"], "bg": ["#7a22e0", "#5a10b4"],
+  "final": {"title": "FINAL BOSS", "sub": "WHICH MOVIE?", "emoji": ["👦", "🐅", "🚣", "🌊"], "bg": ["#0a9a5b", "#057a46"],
     "say": "Number ten. The final boss. Which movie is this?",
     "cta": ["NO ANSWER HERE", "COMMENT IT + YOUR SCORE"], "sayCta": "I'm not telling you. Comment your answer, and your score!"}
 }

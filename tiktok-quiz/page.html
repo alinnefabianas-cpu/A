@@ -36,7 +36,7 @@ const pips=(i,rev)=>'<div id="pips" class="c">'+Array.from({length:TL.count},(_,
 let cur=null;
 function build(s,rev,cta){
   if(s.type=='hook')return `<div class="c" id="big"><div class="o" id="h1" style="top:400px;font-size:104px;white-space:nowrap">${s.top}</div><div class="o" id="h2" style="top:600px;font-size:375px;-webkit-text-stroke-width:34px;color:#ffe100">${s.big}</div>
-   <div id="h3" style="top:1080px;display:flex;justify-content:center;align-items:center;gap:26px"><span style="width:300px">${flag('lk').replace('<img','<img style="width:300px;border:8px solid #14110f;border-radius:14px;display:block"')}</span>${em(['🤫','🐑'],210)}</div>
+   <div id="h3" style="top:1080px;display:flex;justify-content:center;align-items:center;gap:26px"><span style="width:300px">${flag(s.flag).replace('<img','<img style="width:300px;border:8px solid #14110f;border-radius:14px;display:block"')}</span>${em(s.emoji,210)}</div>
    <div class="o" id="h4" style="top:1375px;font-size:84px">KEEP SCORE!</div></div>`;
   if(s.type=='round')return `<div class="c" id="big"><div class="o" id="h1" style="top:560px;font-size:150px;color:#ffe100">ROUND ${s.n}</div><div class="o" id="h2" style="top:760px;font-size:200px;-webkit-text-stroke-width:26px">${s.title.replace(/ (\S+)$/,'<br>$1')}</div></div>`;
   const f=s.type=='final';

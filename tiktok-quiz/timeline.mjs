@@ -3,7 +3,7 @@ import fs from 'fs';
 export function timeline(){
   const q=JSON.parse(fs.readFileSync('quiz.json')); let t=0,n=0; const S=[];
   const add=(o,d)=>{S.push({...o,t0:t,t1:t+=d});};
-  add({type:'hook',...q.hook,bg:['#ff9d00','#f07800'],voice:'hook'},3.1);
+  add({type:'hook',bg:['#ff9d00','#f07800'],...q.hook,voice:'hook'},3.1);
   q.rounds.forEach((r,i)=>{
     add({type:'round',n:i+1,title:r.title,bg:r.bg,voice:'r'+i},2.0);
     r.items.forEach((x,j)=>{const think=x.level==='HARD'?4.2:3.4;
