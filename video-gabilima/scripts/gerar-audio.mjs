@@ -48,7 +48,7 @@ const sino = (t0, f, amp, dec = 5) => add(t0, 1.6, (t) => (Math.sin(TAU * f * t)
 for (const p of T.pops) add(p, 0.12, (t) => Math.sin(TAU * (520 * t + 1400 * t * t)) * Math.exp(-t * 38) * Math.min(1, t / 0.002) * 0.3);
 // tesoura: dois cliques metálicos
 for (const c of T.tesoura) for (const d of [0, 0.055]) add(c + d, 0.05, (t) => (ruido() * 0.7 + Math.sin(TAU * 3400 * t)) * Math.exp(-t * 120) * 0.45);
-whoosh(T.patada - 0.18, 0.4, 2.2);
+whoosh(T.patada + 0.02, 0.35, 1.4);
 [0.28, 0.38, 0.5].forEach((d) => add(T.patada + d, 0.25, (t) => (Math.sin(TAU * 150 * t) + ruido() * 0.4) * Math.exp(-t * 26) * 0.35));
 // som sujo que fica limpo
 { let p = 0; add(9.95, T.limpa - 9.95, (t) => { p += 0.25 * (ruido() - p); return (ruido() * 0.05 + p * 0.22) * Math.min(1, t / 0.08); }); }
