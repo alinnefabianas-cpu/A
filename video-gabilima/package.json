@@ -1,0 +1,22 @@
+{
+  "name": "video-gabilima",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "audio": "node scripts/gerar-audio.mjs",
+    "render": "remotion render src/index.ts GabiLima exportados/propaganda-gabilima.mp4",
+    "still": "remotion still src/index.ts GabiLima out/frame.png"
+  },
+  "dependencies": {
+    "@fontsource/inter-tight": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "@remotion/cli": "4.0.539",
+    "@types/react": "^18.3.33",
+    "lucide-react": "^1.95.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539",
+    "simple-icons": "^16.41.0",
+    "typescript": "^7.0.2"
+  }
+}
