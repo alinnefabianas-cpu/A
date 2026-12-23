@@ -111,7 +111,7 @@ const Cena1: React.FC<{t: number}> = ({t}) => {
 				</Celular>
 			</Pos>
 			<Texto t={t} fim={1.5} y={230} tam={148} cor="#33373e" linhas={[{p: [{w: 'Gravou', t: 0.22}]}, {p: [{w: 'um', t: 0.68}, {w: 'vídeo', t: 0.82}]}]} />
-			<Texto t={t} y={215} tam={122} cor="#33373e" linhas={[{p: [{w: 'e', t: 1.6}, {w: 'ninguém', t: 1.68, cor: AZUL}]}, {p: [{w: 'assiste', t: 1.96}]}, {p: [{w: 'até', t: 2.42}, {w: 'o', t: 2.56}, {w: 'fim?', t: 2.66}]}]} />
+			<Texto t={t} y={215} tam={122} cor="#33373e" linhas={[{p: [{w: 'e', t: 1.6}, {w: 'ninguém', t: 1.68, cor: AZUL}]}, {p: [{w: 'assiste', t: 1.96}]}, {p: [{w: 'até', t: 2.5}, {w: 'o', t: 2.62}, {w: 'fim?', t: 2.72}]}]} />
 			<Curva t={t} em={1.68} x={60} y={1390} p={ir(t, 1.8, 2.8, 0, 1, Easing.linear)} />
 		</AbsoluteFill>
 	);
@@ -119,14 +119,12 @@ const Cena1: React.FC<{t: number}> = ({t}) => {
 
 const Cena2: React.FC<{t: number}> = ({t}) => {
 	const s = mola(t, 3.62, 11);
-	const p = ir(t, 4.95, 5.6, 0, 1, Easing.linear);
 	return (
 		<AbsoluteFill><FundoAzul t={t} y={66} />
 			<div style={{position: 'absolute', left: 540 - 430, top: 950, width: 860, height: 860, borderRadius: '50%', background: CLARO, opacity: 0.16, transform: `scale(${s * (1 + pulso(t) * 0.03)})`}} />
 			<Gato t={t} largura={860} contorno="#fff" lambe={Math.max(0, Math.sin((t - 4) * 4)) * 0.6} style={{position: 'absolute', left: 120, top: 930 + (1 - s) * 1000, transform: `scale(${1 + (1 - s) * 0.1},${1 - (1 - s) * 0.12 + pulso(t) * 0.012})`, transformOrigin: '50% 100%'}} />
 			<Texto t={t} fim={4.4} y={390} tam={230} cor="#fff" linhas={[{p: [{w: 'Calma.', t: 3.7}]}]} />
-			<Texto t={t} y={215} tam={140} cor="#fff" linhas={[{p: [{w: 'Deixa', t: 4.47}, {w: 'com a', t: 4.79}]}]} />
-			{p > 0 && <div style={{position: 'absolute', left: 215, top: 345}}><Logo p={p} largura={650} cor="#fff" lima={0} /></div>}
+			<Texto t={t} y={270} tam={170} cor="#fff" linhas={[{p: [{w: 'Deixa', t: 4.46}]}, {tam: 250, p: [{w: 'comigo!', t: 4.7}]}]} />
 		</AbsoluteFill>
 	);
 };
@@ -140,7 +138,7 @@ const Cena3: React.FC<{t: number}> = ({t}) => {
 	const px = t < pt - 0.25 ? 1500 : interpolate(t, [pt - 0.25, pt - 0.02, pt + 0.22, pt + 0.6], [1500, 1010, 150, -700], {...lim, easing: Easing.inOut(Easing.quad)});
 	return (
 		<AbsoluteFill><FundoPapel />
-			<Texto t={t} y={205} tam={140} linhas={[{p: [{w: 'Ela', t: 6.2}, {w: 'corta', t: 6.35, cor: VIVO}]}, {p: [{w: 'o', t: 6.8}, {w: 'que', t: 6.86}, {w: 'sobra', t: 6.93}]}]} />
+			<Texto t={t} y={205} tam={140} linhas={[{p: [{w: 'Eu', t: 6.18}, {w: 'corto', t: 6.4, cor: VIVO}]}, {p: [{w: 'o', t: 6.7}, {w: 'que', t: 6.76}, {w: 'sobra', t: 6.82}]}]} />
 			<div style={{position: 'absolute', left: 60, top: 620, width: 960, perspective: 1800}}>
 				<div style={{transform: `rotateX(${ir(t, 5.8, 6.7, 24, 9, fora)}deg) rotateZ(${ir(t, 5.8, 7, -5, -2, fora)}deg)`, transformStyle: 'preserve-3d'}}>
 					<div style={{position: 'relative', margin: '0 auto', width: 760, height: 430, borderRadius: 34, overflow: 'hidden', border: `12px solid ${AZUL}`, boxShadow: '0 40px 80px rgba(15,28,90,.3)', background: '#a5a9af'}}><Paisagem t={t} cinza w={760} h={430} gato={0.4} /></div>
@@ -183,7 +181,7 @@ const Cena4: React.FC<{t: number}> = ({t}) => {
 	return (
 		<AbsoluteFill><AbsoluteFill style={{background: 'linear-gradient(#d3d6d9,#aeb3b9)'}} />
 			<AbsoluteFill style={{clipPath: `inset(0 ${100 - w}% 0 0)`}}><FundoAzul t={t} /></AbsoluteFill>
-			<Texto t={t} y={215} tam={170} cor={w > 50 ? '#fff' : '#33373e'} linhas={[{p: [{w: 'Acerta', t: 8.64}]}, {p: [{w: 'a', t: 9.0}, {w: 'cor', t: 9.18}]}]} />
+			<Texto t={t} y={215} tam={170} cor={w > 50 ? '#fff' : '#33373e'} linhas={[{p: [{w: 'Acerto', t: 8.62}]}, {p: [{w: 'a', t: 8.95}, {w: 'cor', t: 9.08}]}]} />
 			<div style={{position: 'absolute', left: 140, top: 640, width: 800, height: 900, borderRadius: 60, overflow: 'hidden', border: '14px solid #fff', boxShadow: '0 50px 100px rgba(10,20,70,.4)', transform: `rotate(${ir(t, 8.3, 9.4, 5, -2, fora)}deg) scale(${1 + pulso(t) * 0.012})`}}>
 				<Paisagem t={t} cinza w={800} h={900} gato={0.74} />
 				<div style={{position: 'absolute', inset: 0, clipPath: `inset(0 ${100 - w}% 0 0)`}}><Paisagem t={t} w={800} h={900} gato={0.74} /></div>
@@ -201,7 +199,7 @@ const Cena5: React.FC<{t: number}> = ({t}) => {
 	const l = ir(t, 10.5, 10.95, -0.1, 1.15);
 	return (
 		<AbsoluteFill><FundoPapel />
-			<Texto t={t} y={215} tam={170} linhas={[{p: [{w: 'Limpa', t: 10.16}]}, {p: [{w: 'o', t: 10.44}, {w: 'som', t: 10.55, cor: VIVO}]}]} />
+			<Texto t={t} y={215} tam={170} linhas={[{p: [{w: 'Limpo', t: 10.13}]}, {p: [{w: 'o', t: 10.44}, {w: 'som', t: 10.55, cor: VIVO}]}]} />
 			<div style={{position: 'absolute', left: 0, top: 700, width: 1080, height: 760, display: 'flex', alignItems: 'center', justifyContent: 'space-evenly', padding: '0 30px', boxSizing: 'border-box'}}>
 				{Array.from({length: 30}, (_, i) => {
 					const u = i / 29, limpo = ir(l - u, -0.06, 0.06);
@@ -216,7 +214,7 @@ const Cena5: React.FC<{t: number}> = ({t}) => {
 };
 
 // Legenda viva: a caixa pula de palavra em palavra
-const PAL = [{w: 'coloca', t: 11.7}, {w: 'a', t: 11.95}, {w: 'legenda', t: 12.15}, {w: 'no', t: 12.52}, {w: 'ritmo', t: 12.7}, {w: 'certo!', t: 13.03}];
+const PAL = [{w: 'coloco', t: 11.68}, {w: 'legenda', t: 12.02}, {w: 'no', t: 12.49}, {w: 'ritmo', t: 12.61}, {w: 'certo!', t: 13.01}];
 const Cena6: React.FC<{t: number}> = ({t}) => {
 	const at = PAL.filter((p) => t >= p.t - 0.04).length - 1;
 	const golpe = PAL.reduce((a, p) => a + (t >= p.t ? Math.exp(-(t - p.t) * 8) * Math.sin((t - p.t) * 20) : 0), 0);
@@ -227,9 +225,9 @@ const Cena6: React.FC<{t: number}> = ({t}) => {
 	return (
 		<AbsoluteFill><FundoAzul t={t} />
 			<div style={{position: 'absolute', left: 0, right: 0, top: 200, textAlign: 'center', color: '#fff', fontWeight: 900, letterSpacing: '-0.035em', lineHeight: 1.12, whiteSpace: 'nowrap'}}>
-				<div style={{fontSize: 128}}><span style={{opacity: ir(t, 11.56, 11.7)}}>E </span>{[0, 1].map(palavra)}</div>
-				<div style={{fontSize: 172}}>{palavra(2)}</div>
-				<div style={{fontSize: 118}}>{[3, 4, 5].map(palavra)}</div>
+				<div style={{fontSize: 128}}><span style={{opacity: ir(t, 11.56, 11.7)}}>E </span>{palavra(0)}</div>
+				<div style={{fontSize: 172}}>{palavra(1)}</div>
+				<div style={{fontSize: 118}}>{[2, 3, 4].map(palavra)}</div>
 			</div>
 			<Pos x={540} y={1270}>
 				<Celular ry={Math.sin((t - 11.3) * 2) * 14 + golpe * 5} rx={5} rz={golpe * 2.5} escala={1.02 + golpe * 0.025} brilho={ir(t, 11.6, 14, -0.6, 0.8)} sombra="rgba(5,12,50,.5)">
@@ -248,8 +246,8 @@ const Cena7: React.FC<{t: number}> = ({t}) => {
 	return (
 		<AbsoluteFill><FundoPapel />
 			<div style={{position: 'absolute', left: 90, top: 780, width: 900, height: 900, borderRadius: '50%', background: CLARO}} />
-			<Texto t={t} fim={15.5} y={225} tam={150} linhas={[{p: [{w: 'Aí', t: 14.24}, {w: 'vem', t: 14.45}, {w: 'o', t: 14.65}]}, {p: [{w: 'toque', t: 14.75}, {w: 'final...', t: 15.0, cor: VIVO}]}]} />
-			<Texto t={t} y={205} tam={116} linhas={[{p: [{w: 'aquela', t: 15.7}]}, {tam: 200, p: [{w: 'lambida', t: 15.92, cor: VIVO}]}, {p: [{w: 'de', t: 16.66}, {w: 'capricho', t: 16.79}]}]} />
+			<Texto t={t} fim={15.5} y={225} tam={150} linhas={[{p: [{w: 'Aí', t: 14.2}, {w: 'vem', t: 14.4}, {w: 'o', t: 14.58}]}, {p: [{w: 'toque', t: 14.68}, {w: 'final...', t: 14.92, cor: VIVO}]}]} />
+			<Texto t={t} y={205} tam={116} linhas={[{p: [{w: 'aquela', t: 15.62}]}, {tam: 200, p: [{w: 'lambida', t: 15.86, cor: VIVO}]}, {p: [{w: 'de', t: 16.66}, {w: 'capricho', t: 16.79}]}]} />
 			<div style={{position: 'absolute', inset: 0, transform: `scale(${1 + z * 0.08})`, transformOrigin: '50% 62%'}}>
 				<Gato t={t} largura={880} lambe={lam} contorno="#fff" style={{position: 'absolute', left: 105, top: 815 + (1 - mola(t, 13.85)) * 300}} />
 				{T.lambidas.flatMap((l, i) => [0, 1, 2].map((j) => {
@@ -284,15 +282,16 @@ const Cena9: React.FC<{t: number}> = ({t}) => {
 	const hit = t > T.logo ? Math.exp(-(t - T.logo) * 7) : 0;
 	return (
 		<AbsoluteFill><FundoPapel />
-			<div style={{position: 'absolute', left: 150, top: 220, transform: `scale(${1 + hit * 0.035 + ir(t, 22, 26.8, 0, 0.02, Easing.linear)})`}}><Logo p={p} largura={780} lima={ir(t, 21.62, 21.9, 0, 1, fora)} /></div>
-			<Texto t={t} y={770} tam={96} linhas={[{p: [{w: 'edição', t: 22.14}, {w: 'de', t: 22.46}, {w: 'vídeos', t: 22.6, cor: VIVO}]}]} />
+			<div style={{position: 'absolute', left: 150, top: 220, transform: `scale(${1 + hit * 0.035 + ir(t, 22, 26.8, 0, 0.02, Easing.linear)})`}}><Logo p={p} largura={780} lima={ir(t, 21.8, 22.05, 0, 1, fora)} /></div>
+			<Texto t={t} y={150} tam={76} linhas={[{p: [{w: 'Eu', t: 21.12}, {w: 'sou', t: 21.25}, {w: 'a', t: 21.38}]}]} />
+			<Texto t={t} y={770} tam={96} linhas={[{p: [{w: 'editora', t: 22.15}, {w: 'de', t: 22.58}, {w: 'vídeos', t: 22.72, cor: VIVO}]}]} />
 			<div style={{position: 'absolute', left: 540 - 330, top: 985, width: 660, height: 660, borderRadius: '50%', background: CLARO, transform: `scale(${g})`}} />
 			<Gato t={t} largura={660} contorno="#fff" lambe={g * Math.max(0, Math.sin(t * Math.PI * 2)) * 0.9} style={{position: 'absolute', left: 205, top: 930 + (1 - g) * 900, opacity: g > 0 ? 1 : 0}} />
 			<div style={{position: 'absolute', left: 0, right: 0, top: 1535, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20}}>
 				<div style={{background: AZUL, color: '#fff', borderRadius: 70, padding: '22px 46px 22px 34px', display: 'flex', gap: 24, alignItems: 'center', fontSize: 62, fontWeight: 900, letterSpacing: -2, transform: `scale(${a * (1 + hit * 0.08)})`, boxShadow: '0 26px 60px rgba(15,28,90,.4)'}}>
 					<svg viewBox="0 0 24 24" width={62} height={62}><path d={siInstagram.path} fill="#fff" /></svg>@gabilimaeditora
 				</div>
-				<div style={{fontSize: 54, fontWeight: 900, color: AZUL, letterSpacing: -1, opacity: ir(t, 23.6, 23.8), transform: `translateY(${ir(t, 23.6, 23.85, 30, 0, fora)}px)`}}>Chama no direct!</div>
+				<div style={{fontSize: 54, fontWeight: 900, color: AZUL, letterSpacing: -1, opacity: ir(t, 23.3, 23.5), transform: `translateY(${ir(t, 23.3, 23.55, 30, 0, fora)}px)`}}>Me chama no direct!</div>
 			</div>
 		</AbsoluteFill>
 	);
@@ -330,7 +329,7 @@ export const GabiLima: React.FC = () => {
 				);
 			})}
 			<Audio src={staticFile('audio/voz.wav')} volume={1} />
-			<Audio src={staticFile('audio/musica.mp3')} volume={(f) => interpolate(f / 30, [0, 0.2, 3.3, 3.6, 24, 24.1], [0.12, 0.1, 0.1, 0.24, 0.24, 0.5], lim)} />
+			<Audio src={staticFile('audio/musica.mp3')} volume={(f) => interpolate(f / 30, [0, 0.2, 3.3, 3.6, 15.4, 15.6, 17.4, 17.7, 23.1, 23.3, 24, 24.1], [0.12, 0.1, 0.1, 0.24, 0.24, 0.15, 0.15, 0.24, 0.24, 0.17, 0.17, 0.5], lim)} />
 			<Audio src={staticFile('audio/efeitos.wav')} volume={0.5} />
 		</AbsoluteFill>
 	);

@@ -54,8 +54,8 @@ whoosh(T.patada + 0.02, 0.35, 1.4);
 { let p = 0; add(9.95, T.limpa - 9.95, (t) => { p += 0.25 * (ruido() - p); return (ruido() * 0.05 + p * 0.22) * Math.min(1, t / 0.08); }); }
 sino(T.limpa, 1319, 0.18); sino(T.limpa + 0.08, 1976, 0.14);
 // ronronar e brilho a cada lambida
-{ let p = 0; add(14.3, 3.5, (t) => { p += 0.03 * (ruido() - p); return p * Math.max(0, Math.sin(TAU * 24 * t)) * 2.4 * Math.min(1, t / 0.4, (3.5 - t) / 0.4); }); }
-T.lambidas.forEach((l, i) => sino(l, [1047, 1175, 1319, 1568, 2093][i], 0.09, 8));
+{ let p = 0; add(14.3, 3.5, (t) => { p += 0.03 * (ruido() - p); return p * Math.max(0, Math.sin(TAU * 24 * t)) * 0.8 * Math.min(1, t / 0.4, (3.5 - t) / 0.4); }); }
+T.lambidas.forEach((l, i) => sino(l, [1047, 1175, 1319, 1568, 2093][i], 0.04, 10));
 // a caneta escrevendo a logo
 { let p = 0; add(21.3, 1.3, (t) => { p += 0.4 * (ruido() - p); return (ruido() - p) * 0.05 * (0.6 + 0.4 * Math.sin(t * 24)); }); }
 // golpe final
