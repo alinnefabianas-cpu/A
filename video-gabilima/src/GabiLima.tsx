@@ -9,14 +9,14 @@ import {Celular, H, W} from './Celular';
 import {AZUL, CLARO, Gato, Logo, Pata, VIVO} from './Mascote';
 import T from './tempo.json';
 
-const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const ir = (t: number, a: number, b: number, de = 0, ate = 1, e = Easing.inOut(Easing.cubic)) => interpolate(t, [a, b], [de, ate], {...lim, easing: e});
-const mola = (t: number, em: number, damping = 13) => (t < em ? 0 : spring({frame: (t - em) * 30, fps: 30, config: {damping, stiffness: 190, mass: 0.7}}));
-const fora = Easing.out(Easing.cubic);
-const pulso = (t: number) => Math.exp(-(t % 0.5) * 9);
+export const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const ir = (t: number, a: number, b: number, de = 0, ate = 1, e = Easing.inOut(Easing.cubic)) => interpolate(t, [a, b], [de, ate], {...lim, easing: e});
+export const mola = (t: number, em: number, damping = 13) => (t < em ? 0 : spring({frame: (t - em) * 30, fps: 30, config: {damping, stiffness: 190, mass: 0.7}}));
+export const fora = Easing.out(Easing.cubic);
+export const pulso = (t: number) => Math.exp(-(t % 0.5) * 9);
 
 type P = {w: React.ReactNode; t: number; cor?: string};
-const Texto: React.FC<{t: number; linhas: {p: P[]; tam?: number}[]; cor?: string; fim?: number; y: number; tam?: number}> = ({t, linhas, cor = AZUL, fim = 99, y, tam = 130}) => {
+export const Texto: React.FC<{t: number; linhas: {p: P[]; tam?: number}[]; cor?: string; fim?: number; y: number; tam?: number}> = ({t, linhas, cor = AZUL, fim = 99, y, tam = 130}) => {
 	const f = ir(t, fim - 0.05, fim + 0.13);
 	if (f >= 1) return null;
 	return (
@@ -35,8 +35,8 @@ const Texto: React.FC<{t: number; linhas: {p: P[]; tam?: number}[]; cor?: string
 
 // ——— Fundos: papel com grão (da logo), azul da marca ———
 const Grao: React.FC<{o: number}> = ({o}) => <AbsoluteFill style={{backgroundImage: `url(${staticFile('grao.png')})`, backgroundSize: 512, mixBlendMode: 'multiply', opacity: o}} />;
-const FundoPapel = () => <AbsoluteFill style={{background: '#fff'}}><Grao o={1} /></AbsoluteFill>;
-const FundoAzul: React.FC<{t: number; y?: number}> = ({t, y = 55}) => (
+export const FundoPapel = () => <AbsoluteFill style={{background: '#fff'}}><Grao o={1} /></AbsoluteFill>;
+export const FundoAzul: React.FC<{t: number; y?: number}> = ({t, y = 55}) => (
 	<AbsoluteFill style={{background: `radial-gradient(circle at 50% ${y}%, #3355d8, ${AZUL} 55%, #13246f)`}}>
 		{Array.from({length: 26}, (_, i) => {
 			const r = 4 + random(`r${i}`) * 9, py = (random(`y${i}`) * 2000 - t * (30 + r * 8) + 6000) % 2000;
@@ -45,7 +45,7 @@ const FundoAzul: React.FC<{t: number; y?: number}> = ({t, y = 55}) => (
 	</AbsoluteFill>
 );
 const Pos: React.FC<{x: number; y: number; children: React.ReactNode}> = ({x, y, children}) => <div style={{position: 'absolute', left: x - W / 2, top: y - H / 2, perspective: 2200}}>{children}</div>;
-const Pilula: React.FC<{t: number; em: number; x: number; y: number; icone: React.ReactNode; children: React.ReactNode; escura?: boolean}> = ({t, em, x, y, icone, children, escura}) => {
+export const Pilula: React.FC<{t: number; em: number; x: number; y: number; icone: React.ReactNode; children: React.ReactNode; escura?: boolean}> = ({t, em, x, y, icone, children, escura}) => {
 	const s = mola(t, em);
 	return s <= 0 ? null : (
 		<div style={{position: 'absolute', left: x, top: y, transform: `scale(${s}) rotate(${(1 - s) * -10 + Math.sin(t * 2.4) * 1.2}deg)`, display: 'flex', alignItems: 'center', gap: 18, background: escura ? AZUL : '#fff', color: escura ? '#fff' : AZUL, borderRadius: 60, padding: '16px 36px 16px 16px', fontSize: 40, fontWeight: 900, letterSpacing: -1, boxShadow: '0 22px 50px rgba(15,28,90,.32)', whiteSpace: 'nowrap'}}>
@@ -66,7 +66,7 @@ const VideoBruto: React.FC<{t: number}> = ({t}) => (
 		<div style={{position: 'absolute', right: 34, top: 656, color: '#9da2a9', fontSize: 22, fontWeight: 700}}>0:0{Math.floor(t)} / 7:48</div>
 	</div>
 );
-const Paisagem: React.FC<{t: number; cinza?: boolean; w: number; h: number; zoom?: number; gato?: number}> = ({t, cinza, w, h, zoom = 1, gato = 0.72}) => (
+export const Paisagem: React.FC<{t: number; cinza?: boolean; w: number; h: number; zoom?: number; gato?: number}> = ({t, cinza, w, h, zoom = 1, gato = 0.72}) => (
 	<div style={{position: 'absolute', left: 0, top: 0, width: w, height: h, overflow: 'hidden', background: cinza ? 'linear-gradient(#c3c6ca,#a5a9af)' : `linear-gradient(#5f86ff,${VIVO} 40%,#a9c0ff)`}}>
 		<div style={{position: 'absolute', inset: 0, transform: `scale(${zoom})`, transformOrigin: '50% 62%'}}>
 			<div style={{position: 'absolute', left: w * 0.5 - w * 0.36, top: h * 0.2, width: w * 0.72, height: w * 0.72, borderRadius: '50%', background: cinza ? '#d2d4d7' : '#fff', opacity: cinza ? 1 : 0.95}} />
@@ -238,7 +238,7 @@ const Cena6: React.FC<{t: number}> = ({t}) => {
 	);
 };
 
-const Brilho: React.FC<{x: number; y: number; s: number; cor?: string}> = ({x, y, s, cor = VIVO}) => <svg viewBox="-50 -50 100 100" width={100} height={100} style={{position: 'absolute', left: x - 50, top: y - 50, transform: `scale(${s})`, overflow: 'visible'}}><path d="M0 -50C6 -12 12 -6 50 0C12 6 6 12 0 50C-6 12 -12 6 -50 0C-12 -6 -6 -12 0 -50Z" fill={cor} /></svg>;
+export const Brilho: React.FC<{x: number; y: number; s: number; cor?: string}> = ({x, y, s, cor = VIVO}) => <svg viewBox="-50 -50 100 100" width={100} height={100} style={{position: 'absolute', left: x - 50, top: y - 50, transform: `scale(${s})`, overflow: 'visible'}}><path d="M0 -50C6 -12 12 -6 50 0C12 6 6 12 0 50C-6 12 -12 6 -50 0C-12 -6 -6 -12 0 -50Z" fill={cor} /></svg>;
 const Cena7: React.FC<{t: number}> = ({t}) => {
 	const lam = T.lambidas.reduce((a, l) => a + (t >= l - 0.16 && t < l + 0.34 ? Math.sin(((t - l + 0.16) / 0.5) * Math.PI) : 0), 0);
 	const pr = ir(t, 14.9, 17.05, 0, 100, Easing.linear);
@@ -300,8 +300,8 @@ const Cena9: React.FC<{t: number}> = ({t}) => {
 // ——— Whip-pan entre as cenas ———
 const CENAS = [Cena1, Cena2, Cena3, Cena4, Cena5, Cena6, Cena7, Cena8, Cena9];
 const DIR: [number, number][] = [[0, -1], [-1, 0], [0, -1], [-1, 0], [0, -1], [1, 0], [0, -1], [0, 1]];
-const M = 0.2;
-const curva = Easing.bezier(0.75, 0, 0.2, 1);
+export const M = 0.2;
+export const curva = Easing.bezier(0.75, 0, 0.2, 1);
 
 export const GabiLima: React.FC = () => {
 	const t = useCurrentFrame() / 30;
