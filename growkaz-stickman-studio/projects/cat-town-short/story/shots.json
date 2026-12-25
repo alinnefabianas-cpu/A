@@ -1,0 +1,1073 @@
+{
+ "title": "Whatever a Cat Sits On",
+ "duration": 85.044,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.496,
+   "line": "In this town whatever a cat sits on becomes theirs",
+   "scene": "cover",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "cover",
+    "kicker": "IN THIS TOWN",
+    "lines": [
+     "SIT ON IT",
+     "AND IT'S",
+     "YOURS"
+    ],
+    "hl": 2,
+    "catExpr": "smug"
+   },
+   "captions": false
+  },
+  {
+   "id": "s002",
+   "start": 4.496,
+   "end": 6.069,
+   "line": "A sunny windowsill A",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.87,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 1.02,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "window",
+    "cats": [
+     {
+      "who": "c1",
+      "enter": true,
+      "sit": "windowsill"
+     }
+    ],
+    "own": "c1"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s003",
+   "start": 6.069,
+   "end": 7.715,
+   "line": "fish stand The fountain",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.91,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 1.06,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "fish",
+    "cats": [
+     {
+      "who": "c2",
+      "enter": true,
+      "sit": "fish",
+      "side": -1
+     }
+    ],
+    "own": "c2",
+    "cam": "right"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s004",
+   "start": 7.715,
+   "end": 9.374,
+   "line": "in the square Sit on it",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.91,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 1.06,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "fountain",
+    "cats": [
+     {
+      "who": "c3",
+      "enter": true,
+      "sit": "fountain"
+     }
+    ],
+    "own": "c3"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s005",
+   "start": 9.374,
+   "end": 11.862,
+   "line": "and it's yours Forever",
+   "scene": "townmap",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "townmap",
+    "owners": {
+     "window": "c1",
+     "fish": "c2",
+     "fountain": "c3",
+     "box": "c4",
+     "car": "c5",
+     "milk": "c3",
+     "bridge": "c1",
+     "clock": "c2"
+    }
+   }
+  },
+  {
+   "id": "s006",
+   "start": 11.862,
+   "end": 13.579,
+   "line": "Most cats owned something small",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "box",
+    "cats": [
+     {
+      "who": "c4",
+      "sit": "top",
+      "pose": "loaf",
+      "expr": "happy"
+     }
+    ],
+    "own": "c4",
+    "claimed": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s007",
+   "start": 13.579,
+   "end": 16.331,
+   "line": "A cardboard box A doormat The",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "mat",
+    "cats": [
+     {
+      "who": "c3",
+      "sit": "top",
+      "pose": "curl"
+     }
+    ],
+    "own": "c3",
+    "claimed": true,
+    "cam": "left"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s008",
+   "start": 16.331,
+   "end": 18.936,
+   "line": "warm roof of a car",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "car",
+    "cats": [
+     {
+      "who": "c5",
+      "sit": "top",
+      "pose": "loaf",
+      "expr": "sleepy"
+     }
+    ],
+    "own": "c5",
+    "claimed": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s009",
+   "start": 18.936,
+   "end": 20.617,
+   "line": "Then Boss came to town The",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "none",
+    "cats": [
+     {
+      "who": "boss",
+      "walk": true
+     },
+     {
+      "who": "c1",
+      "x": 0.8,
+      "scared": true
+     },
+     {
+      "who": "c4",
+      "x": 0.2,
+      "scared": true,
+      "facing": 1
+     }
+    ],
+    "mood": "dusk",
+    "shake": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s010",
+   "start": 20.617,
+   "end": 23.422,
+   "line": "biggest cat anyone had ever seen",
+   "scene": "townface",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "townface",
+    "who": "boss",
+    "expr": "smug"
+   }
+  },
+  {
+   "id": "s011",
+   "start": 23.422,
+   "end": 26.09,
+   "line": "He sat on the fish stand and every fish in town was",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 1.1,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 1.25,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "fish",
+    "cats": [
+     {
+      "who": "boss",
+      "enter": true,
+      "sit": "fish"
+     },
+     {
+      "who": "c2",
+      "x": 0.85,
+      "flee": "fish"
+     }
+    ],
+    "prev": "c2",
+    "own": "boss"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s012",
+   "start": 26.09,
+   "end": 30.764,
+   "line": "his He sat on the fountain and nobody could drink without asking",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "fountain",
+    "cats": [
+     {
+      "who": "boss",
+      "sit": "fountain"
+     },
+     {
+      "who": "c3",
+      "x": 0.84,
+      "pose": "sit",
+      "expr": "sleepy",
+      "facing": -1
+     }
+    ],
+    "own": "boss",
+    "claimed": true,
+    "cam": "left"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s013",
+   "start": 30.764,
+   "end": 37.598,
+   "line": "The milk bar The bridge The clock tower One by one the whole town turned red",
+   "scene": "townmap",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "townmap",
+    "owners": {
+     "window": "c1",
+     "fish": "boss",
+     "fountain": "boss",
+     "box": "c4",
+     "car": "c5",
+     "milk": "c3",
+     "bridge": "c1",
+     "clock": "c2"
+    },
+    "token": "boss",
+    "claims": [
+     [
+      "milk",
+      "boss",
+      "milk"
+     ],
+     [
+      "bridge",
+      "boss",
+      "bridge"
+     ],
+     [
+      "clock",
+      "boss",
+      "clock"
+     ],
+     [
+      "*",
+      "boss",
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s014",
+   "start": 37.598,
+   "end": 40.194,
+   "line": "And Pip the smallest kitten in town owned",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "none",
+    "cats": [
+     {
+      "who": "pip",
+      "walk": true,
+      "slow": true
+     }
+    ],
+    "mood": "night",
+    "redTown": true
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s015",
+   "start": 40.194,
+   "end": 43.164,
+   "line": "nothing at all Not even a box",
+   "scene": "townface",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "townface",
+    "who": "pip",
+    "expr": "open",
+    "small": true,
+    "mood": "night"
+   }
+  },
+  {
+   "id": "s016",
+   "start": 43.164,
+   "end": 45.734,
+   "line": "But Pip noticed something nobody else had The",
+   "scene": "townface",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "townface",
+    "who": "pip",
+    "expr": "smug",
+    "small": true,
+    "mood": "night",
+    "alt": true
+   }
+  },
+  {
+   "id": "s017",
+   "start": 45.734,
+   "end": 49.422,
+   "line": "rule never said a thing It said whatever",
+   "scene": "rule",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "rule",
+    "hlWord": "whatever"
+   }
+  },
+  {
+   "id": "s018",
+   "start": 49.422,
+   "end": 55.06,
+   "line": "That night Boss fell asleep on top of the clock tower right above everything he owned",
+   "scene": "tower",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "tower",
+    "mode": "sleep"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s019",
+   "start": 55.06,
+   "end": 57.919,
+   "line": "Pip climbed One step Then another",
+   "scene": "tower",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "tower",
+    "mode": "climb"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s020",
+   "start": 57.919,
+   "end": 61.726,
+   "line": "Then very gently Pip sat on Boss",
+   "scene": "perch",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 2.36,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "perch",
+    "sitWord": "sat"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s021",
+   "start": 61.726,
+   "end": 64.525,
+   "line": "Boss woke up golden Pip owned Boss And",
+   "scene": "townface",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "townface",
+    "who": "boss",
+    "expr": "wide",
+    "gold": true,
+    "mood": "night"
+   }
+  },
+  {
+   "id": "s022",
+   "start": 64.525,
+   "end": 67.792,
+   "line": "everything Boss owned now belonged to Pip",
+   "scene": "townmap",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "townmap",
+    "owners": {
+     "window": "boss",
+     "fish": "boss",
+     "fountain": "boss",
+     "box": "boss",
+     "car": "boss",
+     "milk": "boss",
+     "bridge": "boss",
+     "clock": "boss"
+    },
+    "wave": {
+     "who": "pip",
+     "from": "clock",
+     "cue": "everything"
+    },
+    "night": true
+   }
+  },
+  {
+   "id": "s023",
+   "start": 67.792,
+   "end": 69.018,
+   "line": "The next morning Pip gave",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "fish",
+    "cats": [
+     {
+      "who": "c2",
+      "sit": "fish",
+      "expr": "happy"
+     },
+     {
+      "who": "pip",
+      "x": 0.2,
+      "pose": "sit",
+      "expr": "happy",
+      "facing": 1
+     }
+    ],
+    "own": "c2",
+    "claimed": true,
+    "mood": "golden"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s024",
+   "start": 69.018,
+   "end": 71.047,
+   "line": "it all back The fish",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "fountain",
+    "cats": [
+     {
+      "who": "c3",
+      "sit": "fountain",
+      "expr": "happy"
+     }
+    ],
+    "own": "c3",
+    "claimed": true,
+    "mood": "golden",
+    "cam": "right"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s025",
+   "start": 71.047,
+   "end": 73.958,
+   "line": "The fountain Every sunny spot",
+   "scene": "townmap",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "townmap",
+    "owners": {
+     "window": "boss",
+     "fish": "boss",
+     "fountain": "boss",
+     "box": "boss",
+     "car": "boss",
+     "milk": "boss",
+     "bridge": "boss",
+     "clock": "boss"
+    },
+    "restore": {
+     "window": "c1",
+     "fish": "c2",
+     "fountain": "c3",
+     "box": "c4",
+     "car": "c5",
+     "milk": "c3",
+     "bridge": "c1",
+     "clock": "c2"
+    },
+    "morning": true
+   }
+  },
+  {
+   "id": "s026",
+   "start": 73.958,
+   "end": 79.952,
+   "line": "Pip kept only one thing Boss It turns out he makes a very warm bed",
+   "scene": "street",
+   "set": null,
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "street",
+    "place": "window",
+    "cats": [
+     {
+      "who": "boss",
+      "sit": "windowsill",
+      "pose": "loaf",
+      "expr": "sleepy"
+     },
+     {
+      "who": "pip",
+      "sit": "onBoss",
+      "pose": "curl"
+     }
+    ],
+    "own": "pip",
+    "claimed": true,
+    "mood": "golden",
+    "hearts": true,
+    "cam": "pushClose"
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s027",
+   "start": 79.952,
+   "end": 85.044,
+   "line": "What would your cat sit on first Tell me below",
+   "scene": "end",
+   "set": null,
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "end",
+    "question": "What would YOUR cat claim?"
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.496,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 4.496,
+   "end": 18.936,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 18.936,
+   "end": 37.598,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 37.598,
+   "end": 49.422,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 49.422,
+   "end": 61.726,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 61.726,
+   "end": 67.792,
+   "mood": "triumph",
+   "intensity": 0.55
+  },
+  {
+   "start": 67.792,
+   "end": 79.952,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 79.952,
+   "end": 85.044,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}
