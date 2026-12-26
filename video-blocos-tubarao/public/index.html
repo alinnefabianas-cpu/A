@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Lilita;src:url(/public/fonte.woff2)}body{margin:0;background:#111}canvas{height:100vh}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type=module>import{criar}from'/src/cenas.js';const q=new URLSearchParams(location.search);const W=+(q.get('w')||1080);
+try{window.V=await criar(await(await fetch('/public/tempo.json')).json(),W,W*16/9);document.body.append(V.out);window.pronto=1}catch(e){window.erro=e.stack}</script>
